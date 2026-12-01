@@ -50,6 +50,24 @@ All nine editions share the same canonical identifier set. The catalog includes 
 | [Release index](https://0pzhq.github.io/taxonomy/index.json) | All nine language downloads, versions and expected checksums |
 | [Public catalog contract](https://0pzhq.github.io/taxonomy/README.md) | Published schema and retrieval guidance |
 
+### Download by language
+
+Each file contains the same 7,625 canonical records, with localized text. These links point directly to the versioned MAINSTREAM-003 JSON files listed in the public release index.
+
+| Language | Locale | Size | GitHub Pages | 0pz.me |
+| --- | --- | ---: | --- | --- |
+| English | `en` | 4.63 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/en.0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/en.0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6.json) |
+| עברית · Hebrew | `he` | 5.08 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json) |
+| Русский · Russian | `ru` | 7.53 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json) |
+| 日本語 · Japanese | `ja` | 6.62 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json) |
+| 简体中文 · Simplified Chinese | `zh-hans` | 4.57 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json) |
+| 한국어 · Korean | `ko` | 4.69 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json) |
+| Español · Spanish | `es` | 4.75 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json) |
+| Português (Brasil) · Brazilian Portuguese | `pt-br` | 4.76 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json) |
+| हिन्दी · Hindi | `hi` | 5.89 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json) | [JSON](https://0pz.me/app/catalog/mainstream/003/full/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json) |
+
+For the English repository copy, use [mainstream.json](mainstream.json) or its [raw URL](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json). Verify all downloads against the [release index](https://0pzhq.github.io/taxonomy/index.json) or the [release checksums](RELEASES.md).
+
 ## Start here
 
 | If you are interested in… | Read |
