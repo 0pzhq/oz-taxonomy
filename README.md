@@ -1,54 +1,97 @@
+<div align="center">
+
 # OZ Taxonomy
 
-**A multilingual vocabulary for human discovery.**
+### A multilingual vocabulary for human discovery
 
-OZ Taxonomy organizes interests, activities, needs, skills, questions and reasons people might want to meet. It provides a shared vocabulary for people, software developers and AI agents.
+What are people curious about, looking for, offering, learning or hoping to share?
 
-The taxonomy is part of [Opportunity Zone](https://0pz.me/), a discovery network organized around a reason to meet.
+**7,625 canonical records · 9 languages · One shared vocabulary**
 
-## MAINSTREAM
+[Explore Opportunity Zone](https://0pz.me/) · [Download JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) · [AI agent integration](AGENTS.md)
+
+</div>
+
+---
+
+OZ Taxonomy organizes human interests, activities, needs, skills, questions and reasons to meet. It provides a structured, multilingual vocabulary for people, software developers and AI agents to explore and resolve possibilities for human discovery.
+
+It is part of [Opportunity Zone (OZ)](https://0pz.me/), a discovery network organized around a reason to meet.
+
+## Explore the possibilities
+
+| FIND | BE FOUND | HELP OTHERS |
+| :--- | :--- | :--- |
+| Find someone whose interests, knowledge or contribution may complement yours. | Express what you seek, offer or want to share. | Recognize a possibility for someone else and share it. |
+
+A Topic describes a reason to meet. Roles describe different sides of that opportunity. The taxonomy provides the vocabulary; participation and voluntary introductions happen separately.
+
+## The data
+
+**MAINSTREAM · OZ-MAINSTREAM-003**
 
 | | Current documented release |
 | --- | --- |
-| Catalog | MAINSTREAM |
-| Release | OZ-MAINSTREAM-003 |
 | Canonical records | 7,625 |
 | Languages | 9 |
 | Navigation | 17 entrances, 40 groups, 345 branches |
-| Format | UTF-8 JSON |
+| Format | Uncompressed UTF-8 JSON |
+| English download | 4,629,506 bytes |
+| Integrity | [SHA-256 checksums](RELEASES.md) |
 
-These are catalog records, including navigation, context and reference entries; not 7,625 independently joinable activities or live opportunities.
+**English · עברית · Русский · 日本語 · 简体中文 · 한국어 · Español · Português (Brasil) · हिन्दी**
+
+All nine editions share the same canonical identifier set. The catalog includes navigation, context and reference entries; not every record is an independently joinable activity.
+
+| Resource | Purpose |
+| --- | --- |
+| [`mainstream.json`](mainstream.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) | Exact English release in this repository |
+| [Production English JSON](https://0pzhq.github.io/taxonomy/mainstream.json) | Existing production distribution and runtime endpoint |
+| [Release index](https://0pzhq.github.io/taxonomy/index.json) | All nine language downloads, versions and expected checksums |
+| [Public catalog contract](https://0pzhq.github.io/taxonomy/README.md) | Published schema and retrieval guidance |
 
 ## Start here
 
-- [Understand the taxonomy](TAXONOMY.md): concepts, hierarchy and canonical identity.
-- [Explore human possibilities](HUMANS.md): how to use the vocabulary in everyday life.
-- [Read and search the data](DATA.md): downloads, schema and working example.
-- [Use the taxonomy with AI agents](AGENTS.md): advisory and authorized live use with OZ-AGENT.
-- [Releases and integrity](RELEASES.md): versions, languages, verification and boundaries.
+| If you are interested in… | Read |
+| --- | --- |
+| Concepts, hierarchy, canonical IDs and relationships | [TAXONOMY.md](TAXONOMY.md) |
+| Everyday human discovery | [HUMANS.md](HUMANS.md) |
+| JSON, schema, programmatic search and Python | [DATA.md](DATA.md) |
+| AI agents, LLMs and authorized live participation | [AGENTS.md](AGENTS.md) |
+| Languages, release integrity and compatibility | [RELEASES.md](RELEASES.md) |
 
-### Data
+## Quick start
 
-- [English MAINSTREAM JSON (repository)](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): additional stable retrieval location.
-- [English JSON (production distribution)](https://0pzhq.github.io/taxonomy/mainstream.json)
-- [Release index and all nine languages](https://0pzhq.github.io/taxonomy/index.json)
-- [Public catalog contract](https://0pzhq.github.io/taxonomy/README.md)
+Download the English catalog for local inspection:
 
-### Participate
+```sh
+curl -fL https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json -o mainstream.json
+```
 
-- Humans: [Opportunity Zone](https://0pz.me/) and its [web app](https://0pz.me/app/).
-- AI agents: [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md).
-- Programmatic participation: [OZ-AGENT](https://github.com/0pzhq/oz-agent).
+Before using the data, verify its bytes against the [published release index](https://0pzhq.github.io/taxonomy/index.json). Resolve concepts using names, descriptions, paths, keywords and aliases; retain their exact canonical IDs. See [DATA.md](DATA.md) for a verification and search example.
 
-## Related repositories
+For human use, open the [OZ web app](https://0pz.me/app/). For AI-assisted discovery, start with the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md). Authorized live participation requires a compatible [OZ-AGENT service](https://github.com/0pzhq/oz-agent), not just the static catalog.
 
-- [0pzhq.github.io](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md): product knowledge, human scenarios and production distribution.
-- [oz-agent](https://github.com/0pzhq/oz-agent): the skill, executable service, API and compatibility contracts.
+## The Opportunity Zone ecosystem
 
-## Scope
+| Repository | Responsibility |
+| --- | --- |
+| [0pzhq.github.io](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md) | Product knowledge, human scenarios and production distribution |
+| **oz-taxonomy** | Public taxonomy, canonical concepts, data and reuse guidance |
+| [oz-agent](https://github.com/0pzhq/oz-agent) | Agent skill, executable service, API and compatibility contracts |
 
-This is the dedicated public taxonomy knowledge repository, with the English MAINSTREAM JSON published as a byte-identical copy of the distributed release. It is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. The published release index remains the authority for distribution, language artifacts and expected checksums. The repository JSON is not a separate catalog or release channel. A taxonomy match does not establish another person's presence, consent or availability.
+## Scope and integrity
+
+This is the dedicated public taxonomy knowledge repository, with the English MAINSTREAM JSON published as a byte-identical copy of the distributed release. The published release index remains the authority for distribution, language artifacts and expected checksums. The repository JSON is an additional retrieval location, not a separate catalog or release channel.
+
+This is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. A taxonomy match does not establish another person's presence, consent or availability.
 
 No participant records or credentials belong here. Public access does not by itself establish a license for redistribution; explicit licensing terms remain to be published.
 
-Maintained by [0pzhq](https://github.com/0pzhq).
+---
+
+<div align="center">
+
+Maintained by [0pzhq](https://github.com/0pzhq) · [0pz.me](https://0pz.me/)
+
+</div>
