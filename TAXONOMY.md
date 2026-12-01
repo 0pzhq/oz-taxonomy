@@ -26,7 +26,9 @@ MAINSTREAM-003 contains 7,625 canonical records. Its English navigation graph ha
 | Health & Wellbeing | 3 |
 | Community & Causes | 2 |
 
-Entrances and groups support navigation. Branches organize related records. The items array contains interests, activities, context, structural records, references and editorial history. Not every record is a participation Topic.
+Entrances and groups support navigation. Branches organize related records and can optionally reference a canonical item. The `items` array includes interests, activities, contextual parameters, structural and reference records, and editorial history. Its 7,625 records are not a count of distinct activities or live opportunities.
+
+Navigation identifiers and canonical item identifiers occupy related but distinct namespaces: a branch may share an ID with an item or point to one via its `topic` index. A navigation-only ID is not a canonical Topic ID. For participation, resolve a real item and choose a concept appropriate to the intended interaction; the runtime's catalog membership check is not a judgment of semantic suitability.
 
 The graph is richer than a flat list of keywords: it retains ancestry, paths, aliases, related source records and, where supplied, facets and interest keywords. A geographic facet or a place record is not a live geographic discovery route.
 
@@ -36,13 +38,13 @@ Each item has a case-sensitive canonical identifier in `items[].id`. The nine la
 
 Names, display labels and paths help people interpret a record. They are not identifiers. Two records may have the same name but represent different concepts, for example:
 
-| Name | Path | Canonical ID |
+| Name or display label | Path | Canonical ID |
 | --- | --- | --- |
-| Chess | All topics > Media and Entertainment > Games and Humor > Board Games > Chess | `oz:od:40040103000000000` |
-| Chess | All topics > Computers and Internet > Computer and Online Games > Genres > Sports > Chess | `oz:od:20020405009000000` |
+| Chess · Board Games | All topics > Media and Entertainment > Games and Humor > Board Games > Chess | `oz:od:40040103000000000` |
+| Chess · Sports | All topics > Computers and Internet > Computer and Online Games > Genres > Sports > Chess | `oz:od:20020405009000000` |
 | Play Chess | Games & Hobbies → Games & Play → Play Chess | `oz:activity:play-chess` |
 
-These records occur in the actual English release. They demonstrate resolution, not a claim that all three are equivalent or that every record is accepted for every operation.
+These three records occur in the English release. The first two both have the name `Chess`, but distinct `displayLabel` values and source paths. `Play Chess` is an activity record related to those two source records. A related record is not an alias or an interchangeable identifier. Choose the concept that actually expresses the intended reason to meet.
 
 Use the exact canonical ID after resolving context and declared aliases. An item index is local to one snapshot; never treat it as a permanent identifier. Preserve identifiers across translations. If a later version no longer contains an identifier, do not substitute a similarly named concept or silently create a new identity.
 
