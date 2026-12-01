@@ -28,7 +28,7 @@ MAINSTREAM-003 contains 7,625 canonical records. Its English navigation graph ha
 
 Entrances and groups support navigation. Branches organize related records and can optionally reference a canonical item. The `items` array includes interests, activities, contextual parameters, structural and reference records, and editorial history. Its 7,625 records are not a count of distinct activities or live opportunities.
 
-Navigation identifiers and canonical item identifiers occupy related but distinct namespaces: a branch may share an ID with an item or point to one via its `topic` index. A navigation-only ID is not a canonical Topic ID. For participation, resolve a real item and choose a concept appropriate to the intended interaction; the runtime's catalog membership check is not a judgment of semantic suitability.
+Navigation identifiers and canonical item identifiers serve different purposes: a branch may share an ID with an item or point to one via its `topic` index. A navigation-only ID is not a canonical Topic ID. For participation, resolve a real item and choose a concept appropriate to the intended interaction; the runtime's catalog membership check is not a judgment of semantic suitability.
 
 The graph is richer than a flat list of keywords: it retains ancestry, paths, aliases, related source records and, where supplied, facets and interest keywords. A geographic facet or a place record is not a live geographic discovery route.
 
