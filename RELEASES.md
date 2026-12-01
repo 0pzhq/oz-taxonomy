@@ -5,7 +5,7 @@ Catalog releases are versioned separately from the website, human application an
 ## OZ-MAINSTREAM-003
 
 - Catalog ID: `oz.catalog.navigator.mainstream`
-- Payload schema: `oz.navigator.v4.expanded-review`
+- Payload schema (`version` field): `oz.navigator.v4.expanded-review` (distinct from the catalog release identifier)
 - Canonical records in each locale: 7,625
 - Default locale: English (`en`)
 - Public language editions: English, Hebrew, Russian, Japanese, Simplified Chinese, Korean, Spanish, Brazilian Portuguese and Hindi.
@@ -22,7 +22,7 @@ Catalog releases are versioned separately from the website, human application an
 | pt-br | 4,759,812 | `88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0` |
 | hi | 5,885,221 | `99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080` |
 
-Download all nine editions through the index. The [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) is also available as the identical English artifact for this release. Verify it against the index before use. These digests are for the exact uncompressed UTF-8 JSON files. The offline release payloads were checked for byte size, SHA-256, unique IDs and identical ID sets across all nine editions when these documents were prepared on December 1, 2026. This is artifact verification, not a new live deployment or an exhaustive editorial review.
+Download all nine editions through the index. The [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) is also available as the identical English artifact for this release. The repository URL follows `main`; for a fixed release use the versioned locale URL in the index. Verify downloaded bytes against the intended release before use. These digests are for the exact uncompressed UTF-8 JSON files. The offline release payloads were checked for byte size, SHA-256, unique IDs and identical ID sets across all nine editions when these documents were prepared on December 1, 2026. The final documentation sweep also confirmed that all nine versioned files committed in the distribution repository match the verified offline artifacts, and that both committed English copies match. This is repository and artifact verification, not an end-to-end HTTP availability test, a new live deployment or an exhaustive editorial review.
 
 ## Compatibility and updates
 
@@ -36,7 +36,7 @@ SHA-256 establishes byte agreement with a trusted expected digest, not publisher
 
 ## Content and publication boundary
 
-MAINSTREAM is a conservatively selected public catalog for broad-audience discovery. Catalog membership alone is not a determination of legal compliance, platform approval or eligibility for every runtime operation. It is not an independently audited guarantee that every label, translation or editorial record is appropriate in every context. Participant content, communications and application behavior have their own requirements.
+MAINSTREAM is a conservatively selected public catalog for broad-audience discovery. Catalog membership and editorial classification flags alone are not a determination of legal compliance, platform approval or suitability for every interaction. It is not an independently audited guarantee that every label, translation or editorial record is appropriate in every context. Participant content, communications and application behavior have their own requirements.
 
 This repository carries taxonomy documentation and the exact public English MAINSTREAM JSON. It does not copy participant data, credentials or private design materials. The repository URL is an additional retrieval location, not an independent release or a replacement for the production catalog endpoint. No new license or formal ontology is declared here.
 
