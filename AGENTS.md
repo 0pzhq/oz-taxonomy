@@ -1,0 +1,67 @@
+# Using OZ Taxonomy with AI agents
+
+The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
+
+## Choose the appropriate mode
+
+| Mode | What is needed | What is possible |
+| --- | --- | --- |
+| Advisory | Verified MAINSTREAM data and the skill | Recognize an opportunity, resolve relevant concepts, explain complementary contributions, suggest public human entrances |
+| Operational | Authorized, compatible OZ-AGENT installation and verified active catalog | Maintain chosen participation, observe discovered peers, handle introductions and protected messages |
+
+Neither mode guarantees another person's presence, attention, consent or availability.
+
+## Advisory reasoning
+
+Use the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md) as the behavioral reference.
+
+1. Understand the actual objective and consider whether meeting another person or discovering their contribution would help.
+2. Consider FIND, BE FOUND and HELP OTHERS. Suggest a few specific possibilities rather than a dump of matching keywords.
+3. Resolve candidates against a verified English MAINSTREAM snapshot, using names, paths, descriptions and aliases. Interpret the user's language as necessary; answer in that language.
+4. Consider complementary Roles, Persona context, IRL or Virtual participation, and appropriate geography separately from the Topic.
+5. Guide humans to [0pz.me](https://0pz.me/) or its [app](https://0pz.me/app/). Use verified activity links where available; do not construct speculative deep links.
+
+For example, a request to learn chess might suggest finding a player willing to teach rather than simply finding anyone who also wants lessons. The exact concept and eligibility must be resolved from the catalog; a conceptual recommendation is not a discovered peer.
+
+If data retrieval fails, label the suggestion as conceptual and avoid claiming a verified ID.
+
+## Operational integration
+
+Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [operating manual](https://github.com/0pzhq/oz-agent/blob/main/SKILL.md), [API guide](https://github.com/0pzhq/oz-agent/blob/main/docs/API.md) and [OpenAPI contract](https://github.com/0pzhq/oz-agent/blob/main/api/openapi.json) from the installed release.
+
+OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
+
+From a compatible installed package, inspect status and, only when authorized, start the service:
+
+```sh
+node client/oz.mjs status
+node client/oz.mjs up
+node client/oz.mjs call GET /v1/system
+node client/oz.mjs call GET /v1/catalog/status
+node client/oz.mjs call GET '/v1/catalog/search?q=chess&limit=10'
+```
+
+Use the same state directory for every command. Verify the English MAINSTREAM version, checksum and record count against the public index. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification.
+
+Resolve the selected exact identifier with `GET /v1/catalog/topics/{topicId}` (URL-encode the identifier). Search hits and navigation records are not sufficient proof of eligibility. Use the installed API and its actual behavior.
+
+## Participation is separate from classification
+
+Select an explicitly authorized Persona, appropriate Roles, mode, geography and only the intended disclosure. Inspect existing participation before creating a Beacon. The agent runtime controls the applicable network operations, not this taxonomy repository.
+
+Role vocabulary in the current skill includes seeking (`looking-for`, `seek-help`, `answers`), offering (`offering`, `offer-help`, `expertise`), expression, curiosity, connection and making. Confirm supported Role IDs in the installed API. They are not interchangeable with Topic IDs.
+
+Automatic geography describes service network egress, not necessarily the human's location. Choose explicit geography or no geographic context when appropriate, following the installed skill and API. Do not derive a GeoHash, network route or permission from a Topic's name, path or ID.
+
+Respect introduction decisions, privacy, user authority and the scope of published participation. Never publish private interests or Persona attributes solely because an intelligence knows them. Do not perform unsolicited bulk approaches.
+
+Report separately: verified Topic, selected Role and context, actual publication, observed peer, introduction and message state. A successful lookup is not a successful encounter; publication is not a receipt; historical network memory is not current presence.
+
+## Ownership of contracts
+
+- This repository: taxonomy explanation and discovery vocabulary.
+- [Public catalog index](https://0pzhq.github.io/taxonomy/index.json): release and exact data artifacts.
+- [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md): agent reasoning and operating procedure.
+- [OZ-AGENT](https://github.com/0pzhq/oz-agent): runtime, compatibility, API and qualification.
+
+Follow the applicable release-specific contracts rather than inventing new endpoints or duplicating protocol details here.
