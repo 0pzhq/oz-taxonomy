@@ -1,6 +1,6 @@
 # European taxonomy release
 
-OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Published European language expansion of the public MAINSTREAM taxonomy: nine additional language payloads, eighteen language editions in total, 7,625 canonical records per locale, unchanged frozen eligibility and payload schema. Structural qualification passed; independent native-language review has not been performed. The original nine payloads and existing English repository copy remain unchanged. This repository publication is separate from deployment of the additional languages to the production runtime distribution. It does not confer store approval.
+OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Published European language expansion of the public MAINSTREAM taxonomy: nine additional language payloads, eighteen language editions in total, 7,625 canonical records per locale, unchanged frozen eligibility and payload schema. Structural qualification passed; independent native-language review has not been performed. The original nine payloads and existing English repository copy remain unchanged. For runtime compatibility, consult the production catalog index. Publication does not confer store approval.
 
 | Language | Locale | Repository artifact | JSON bytes | SHA-256 |
 | --- | --- | --- | ---: | --- |
