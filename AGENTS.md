@@ -48,7 +48,7 @@ node client/oz.mjs call GET /v1/catalog/status
 node client/oz.mjs call GET /v1/network
 ```
 
-Confirm catalog readiness and compatibility before resolving Topics for live use:
+Confirm catalog readiness and compatibility before resolving Topics for live use.
 
 Use the same state directory for every command. The default is `~/.oz-agent` or `OZ_AGENT_DATA_DIR`. In the catalog status response, check `ready`, `release`, `locale`, `topicCount` and `sha256` against the compatible published release. The `version` field identifies the payload schema, not the release. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. If compatibility fails, do not create or resume participation through that service; report the mismatch and use advisory mode until resolved. Do not assume an already running service has stopped maintaining existing intent. Local readiness is not network connectivity. The repository JSON is for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
 
