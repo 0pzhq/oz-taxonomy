@@ -20,7 +20,7 @@ OZ Taxonomy gives people a structured way to explore subjects, activities and re
 | I want to explore a subject with others. | Curiosity, learning or discussion |
 | A friend would enjoy an activity I discovered. | Share the possibility with them |
 
-These are illustrative intentions, not a list of verified current peers or canonical Topic IDs.
+These are illustrative everyday objectives, not the formal OZ Intentions vocabulary, a list of verified current peers or canonical Topic IDs.
 
 Explore the vocabulary in the [Opportunity Zone website](https://0pz.me/) or [web app](https://0pz.me/app/). Use the Navigator to discover relevant Topics, then choose an appropriate Role, Persona and geographic or virtual context if you decide to participate.
 
@@ -28,7 +28,7 @@ A private interest is not automatically permission to announce participation. Sh
 
 ## Language
 
-MAINSTREAM provides nine language editions of the same canonical inventory. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
+MAINSTREAM-003 provides nine language editions of the same canonical inventory. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
 
 ## What the taxonomy is not
 
