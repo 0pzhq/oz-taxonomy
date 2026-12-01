@@ -1,12 +1,13 @@
 # Data access and schema
 
-The public MAINSTREAM release is distributed by the existing Opportunity Zone catalog publication service. This dedicated taxonomy repository also publishes the exact English release bytes in `mainstream.json`. Both locations expose the same catalog; the release index remains the distribution and integrity authority.
+The public MAINSTREAM taxonomy provides 18 language editions of the same 7,625 canonical records. This repository publishes the exact English release bytes in `mainstream.json` and nine European editions under `releases/OZ-EUROPE-E1-001/full/`. The [repository index](index.json) combines all eighteen download locations and checksums. The existing Opportunity Zone production distribution remains independently versioned; consult its live index for runtime compatibility.
 
 ## Download
 
 - [English JSON (repository)](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): stable additional retrieval location for reading, search and advisory use.
 - [Stable English JSON (production distribution)](https://0pzhq.github.io/taxonomy/mainstream.json): the existing OZ-AGENT-003 runtime endpoint.
-- [Release index](https://0pzhq.github.io/taxonomy/index.json): versioned file URLs, mirrors, byte sizes and SHA-256 digests for each language.
+- [18-language taxonomy index](index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)): locale codes, download URLs, exact byte sizes and SHA-256 digests.
+- [Production distribution index](https://0pzhq.github.io/taxonomy/index.json): current deployed runtime files and supported locales.
 - [Published schema documentation](https://0pzhq.github.io/taxonomy/README.md)
 
 Both English downloads are uncompressed UTF-8 JSON. For MAINSTREAM-003 they contain identical bytes. Verify either against the intended release's `locales.en.bytes` and `locales.en.sha256` before use. The repository URL follows `main`; it does not replace the configured runtime endpoint. If a stable URL no longer matches the intended release, use that release's verified versioned artifact instead. For reproducible work, use the versioned locale URL in the index rather than assuming that the stable English URL will always return the same version. Confirm the release and digest, then retain the verified bytes locally.
@@ -44,7 +45,7 @@ Optional fields may be absent or empty. Navigation nodes have their own IDs; do 
 
 ### Minimal Python example
 
-This uses only the Python standard library. It downloads the current index and English versioned file, verifies the exact bytes and searches text fields. It does not contact the discovery network or join anything.
+This uses only the Python standard library. It downloads the repository index and selected locale file, verifies the exact bytes and searches text fields. Change `LOCALE` to any of the eighteen listed locale codes. It does not contact the discovery network or join anything.
 
 ```python
 import hashlib
@@ -52,7 +53,8 @@ import json
 import unicodedata
 from urllib.request import urlopen
 
-INDEX = "https://0pzhq.github.io/taxonomy/index.json"
+INDEX = "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json"
+LOCALE = "en"
 
 def get(url):
     with urlopen(url, timeout=30) as response:
@@ -62,7 +64,7 @@ index = json.loads(get(INDEX))
 if (index["catalog"] != "MAINSTREAM"
         or index["catalogId"] != "oz.catalog.navigator.mainstream"):
     raise ValueError("Unexpected catalog identity")
-entry = index["locales"]["en"]
+entry = index["locales"][LOCALE]
 raw = get(entry["url"])
 
 if len(raw) != entry["bytes"]:
@@ -71,7 +73,7 @@ if hashlib.sha256(raw).hexdigest() != entry["sha256"]:
     raise ValueError("Catalog checksum mismatch")
 
 graph = json.loads(raw)
-if (graph["locale"] != "en"
+if (graph["locale"] != LOCALE
         or graph["version"] != "oz.navigator.v4.expanded-review"):
     raise ValueError("Unsupported catalog language or schema")
 items = graph["items"]
@@ -104,7 +106,7 @@ def search(query):
                if isinstance(v, str)):
             yield item
 
-for item in search("chess"):
+for item in search("chess"):  # use search terms appropriate to LOCALE
     print(item["id"], item.get("p", item.get("n")))
 ```
 

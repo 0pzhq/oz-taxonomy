@@ -34,7 +34,7 @@ The graph is richer than a flat list of keywords: it retains ancestry, paths, al
 
 ## Canonical identity
 
-Each item has a case-sensitive canonical identifier in `items[].id`. The nine language editions share the same identifier set.
+Each item has a case-sensitive canonical identifier in `items[].id`. All eighteen language editions share the same identifier set.
 
 Names, display labels and paths help people interpret a record. They are not identifiers. Two records may have the same name but represent different concepts, for example:
 

@@ -2,7 +2,7 @@
   "schema": "oz.taxonomy.locale-addendum.v1",
   "release": "OZ-MAINSTREAM-003",
   "distributionRevision": "OZ-EUROPE-E1-001",
-  "status": "PUBLISHED_PREVIEW",
+  "status": "PUBLISHED",
   "catalogId": "oz.catalog.navigator.mainstream",
   "payloadSchema": "oz.navigator.v4.expanded-review",
   "topicCount": 7625,
@@ -73,5 +73,7 @@
     }
   },
   "independentNativeReview": "NOT_PERFORMED",
-  "productionDistribution": "UNCHANGED"
+  "productionDistribution": "UNCHANGED",
+  "repositoryPublication": "PUBLISHED",
+  "repositoryIndex": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json"
 }

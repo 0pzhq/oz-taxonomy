@@ -1,6 +1,6 @@
 # MAINSTREAM releases and integrity
 
-Catalog releases are versioned separately from the website, human application and OZ-AGENT software. This page records the documented public release; the [published index](https://0pzhq.github.io/taxonomy/index.json) is the authority for the currently distributed version and file locations.
+Catalog releases are versioned separately from the website, human application and OZ-AGENT software. This page records the public eighteen-language taxonomy release. The [repository index](index.json) provides all language downloads and expected digests; the [production distribution index](https://0pzhq.github.io/taxonomy/index.json) governs currently deployed runtime artifacts.
 
 ## OZ-MAINSTREAM-003
 
@@ -8,7 +8,9 @@ Catalog releases are versioned separately from the website, human application an
 - Payload schema (`version` field): `oz.navigator.v4.expanded-review` (distinct from the catalog release identifier)
 - Canonical records in each locale: 7,625
 - Default locale: English (`en`)
-- Public language editions: English, Hebrew, Russian, Japanese, Simplified Chinese, Korean, Spanish, Brazilian Portuguese and Hindi.
+- Repository distribution revision: `OZ-EUROPE-E1-001` (published).
+- Public language editions: 18. English, Hebrew, Russian, Japanese, Simplified Chinese, Korean, Spanish, Brazilian Portuguese, Hindi, German, French, Italian, Polish, Ukrainian, Dutch, Greek, Czech and Swedish.
+- Frozen eligible-ID SHA-256: `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`.
 
 | Locale | JSON bytes | SHA-256 |
 | --- | ---: | --- |
@@ -21,8 +23,17 @@ Catalog releases are versioned separately from the website, human application an
 | es | 4,747,429 | `f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38` |
 | pt-br | 4,759,812 | `88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0` |
 | hi | 5,885,221 | `99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080` |
+| de | 5,806,802 | `1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992` |
+| fr | 5,884,630 | `137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232` |
+| it | 5,810,532 | `9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b` |
+| pl | 5,841,729 | `13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21` |
+| uk | 6,932,786 | `96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6` |
+| nl | 5,807,877 | `c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82` |
+| el | 7,166,079 | `f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd` |
+| cs | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` |
+| sv | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` |
 
-Download all nine editions through the index. The [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) is also available as the identical English artifact for this release. The repository URL follows `main`; for a fixed release use the versioned locale URL in the index. Verify downloaded bytes against the intended release before use. These digests are for the exact uncompressed UTF-8 JSON files. The offline release payloads were checked for byte size, SHA-256, unique IDs and identical ID sets across all nine editions when these documents were prepared on December 1, 2026. The final documentation sweep also confirmed that all nine versioned files committed in the distribution repository match the verified offline artifacts, and that both committed English copies match. This is repository and artifact verification, not an end-to-end HTTP availability test, a new live deployment or an exhaustive editorial review.
+Download all eighteen editions through the [repository index](index.json). The English repository JSON is byte-identical to the original English release. All digests above describe exact uncompressed UTF-8 JSON. The original nine editions retain their prior release bytes; the nine European editions are published in the repository under `releases/OZ-EUROPE-E1-001/full/`. All eighteen locale payload Git blob hashes have been compared with the manufactured artifacts. Each European edition passed structural, identity, hierarchy and frozen eligibility checks. Independent native-language review has not been performed. The repository publication does not promote the European editions into the live runtime distribution; that deployment is a separate operation. See [European release details](EUROPE-E1-001.md).
 
 ## Compatibility and updates
 
@@ -38,7 +49,7 @@ SHA-256 establishes byte agreement with a trusted expected digest, not publisher
 
 MAINSTREAM is a conservatively selected public catalog for broad-audience discovery. Catalog membership and editorial classification flags alone are not a determination of legal compliance, platform approval or suitability for every interaction. It is not an independently audited guarantee that every label, translation or editorial record is appropriate in every context. Participant content, communications and application behavior have their own requirements.
 
-This repository carries taxonomy documentation and the exact public English MAINSTREAM JSON. It does not copy participant data, credentials or private design materials. The repository URL is an additional retrieval location, not an independent release or a replacement for the production catalog endpoint. No new license or formal ontology is declared here.
+This repository carries taxonomy documentation, the exact public English MAINSTREAM JSON, and the nine European MAINSTREAM payloads, with a unified index for all eighteen language editions. It does not copy participant data, credentials or private design materials. Repository downloads expose the same canonical catalog and do not replace the configured production runtime endpoint. No new license or formal ontology is declared here.
 
 ## Related sources
 

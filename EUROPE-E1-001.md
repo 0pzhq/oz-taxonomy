@@ -1,6 +1,6 @@
-# European taxonomy edition addendum
+# European taxonomy release
 
-OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Nine additional language payloads, 7,625 canonical records per locale, unchanged frozen eligibility and payload schema. Structurally qualified; independent native-language review has not been performed. These additional repository previews do not change the published release index, existing English file, existing nine language payloads, or the runtime endpoint. They are available for public evaluation, not promoted to the production distribution or approved by a store. The published release index remains the production distribution authority.
+OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Published European language expansion of the public MAINSTREAM taxonomy: nine additional language payloads, eighteen language editions in total, 7,625 canonical records per locale, unchanged frozen eligibility and payload schema. Structural qualification passed; independent native-language review has not been performed. The original nine payloads and existing English repository copy remain unchanged. This repository publication is separate from deployment of the additional languages to the production runtime distribution. It does not confer store approval.
 
 | Language | Locale | Repository artifact | JSON bytes | SHA-256 |
 | --- | --- | --- | ---: | --- |
@@ -14,4 +14,4 @@ OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Nine additional language payloads, 7,625 c
 | Čeština | `cs` | [JSON](releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` |
 | Svenska | `sv` | [JSON](releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` |
 
-The [addendum index](releases/OZ-EUROPE-E1-001/index.json) records relative artifact paths and exact bytes. Verify digest and locale before use. These files are additional retrieval locations for the same canonical catalog, not a separate catalog or runtime channel. Follow the existing [data contract](DATA.md), [release guidance](RELEASES.md), and licensing and content boundaries.
+The [European release index](releases/OZ-EUROPE-E1-001/index.json) records relative artifact paths and exact bytes; the [unified taxonomy index](index.json) lists all eighteen editions. Verify digest and locale before use. These files are additional retrieval locations for the same canonical catalog, not a separate catalog or runtime channel. Follow the existing [data contract](DATA.md), [release guidance](RELEASES.md), and licensing and content boundaries.

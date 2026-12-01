@@ -28,7 +28,7 @@ A private interest is not automatically permission to announce participation. Sh
 
 ## Language
 
-MAINSTREAM-003 provides nine language editions of the same canonical inventory. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
+MAINSTREAM-003 provides eighteen published taxonomy language editions of the same canonical inventory. The nine new European editions are available from this repository; website and app language availability may differ. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
 
 ## What the taxonomy is not
 
