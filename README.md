@@ -41,7 +41,7 @@ A Topic describes a reason to meet. Roles describe different sides of that oppor
 
 **English · עברית · Русский · 日本語 · 简体中文 · 한국어 · Español · Português (Brasil) · हिन्दी**
 
-All nine editions share the same canonical identifier set. The catalog includes navigation, context and reference entries; not every record is an independently joinable activity.
+All nine editions share the same canonical identifier set. The inventory includes activities, interests, subjects, places, structural and reference records. A canonical record is not necessarily a meaningful participation choice. Navigation-only identifiers must not be mistaken for Topic IDs.
 
 | Resource | Purpose |
 | --- | --- |
@@ -52,7 +52,7 @@ All nine editions share the same canonical identifier set. The catalog includes 
 
 ### Download by language
 
-Each file contains the same 7,625 canonical records, with localized text. These links point directly to the versioned MAINSTREAM-003 JSON files listed in the public release index.
+Each edition contains the same set of 7,625 canonical IDs, with locale-specific labels and other localized text. These links point directly to the versioned MAINSTREAM-003 JSON files listed in the public release index.
 
 | Language | Locale | Size | GitHub Pages | 0pz.me |
 | --- | --- | ---: | --- | --- |
@@ -100,7 +100,7 @@ For human use, open the [OZ web app](https://0pz.me/app/). For AI-assisted disco
 
 ## Scope and integrity
 
-This is the dedicated public taxonomy knowledge repository, with the English MAINSTREAM JSON published as a byte-identical copy of the distributed release. The published release index remains the authority for distribution, language artifacts and expected checksums. The repository JSON is an additional retrieval location, not a separate catalog or release channel.
+This is the dedicated public taxonomy knowledge repository, with the English MAINSTREAM JSON published as a byte-identical copy of the distributed release. The published release index remains the authority for distribution, language artifacts and expected checksums. The repository JSON is an additional retrieval location, not a separate catalog or release channel. Its `main` URL is stable but not immutable; verify its digest against the intended release. If it differs, use the verified versioned artifact listed in the release index.
 
 This is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. A taxonomy match does not establish another person's presence, consent or availability.
 
