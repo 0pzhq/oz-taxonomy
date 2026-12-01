@@ -29,7 +29,8 @@ These are catalog records, including navigation, context and reference entries; 
 
 ### Data
 
-- [English JSON](https://0pzhq.github.io/taxonomy/mainstream.json)
+- [English MAINSTREAM JSON (repository)](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): additional stable retrieval location.
+- [English JSON (production distribution)](https://0pzhq.github.io/taxonomy/mainstream.json)
 - [Release index and all nine languages](https://0pzhq.github.io/taxonomy/index.json)
 - [Public catalog contract](https://0pzhq.github.io/taxonomy/README.md)
 
@@ -39,9 +40,14 @@ These are catalog records, including navigation, context and reference entries; 
 - AI agents: [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md).
 - Programmatic participation: [OZ-AGENT](https://github.com/0pzhq/oz-agent).
 
+## Related repositories
+
+- [0pzhq.github.io](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md): product knowledge, human scenarios and production distribution.
+- [oz-agent](https://github.com/0pzhq/oz-agent): the skill, executable service, API and compatibility contracts.
+
 ## Scope
 
-This repository documents the public MAINSTREAM vocabulary. It is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. The published release index remains the distribution authority. A taxonomy match does not establish another person's presence, consent or availability.
+This is the dedicated public taxonomy knowledge repository, with the English MAINSTREAM JSON published as a byte-identical copy of the distributed release. It is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. The published release index remains the authority for distribution, language artifacts and expected checksums. The repository JSON is not a separate catalog or release channel. A taxonomy match does not establish another person's presence, consent or availability.
 
 No participant records or credentials belong here. Public access does not by itself establish a license for redistribution; explicit licensing terms remain to be published.
 

@@ -1,6 +1,6 @@
 # Using OZ Taxonomy with AI agents
 
-The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
+This repository owns the MAINSTREAM taxonomy explanation and [English JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json). The published [release index](https://0pzhq.github.io/taxonomy/index.json) remains the authority for artifact identity and all nine languages. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
 
 ## Choose the appropriate mode
 
@@ -41,7 +41,7 @@ node client/oz.mjs call GET /v1/catalog/status
 node client/oz.mjs call GET '/v1/catalog/search?q=chess&limit=10'
 ```
 
-Use the same state directory for every command. Verify the English MAINSTREAM version, checksum and record count against the public index. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification.
+Use the same state directory for every command. Verify the English MAINSTREAM version, checksum and record count against the public index. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. The repository JSON is for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
 
 Resolve the selected exact identifier with `GET /v1/catalog/topics/{topicId}` (URL-encode the identifier). Search hits and navigation records are not sufficient proof of eligibility. Use the installed API and its actual behavior.
 
@@ -59,7 +59,8 @@ Report separately: verified Topic, selected Role and context, actual publication
 
 ## Ownership of contracts
 
-- This repository: taxonomy explanation and discovery vocabulary.
+- This repository: taxonomy explanation, data guide and verified English vocabulary.
+- [Product knowledge](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md): product concepts, practical human scenarios and public distribution.
 - [Public catalog index](https://0pzhq.github.io/taxonomy/index.json): release and exact data artifacts.
 - [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md): agent reasoning and operating procedure.
 - [OZ-AGENT](https://github.com/0pzhq/oz-agent): runtime, compatibility, API and qualification.

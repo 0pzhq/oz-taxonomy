@@ -1,14 +1,15 @@
 # Data access and schema
 
-The public MAINSTREAM release is distributed by the existing Opportunity Zone catalog publication service. This documentation repository deliberately links to that source rather than distributing a competing copy.
+The public MAINSTREAM release is distributed by the existing Opportunity Zone catalog publication service. This dedicated taxonomy repository also publishes the exact English release bytes in `mainstream.json`. Both locations expose the same catalog; the release index remains the distribution and integrity authority.
 
 ## Download
 
-- [Stable English JSON](https://0pzhq.github.io/taxonomy/mainstream.json)
+- [English JSON (repository)](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): stable additional retrieval location for reading, search and advisory use.
+- [Stable English JSON (production distribution)](https://0pzhq.github.io/taxonomy/mainstream.json): the existing OZ-AGENT-003 runtime endpoint.
 - [Release index](https://0pzhq.github.io/taxonomy/index.json): versioned file URLs, mirrors, byte sizes and SHA-256 digests for each language.
 - [Published schema documentation](https://0pzhq.github.io/taxonomy/README.md)
 
-The JSON is UTF-8 and uncompressed at the public download URL. For reproducible work, use the versioned locale URL in the index rather than assuming that the stable English URL will always return the same version. Confirm the release and digest, then retain the verified bytes locally.
+Both English downloads are uncompressed UTF-8 JSON. Verify either against the index's `locales.en.bytes` and `locales.en.sha256` before use. The repository URL follows `main`; it does not replace the configured runtime endpoint. For reproducible work, use the versioned locale URL in the index rather than assuming that the stable English URL will always return the same version. Confirm the release and digest, then retain the verified bytes locally.
 
 ## Graph shape
 
@@ -28,7 +29,7 @@ The documented release uses `oz.navigator.v4.expanded-review`.
 | `l1[].groups[].items`, `leaves` | Zero-based references into the current snapshot's items |
 | `l1[].groups[].branches[]` | Branch metadata; resolve non-null topic and items indexes against that same snapshot |
 
-Optional fields may be absent or empty. An item's navigation position or classification is not sufficient to infer participation eligibility. Preserve opaque metadata and consult the published contract and compatible runtime for operational decisions.
+Optional fields may be absent or empty. An item's navigation position or classification is not sufficient to infer participation eligibility. Preserve opaque metadata and consult the compatible runtime for operational decisions.
 
 ## Resolve a natural-language query
 
