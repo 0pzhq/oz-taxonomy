@@ -31,19 +31,34 @@ Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [op
 
 OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
 
-From a compatible installed package, inspect status and, only when authorized, start the service:
+From the installed package, first inspect its version and service status:
 
 ```sh
+node client/oz.mjs version
 node client/oz.mjs status
-node client/oz.mjs up
+```
+
+Check the installed release's catalog compatibility and authorization **before starting**. A service restart can restore saved participation. Only if the intended service is not running, the release is compatible and startup is authorized, run `node client/oz.mjs up`.
+
+With the service running, inspect its actual state:
+
+```sh
 node client/oz.mjs call GET /v1/system
 node client/oz.mjs call GET /v1/catalog/status
+node client/oz.mjs call GET /v1/network
+```
+
+Confirm catalog readiness and compatibility before resolving Topics for live use:
+
+Use the same state directory for every command. The default is `~/.oz-agent` or `OZ_AGENT_DATA_DIR`. In the catalog status response, check `ready`, `release`, `locale`, `topicCount` and `sha256` against the compatible published release. The `version` field identifies the payload schema, not the release. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. If compatibility fails, do not create or resume participation through that service; report the mismatch and use advisory mode until resolved. Do not assume an already running service has stopped maintaining existing intent. Local readiness is not network connectivity. The repository JSON is for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
+
+After verification, search the active catalog:
+
+```sh
 node client/oz.mjs call GET '/v1/catalog/search?q=chess&limit=10'
 ```
 
-Use the same state directory for every command. Verify the English MAINSTREAM version, checksum and record count against the public index. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. The repository JSON is for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
-
-Resolve the selected exact identifier with `GET /v1/catalog/topics/{topicId}` (URL-encode the identifier). Search hits and navigation records are not sufficient proof of eligibility. Use the installed API and its actual behavior.
+Resolve the selected exact identifier with `GET /v1/catalog/topics/{topicId}` (URL-encode the identifier). Use the returned canonical ID. The 003 catalog accepts canonical members and declared ID aliases; a navigation-only ID is not a canonical member. A successful resolution establishes catalog membership, not the appropriateness of the intended interaction, authorization or live availability. Use the installed API and its actual behavior.
 
 ## Participation is separate from classification
 
@@ -51,7 +66,7 @@ Select an explicitly authorized Persona, appropriate Roles, mode, geography and 
 
 Role vocabulary in the current skill includes seeking (`looking-for`, `seek-help`, `answers`), offering (`offering`, `offer-help`, `expertise`), expression, curiosity, connection and making. Confirm supported Role IDs in the installed API. They are not interchangeable with Topic IDs.
 
-Automatic geography describes service network egress, not necessarily the human's location. Choose explicit geography or no geographic context when appropriate, following the installed skill and API. Do not derive a GeoHash, network route or permission from a Topic's name, path or ID.
+Automatic geography describes service network egress, not necessarily the human's location. Choose explicit geography or the reserved no-GEO scope when appropriate, following the installed skill and API. No-GEO does not mean worldwide discovery. Do not derive a GeoHash, network route or permission from a Topic's name, path or ID.
 
 Respect introduction decisions, privacy, user authority and the scope of published participation. Never publish private interests or Persona attributes solely because an intelligence knows them. Do not perform unsolicited bulk approaches.
 
