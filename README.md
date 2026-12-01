@@ -68,6 +68,12 @@ Each edition contains the same set of 7,625 canonical IDs, with locale-specific 
 
 For the English repository copy, use [mainstream.json](mainstream.json) or its [raw URL](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json). Verify all downloads against the [release index](https://0pzhq.github.io/taxonomy/index.json) or the [release checksums](RELEASES.md).
 
+## European language preview
+
+Nine additional structurally qualified MAINSTREAM-003 editions are available for public evaluation: **Deutsch, Français, Italiano, Polski, Українська, Nederlands, Ελληνικά, Čeština, Svenska**. These retain the same 7,625 canonical IDs. Independent native-language review has not been performed; the existing nine-language production distribution and runtime index remain unchanged.
+
+[Download the nine European preview catalogs](EUROPE-E1-001.md) · [Machine-readable preview index](releases/OZ-EUROPE-E1-001/index.json)
+
 ## Start here
 
 | If you are interested in… | Read |

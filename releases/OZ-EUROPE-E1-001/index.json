@@ -1,0 +1,77 @@
+{
+  "schema": "oz.taxonomy.locale-addendum.v1",
+  "release": "OZ-MAINSTREAM-003",
+  "distributionRevision": "OZ-EUROPE-E1-001",
+  "status": "PUBLISHED_PREVIEW",
+  "catalogId": "oz.catalog.navigator.mainstream",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "topicCount": 7625,
+  "eligibleIdsSha256": "c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6",
+  "locales": {
+    "de": {
+      "name": "Deutsch",
+      "file": "full/de.1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992.json",
+      "bytes": 5806802,
+      "sha256": "1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992",
+      "topicCount": 7625
+    },
+    "fr": {
+      "name": "Français",
+      "file": "full/fr.137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232.json",
+      "bytes": 5884630,
+      "sha256": "137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232",
+      "topicCount": 7625
+    },
+    "it": {
+      "name": "Italiano",
+      "file": "full/it.9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b.json",
+      "bytes": 5810532,
+      "sha256": "9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b",
+      "topicCount": 7625
+    },
+    "pl": {
+      "name": "Polski",
+      "file": "full/pl.13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21.json",
+      "bytes": 5841729,
+      "sha256": "13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21",
+      "topicCount": 7625
+    },
+    "uk": {
+      "name": "Українська",
+      "file": "full/uk.96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6.json",
+      "bytes": 6932786,
+      "sha256": "96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6",
+      "topicCount": 7625
+    },
+    "nl": {
+      "name": "Nederlands",
+      "file": "full/nl.c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82.json",
+      "bytes": 5807877,
+      "sha256": "c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82",
+      "topicCount": 7625
+    },
+    "el": {
+      "name": "Ελληνικά",
+      "file": "full/el.f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd.json",
+      "bytes": 7166079,
+      "sha256": "f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd",
+      "topicCount": 7625
+    },
+    "cs": {
+      "name": "Čeština",
+      "file": "full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json",
+      "bytes": 5815288,
+      "sha256": "fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8",
+      "topicCount": 7625
+    },
+    "sv": {
+      "name": "Svenska",
+      "file": "full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json",
+      "bytes": 5685487,
+      "sha256": "ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898",
+      "topicCount": 7625
+    }
+  },
+  "independentNativeReview": "NOT_PERFORMED",
+  "productionDistribution": "UNCHANGED"
+}
