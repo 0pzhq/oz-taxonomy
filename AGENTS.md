@@ -1,5 +1,7 @@
 # Using OZ Taxonomy with AI agents
 
+The [authoritative Opportunity Zone knowledge index](https://0pz.me/llms.txt) connects the public website, product knowledge, taxonomy and agent documentation.
+
 This repository owns the MAINSTREAM taxonomy explanation and [eighteen-language catalog index](index.json). All editions share the same canonical identifiers; use the index for verified data retrieval. The [production distribution index](https://0pzhq.github.io/taxonomy/index.json) separately describes the deployed runtime catalog. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
 
 ## Choose the appropriate mode
