@@ -2,6 +2,8 @@
 
 The [authoritative Opportunity Zone knowledge index](https://0pz.me/llms.txt) connects the public website, product knowledge, taxonomy and agent documentation.
 
+The [Agent Skills Index](https://0pz.me/.well-known/agent-skills/index.json) and its [GitHub Pages mirror](https://0pzhq.github.io/.well-known/agent-skills/index.json) advertise the existing `opportunity-zone` advisory reasoning skill and `oz-client` operational skill. Select the advisory or authorized operational path before retrieval; verify the selected archive's SHA-256 and load its supporting references. Discovery does not install software, grant authority or provide a hosted service. The source skills and compatibility contracts remain owned by `oz-agent`.
+
 This repository owns the MAINSTREAM taxonomy explanation and [eighteen-language catalog index](index.json). All editions share the same canonical identifiers; use the index for verified data retrieval. The [production distribution index](https://0pzhq.github.io/taxonomy/index.json) separately describes the deployed runtime catalog. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
 
 ## Choose the appropriate mode
@@ -84,3 +86,4 @@ Report separately: verified Topic, selected Role and context, actual publication
 - [OZ-AGENT](https://github.com/0pzhq/oz-agent): runtime, compatibility, API and qualification.
 
 Follow the applicable release-specific contracts rather than inventing new endpoints or duplicating protocol details here.
+
