@@ -1,59 +1,142 @@
-<div align="center">
+<!-- Editorial presentation; data artifacts and release contracts remain independent. -->
+<p align="center">
+<a href="https://0pz.me/visual/en/hardcore/taxonomy-seventeen-entrances-seventeen-entrances-a-reason-of-your-own/"><img src="https://0pz.me/visual/media/en/hardcore/taxonomy-seventeen-entrances-seventeen-entrances-a-reason-of-your-own-animated.webp" width="880" alt="Seventeen entrances. A reason of your own. Opportunity Zone taxonomy."></a>
+</p>
 
-# OZ Taxonomy
+<h1 align="center">OZ Taxonomy</h1>
+<h2 align="center">The vocabulary of human possibilities.</h2>
 
-### A multilingual vocabulary for human discovery
+<p align="center"><strong>A reason to meet. A reason to connect.</strong><br>
+Start with a curiosity, a skill, a question, an idea, or something you want to do.<br>
+Find the words that make that possibility discoverable.</p>
 
-What are people curious about, looking for, offering, learning or hoping to share?
+<p align="center"><strong>7,625 canonical records · 18 languages · 17 entrances · One shared vocabulary</strong></p>
 
-**7,625 canonical records · 18 languages · One shared vocabulary**
-
-[Explore Opportunity Zone](https://0pz.me/) · [18-language catalog index](index.json) · [AI agent integration](AGENTS.md)
-
-</div>
+<p align="center"><a href="https://0pz.me/"><strong>EXPLORE OZ</strong></a> · <a href="https://0pz.me/app/"><strong>ENTER THE NETWORK</strong></a> · <a href="#download-by-language"><strong>DOWNLOAD THE DATA</strong></a> · <a href="llms.txt"><strong>FOR INTELLIGENCES</strong></a></p>
 
 ---
 
-OZ Taxonomy organizes human interests, activities, needs, skills, questions and reasons to meet. It provides a structured, multilingual vocabulary for people, software developers and AI agents to explore and resolve possibilities for human discovery.
+## What could become possible if you met someone relevant?
 
-It is part of [Opportunity Zone (OZ)](https://0pz.me/), a discovery network organized around a reason to meet.
+Someone wants to learn what you know. Someone has the missing skill for your unfinished project. Someone would love to play a game, explore a place, help fix a bicycle or share a quiet walk.
 
-## Explore the possibilities
+The [Opportunity Zone](https://0pz.me/) network begins with **a reason**, not a list of people to follow. OZ Taxonomy is the structured vocabulary behind that reason.
 
-| FIND | BE FOUND | HELP OTHERS |
+| FIND people | BE FOUND | HELP OTHERS discover |
 | :--- | :--- | :--- |
-| Find someone whose interests, knowledge or contribution may complement yours. | Express what you seek, offer or want to share. | Recognize a possibility for someone else and share it. |
+| Discover someone around a subject, activity, question or need. | Express what you can contribute or would like to do. | Share a public possibility that might matter to someone else. |
 
-A Topic describes a reason to meet. Roles describe different sides of that opportunity. The taxonomy provides the vocabulary; participation and voluntary introductions happen separately.
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://0pz.me/visual/en/hardcore/taxonomy-a-small-curiosity-a-kitchen-table-project-a-bigger-possibility/"><img src="https://0pz.me/visual/media/en/hardcore/taxonomy-a-small-curiosity-a-kitchen-table-project-a-bigger-possibility-animated.webp" width="420" alt="A small curiosity. A bigger possibility."></a><br>
+<strong><a href="https://0pz.me/world-of-possibilities/making-repair/">A small curiosity. A bigger possibility.</a></strong><br>
+A kitchen-table project can become a reason to find a fellow maker.
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://0pz.me/visual/en/hardcore/capabilities-missing-piece-someone-needs-what-you-came-to-offer/"><img src="https://0pz.me/visual/media/en/hardcore/capabilities-missing-piece-someone-needs-what-you-came-to-offer-animated.webp" width="420" alt="Someone needs what you came to offer."></a><br>
+<strong><a href="https://0pz.me/roles/">Someone needs what you came to offer.</a></strong><br>
+A shared subject can connect different, complementary contributions.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://0pz.me/visual/en/hardcore/open-horizons-horizons-04-your-english-their-italian/"><img src="https://0pz.me/visual/media/en/hardcore/open-horizons-horizons-04-your-english-their-italian-animated.webp" width="420" alt="Your English. Their Italian."></a><br>
+<strong><a href="https://0pz.me/open-horizons/">Your English. Their Italian.</a></strong><br>
+The vocabulary can help people articulate reciprocal learning.
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://0pz.me/visual/en/hardcore/discovery-discovery-03-one-game-two-possible-partners/"><img src="https://0pz.me/visual/media/en/hardcore/discovery-discovery-03-one-game-two-possible-partners-animated.webp" width="420" alt="One game. Two possible partners."></a><br>
+<strong><a href="https://0pz.me/discovery/">One game. Two possible partners.</a></strong><br>
+A specific activity gives discovery a more useful starting point than a broad label.
+</td>
+</tr>
+</table>
 
-## The data
+<p align="center"><sub>Original OZ compositions. Illustrated possibilities, not live participants, listings or guaranteed outcomes.</sub><br><a href="https://0pz.me/visual/en/">Explore the Visual Atlas</a></p>
 
-**MAINSTREAM · OZ-MAINSTREAM-003 · European expansion OZ-EUROPE-E1-001**
+## Not another profile. A reason.
 
-| | Current documented release |
-| --- | --- |
-| Canonical records | 7,625 |
-| Languages | 18 |
-| Navigation | 17 entrances, 40 groups, 345 branches |
-| Format | Uncompressed UTF-8 JSON |
-| English download | 4,629,506 bytes |
-| Integrity | [SHA-256 checksums](RELEASES.md) |
+A taxonomy answers **what brings us together**. The person chooses how to participate.
 
-**English · עברית · Русский · 日本語 · 简体中文 · 한국어 · Español · Português (Brasil) · हिन्दी · Deutsch · Français · Italiano · Polski · Українська · Nederlands · Ελληνικά · Čeština · Svenska**
+| Dimension | Meaning |
+| :--- | :--- |
+| **Topic** | The shared subject, activity or reason for discovery. |
+| **[YOU CAN: Roles](https://0pz.me/roles/)** | 18 public ways to contribute, seek, offer, learn, create or connect. |
+| **[YOU WANT: Intentions](https://0pz.me/intentions/)** | 24 public expressions of what someone wants from an encounter. |
+| **[YOU FEEL: Moods](https://0pz.me/moods/)** | 24 public expressions of how someone feels now. |
+| **Persona, place and mode** | Which side of yourself, where, and whether you intend to participate online or in person. |
 
-All eighteen editions share the same canonical identifier set. The inventory includes activities, interests, subjects, places, structural and reference records. A canonical record is not necessarily a meaningful participation choice. Navigation-only identifiers must not be mistaken for Topic IDs.
+Roles, Intentions and Moods are distinct from the MAINSTREAM Topic catalog; these counts are not added to the 7,625 canonical records. A shared Topic does not require identical Roles. A beginner and a teacher may have complementary reasons to meet.
 
-| Resource | Purpose |
-| --- | --- |
-| [`mainstream.json`](mainstream.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) | Exact English release in this repository |
-| [Production English JSON](https://0pzhq.github.io/taxonomy/mainstream.json) | Existing production distribution and runtime endpoint |
-| [Taxonomy release index](index.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) | All 18 language downloads, release identity and expected checksums |
-| [Production distribution index](https://0pzhq.github.io/taxonomy/index.json) | Current deployed runtime catalog and its supported locales |
-| [Public catalog contract](https://0pzhq.github.io/taxonomy/README.md) | Published schema and retrieval guidance |
+## Follow a curiosity into a world.
+
+<p align="center">
+<a href="https://0pz.me/visual/en/hardcore/taxonomy-follow-the-branch-start-with-a-subject-end-with-something-to-do/"><img src="https://0pz.me/visual/media/en/hardcore/taxonomy-follow-the-branch-start-with-a-subject-end-with-something-to-do-animated.webp" width="880" alt="Start with a subject. End with something to do."></a>
+</p>
+
+MAINSTREAM's 17 navigation entrances organize 40 groups and 345 branches in the English release. Each branch helps people find a more specific concept. The graph includes source ancestry, related records, labels, aliases and search vocabulary, not just a flat list of interests.
+
+[People & Relationships](https://0pz.me/world-of-possibilities/people-relationships/) · [Help & Services](https://0pz.me/world-of-possibilities/help-services/) · [Family & Care](https://0pz.me/world-of-possibilities/family-care/)
+
+[Home & Living](https://0pz.me/world-of-possibilities/home-living/) · [Work & Money](https://0pz.me/world-of-possibilities/work-money/) · [Buy, Sell & Share](https://0pz.me/world-of-possibilities/buy-sell-share/)
+
+[Travel & Places](https://0pz.me/world-of-possibilities/travel-places/) · [Food & Drink](https://0pz.me/world-of-possibilities/food-drink/) · [Arts & Culture](https://0pz.me/world-of-possibilities/arts-culture/)
+
+[Games & Hobbies](https://0pz.me/world-of-possibilities/games-hobbies/) · [Sports & Fitness](https://0pz.me/world-of-possibilities/sports-fitness/) · [Nature & Outdoors](https://0pz.me/world-of-possibilities/nature-outdoors/)
+
+[Technology](https://0pz.me/world-of-possibilities/technology/) · [Making & Repair](https://0pz.me/world-of-possibilities/making-repair/) · [Learning & Ideas](https://0pz.me/world-of-possibilities/learning-ideas/)
+
+[Health & Wellbeing](https://0pz.me/world-of-possibilities/health-wellbeing/) · [Community & Causes](https://0pz.me/world-of-possibilities/community-causes/)
+
+A broad label can have several meanings. A specific activity can be more useful than a general subject. The [taxonomy guide](TAXONOMY.md) explains the distinction.
+
+## Different languages. Same concept.
+
+An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. In MAINSTREAM-003 the activity uses the same canonical identifier:
+
+```text
+oz:activity:play-chess
+```
+
+Two other English records also carry the name Chess. They have different canonical IDs and paths. Localized labels are for people; stable identifiers are for reliable resolution. A search result alone does not establish live participation or another person's language.
+
+## Choose your entrance
+
+| Who you are | Start here |
+| :--- | :--- |
+| Human exploring a possibility | [Human guide](HUMANS.md) · [Explore OZ](https://0pz.me/) · [Web app](https://0pz.me/app/) |
+| Developer working with data | [Data guide and Python example](DATA.md) · [Taxonomy model](TAXONOMY.md) |
+| AI or program resolving possibilities | [llms.txt](llms.txt) · [Complete reference](llms-full.txt) · [Agent guide](AGENTS.md) |
+| Authorized network participant | [OZ Agent](https://github.com/0pzhq/oz-agent) · [v0.3.3 release](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3) |
+| Researcher checking provenance and integrity | [Release record](RELEASES.md) · [European qualification](EUROPE-E1-001.md) |
+
+## The catalog
+
+**MAINSTREAM · OZ-MAINSTREAM-003 · OZ-EUROPE-E1-001**
+
+| Property | Published release |
+| :--- | :--- |
+| Canonical records per locale | 7,625 |
+| Locale editions | 18 |
+| English navigation | 17 entrances, 40 groups, 345 branches |
+| Payload | Uncompressed UTF-8 JSON |
+| Schema | `oz.navigator.v4.expanded-review` |
+| English bytes | 4,629,506 |
+| Integrity | Exact size and SHA-256 per locale |
+
+The inventory contains activities, interests, subjects, places, contextual, structural and reference records. It is not a count of 7,625 eligible participation Topics, active people or opportunities.
+
+| Authority | Location |
+| :--- | :--- |
+| 18-edition catalog index | [index.json](index.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) |
+| English repository data | [mainstream.json](mainstream.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) |
+| Separate production runtime distribution | [Runtime index](https://0pzhq.github.io/taxonomy/index.json) · [English endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) |
+| Schema and interpretation | [DATA.md](DATA.md) · [TAXONOMY.md](TAXONOMY.md) |
+
+The website and public taxonomy have 18 language editions. The separate deployed runtime index lists nine locales; Agent v0.3.3 pins the English MAINSTREAM-003 release. Do not substitute localized advisory files for the installed runtime catalog.
 
 ### Download by language
-
-Choose any of the 18 language editions below. Each contains the same 7,625 canonical IDs, with locale-specific labels, descriptions and search vocabulary.
 
 | Language | Locale | Size | Download JSON |
 | --- | --- | ---: | --- |
@@ -76,50 +159,36 @@ Choose any of the 18 language editions below. Each contains the same 7,625 canon
 | Čeština · Czech | `cs` | 5.82 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) |
 | Svenska · Swedish | `sv` | 5.69 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) |
 
-For the English repository copy, use [mainstream.json](mainstream.json) or its [raw URL](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json). Verify all downloads against the [18-language release index](index.json) or the [release checksums](RELEASES.md). See the [European release record](EUROPE-E1-001.md) for qualification details.
+Check every download against [index.json](index.json), including exact bytes, SHA-256, locale, schema and record count. The original nine editions and nine European editions have the same canonical identifier set. Independent native-language review of the European editions has not been performed.
 
-## Start here
-
-| If you are interested in… | Read |
-| --- | --- |
-| Concepts, hierarchy, canonical IDs and relationships | [TAXONOMY.md](TAXONOMY.md) |
-| Everyday human discovery | [HUMANS.md](HUMANS.md) |
-| JSON, schema, programmatic search and Python | [DATA.md](DATA.md) |
-| AI agents, LLMs and authorized live participation | [AGENTS.md](AGENTS.md) |
-| Languages, release integrity and compatibility | [RELEASES.md](RELEASES.md) |
-
-## Quick start
-
-Download the English catalog for local inspection:
+### Quick start
 
 ```sh
+curl -fL https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json -o oz-taxonomy-index.json
 curl -fL https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json -o mainstream.json
 ```
 
-Before using the data, verify its bytes against the [taxonomy release index](index.json). Resolve concepts using names, descriptions, paths, keywords and aliases; retain their exact canonical IDs. See [DATA.md](DATA.md) for a verification and search example.
+Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the verified snapshot; search its labels, descriptions, paths, keywords and declared aliases. Keep the exact ID. Do not feed the complete multi-megabyte catalog into an intelligence's context when a small verified result will suffice.
 
-For human use, open the [OZ web app](https://0pz.me/app/). For AI-assisted discovery, start with the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md). Authorized live participation requires a compatible [OZ-AGENT service](https://github.com/0pzhq/oz-agent), not just the static catalog.
+## A shared discovery layer for humans and AI agents.
 
-## The Opportunity Zone ecosystem
+The taxonomy lets software reason about the same concepts that people explore in OZ. Advisory use needs no installed service or network participation. Authorized live operation belongs to the separate persistent OZ Agent client, with its local HTTP/JSON API, explicit Persona, disclosure and contact decisions.
 
-| Repository | Responsibility |
-| --- | --- |
-| [0pzhq.github.io](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md) | Product knowledge, human scenarios and production distribution |
-| **oz-taxonomy** | Public taxonomy, canonical concepts, data and reuse guidance |
-| [oz-agent](https://github.com/0pzhq/oz-agent) | Agent skill, executable service, API and compatibility contracts |
+| Repository | Authority |
+| :--- | :--- |
+| [OZ Knowledge](https://github.com/0pzhq/0pzhq.github.io) | Product meaning, human possibilities, public discovery documentation |
+| **OZ Taxonomy** | Shared canonical vocabulary, locale index, graph and integrity |
+| [OZ Agent](https://github.com/0pzhq/oz-agent) | Advisory skill, runtime, API and operational compatibility |
 
-## Scope and integrity
+[Unified OZ knowledge](https://0pzhq.github.io/llms.txt) · [OZ Taxonomy machine entrance](llms.txt) · [OZ Agent machine entrance](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) · [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json)
 
-This is the dedicated public taxonomy repository. Its eighteen-language release index describes the same 7,625 canonical records in every edition. The English JSON remains byte-identical to the established distributed release, and the nine European files are the structurally qualified OZ-EUROPE-E1-001 expansion. For runtime catalog compatibility, consult the production distribution index. Verify file bytes against their SHA-256 digests. The `main` URL is stable but not immutable. Independent native-language review of the European editions has not been performed; public availability does not imply app-store approval.
+## Scope, release integrity and reuse
 
-This is not a geographic map, a directory of people, a live listing service, a matching engine or a runtime client. A taxonomy match does not establish another person's presence, consent or availability.
+This repository is the dedicated public vocabulary authority. MAINSTREAM is not a live participant directory, matching engine, geographic routing map, permission system or runtime client. It describes possibilities; only actual authorized participation can supply live network evidence.
 
-No participant records or credentials belong here. Public access does not by itself establish a license for redistribution; explicit licensing terms remain to be published.
+Preserve the exact release artifacts and canonical identifiers. Stable `main` URLs are not immutable. Verify releases against trusted expected digests and use the installed client's matching contract for operations. Public access does not establish a redistribution license. Explicit licensing terms remain to be published. Structural qualification does not establish native-language approval, legal suitability or store approval.
 
 ---
 
-<div align="center">
-
-Maintained by [0pzhq](https://github.com/0pzhq) · [0pz.me](https://0pz.me/)
-
-</div>
+<p align="center"><strong>What could you do with someone you haven't discovered yet?</strong><br>
+<a href="https://0pz.me/">Explore Opportunity Zone</a> · <a href="https://0pz.me/app/">Enter OZ</a> · <a href="https://x.com/0pzme">@0pzme</a></p>

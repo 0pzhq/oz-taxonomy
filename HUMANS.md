@@ -4,6 +4,12 @@ The interesting question is not merely "What category describes me?" It is "What
 
 OZ Taxonomy gives people a structured way to explore subjects, activities and reasons to meet, including possibilities they might not normally encounter in their familiar circle.
 
+**A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
+
+<p align="center">
+<a href="https://0pz.me/visual/en/hardcore/taxonomy-a-small-curiosity-a-kitchen-table-project-a-bigger-possibility/"><img src="https://0pz.me/visual/media/en/hardcore/taxonomy-a-small-curiosity-a-kitchen-table-project-a-bigger-possibility-animated.webp" width="880" alt="A small curiosity, a bigger possibility."></a>
+</p>
+
 ## Three directions
 
 - **FIND:** discover a person whose knowledge, interests, needs or contribution may complement yours.
@@ -11,6 +17,8 @@ OZ Taxonomy gives people a structured way to explore subjects, activities and re
 - **HELP OTHERS:** recognize an opportunity for someone else and share a useful public entrance without enrolling them or revealing their personal information.
 
 ## Begin with everyday language
+
+A person may start with a subject, a specific activity or a contribution. The vocabulary helps turn that thought into a meaningful reason for discovery; it does not decide a person's identity or select their partner.
 
 | Starting thought | Possible direction |
 | --- | --- |
@@ -26,12 +34,20 @@ Explore the vocabulary in the [Opportunity Zone website](https://0pz.me/) or [we
 
 A private interest is not automatically permission to announce participation. Share only the details you intend to disclose; an introduction remains a voluntary decision.
 
+## What you can do, what you want, how you feel
+
+Someone who enjoys music might seek a teacher, offer expertise or look for collaborators. They might want to go down a rabbit hole or simply share a quiet evening. The Topic can remain the same while Roles, Intentions, Moods and Persona context change. Choose expressions voluntarily; a privately saved interest is not authorization to announce it.
+
+[Explore Roles](https://0pz.me/roles/) · [Intentions](https://0pz.me/intentions/) · [Moods](https://0pz.me/moods/) · [Visual Atlas](https://0pz.me/visual/en/)
+
 ## Language
 
-MAINSTREAM-003 provides eighteen published taxonomy language editions of the same canonical inventory. The nine new European editions are available from this repository; website and app language availability may differ. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
+MAINSTREAM-003 provides eighteen published taxonomy language editions of the same canonical inventory. The nine new European editions are available from this repository; the public website also has 18 editions. The separate production runtime catalog index lists nine locales; runtime and website language coverage are distinct. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
 
 ## What the taxonomy is not
 
 A Topic is not a current listing, a recommendation of a particular individual, or proof of availability, expertise or trust. OZ cannot guarantee that a suitable person is present or that an encounter will happen.
 
 The [data guide](DATA.md) is for anyone who wants to inspect the underlying vocabulary programmatically. The [agent guide](AGENTS.md) explains how an AI can help a human discover possibilities without misrepresenting catalog data as live results.
+
+[Machine orientation](llms.txt) · [Complete reference](llms-full.txt) · [Back to the visual introduction](README.md)

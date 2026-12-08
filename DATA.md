@@ -1,6 +1,10 @@
 # Data access and schema
 
-The public MAINSTREAM taxonomy provides 18 language editions of the same 7,625 canonical records. This repository publishes the exact English release bytes in `mainstream.json` and nine European editions under `releases/OZ-EUROPE-E1-001/full/`. The [repository index](index.json) combines all eighteen download locations and checksums. The existing Opportunity Zone production distribution remains independently versioned; consult its live index for runtime compatibility.
+The public MAINSTREAM taxonomy provides 18 language editions of the same 7,625 canonical records. This repository publishes the exact English release bytes in `mainstream.json` and nine European editions under `releases/OZ-EUROPE-E1-001/full/`. The [repository index](index.json) combines all eighteen download locations and checksums. The existing Opportunity Zone production distribution remains independently versioned; its inspected index lists nine locales. Consult the current index and the installed release for runtime compatibility. The 18 public website editions and 18 advisory catalog editions do not imply 18 runtime locales.
+
+## Start with a reason, resolve an exact concept
+
+Human-facing examples and the [Visual Atlas](https://0pz.me/visual/en/) explain why a concept might matter. They are not canonical identifiers or network evidence. The data below resolves a Topic; it does not resolve a person or confer participation authority. Roles, Intentions and Moods belong to separate expression families. The [machine orientation](llms.txt) and [complete reference](llms-full.txt) connect the vocabulary to the current product story.
 
 ## Download
 
@@ -62,7 +66,9 @@ def get(url):
 
 index = json.loads(get(INDEX))
 if (index["catalog"] != "MAINSTREAM"
-        or index["catalogId"] != "oz.catalog.navigator.mainstream"):
+        or index["catalogId"] != "oz.catalog.navigator.mainstream"
+        or index["release"] != "OZ-MAINSTREAM-003"
+        or index["distributionRevision"] != "OZ-EUROPE-E1-001"):
     raise ValueError("Unexpected catalog identity")
 entry = index["locales"][LOCALE]
 raw = get(entry["url"])
@@ -78,7 +84,9 @@ if (graph["locale"] != LOCALE
     raise ValueError("Unsupported catalog language or schema")
 items = graph["items"]
 by_id = {item["id"]: item for item in items}
-if len(items) != len(by_id) or len(items) != index["topicCount"]:
+if (len(items) != len(by_id) or len(items) != 7625
+        or len(items) != index["topicCount"]
+        or len(items) != entry["topicCount"]):
     raise ValueError("Unexpected record count or duplicate IDs")
 
 def normalize(value):

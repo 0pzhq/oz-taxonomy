@@ -1,0 +1,64 @@
+# OZ Taxonomy
+
+> The multilingual MAINSTREAM vocabulary for Opportunity Zone: 7,625 canonical records, 18 language editions, one shared discovery vocabulary.
+
+Base URL: https://github.com/0pzhq/oz-taxonomy
+
+Editorial edition: 2026-12-08. Catalog and runtime compatibility are independently versioned.
+
+OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
+
+A reason to meet. A reason to connect. Not another profile: a reason. FIND people, BE FOUND around chosen participation, HELP OTHERS discover a possibility. Start with what someone wants to do, not what category describes them.
+
+The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
+
+MAINSTREAM-003 / OZ-EUROPE-E1-001 has 7,625 canonical records per locale, 18 language editions with identical canonical identifier sets, and English navigation with 17 entrances, 40 groups and 345 branches. The payload schema is oz.navigator.v4.expanded-review. The record count includes structural, contextual and reference records, not necessarily eligible participation Topics.
+
+The 18-edition repository index and the separate nine-locale production runtime distribution are different authorities. Agent v0.3.3 (OZ-052) pins the English MAINSTREAM-003 digest. Do not substitute a localized advisory artifact for the installed runtime catalog. The public website also has 18 language editions.
+
+The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
+
+### Resolve a concept
+
+Read the 18-language repository index, choose the preferred available lowercase locale, retrieve its URL and verify exact bytes and SHA-256. Check catalog identity, release, locale, schema and record count. Search names, display labels, paths, descriptions, interest keywords and declared aliases in a cached verified snapshot. Disambiguate meaning before choosing an exact case-sensitive items[].id. Never treat an array index or navigation-only ID as a canonical Topic. Related source IDs are not automatically aliases. For live operation confirm membership and suitability in the compatible installed runtime.
+
+For example, English Play Chess, Hebrew לשחק שחמט, Japanese チェスをする and German Schach spielen share oz:activity:play-chess. Two other Chess records have distinct IDs and paths. A matching label is not proof of the same concept.
+
+### Advisory and operational paths
+
+Advisory reasoning requires no service. Use the Opportunity Zone skill when another person's contribution or company could help the user's objective; offer a few concrete possibilities and verified human links. If retrieval fails, label suggestions conceptual and do not invent IDs or peers.
+
+Authorized live participation requires a compatible installed OZ Agent service, explicit user authority, the intended Persona and disclosure/context choices. Use the installed release's matching contracts. A catalog lookup is not participation, publication is not discovery or acceptance, and presence is not availability. The human browser app is not an Agent API. Skills discovery does not install software or grant authority. Public access is not a redistribution license.
+
+## Understand the taxonomy
+
+- [Complete taxonomy reference](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/llms-full.txt): product semantics, graph shape, resolution, and runtime boundaries.
+- [Visual repository introduction](https://github.com/0pzhq/oz-taxonomy): illustrated explanation and language downloads.
+- [Taxonomy model](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/TAXONOMY.md): hierarchy, identifiers, ambiguity, and context.
+- [Human guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/HUMANS.md): practical reasons to meet.
+- [OZ visual archive](https://0pz.me/visual/en/): published illustrated possibilities.
+- [Unified product knowledge](https://0pzhq.github.io/llms.txt): product orientation and owner boundaries.
+
+## Retrieve verified data
+
+- [18-language release index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): exact locale URLs, sizes, digests, release and schema.
+- [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): stable additional retrieval location; verify bytes.
+- [Data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md): schema and Python verification/search example.
+- [Release integrity](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md): exact SHA-256 values and compatibility.
+- [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md): nine additional language payloads; native-language review not performed.
+- [Separate runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): deployed artifacts, not the 18-language advisory index.
+
+## Reason or participate with OZ
+
+- [Taxonomy agent guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/AGENTS.md): advisory resolution and authorized operations.
+- [Opportunity Zone skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/skills/opportunity-zone/SKILL.md): release-pinned reasoning guidance.
+- [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json): verified advisory and operational skill archives.
+- [Agent release machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt): matching local service contracts and release guidance.
+- [Human website](https://0pz.me/): public possibilities.
+- [Human browser client](https://0pz.me/app/): human participation.
+
+## Optional
+
+- [Consolidated OZ knowledge](https://0pzhq.github.io/llms-full.txt): comprehensive product, semantic and operational context.
+- [Structured product facts](https://0pzhq.github.io/knowledge/oz.json): product identity and dated orientation.
+- [Public expression vocabulary](https://0pzhq.github.io/knowledge/expressions.json): published Roles, Intentions and Moods, separate from the Topic catalog.

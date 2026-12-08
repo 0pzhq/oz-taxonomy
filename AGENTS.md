@@ -6,6 +6,10 @@ The [Agent Skills Index](https://0pz.me/.well-known/agent-skills/index.json) and
 
 This repository owns the MAINSTREAM taxonomy explanation and [eighteen-language catalog index](index.json). All editions share the same canonical identifiers; use the index for verified data retrieval. The [production distribution index](https://0pzhq.github.io/taxonomy/index.json) separately describes the deployed runtime catalog. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
 
+**A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
+
+For this repository's machine-readable entrance, read [llms.txt](llms.txt) and [llms-full.txt](llms-full.txt). For current product context use the [unified reference](https://0pzhq.github.io/llms-full.txt). Keep advisory semantic retrieval separate from authorized operation.
+
 ## Choose the appropriate mode
 
 | Mode | What is needed | What is possible |
@@ -33,7 +37,7 @@ If data retrieval fails, label the suggestion as conceptual and avoid claiming a
 
 Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [operating manual](https://github.com/0pzhq/oz-agent/blob/main/SKILL.md), [API guide](https://github.com/0pzhq/oz-agent/blob/main/docs/API.md) and [OpenAPI contract](https://github.com/0pzhq/oz-agent/blob/main/api/openapi.json) from the installed release.
 
-OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
+The documented operational release is [OZ Agent v0.3.3](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3), OZ-052 / MAINSTREAM-003. Follow its [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) and exact installed contracts. OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
 
 From the installed package, first inspect its version and service status:
 
@@ -54,7 +58,7 @@ node client/oz.mjs call GET /v1/network
 
 Confirm catalog readiness and compatibility before resolving Topics for live use.
 
-Use the same state directory for every command. The default is `~/.oz-agent` or `OZ_AGENT_DATA_DIR`. In the catalog status response, check `ready`, `release`, `locale`, `topicCount` and `sha256` against the compatible published release. The `version` field identifies the payload schema, not the release. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. If compatibility fails, do not create or resume participation through that service; report the mismatch and use advisory mode until resolved. Do not assume an already running service has stopped maintaining existing intent. Local readiness is not network connectivity. The repository's eighteen-language downloads are for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
+Use the same state directory for every command. Inspect the intended installation's configured directory; pass `--data-dir` or set `OZ_AGENT_DATA_DIR` as documented by the installed release. Do not create a second identity or start another process against the same state. In the catalog status response, check `ready`, `release`, `locale`, `topicCount` and `sha256` against the compatible published release. The `version` field identifies the payload schema, not the release. Agent release 003 pins the approved English MAINSTREAM-003 digest. A later catalog release requires a compatible client update; do not bypass the pinned verification. If compatibility fails, do not create or resume participation through that service; report the mismatch and use advisory mode until resolved. Do not assume an already running service has stopped maintaining existing intent. Local readiness is not network connectivity. The repository's eighteen-language downloads are for data retrieval and advisory use; 003 continues to use the production endpoint `https://0pzhq.github.io/taxonomy/mainstream.json` in its configuration.
 
 After verification, search the active catalog:
 
@@ -75,6 +79,10 @@ Automatic geography describes service network egress, not necessarily the human'
 Respect introduction decisions, privacy, user authority and the scope of published participation. Never publish private interests or Persona attributes solely because an intelligence knows them. Do not perform unsolicited bulk approaches.
 
 Report separately: verified Topic, selected Role and context, actual publication, observed peer, introduction and message state. A successful lookup is not a successful encounter; publication is not a receipt; historical network memory is not current presence.
+
+## Current evidence is not consent
+
+For Agent v0.3.3, distinguish authorized scope, recent authenticated `online` evidence (five minutes of process-local live evidence), and native `current` lease evidence. Historical memory is not online presence. The installed release supports `VIRTUAL`, `IRL`, `BOTH` (default), and `NONE`. A verified contact address permits an authorized INTRO regardless of online status; encrypted relay acknowledgement (`in-custody`) means SENT, not delivered or accepted. Do not automatically resubmit acknowledged INTROs. Private conversation requires acceptance. No catalog record, editorial illustration, or skill discovery grants disclosure, publication or contact authority.
 
 ## Ownership of contracts
 

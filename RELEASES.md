@@ -2,6 +2,8 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. This page records the public eighteen-language taxonomy release. The [repository index](index.json) provides all language downloads and expected digests; the [production distribution index](https://0pzhq.github.io/taxonomy/index.json) governs currently deployed runtime artifacts.
 
+Editorial alignment (2026-12-08): the visual and machine-readable documentation has been refreshed. This is not a new catalog release, schema revision, license, or native-language qualification. The public website and taxonomy each have 18 editions; the separate production runtime index lists nine locales. Agent v0.3.3 continues to pin the English MAINSTREAM-003 bytes.
+
 ## OZ-MAINSTREAM-003
 
 - Catalog ID: `oz.catalog.navigator.mainstream`
@@ -56,3 +58,6 @@ This repository carries taxonomy documentation, the exact public English MAINSTR
 - [Public catalog documentation](https://0pzhq.github.io/taxonomy/README.md)
 - [Opportunity Zone knowledge library](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md)
 - [OZ-AGENT compatibility and operation](https://github.com/0pzhq/oz-agent)
+
+- [Taxonomy AI entrance](llms.txt)
+- [Complete machine reference](llms-full.txt)

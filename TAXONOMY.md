@@ -2,6 +2,12 @@
 
 OZ Taxonomy is a vocabulary of human interests, activities, subjects, needs and possible contributions. It helps translate an everyday objective into a shared discovery context. It describes reasons people might meet, not the people themselves.
 
+**A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
+
+<p align="center">
+<a href="https://0pz.me/visual/en/hardcore/taxonomy-follow-the-branch-start-with-a-subject-end-with-something-to-do/"><img src="https://0pz.me/visual/media/en/hardcore/taxonomy-follow-the-branch-start-with-a-subject-end-with-something-to-do-animated.webp" width="880" alt="Start with a subject. End with something to do."></a>
+</p>
+
 ## Structure
 
 MAINSTREAM-003 contains 7,625 canonical records. Its English navigation graph has 17 entrances, 40 groups and 345 branches:
@@ -48,6 +54,10 @@ These three records occur in the English release. The first two both have the na
 
 Use the exact canonical ID after resolving context and declared aliases. An item index is local to one snapshot; never treat it as a permanent identifier. Preserve identifiers across translations. If a later version no longer contains an identifier, do not substitute a similarly named concept or silently create a new identity.
 
+## Across languages
+
+MAINSTREAM-003's Play Chess activity is represented by `oz:activity:play-chess` in every locale. English **Play Chess**, Japanese **チェスをする**, Hebrew **לשחק שחמט** and German **Schach spielen** are localized names for that same verified activity. Search in the preferred locale, disambiguate by meaning and path, then keep the exact identifier. Localized data does not establish a participant's spoken language or availability.
+
 ## Topic, Role and context
 
 A Topic expresses the subject or reason for discovery. A Role describes what a participant seeks, offers or wants to contribute in relation to it.
@@ -58,9 +68,16 @@ A Persona represents the participant in the discovery context. Geography, IRL or
 
 A catalog record alone does not imply a person, an offer, a request, a relationship or a permission to contact anyone.
 
+## Expression families are not additional Topic catalogs
+
+The public Roles, Intentions and Moods galleries describe contributions and context. The 18/24/24 expression counts are not added to MAINSTREAM's record count. A Persona, Pin, IRL/Virtual mode or expression must not be concatenated into a fabricated Topic ID. For the expression inventory, see [OZ public expression vocabulary](https://0pzhq.github.io/knowledge/expressions.json). For operational Role support and eligibility, consult the installed client.
+
 ## Further reading
 
 - [Data and schema](DATA.md)
 - [Human use](HUMANS.md)
 - [Agent use](AGENTS.md)
 - [OZ concepts](https://github.com/0pzhq/0pzhq.github.io/tree/main/concepts)
+
+- [Machine orientation](llms.txt)
+- [Complete taxonomy knowledge](llms-full.txt)

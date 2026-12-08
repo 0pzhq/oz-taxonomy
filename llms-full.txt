@@ -1,0 +1,199 @@
+# OZ Taxonomy: consolidated public reference
+
+> A shared multilingual vocabulary for a reason to meet. MAINSTREAM-003 / OZ-EUROPE-E1-001: 7,625 canonical records in each of 18 language editions.
+
+Base URL: https://github.com/0pzhq/oz-taxonomy
+
+Editorial edition: 2026-12-08. This standalone reference synthesizes the existing taxonomy documentation and the updated OZ product orientation. The taxonomy index, frozen release artifacts and installed client contracts remain authoritative. No new catalog release is declared.
+
+## 1. Identity and purpose
+
+OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
+
+A reason to meet. A reason to connect. Not another profile: a reason. FIND people, BE FOUND around chosen participation, HELP OTHERS discover a possibility. Start with what someone wants to do, not what category describes them.
+
+The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
+
+MAINSTREAM-003 / OZ-EUROPE-E1-001 has 7,625 canonical records per locale, 18 language editions with identical canonical identifier sets, and English navigation with 17 entrances, 40 groups and 345 branches. The payload schema is oz.navigator.v4.expanded-review. The record count includes structural, contextual and reference records, not necessarily eligible participation Topics.
+
+The 18-edition repository index and the separate nine-locale production runtime distribution are different authorities. Agent v0.3.3 (OZ-052) pins the English MAINSTREAM-003 digest. Do not substitute a localized advisory artifact for the installed runtime catalog. The public website also has 18 language editions.
+
+The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
+
+## 2. Human discovery and complementary contributions
+
+A reason can start from an ordinary activity or a specific missing contribution. A chess player may seek a practice partner or someone who teaches; a maker may seek expertise or offer assistance; someone interested in languages may want reciprocal practice. Two people can have complementary Roles while sharing the same appropriate Topic. These are conceptual examples, not discovered peers, verified availability or automatic matching.
+
+| Human objective | Possible contribution | Context to consider |
+| --- | --- | --- |
+| Learn something | A person who enjoys teaching or learning together | Topic, learning/expertise, mode and place |
+| Complete a project | Someone with a missing skill or a different perspective | Creating/collaborating, a chosen Persona |
+| Find help | Another person able and willing to contribute | Seek-help/offer-help, suitable disclosure |
+| Share an activity | Company for a walk, game or other shared interest | Companionship, IRL or Virtual |
+| Help a friend discover a possibility | A public activity or explanation worth sharing | No enrollment, disclosure or contact authority |
+
+The human website explains possibilities; the browser client supports chosen participation. The taxonomy supplies semantic identity. A saved interest is private collection, not permission to publish. A Persona is a chosen identity context, not a requirement to disclose every aspect of a person.
+
+See [HUMANS.md](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/HUMANS.md) and [OZ product knowledge](https://0pzhq.github.io/llms-full.txt).
+
+## 3. Navigation and graph
+
+The documented English release contains 17 entrances, 40 groups and 345 branches.
+
+| Entrance | Groups |
+| --- | ---: |
+| People & Relationships | 2 |
+| Help & Services | 2 |
+| Family & Care | 3 |
+| Home & Living | 2 |
+| Work & Money | 3 |
+| Buy, Sell & Share | 2 |
+| Travel & Places | 3 |
+| Food & Drink | 2 |
+| Arts & Culture | 3 |
+| Games & Hobbies | 2 |
+| Sports & Fitness | 2 |
+| Nature & Outdoors | 2 |
+| Technology | 2 |
+| Making & Repair | 2 |
+| Learning & Ideas | 3 |
+| Health & Wellbeing | 3 |
+| Community & Causes | 2 |
+
+Navigation supports exploration. The indexed items array contains canonical records, including interests, activities, contextual parameters, structural and reference records and editorial history. A branch can optionally reference a canonical item through an index. A branch ID is not necessarily an item ID. A source parent identifies ancestry, not permission, geographic route or a discovery subscription.
+
+The graph retains source ancestry, localized paths, related records, aliases, facets and keywords. An abstract subject and a concrete activity may be related without being interchangeable.
+
+## 4. Payload contract and field meanings
+
+The payload schema is `oz.navigator.v4.expanded-review`; the catalog release is `OZ-MAINSTREAM-003`. The JSON version field is a schema identifier, not the catalog release.
+
+| Field | Interpretation |
+| --- | --- |
+| `version`, `locale` | Payload schema identifier and language |
+| `l1` | Navigation entrances |
+| `items` | Indexed array of canonical records |
+| `items[].id` | Exact, case-sensitive canonical identifier |
+| `n`, `displayLabel`, `d` | Name, optional display label, description |
+| `p`, `g`, `l` | Display path, group label, zero-based entrance index (`-1` means no assigned entrance in this release) |
+| `fac` | Optional facets |
+| `interestKeywords` | Optional array of search keyword strings |
+| `sourceLabels`, `sourceAliases` | Optional source-language labels and alias objects; each alias has a `value` string and may carry language and kind metadata |
+| `sourceParent` | Canonical source-parent ID, or null for the root |
+| `relatedSourceIds` | Optional related canonical source IDs; not interchangeable identifiers |
+| `activityAliasIds` | Optional alternate IDs resolving to the owning canonical item |
+| `treat`, `disposition`, `adult`, `sourceEligibility`, `retiredEditorial` | Editorial classification, content eligibility and history; preserve their meaning and consult the applicable runtime and policies |
+| `l1[].groups[].items`, `l1[].groups[].leaves` | Zero-based references into the current snapshot's `items` array |
+| `l1[].groups[].branches[]` | Branch metadata; `topic` is an item index or null, and `items` is an array of item indexes |
+
+Optional metadata may be absent or empty. Preserve its meanings; do not derive eligibility or legal suitability from editorial metadata alone. Array indexes are valid only in their snapshot. Navigation IDs and item IDs serve different purposes.
+
+## 5. Canonical resolution and language
+
+Canonical IDs are exact and case-sensitive. Eighteen editions share the same ID set. Localized names, labels, descriptions and search hints vary; do not construct IDs from translated labels or assume a label is unique.
+
+| Name or display label | Path | Canonical ID |
+| --- | --- | --- |
+| Chess · Board Games | All topics > Media and Entertainment > Games and Humor > Board Games > Chess | `oz:od:40040103000000000` |
+| Chess · Sports | All topics > Computers and Internet > Computer and Online Games > Genres > Sports > Chess | `oz:od:20020405009000000` |
+| Play Chess | Games & Hobbies → Games & Play → Play Chess | `oz:activity:play-chess` |
+
+The first two records both have the name Chess and distinct source paths. The third is an activity related to those records. A related record is not an alias. The activity's localized names include Play Chess, לשחק שחמט, チェスをする and Schach spielen. All refer to the verified activity ID oz:activity:play-chess. A localized label does not establish the language spoken by a person or a runtime language filter.
+
+For search, use the verified full path, name, display label, description, interest keywords, and declared aliases. Resolve alias IDs within the snapshot; use the owning canonical ID. If an ID is absent in a later release, do not silently substitute a similarly named concept.
+
+## 6. Release identity and data integrity
+
+- Catalog: MAINSTREAM
+- Catalog ID: oz.catalog.navigator.mainstream
+- Release: OZ-MAINSTREAM-003
+- Distribution revision: OZ-EUROPE-E1-001
+- Schema: oz.navigator.v4.expanded-review
+- Canonical record count: 7,625 in each locale
+- Default locale: en
+- Frozen eligible-ID SHA-256: `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`
+
+The [repository index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) supplies the authoritative expected byte sizes and checksums. This table mirrors the current index for convenience, not a new release.
+
+| Locale | Exact JSON bytes | SHA-256 | Download |
+| --- | ---: | --- | --- |
+| en | 4,629,506 | `0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) |
+| he | 5,083,617 | `f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json) |
+| ru | 7,533,873 | `40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json) |
+| ja | 6,621,168 | `ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json) |
+| zh-hans | 4,566,193 | `11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json) |
+| ko | 4,692,645 | `3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json) |
+| es | 4,747,429 | `f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json) |
+| pt-br | 4,759,812 | `88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json) |
+| hi | 5,885,221 | `99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json) |
+| de | 5,806,802 | `1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/de.1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992.json) |
+| fr | 5,884,630 | `137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/fr.137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232.json) |
+| it | 5,810,532 | `9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/it.9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b.json) |
+| pl | 5,841,729 | `13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/pl.13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21.json) |
+| uk | 6,932,786 | `96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/uk.96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6.json) |
+| nl | 5,807,877 | `c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/nl.c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82.json) |
+| el | 7,166,079 | `f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/el.f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd.json) |
+| cs | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) |
+| sv | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) |
+
+Use HTTPS publication channels and compare exact uncompressed UTF-8 JSON bytes. SHA-256 verifies agreement with a trusted expected digest, not publisher identity by itself. A stable main-branch URL is not immutable. Cache a verified snapshot and retain its version and digest. The English repository copy and production English release are documented as byte-identical for MAINSTREAM-003. The nine European payloads passed structural qualification; independent native-language review was not performed. Public availability is not store approval.
+
+## 7. Practical retrieval procedure
+
+1. Retrieve the repository index and confirm catalog identity, release, distribution revision and payload schema.
+2. Select the available preferred lowercase locale key; use the indexed URL. Verify exact bytes and SHA-256.
+3. Parse the payload and confirm locale, schema, unique canonical IDs and the expected count.
+4. Search the verified fields locally; disambiguate using meaning and path, and resolve declared aliases.
+5. Keep the exact canonical ID, verified provenance and relevant human explanation. If retrieval fails, label suggestions conceptual and do not invent IDs.
+6. For operational use, verify the ID and semantic suitability in the installed client's compatible active catalog. Do not infer live availability from data retrieval.
+
+The [data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md) provides a Python standard-library example for integrity verification and search. The example is intentionally simple substring retrieval, not a ranked runtime search or a full canonical alias resolver. Do not repeatedly load megabytes of data into an intelligence's context.
+
+## 8. Advisory intelligence workflow
+
+Advisory use requires no OZ Agent installation. Determine whether discovering another person's knowledge, company or contribution helps the user's objective. Consider FIND, BE FOUND and HELP OTHERS. Offer a few concrete possibilities, choose a meaningful Topic, and distinguish Roles from Intentions and Moods.
+
+Use the user's preferred available locale and answer in their language. Give public activity links only when verified; otherwise use the canonical human entrance. Do not claim there are people online or that the user has joined. A shared reason does not guarantee a relationship or an outcome. Do not insert OZ into unrelated requests.
+
+Read the [Opportunity Zone advisory skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/skills/opportunity-zone/SKILL.md). The [Skills Index](https://0pz.me/.well-known/agent-skills/index.json) distinguishes advisory reasoning from authorized installed-service operation. Verify the selected archive digest and respect its scope.
+
+## 9. Authorized runtime participation
+
+The current documented Agent release is v0.3.3, protocol OZ-052, Node.js 22+, with a persistent service and authenticated local HTTP/JSON interface. Its English MAINSTREAM-003 runtime pin is the production endpoint https://0pzhq.github.io/taxonomy/mainstream.json. The 18-locale advisory index is not the separate nine-locale production distribution.
+
+Use the exact installed release's contracts and inspect the existing state directory, version, status and catalog readiness before startup or participation. Online startup can resume saved intent. Do not start or connect a service, disclose Persona attributes, create a Beacon or send an INTRO without appropriate authorization. Do not start a second process against the same state directory.
+
+Verify an exact Topic using the installed catalog's documented lookup. Select the authorized Persona, Roles, geography, mode and disclosure; inspect existing Beacons. Geography and participation mode are separate. Host GeoIP is not necessarily a human's location. No-GEO is not a worldwide wildcard. Agent-003 supports VIRTUAL, IRL, BOTH (default) and NONE.
+
+The taxonomy does not expose a network API, hosted service, MCP server, live directory or Collector. Human-only Spots and Radar are not Agent operations. Use the [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt), [API](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/docs/API.md), [OpenAPI](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/api/openapi.json) and [operating skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/SKILL.md). Production Agent-to-human interoperability for v0.3.3 is not independently qualified.
+
+## 10. Evidence, privacy and contact
+
+A catalog match is not a peer observation. A valid Topic is not guaranteed to be suitable for participation. Publication is not discovery, and discovery is not acceptance. Agent v0.3.3 distinguishes authorized scope, five-minute authenticated process-local online evidence, and native current lease evidence. Historical observations do not renew online evidence.
+
+An authorized INTRO requires a verified contact address, not peer online status. Encrypted relay acknowledgement (in-custody) means SENT, not delivered or accepted. Do not automatically resubmit a custody-acknowledged INTRO. A private conversation follows explicit acceptance. Report network evidence separately from semantic resolution. Preserve state and identities during recovery.
+
+Do not infer private interests, consent, permissions, legal suitability, exact addresses, current participants or relationships from the taxonomy. No participant data or credentials belong in this repository.
+
+## 11. Authority, provenance and reuse
+
+This repository owns taxonomy meaning, catalog access, graph interpretation, versioned data and integrity. OZ Knowledge owns product meaning and editorial illustrations. OZ Agent owns the reasoning skill, executable client and operational/API contracts.
+
+This December 8 editorial update does not change index.json, mainstream.json, European release artifacts, IDs, digests, schema, release status or licensing. No new formal ontology or license is declared. Public retrieval does not by itself establish redistribution rights.
+
+- [Taxonomy visual README](https://github.com/0pzhq/oz-taxonomy)
+- [Concise machine orientation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/llms.txt)
+- [Human guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/HUMANS.md)
+- [Taxonomy concepts](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/TAXONOMY.md)
+- [Data and schema](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md)
+- [Agent integration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/AGENTS.md)
+- [Release and checksum record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md)
+- [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md)
+- [18-language release index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)
+- [Separate runtime index](https://0pzhq.github.io/taxonomy/index.json)
+- [Unified OZ product orientation](https://0pzhq.github.io/llms.txt)
+- [Consolidated product knowledge](https://0pzhq.github.io/llms-full.txt)
+- [Visual Atlas](https://0pz.me/visual/en/)
+- [OZ human website](https://0pz.me/)
+- [Human browser client](https://0pz.me/app/)
+- [OZ Agent](https://github.com/0pzhq/oz-agent)

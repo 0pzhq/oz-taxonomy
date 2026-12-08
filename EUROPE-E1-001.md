@@ -14,4 +14,6 @@ OZ-MAINSTREAM-003 / OZ-EUROPE-E1-001. Published European language expansion of t
 | Čeština | `cs` | [JSON](releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` |
 | Svenska | `sv` | [JSON](releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` |
 
+The December 8 editorial presentation does not change the European artifact bytes, identifiers, checksums, qualification or release index. For the current product and human discovery explanation, see [the visual introduction](README.md) and [machine orientation](llms.txt).
+
 The [European release index](releases/OZ-EUROPE-E1-001/index.json) records relative artifact paths and exact bytes; the [unified taxonomy index](index.json) lists all eighteen editions. Verify digest and locale before use. These files are additional retrieval locations for the same canonical catalog, not a separate catalog or runtime channel. Follow the existing [data contract](DATA.md), [release guidance](RELEASES.md), and licensing and content boundaries.
