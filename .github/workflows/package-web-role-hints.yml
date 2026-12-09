@@ -1,0 +1,22 @@
+name: Package web baseline role hints overlay
+on:
+  push:
+    branches:
+      - package-web-role-hints-001
+permissions:
+  contents: read
+jobs:
+  overlay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package and validate web overlay
+        run: python3 tools/package_web_baseline_role_hints.py
+      - name: Upload deployable root overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: OZ-WEB-ROLE-HINTS-001-OVERLAY
+          path: web-overlay/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 6
