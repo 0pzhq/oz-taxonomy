@@ -1,0 +1,833 @@
+{
+  "release": "OZ-ROLE-HINTS-001",
+  "checkedAtUTC": "2026-12-09T18:26:12Z",
+  "status": "PASS",
+  "checks": 80,
+  "results": [
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/cs.c5ecee0402691b6ecc0bccdceed4848401a1b0a2d958d739e15a620870d4360c.json",
+      "httpStatus": 200,
+      "bytes": 6689562,
+      "sha256": "c5ecee0402691b6ecc0bccdceed4848401a1b0a2d958d739e15a620870d4360c",
+      "catalog": "MASTER",
+      "locale": "cs",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/cs.c5ecee0402691b6ecc0bccdceed4848401a1b0a2d958d739e15a620870d4360c.json.gz",
+      "httpStatus": 200,
+      "bytes": 508036,
+      "sha256": "2e6a24a9f16654b02b18adf3b1a575516bb2163f771208d7847ac1305992904d",
+      "catalog": "MASTER",
+      "locale": "cs",
+      "format": "gzip",
+      "expandedSha256": "c5ecee0402691b6ecc0bccdceed4848401a1b0a2d958d739e15a620870d4360c",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/de.56d09594008b3d9cf50e112b9336857f606377fdb6f265956c717ae14cdcbad3.json",
+      "httpStatus": 200,
+      "bytes": 6688086,
+      "sha256": "56d09594008b3d9cf50e112b9336857f606377fdb6f265956c717ae14cdcbad3",
+      "catalog": "MASTER",
+      "locale": "de",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/de.56d09594008b3d9cf50e112b9336857f606377fdb6f265956c717ae14cdcbad3.json.gz",
+      "httpStatus": 200,
+      "bytes": 502727,
+      "sha256": "eb4ae465bb0f0d353c4ebbf8860106fc2a7c9542d69fccfe623d33ff4be9a538",
+      "catalog": "MASTER",
+      "locale": "de",
+      "format": "gzip",
+      "expandedSha256": "56d09594008b3d9cf50e112b9336857f606377fdb6f265956c717ae14cdcbad3",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/el.8fac9b2662859399f42361f05cc0eb03a251798fe82a3b5d41452aaf673717a8.json",
+      "httpStatus": 200,
+      "bytes": 8184605,
+      "sha256": "8fac9b2662859399f42361f05cc0eb03a251798fe82a3b5d41452aaf673717a8",
+      "catalog": "MASTER",
+      "locale": "el",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/el.8fac9b2662859399f42361f05cc0eb03a251798fe82a3b5d41452aaf673717a8.json.gz",
+      "httpStatus": 200,
+      "bytes": 570680,
+      "sha256": "9d72a76e8f9312915d7c005e00df4742c57863039f76da630d1cd54371e7fe16",
+      "catalog": "MASTER",
+      "locale": "el",
+      "format": "gzip",
+      "expandedSha256": "8fac9b2662859399f42361f05cc0eb03a251798fe82a3b5d41452aaf673717a8",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/en.afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4.json",
+      "httpStatus": 200,
+      "bytes": 5402372,
+      "sha256": "afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4",
+      "catalog": "MASTER",
+      "locale": "en",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/en.afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4.json.gz",
+      "httpStatus": 200,
+      "bytes": 371780,
+      "sha256": "892180017c137c07075332f645fc311dcaab1a852daa1280729d8dcd95e1b07c",
+      "catalog": "MASTER",
+      "locale": "en",
+      "format": "gzip",
+      "expandedSha256": "afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/es.635f91a3d3d5b3f8a8716a0fbb158777e1c7eb9c7c967199d8b669daf33ec0f6.json",
+      "httpStatus": 200,
+      "bytes": 5530504,
+      "sha256": "635f91a3d3d5b3f8a8716a0fbb158777e1c7eb9c7c967199d8b669daf33ec0f6",
+      "catalog": "MASTER",
+      "locale": "es",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/es.635f91a3d3d5b3f8a8716a0fbb158777e1c7eb9c7c967199d8b669daf33ec0f6.json.gz",
+      "httpStatus": 200,
+      "bytes": 384807,
+      "sha256": "0a06195d90380e9187f135e79d325f613927a1031fb385e01fab64190d5b0ffe",
+      "catalog": "MASTER",
+      "locale": "es",
+      "format": "gzip",
+      "expandedSha256": "635f91a3d3d5b3f8a8716a0fbb158777e1c7eb9c7c967199d8b669daf33ec0f6",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/fr.f5d4a91379009163e82fb983b5afbf404ebb99c53c83e652b5ca16f71063be10.json",
+      "httpStatus": 200,
+      "bytes": 6767406,
+      "sha256": "f5d4a91379009163e82fb983b5afbf404ebb99c53c83e652b5ca16f71063be10",
+      "catalog": "MASTER",
+      "locale": "fr",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/fr.f5d4a91379009163e82fb983b5afbf404ebb99c53c83e652b5ca16f71063be10.json.gz",
+      "httpStatus": 200,
+      "bytes": 503174,
+      "sha256": "d8210a921e8a66fafb1142110584aeee493a34a2deb5d914d0c9b8925410bc87",
+      "catalog": "MASTER",
+      "locale": "fr",
+      "format": "gzip",
+      "expandedSha256": "f5d4a91379009163e82fb983b5afbf404ebb99c53c83e652b5ca16f71063be10",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/he.99b22c0ec3e3f6bff1197b39f36fd38da8ca01ac1da5f8417ccd89d573f144fe.json",
+      "httpStatus": 200,
+      "bytes": 5901547,
+      "sha256": "99b22c0ec3e3f6bff1197b39f36fd38da8ca01ac1da5f8417ccd89d573f144fe",
+      "catalog": "MASTER",
+      "locale": "he",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/he.99b22c0ec3e3f6bff1197b39f36fd38da8ca01ac1da5f8417ccd89d573f144fe.json.gz",
+      "httpStatus": 200,
+      "bytes": 418713,
+      "sha256": "e3bd4e69d73d907c04db68757009eb77dc98ff6c80c18b8e87d4982f2bfbfaaa",
+      "catalog": "MASTER",
+      "locale": "he",
+      "format": "gzip",
+      "expandedSha256": "99b22c0ec3e3f6bff1197b39f36fd38da8ca01ac1da5f8417ccd89d573f144fe",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/hi.50b2b3e904050b5a61d0aa8abe98221bdf5b59b57452ca3212822cab63eaecea.json",
+      "httpStatus": 200,
+      "bytes": 6790430,
+      "sha256": "50b2b3e904050b5a61d0aa8abe98221bdf5b59b57452ca3212822cab63eaecea",
+      "catalog": "MASTER",
+      "locale": "hi",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/hi.50b2b3e904050b5a61d0aa8abe98221bdf5b59b57452ca3212822cab63eaecea.json.gz",
+      "httpStatus": 200,
+      "bytes": 448406,
+      "sha256": "f08bb360c2251093f2e1eb8453c8a3a8c4624bde309d34c4064914b1f205c531",
+      "catalog": "MASTER",
+      "locale": "hi",
+      "format": "gzip",
+      "expandedSha256": "50b2b3e904050b5a61d0aa8abe98221bdf5b59b57452ca3212822cab63eaecea",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/it.5c8a4e8b3446ca6a6f00d6ed7fe4492f2ff740a933aff6fbe933b5eee2535dc7.json",
+      "httpStatus": 200,
+      "bytes": 6686300,
+      "sha256": "5c8a4e8b3446ca6a6f00d6ed7fe4492f2ff740a933aff6fbe933b5eee2535dc7",
+      "catalog": "MASTER",
+      "locale": "it",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/it.5c8a4e8b3446ca6a6f00d6ed7fe4492f2ff740a933aff6fbe933b5eee2535dc7.json.gz",
+      "httpStatus": 200,
+      "bytes": 496466,
+      "sha256": "f425ee516ac5473cb45849583659ab2dff75629b44548093da177e859f71d8fb",
+      "catalog": "MASTER",
+      "locale": "it",
+      "format": "gzip",
+      "expandedSha256": "5c8a4e8b3446ca6a6f00d6ed7fe4492f2ff740a933aff6fbe933b5eee2535dc7",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/ja.789d40ca8b2ba84a8f8b0eff026a62ffc275a2c3f4e10afa99daa0a415d7c79f.json",
+      "httpStatus": 200,
+      "bytes": 7548277,
+      "sha256": "789d40ca8b2ba84a8f8b0eff026a62ffc275a2c3f4e10afa99daa0a415d7c79f",
+      "catalog": "MASTER",
+      "locale": "ja",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/ja.789d40ca8b2ba84a8f8b0eff026a62ffc275a2c3f4e10afa99daa0a415d7c79f.json.gz",
+      "httpStatus": 200,
+      "bytes": 551890,
+      "sha256": "d7768d33c448ab4f5f306e06dcd6f3e61ec260092a680a8d12bee2f3a86eeaec",
+      "catalog": "MASTER",
+      "locale": "ja",
+      "format": "gzip",
+      "expandedSha256": "789d40ca8b2ba84a8f8b0eff026a62ffc275a2c3f4e10afa99daa0a415d7c79f",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/ko.67dd521822e0890da4797208223123a0ec240b7e71717dac602b8272d4543241.json",
+      "httpStatus": 200,
+      "bytes": 5470567,
+      "sha256": "67dd521822e0890da4797208223123a0ec240b7e71717dac602b8272d4543241",
+      "catalog": "MASTER",
+      "locale": "ko",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/ko.67dd521822e0890da4797208223123a0ec240b7e71717dac602b8272d4543241.json.gz",
+      "httpStatus": 200,
+      "bytes": 424612,
+      "sha256": "302b832c6b41f224d81b19331788e793d1050dad6ad811aed19aad9682b49b8d",
+      "catalog": "MASTER",
+      "locale": "ko",
+      "format": "gzip",
+      "expandedSha256": "67dd521822e0890da4797208223123a0ec240b7e71717dac602b8272d4543241",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/nl.661e99a692d2e59862cb19413828c58a0c96a1bda36af7aa1b08c857c3e2236b.json",
+      "httpStatus": 200,
+      "bytes": 6686524,
+      "sha256": "661e99a692d2e59862cb19413828c58a0c96a1bda36af7aa1b08c857c3e2236b",
+      "catalog": "MASTER",
+      "locale": "nl",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/nl.661e99a692d2e59862cb19413828c58a0c96a1bda36af7aa1b08c857c3e2236b.json.gz",
+      "httpStatus": 200,
+      "bytes": 498655,
+      "sha256": "9e8173ccd23ee3939dc64bcbaa6dca38a1bd9bcdebadd77b425eebd972539a08",
+      "catalog": "MASTER",
+      "locale": "nl",
+      "format": "gzip",
+      "expandedSha256": "661e99a692d2e59862cb19413828c58a0c96a1bda36af7aa1b08c857c3e2236b",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/pl.ca1ba4ff7e7294336cffffaeeb477dd0b9603bdd5b55e7eec604e385c825148e.json",
+      "httpStatus": 200,
+      "bytes": 6721737,
+      "sha256": "ca1ba4ff7e7294336cffffaeeb477dd0b9603bdd5b55e7eec604e385c825148e",
+      "catalog": "MASTER",
+      "locale": "pl",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/pl.ca1ba4ff7e7294336cffffaeeb477dd0b9603bdd5b55e7eec604e385c825148e.json.gz",
+      "httpStatus": 200,
+      "bytes": 512379,
+      "sha256": "94b11cee810a74a23f1eb707308b10e7a6dee8b5a16d4eaf20479c9438741913",
+      "catalog": "MASTER",
+      "locale": "pl",
+      "format": "gzip",
+      "expandedSha256": "ca1ba4ff7e7294336cffffaeeb477dd0b9603bdd5b55e7eec604e385c825148e",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/pt-br.b47e872a782a73c7163b32ed1651dd00b4bf58661540a2b263115c0a40bf970a.json",
+      "httpStatus": 200,
+      "bytes": 5546434,
+      "sha256": "b47e872a782a73c7163b32ed1651dd00b4bf58661540a2b263115c0a40bf970a",
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/pt-br.b47e872a782a73c7163b32ed1651dd00b4bf58661540a2b263115c0a40bf970a.json.gz",
+      "httpStatus": 200,
+      "bytes": 394403,
+      "sha256": "9a61165b29a086ce3ad7bcb477da0af345e4ba9f2edf0a6c9a0f29ef53e6b336",
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "format": "gzip",
+      "expandedSha256": "b47e872a782a73c7163b32ed1651dd00b4bf58661540a2b263115c0a40bf970a",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/ru.090b863c5c2d2ff0a444de977b4f2cc3d2e22776469cb0cd12342233c032ccc0.json",
+      "httpStatus": 200,
+      "bytes": 8566063,
+      "sha256": "090b863c5c2d2ff0a444de977b4f2cc3d2e22776469cb0cd12342233c032ccc0",
+      "catalog": "MASTER",
+      "locale": "ru",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/ru.090b863c5c2d2ff0a444de977b4f2cc3d2e22776469cb0cd12342233c032ccc0.json.gz",
+      "httpStatus": 200,
+      "bytes": 558195,
+      "sha256": "a3f5172b599510ecde53d4e851a5b9415bc2800327197d58e5d38e648eaa9547",
+      "catalog": "MASTER",
+      "locale": "ru",
+      "format": "gzip",
+      "expandedSha256": "090b863c5c2d2ff0a444de977b4f2cc3d2e22776469cb0cd12342233c032ccc0",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/sv.0a34b1b807a70af75ca61ae9478b1e9b36372bcd415fef12921d0278e886d1bc.json",
+      "httpStatus": 200,
+      "bytes": 6549809,
+      "sha256": "0a34b1b807a70af75ca61ae9478b1e9b36372bcd415fef12921d0278e886d1bc",
+      "catalog": "MASTER",
+      "locale": "sv",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/sv.0a34b1b807a70af75ca61ae9478b1e9b36372bcd415fef12921d0278e886d1bc.json.gz",
+      "httpStatus": 200,
+      "bytes": 495498,
+      "sha256": "6f23616c9d7199cceabcb1b91d19e7c826ccc3246737daf2c428247cc62c8a5c",
+      "catalog": "MASTER",
+      "locale": "sv",
+      "format": "gzip",
+      "expandedSha256": "0a34b1b807a70af75ca61ae9478b1e9b36372bcd415fef12921d0278e886d1bc",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/uk.20690edb1a641dbfdbbbfe7b4e9b99e0183d1035d4f8628ba37ab8f9e804a4b0.json",
+      "httpStatus": 200,
+      "bytes": 7924029,
+      "sha256": "20690edb1a641dbfdbbbfe7b4e9b99e0183d1035d4f8628ba37ab8f9e804a4b0",
+      "catalog": "MASTER",
+      "locale": "uk",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/uk.20690edb1a641dbfdbbbfe7b4e9b99e0183d1035d4f8628ba37ab8f9e804a4b0.json.gz",
+      "httpStatus": 200,
+      "bytes": 563053,
+      "sha256": "bf87114a0aac0aa4b41c678b8b27ee70f14ed697445c2a708096c02bc43f936e",
+      "catalog": "MASTER",
+      "locale": "uk",
+      "format": "gzip",
+      "expandedSha256": "20690edb1a641dbfdbbbfe7b4e9b99e0183d1035d4f8628ba37ab8f9e804a4b0",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/full/zh-hans.55196db9b226bf84de11893158342c7878307169441d805ae675aa42f94fd754.json",
+      "httpStatus": 200,
+      "bytes": 5329880,
+      "sha256": "55196db9b226bf84de11893158342c7878307169441d805ae675aa42f94fd754",
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/bootstrap/zh-hans.55196db9b226bf84de11893158342c7878307169441d805ae675aa42f94fd754.json.gz",
+      "httpStatus": 200,
+      "bytes": 420098,
+      "sha256": "0adbf33c6a136f82a7c516361d185c3683fb7755b34957cf90e5a453fd1141ef",
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "format": "gzip",
+      "expandedSha256": "55196db9b226bf84de11893158342c7878307169441d805ae675aa42f94fd754",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/cs.7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383.json",
+      "httpStatus": 200,
+      "bytes": 6160337,
+      "sha256": "7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383",
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/cs.7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383.json.gz",
+      "httpStatus": 200,
+      "bytes": 454788,
+      "sha256": "f0a18ff09570d2d369b0a1714078f2e077f3895f9bc45354fd575c5999333c33",
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "format": "gzip",
+      "expandedSha256": "7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/de.584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2.json",
+      "httpStatus": 200,
+      "bytes": 6151851,
+      "sha256": "584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2",
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/de.584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2.json.gz",
+      "httpStatus": 200,
+      "bytes": 449142,
+      "sha256": "3ae2c6259049378c5e53d27c20f56f3016ef751d196a1e136831a8b9d90b1705",
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "format": "gzip",
+      "expandedSha256": "584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/el.0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f.json",
+      "httpStatus": 200,
+      "bytes": 7511128,
+      "sha256": "0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f",
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/el.0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f.json.gz",
+      "httpStatus": 200,
+      "bytes": 509980,
+      "sha256": "4371e589f90a2d0a2c31ee0ab715064e2ef02e2090e98b0892b7c8a4f4b82b3c",
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "format": "gzip",
+      "expandedSha256": "0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/en.13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c.json",
+      "httpStatus": 200,
+      "bytes": 4974555,
+      "sha256": "13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c",
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/en.13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c.json.gz",
+      "httpStatus": 200,
+      "bytes": 330902,
+      "sha256": "47c3940aead79a0cd6f0daf42dc1ddedd7d6e5c36578f440d1ea47e51899fd80",
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "format": "gzip",
+      "expandedSha256": "13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/es.8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e.json",
+      "httpStatus": 200,
+      "bytes": 5092478,
+      "sha256": "8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e",
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/es.8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e.json.gz",
+      "httpStatus": 200,
+      "bytes": 341827,
+      "sha256": "993bf18ed271c2a18c9d703b21f0d9ba060f7b4426d94b59da33864e00df7a26",
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "format": "gzip",
+      "expandedSha256": "8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/fr.c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb.json",
+      "httpStatus": 200,
+      "bytes": 6229679,
+      "sha256": "c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb",
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/fr.c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb.json.gz",
+      "httpStatus": 200,
+      "bytes": 450194,
+      "sha256": "56b06a07490f3f852f0de8f5103d521410f0e4ef3dd79a1b600dae5f5b7865ac",
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "format": "gzip",
+      "expandedSha256": "c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/he.73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b.json",
+      "httpStatus": 200,
+      "bytes": 5428666,
+      "sha256": "73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b",
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/he.73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b.json.gz",
+      "httpStatus": 200,
+      "bytes": 374002,
+      "sha256": "bf723a285536fbda909739a357703d659bb83f2d5041ade90dfe178e502691fa",
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "format": "gzip",
+      "expandedSha256": "73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/hi.0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178.json",
+      "httpStatus": 200,
+      "bytes": 6230270,
+      "sha256": "0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178",
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/hi.0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178.json.gz",
+      "httpStatus": 200,
+      "bytes": 399259,
+      "sha256": "335b00ccb61734f45602b3f2949a2b02dcb293c5f7d52f37d74e05a838a544f5",
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "format": "gzip",
+      "expandedSha256": "0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/it.63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1.json",
+      "httpStatus": 200,
+      "bytes": 6155581,
+      "sha256": "63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1",
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/it.63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1.json.gz",
+      "httpStatus": 200,
+      "bytes": 444349,
+      "sha256": "22b04595202b45d0320e4b3ddb31eec9f9b5505b27b631e34878adf7c91776ea",
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "format": "gzip",
+      "expandedSha256": "63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ja.a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60.json",
+      "httpStatus": 200,
+      "bytes": 6966217,
+      "sha256": "a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60",
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ja.a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60.json.gz",
+      "httpStatus": 200,
+      "bytes": 496463,
+      "sha256": "447c997c3002b893f563956b37a52f7165bbed279bb3e77ba0fbb2a518f8e46b",
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "format": "gzip",
+      "expandedSha256": "a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ko.0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d.json",
+      "httpStatus": 200,
+      "bytes": 5037694,
+      "sha256": "0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d",
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ko.0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d.json.gz",
+      "httpStatus": 200,
+      "bytes": 378342,
+      "sha256": "04bfb14c21112fb7c2184e80428695d57e0a124d39a9fc27fcb26a8d8793a15e",
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "format": "gzip",
+      "expandedSha256": "0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/nl.5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9.json",
+      "httpStatus": 200,
+      "bytes": 6152926,
+      "sha256": "5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9",
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/nl.5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9.json.gz",
+      "httpStatus": 200,
+      "bytes": 446227,
+      "sha256": "3ad4b7e5d742ed16b91b27230b953ad2e563ec7be1b92fb7df727aae7ad57572",
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "format": "gzip",
+      "expandedSha256": "5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/pl.c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6.json",
+      "httpStatus": 200,
+      "bytes": 6186778,
+      "sha256": "c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6",
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/pl.c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6.json.gz",
+      "httpStatus": 200,
+      "bytes": 458292,
+      "sha256": "546adb616ac8f417f4d3cff7718078c5b282f9f31967fbd7766eb91bc82670c9",
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "format": "gzip",
+      "expandedSha256": "c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/pt-br.fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612.json",
+      "httpStatus": 200,
+      "bytes": 5104861,
+      "sha256": "fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612",
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/pt-br.fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612.json.gz",
+      "httpStatus": 200,
+      "bytes": 351522,
+      "sha256": "4287d4a89949398cdb1e0c0c266f99026a80985f30d1f2815492f94d4929e795",
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "format": "gzip",
+      "expandedSha256": "fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ru.0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f.json",
+      "httpStatus": 200,
+      "bytes": 7878922,
+      "sha256": "0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f",
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ru.0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f.json.gz",
+      "httpStatus": 200,
+      "bytes": 499108,
+      "sha256": "d219b315896b17a21c9822882dd897f9bec7944fdef3c697820062546240b915",
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "format": "gzip",
+      "expandedSha256": "0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/sv.b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f.json",
+      "httpStatus": 200,
+      "bytes": 6030536,
+      "sha256": "b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f",
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/sv.b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f.json.gz",
+      "httpStatus": 200,
+      "bytes": 443772,
+      "sha256": "1d0cafbdef2e756d34699035596fbd00f8745fbfaf2af6359ca38312092f07d1",
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "format": "gzip",
+      "expandedSha256": "b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/uk.48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7.json",
+      "httpStatus": 200,
+      "bytes": 7277835,
+      "sha256": "48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7",
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/uk.48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7.json.gz",
+      "httpStatus": 200,
+      "bytes": 502895,
+      "sha256": "b959354c9023b02b21c8393e0cb51263add5fa63c682ad787afd475a1b07a52f",
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "format": "gzip",
+      "expandedSha256": "48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/zh-hans.c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677.json",
+      "httpStatus": 200,
+      "bytes": 4911242,
+      "sha256": "c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677",
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "format": "json",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/zh-hans.c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677.json.gz",
+      "httpStatus": 200,
+      "bytes": 374241,
+      "sha256": "d0a0158d2f22632ea7272d1a2f3165ad06660e251378a12f379dd6c1a8b593d5",
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "format": "gzip",
+      "expandedSha256": "c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json",
+      "httpStatus": 200,
+      "bytes": 14812,
+      "sha256": "20a2a44e7f22af4213e4d406fa356ae3d68c0a9489146daaefc47554dcd61c3d",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json",
+      "httpStatus": 200,
+      "bytes": 14580,
+      "sha256": "e783a25635ffe9613458df58ffb3fe31df93dc44b6b88f6affeefaa897cbc90b",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json",
+      "httpStatus": 200,
+      "bytes": 4974555,
+      "sha256": "13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json",
+      "httpStatus": 200,
+      "bytes": 32089,
+      "sha256": "0917587ef24ccab07f06a925c196918aa97c3c0aaa7d43472106a0201809a114",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/index.json",
+      "httpStatus": 200,
+      "bytes": 821,
+      "sha256": "f4fb34618938b741c676656607f5a551441293ae63236bd182a8915a6b1be90e",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/REPORT.md",
+      "httpStatus": 200,
+      "bytes": 5743,
+      "sha256": "2e400e3093b3c0275b6d2a396f248f6eac7604934c92d20c556df4f01b02cbec",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json",
+      "httpStatus": 200,
+      "bytes": 1406699,
+      "sha256": "c1e87fbf399fa40b3882f5427e6890b9b19f30b5e2952177cd83c438046c9215",
+      "kind": "discovery-or-report",
+      "status": "PASS"
+    },
+    {
+      "url": "https://0pzhq.github.io/taxonomy/mainstream.json",
+      "httpStatus": 200,
+      "bytes": 4629506,
+      "sha256": "0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6",
+      "kind": "retained-agent-runtime",
+      "status": "PASS"
+    }
+  ],
+  "taxonomyCommit": "8d86591e01a7fbc5b958c16e17dd11bcc9826b9d",
+  "taxonomyTree": "6a3265be5673a44c4d8283a0f5a7c5c318a99923",
+  "mirrorCommit": "ee3508ef91cc69fb56542882f7337a849ee35629",
+  "mirrorWorkflowUrl": "https://github.com/0pzhq/0pzhq.github.io/actions/runs/48373558748",
+  "scope": "Actual HTTP retrieval of all 72 content-addressed full JSON/gzip files, current discovery/report files and retained exact-hash Agent runtime."
+}
