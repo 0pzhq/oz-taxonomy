@@ -1,0 +1,52 @@
+{
+  "release": "OZ-ROLE-HINTS-001",
+  "reviewedMasterEntries": 5276,
+  "classificationSource": "English MASTER baseline only; MAINSTREAM and translations inherit by canonical ID",
+  "roles": [
+    "looking-for",
+    "seek-help",
+    "answers",
+    "offering",
+    "offer-help",
+    "expertise",
+    "expressing",
+    "opinions",
+    "experiences",
+    "exploring",
+    "learning",
+    "debating",
+    "connecting",
+    "companionship",
+    "networking",
+    "creating",
+    "collaborating",
+    "organizing"
+  ],
+  "roleGroupsSource": {
+    "repository": "ulaf/oz-client",
+    "commit": "4001357e1c959fc706047dab6af482dcbf496a53",
+    "path": "src/live/protocol.ts",
+    "symbol": "ROLE_GROUPS"
+  },
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "shards": {
+    "technical": 1295,
+    "culture": 1395,
+    "society": 1370,
+    "activities": 558,
+    "situations": 658
+  },
+  "method": "Individual semantic review of n, d, p, g and disposition; no keyword-based assignment or category fallback. Explicit per-entry ordered decisions are the only manufacturing source.",
+  "allRolesRemainAllowed": true,
+  "existingContentChanged": false,
+  "mappingSha256": "baaf7487190d7b89d2e5ba2298bbbcbf8756b4be3a9904963975930df3dcd8f3",
+  "independentSemanticReview": {
+    "distinctEntries": 1090,
+    "acceptedRefinements": 33,
+    "restoredSkips": 22,
+    "reorderedOrRefinedLists": 11
+  },
+  "finalHintedMasterEntries": 5261,
+  "finalSkippedMasterEntries": 15
+}

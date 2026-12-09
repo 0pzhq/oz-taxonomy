@@ -1,0 +1,24 @@
+{
+  "schema": "oz.catalog.role-hints.validator-negative-probe.v1",
+  "status": "PASS",
+  "probe": "Change exactly one existing English MASTER name while updating its JSON/gzip digests, sizes and manifest coherently.",
+  "mutatedId": "oz:od:10020000000000000",
+  "originalName": "Finance and Investing",
+  "mutatedName": "Finance and Investing [validator corruption probe]",
+  "expectedRejection": "C6",
+  "actualFailedChecks": [
+    "C6"
+  ],
+  "metadataIntegrityChecks": "PASS",
+  "originalArtifactsUnchanged": true,
+  "originalArtifactSha256": {
+    "MANIFEST.json": "0917587ef24ccab07f06a925c196918aa97c3c0aaa7d43472106a0201809a114",
+    "master/full/en.afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4.json": "afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4",
+    "master/bootstrap/en.afde5f10dabe857a90735e0828e7c72deaec413f7c9b57afe460d504d5fa4de4.json.gz": "892180017c137c07075332f645fc311dcaab1a852daa1280729d8dcd95e1b07c"
+  },
+  "validatorReturnCode": 1,
+  "detectedErrors": [
+    "MASTER/en/oz:od:10020000000000000: existing keys, values or key order changed",
+    "MASTER/en: removing only the appended hints does not reconstruct the exact original bytes"
+  ]
+}

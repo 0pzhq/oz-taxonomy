@@ -10,7 +10,7 @@
 Start with a curiosity, a skill, a question, an idea, or something you want to do.<br>
 Find the words that make that possibility discoverable.</p>
 
-<p align="center"><strong>7,625 canonical records · 18 languages · 17 entrances · One shared vocabulary</strong></p>
+<p align="center"><strong>7,625 MAINSTREAM records · 8,224 MASTER records · 18 languages</strong></p>
 
 <p align="center"><a href="https://0pz.me/"><strong>EXPLORE OZ</strong></a> · <a href="https://0pz.me/app/"><strong>ENTER THE NETWORK</strong></a> · <a href="#download-by-language"><strong>DOWNLOAD THE DATA</strong></a> · <a href="llms.txt"><strong>FOR INTELLIGENCES</strong></a></p>
 
@@ -93,7 +93,7 @@ A broad label can have several meanings. A specific activity can be more useful 
 
 ## Different languages. Same concept.
 
-An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. In MAINSTREAM-003 the activity uses the same canonical identifier:
+An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. The activity uses the same canonical identifier in MAINSTREAM-004 and MASTER:
 
 ```text
 oz:activity:play-chess
@@ -111,55 +111,33 @@ Two other English records also carry the name Chess. They have different canonic
 | Authorized network participant | [OZ Agent](https://github.com/0pzhq/oz-agent) · [v0.3.3 release](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3) |
 | Researcher checking provenance and integrity | [Release record](RELEASES.md) · [European qualification](EUROPE-E1-001.md) |
 
-## The catalog
+## The catalogs
 
-**MAINSTREAM · OZ-MAINSTREAM-003 · OZ-EUROPE-E1-001**
+**OZ-ROLE-HINTS-001 adds the Roles that naturally fit each Topic.** A tool can bring together someone looking to borrow it and someone offering it. A shared activity can suggest company; a creative project can suggest collaborators. `roleHints` captures those connections as optional data, with the best fit first. Every Topic still allows all 18 Roles.
 
-| Property | Published release |
-| :--- | :--- |
-| Canonical records per locale | 7,625 |
-| Locale editions | 18 |
-| English navigation | 17 entrances, 40 groups, 345 branches |
-| Payload | Uncompressed UTF-8 JSON |
-| Schema | `oz.navigator.v4.expanded-review` |
-| English bytes | 4,629,506 |
-| Integrity | Exact size and SHA-256 per locale |
+| Catalog | Current release | Records per locale | Languages | Downloads |
+| :--- | :--- | ---: | ---: | :--- |
+| MAINSTREAM | `OZ-MAINSTREAM-004` | 7,625 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
+| MASTER | `OZ-MASTER-ROLES-001` | 8,224 | 18 | [Language index](master-index.json) |
 
-The inventory contains activities, interests, subjects, places, contextual, structural and reference records. It is not a count of 7,625 eligible participation Topics, active people or opportunities.
+MAINSTREAM inherits each entry's hints from MASTER by canonical ID. The ordered Role IDs are identical across languages. Existing translations, record order, navigation, IDs and eligibility fields are preserved. MAINSTREAM's English navigation retains 17 entrances, 40 groups and 345 branches. The inventory includes activities, subjects, places, structural, contextual and reference records.
 
-| Authority | Location |
-| :--- | :--- |
-| 18-edition catalog index | [index.json](index.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) |
-| English repository data | [mainstream.json](mainstream.json) · [Raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) |
-| Separate production runtime distribution | [Runtime index](https://0pzhq.github.io/taxonomy/index.json) · [English endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) |
-| Schema and interpretation | [DATA.md](DATA.md) · [TAXONOMY.md](TAXONOMY.md) |
-
-The website and public taxonomy have 18 language editions. The separate deployed runtime index lists nine locales; Agent v0.3.3 pins the English MAINSTREAM-003 release. Do not substitute localized advisory files for the installed runtime catalog.
+Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
 
 ### Download by language
 
-| Language | Locale | Size | Download JSON |
-| --- | --- | ---: | --- |
-| English | `en` | 4.63 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/en.0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6.json) |
-| עברית · Hebrew | `he` | 5.08 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json) |
-| Русский · Russian | `ru` | 7.53 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json) |
-| 日本語 · Japanese | `ja` | 6.62 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json) |
-| 简体中文 · Simplified Chinese | `zh-hans` | 4.57 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json) |
-| 한국어 · Korean | `ko` | 4.69 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json) |
-| Español · Spanish | `es` | 4.75 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json) |
-| Português (Brasil) · Brazilian Portuguese | `pt-br` | 4.76 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json) |
-| हिन्दी · Hindi | `hi` | 5.89 MB | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json) |
-| Deutsch · German | `de` | 5.81 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/de.1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992.json) |
-| Français · French | `fr` | 5.88 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/fr.137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232.json) |
-| Italiano · Italian | `it` | 5.81 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/it.9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b.json) |
-| Polski · Polish | `pl` | 5.84 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/pl.13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21.json) |
-| Українська · Ukrainian | `uk` | 6.93 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/uk.96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6.json) |
-| Nederlands · Dutch | `nl` | 5.81 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/nl.c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82.json) |
-| Ελληνικά · Greek | `el` | 7.17 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/el.f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd.json) |
-| Čeština · Czech | `cs` | 5.82 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) |
-| Svenska · Swedish | `sv` | 5.69 MB | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) |
+Choose a locale in the **[MAINSTREAM index](index.json)** ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)) or **[MASTER index](master-index.json)** ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)). Each index supplies the versioned JSON download URL and exact verification data.
 
-Check every download against [index.json](index.json), including exact bytes, SHA-256, locale, schema and record count. The original nine editions and nine European editions have the same canonical identifier set. Independent native-language review of the European editions has not been performed.
+| Language | Locale | Language | Locale | Language | Locale |
+| --- | --- | --- | --- | --- | --- |
+| English | `en` | עברית · Hebrew | `he` | Русский · Russian | `ru` |
+| 日本語 · Japanese | `ja` | 简体中文 · Simplified Chinese | `zh-hans` | 한국어 · Korean | `ko` |
+| Español · Spanish | `es` | Português (Brasil) | `pt-br` | हिन्दी · Hindi | `hi` |
+| Deutsch · German | `de` | Français · French | `fr` | Italiano · Italian | `it` |
+| Polski · Polish | `pl` | Українська · Ukrainian | `uk` | Nederlands · Dutch | `nl` |
+| Ελληνικά · Greek | `el` | Čeština · Czech | `cs` | Svenska · Swedish | `sv` |
+
+Check every download against its selected index, including exact bytes, SHA-256, locale, schema and record count. The [classification source](role-hints/OZ-ROLE-HINTS-001/decisions.json), [independent checks](releases/OZ-ROLE-HINTS-001/reports/validation.json) and [reproduction instructions](DATA.md#reproduce-the-enrichment) accompany the release.
 
 ### Quick start
 
@@ -168,7 +146,11 @@ curl -fL https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json -o 
 curl -fL https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json -o mainstream.json
 ```
 
-Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the verified snapshot; search its labels, descriptions, paths, keywords and declared aliases. Keep the exact ID. Do not feed the complete multi-megabyte catalog into an intelligence's context when a small verified result will suffice.
+Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the verified snapshot; search its labels, descriptions, paths, keywords and declared aliases. Keep the exact ID and use `roleHints` when suggesting a natural Role.
+
+### Existing runtime compatibility
+
+The published catalog data and installed software have separate releases. The [legacy runtime index](https://0pzhq.github.io/taxonomy/index.json) and [English runtime endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) remain on MAINSTREAM-003. The current client and OZ Agent v0.3.3 keep their exact existing pins and remain compatible with those retained files. Consumer adoption of the new Role hints is a separate release; this catalog update changes no application behavior.
 
 ## A shared discovery layer for humans and AI agents.
 

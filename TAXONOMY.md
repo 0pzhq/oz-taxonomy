@@ -10,7 +10,7 @@ OZ Taxonomy is a vocabulary of human interests, activities, subjects, needs and 
 
 ## Structure
 
-MAINSTREAM-003 contains 7,625 canonical records. Its English navigation graph has 17 entrances, 40 groups and 345 branches:
+MAINSTREAM-004 contains 7,625 canonical records. MASTER-ROLES-001 contains the full 8,224-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
 
 | Entrance | Groups |
 | --- | ---: |
@@ -56,13 +56,15 @@ Use the exact canonical ID after resolving context and declared aliases. An item
 
 ## Across languages
 
-MAINSTREAM-003's Play Chess activity is represented by `oz:activity:play-chess` in every locale. English **Play Chess**, Japanese **チェスをする**, Hebrew **לשחק שחמט** and German **Schach spielen** are localized names for that same verified activity. Search in the preferred locale, disambiguate by meaning and path, then keep the exact identifier. Localized data does not establish a participant's spoken language or availability.
+The Play Chess activity is represented by `oz:activity:play-chess` in every locale of MAINSTREAM and MASTER. English **Play Chess**, Japanese **チェスをする**, Hebrew **לשחק שחמט** and German **Schach spielen** are localized names for that same verified activity. Search in the preferred locale, disambiguate by meaning and path, then keep the exact identifier. Localized data does not establish a participant's spoken language or availability.
 
 ## Topic, Role and context
 
 A Topic expresses the subject or reason for discovery. A Role describes what a participant seeks, offers or wants to contribute in relation to it.
 
 For example, people interested in the same subject may want to learn, teach, collaborate, find company or exchange help. Their objectives may complement rather than duplicate one another.
+
+The optional `roleHints` field records 1–6 natural Roles for a particular entry, best fit first. MASTER owns the decision by canonical ID; MAINSTREAM and every language edition inherit it unchanged. Hints help suggest a natural contribution while leaving all 18 Roles available. An absent field means no hint. See the [field contract](DATA.md#role-hints).
 
 A Persona represents the participant in the discovery context. Geography, IRL or Virtual mode, Moods and Intentions are distinct from the Topic. They must not be encoded into invented canonical IDs.
 

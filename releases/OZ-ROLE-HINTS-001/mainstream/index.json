@@ -1,0 +1,242 @@
+{
+  "schema": "oz.taxonomy.repository-index.v1",
+  "catalog": "MAINSTREAM",
+  "catalogId": "oz.catalog.navigator.mainstream",
+  "release": "OZ-MAINSTREAM-004",
+  "distributionRevision": "OZ-ROLE-HINTS-001",
+  "status": "PUBLISHED",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "topicCount": 7625,
+  "eligibleIdsSha256": "c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6",
+  "defaultLocale": "en",
+  "languages": [
+    "en",
+    "he",
+    "ru",
+    "ja",
+    "zh-hans",
+    "ko",
+    "es",
+    "pt-br",
+    "hi",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "uk",
+    "nl",
+    "el",
+    "cs",
+    "sv"
+  ],
+  "locales": {
+    "en": {
+      "name": "English",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/en.13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c.json",
+      "bytes": 4974555,
+      "sha256": "13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/en.13e9be7371d8007710adfbb58ff106314d68828ff62d2b1bd3b51061a6c8586c.json.gz",
+      "gzipBytes": 330902,
+      "gzipSha256": "47c3940aead79a0cd6f0daf42dc1ddedd7d6e5c36578f440d1ea47e51899fd80"
+    },
+    "he": {
+      "name": "עברית · Hebrew",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/he.73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b.json",
+      "bytes": 5428666,
+      "sha256": "73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/he.73bb6f3c87bc2ad0a9fc2b29e58d340b319308109fd497b6384eeeaadcc1f22b.json.gz",
+      "gzipBytes": 374002,
+      "gzipSha256": "bf723a285536fbda909739a357703d659bb83f2d5041ade90dfe178e502691fa"
+    },
+    "ru": {
+      "name": "Русский · Russian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ru.0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f.json",
+      "bytes": 7878922,
+      "sha256": "0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ru.0f74697dd9054803d06f5732b89a1527e4499a37e05ba20ad6df3510414f5e6f.json.gz",
+      "gzipBytes": 499108,
+      "gzipSha256": "d219b315896b17a21c9822882dd897f9bec7944fdef3c697820062546240b915"
+    },
+    "ja": {
+      "name": "日本語 · Japanese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ja.a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60.json",
+      "bytes": 6966217,
+      "sha256": "a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ja.a2112928736bdf45f4e10eea2e216ec2ccc76bea425c9caf3c44df3f3bc76d60.json.gz",
+      "gzipBytes": 496463,
+      "gzipSha256": "447c997c3002b893f563956b37a52f7165bbed279bb3e77ba0fbb2a518f8e46b"
+    },
+    "zh-hans": {
+      "name": "简体中文 · Simplified Chinese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/zh-hans.c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677.json",
+      "bytes": 4911242,
+      "sha256": "c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/zh-hans.c4894275ec307e315de299e39402d15a95b7ebec8575ae6450de864493429677.json.gz",
+      "gzipBytes": 374241,
+      "gzipSha256": "d0a0158d2f22632ea7272d1a2f3165ad06660e251378a12f379dd6c1a8b593d5"
+    },
+    "ko": {
+      "name": "한국어 · Korean",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/ko.0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d.json",
+      "bytes": 5037694,
+      "sha256": "0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/ko.0fbb4e0e6477f7dd478b5e39da850a267048888777ec2e701a4b2eb84d61ec6d.json.gz",
+      "gzipBytes": 378342,
+      "gzipSha256": "04bfb14c21112fb7c2184e80428695d57e0a124d39a9fc27fcb26a8d8793a15e"
+    },
+    "es": {
+      "name": "Español · Spanish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/es.8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e.json",
+      "bytes": 5092478,
+      "sha256": "8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/es.8e89457cab4c588f826e27b8f527c631a497389c458e6166148adf3dbccf8e8e.json.gz",
+      "gzipBytes": 341827,
+      "gzipSha256": "993bf18ed271c2a18c9d703b21f0d9ba060f7b4426d94b59da33864e00df7a26"
+    },
+    "pt-br": {
+      "name": "Português (Brasil) · Brazilian Portuguese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/pt-br.fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612.json",
+      "bytes": 5104861,
+      "sha256": "fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/pt-br.fbbddbd8c97c55031319350f0f724383f2293a3afb1ed6ac35d2b334ee541612.json.gz",
+      "gzipBytes": 351522,
+      "gzipSha256": "4287d4a89949398cdb1e0c0c266f99026a80985f30d1f2815492f94d4929e795"
+    },
+    "hi": {
+      "name": "हिन्दी · Hindi",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/hi.0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178.json",
+      "bytes": 6230270,
+      "sha256": "0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/hi.0646c5da5d8bb08b6729c6039c67b032c8b40ef00e5bd7f6b0a7e4c10ce7c178.json.gz",
+      "gzipBytes": 399259,
+      "gzipSha256": "335b00ccb61734f45602b3f2949a2b02dcb293c5f7d52f37d74e05a838a544f5"
+    },
+    "de": {
+      "name": "Deutsch · German",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/de.584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2.json",
+      "bytes": 6151851,
+      "sha256": "584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/de.584036c0ddb193c1e45fb8174cb198eea5b254c8aaab781065ac609e93710ce2.json.gz",
+      "gzipBytes": 449142,
+      "gzipSha256": "3ae2c6259049378c5e53d27c20f56f3016ef751d196a1e136831a8b9d90b1705"
+    },
+    "fr": {
+      "name": "Français · French",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/fr.c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb.json",
+      "bytes": 6229679,
+      "sha256": "c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/fr.c4a0bca823be0f33087ec740bf3ec6a5899685661474932f9256cf1a6c6f34eb.json.gz",
+      "gzipBytes": 450194,
+      "gzipSha256": "56b06a07490f3f852f0de8f5103d521410f0e4ef3dd79a1b600dae5f5b7865ac"
+    },
+    "it": {
+      "name": "Italiano · Italian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/it.63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1.json",
+      "bytes": 6155581,
+      "sha256": "63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/it.63421472aaa57290332dddf0dbc82920ec5b7b23b284b21b58cf1f38878021e1.json.gz",
+      "gzipBytes": 444349,
+      "gzipSha256": "22b04595202b45d0320e4b3ddb31eec9f9b5505b27b631e34878adf7c91776ea"
+    },
+    "pl": {
+      "name": "Polski · Polish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/pl.c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6.json",
+      "bytes": 6186778,
+      "sha256": "c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/pl.c4796be37f7cc9ba02b7bbf3af1b0f1934acc780fd7e08236ef75f7b5939ebd6.json.gz",
+      "gzipBytes": 458292,
+      "gzipSha256": "546adb616ac8f417f4d3cff7718078c5b282f9f31967fbd7766eb91bc82670c9"
+    },
+    "uk": {
+      "name": "Українська · Ukrainian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/uk.48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7.json",
+      "bytes": 7277835,
+      "sha256": "48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/uk.48245e14500582315b6452be9bac7433ff142c72f0fb4da7b58a175e619492d7.json.gz",
+      "gzipBytes": 502895,
+      "gzipSha256": "b959354c9023b02b21c8393e0cb51263add5fa63c682ad787afd475a1b07a52f"
+    },
+    "nl": {
+      "name": "Nederlands · Dutch",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/nl.5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9.json",
+      "bytes": 6152926,
+      "sha256": "5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/nl.5b2cc389c5b2a0ca61f5972bb17a4b0b0212a50d22cb9d1bd1f862323ebe45f9.json.gz",
+      "gzipBytes": 446227,
+      "gzipSha256": "3ad4b7e5d742ed16b91b27230b953ad2e563ec7be1b92fb7df727aae7ad57572"
+    },
+    "el": {
+      "name": "Ελληνικά · Greek",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/el.0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f.json",
+      "bytes": 7511128,
+      "sha256": "0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/el.0c95d1cd2544478192d2adaf78944780a1d7ff7aa89acbd0625dd9ecbb0f522f.json.gz",
+      "gzipBytes": 509980,
+      "gzipSha256": "4371e589f90a2d0a2c31ee0ab715064e2ef02e2090e98b0892b7c8a4f4b82b3c"
+    },
+    "cs": {
+      "name": "Čeština · Czech",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/cs.7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383.json",
+      "bytes": 6160337,
+      "sha256": "7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/cs.7e1a397b38ce2e5c74ceed320472322e46740f2a9fe9abc521d0cc46779a1383.json.gz",
+      "gzipBytes": 454788,
+      "gzipSha256": "f0a18ff09570d2d369b0a1714078f2e077f3895f9bc45354fd575c5999333c33"
+    },
+    "sv": {
+      "name": "Svenska · Swedish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/full/sv.b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f.json",
+      "bytes": 6030536,
+      "sha256": "b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f",
+      "topicCount": 7625,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/bootstrap/sv.b5a903de78049649e0caf2549c4e4f782b4c1c50c50996579dea6a95e2ee712f.json.gz",
+      "gzipBytes": 443772,
+      "gzipSha256": "1d0cafbdef2e756d34699035596fbd00f8745fbfaf2af6359ca38312092f07d1"
+    }
+  },
+  "roleHints": {
+    "optional": true,
+    "maximumLength": 6,
+    "ordered": "best fit first",
+    "languageNeutral": true,
+    "restrictsAllowedRoles": false,
+    "missingMeans": "no hint",
+    "mappingUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/decisions.json",
+    "mappingSha256": "baaf7487190d7b89d2e5ba2298bbbcbf8756b4be3a9904963975930df3dcd8f3",
+    "hintedRecords": 4730
+  },
+  "releaseManifest": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json",
+  "validationReport": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json",
+  "productionDistributionIndex": "https://0pzhq.github.io/taxonomy/index.json",
+  "productionDistributionNote": "This index publishes the current catalog data. Existing client and Agent releases retain their exact prior catalog pins; adoption requires a compatible consumer release. The legacy runtime distribution remains MAINSTREAM-003.",
+  "legacyRuntime": {
+    "release": "OZ-MAINSTREAM-003",
+    "englishUrl": "https://0pzhq.github.io/taxonomy/mainstream.json",
+    "englishBytes": 4629506,
+    "englishSha256": "0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6"
+  },
+  "qualification": {
+    "structuralValidation": "PASS",
+    "independentNativeReview": "NOT_PERFORMED",
+    "storeApproval": "NOT_ESTABLISHED",
+    "roleHintSemanticReview": "COMPLETE_WITH_INDEPENDENT_REVIEW"
+  }
+}

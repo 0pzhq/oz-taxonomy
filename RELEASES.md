@@ -1,10 +1,39 @@
-# MAINSTREAM releases and integrity
+# Catalog releases and integrity
 
-Catalog releases are versioned separately from the website, human application and OZ-AGENT software. This page records the public eighteen-language taxonomy release. The [repository index](index.json) provides all language downloads and expected digests; the [production distribution index](https://0pzhq.github.io/taxonomy/index.json) governs currently deployed runtime artifacts.
+Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
-Editorial alignment (2026-12-08): the visual and machine-readable documentation has been refreshed. This is not a new catalog release, schema revision, license, or native-language qualification. The public website and taxonomy each have 18 editions; the separate production runtime index lists nine locales. Agent v0.3.3 continues to pin the English MAINSTREAM-003 bytes.
+## OZ-ROLE-HINTS-001 — 9 December 2026
 
-## OZ-MAINSTREAM-003
+This additive data release supplies optional `roleHints` for individual entries. It includes **OZ-MAINSTREAM-004** and **OZ-MASTER-ROLES-001**, each in all 18 existing languages.
+
+| Property | MAINSTREAM | MASTER |
+| --- | --- | --- |
+| Catalog release | `OZ-MAINSTREAM-004` | `OZ-MASTER-ROLES-001` |
+| Catalog ID | `oz.catalog.navigator.mainstream` | `oz.catalog.navigator.expanded-review` |
+| Records per locale | 7,625 | 8,224 |
+| Locale editions | 18 | 18 |
+| Payload schema | `oz.navigator.v4.expanded-review` | `oz.navigator.v4.expanded-review` |
+| Current index | [index.json](index.json) | [master-index.json](master-index.json) |
+
+`roleHints` contains 1–6 unique canonical Role IDs in order of fit. MASTER owns each decision; MAINSTREAM and every locale inherit the identical value by canonical ID. A missing field means no hint. All 18 Roles remain available. `STRUCTURE` and `CONTEXT` records have no hints.
+
+Existing record bytes, order, IDs, translations, `l1`, adult flags and eligibility metadata are preserved. Only a final `roleHints` member is inserted where assigned. The original source provenance remains `masterSha256 = 72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`; each enriched payload receives a new content hash and filename. The MAINSTREAM eligible-ID digest remains `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`.
+
+### Artifacts and verification
+
+- [Release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json): all 36 full JSON editions, deterministic gzip files, sizes, hashes and source-baseline identities.
+- [Authoritative semantic decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json): one decision per reviewed MASTER ID, including skip reasons.
+- [Baseline manifest](role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json): immutable source commit URLs and exact input identities.
+- [Independent validation](releases/OZ-ROLE-HINTS-001/reports/validation.json): C1–C11 and release-integrity results.
+- [Reproduction instructions](DATA.md#reproduce-the-enrichment): restore, manufacture and validate using the repository's tools.
+
+The complete release lives under `releases/OZ-ROLE-HINTS-001/`. Use the current indexes for exact locale download URLs and digests. Historical MAINSTREAM-003 artifacts remain accessible at their original versioned locations.
+
+### Compatibility
+
+The existing [English runtime endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) and [runtime index](https://0pzhq.github.io/taxonomy/index.json) remain on MAINSTREAM-003. The current client and OZ Agent v0.3.3 retain their exact catalog pins. Publishing these new files does not change those consumers; adoption belongs to a compatible consumer release. The repository's current `mainstream.json` serves MAINSTREAM-004 for indexed data retrieval.
+
+## OZ-MAINSTREAM-003 — retained baseline
 
 - Catalog ID: `oz.catalog.navigator.mainstream`
 - Payload schema (`version` field): `oz.navigator.v4.expanded-review` (distinct from the catalog release identifier)
@@ -35,7 +64,7 @@ Editorial alignment (2026-12-08): the visual and machine-readable documentation 
 | cs | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` |
 | sv | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` |
 
-Download all eighteen editions through the [repository index](index.json). The English repository JSON is byte-identical to the original English release. All digests above describe exact uncompressed UTF-8 JSON. The original nine editions retain their prior release bytes; the nine European editions are published in the repository under `releases/OZ-EUROPE-E1-001/full/`. All eighteen locale payload Git blob hashes have been compared with the manufactured artifacts. Each European edition passed structural, identity, hierarchy and frozen eligibility checks. Independent native-language review has not been performed. The production catalog index defines runtime compatibility. See [European release details](EUROPE-E1-001.md).
+The table above records the original MAINSTREAM-003 bytes. Its English JSON remains at the [legacy runtime endpoint](https://0pzhq.github.io/taxonomy/mainstream.json); the [baseline manifest](role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) records pinned retrieval sources for all eighteen editions. The original nine versioned runtime files and nine European editions under `releases/OZ-EUROPE-E1-001/full/` remain unchanged. The 8 December documentation refresh did not change their data. Each European edition passed structural, identity, hierarchy and frozen eligibility checks; independent native-language review was not performed. See [European release details](EUROPE-E1-001.md).
 
 ## Compatibility and updates
 
@@ -51,7 +80,7 @@ SHA-256 establishes byte agreement with a trusted expected digest, not publisher
 
 MAINSTREAM is a conservatively selected public catalog for broad-audience discovery. Catalog membership and editorial classification flags alone are not a determination of legal compliance, platform approval or suitability for every interaction. It is not an independently audited guarantee that every label, translation or editorial record is appropriate in every context. Participant content, communications and application behavior have their own requirements.
 
-This repository carries taxonomy documentation, the exact public English MAINSTREAM JSON, and the nine European MAINSTREAM payloads, with a unified index for all eighteen language editions. It does not copy participant data, credentials or private design materials. Repository downloads expose the same canonical catalog and do not replace the configured production runtime endpoint. No new license or formal ontology is declared here.
+This repository carries taxonomy documentation, the current English MAINSTREAM JSON, all eighteen enriched MAINSTREAM and MASTER editions, and their manufacturing evidence. Existing European MAINSTREAM-003 artifacts remain as release history. Catalog downloads contain no participant data or credentials and do not replace an installed consumer's configured runtime endpoint. Existing licensing terms are unchanged.
 
 ## Related sources
 

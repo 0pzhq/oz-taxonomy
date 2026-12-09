@@ -1,0 +1,107 @@
+[
+  {
+    "id": "oz:od:40040600000000000",
+    "name": "Miscellaneous Games",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Catch-all game directory without a specific shared subject."
+  },
+  {
+    "id": "oz:od:75060600000000000",
+    "name": "Miscellaneous Holidays",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Residual holiday directory label without a distinct shared topic."
+  },
+  {
+    "id": "oz:od:20050612000000000",
+    "name": "General and Personal Interests",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Catch-all personal-interest directory; no specific interest or participation context is named."
+  },
+  {
+    "id": "oz:od:20061002000000000",
+    "name": "Indoors",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Location grouping within a webcam directory, not an indoor activity or distinct webcam topic."
+  },
+  {
+    "id": "oz:od:20061003000000000",
+    "name": "Outdoors",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Location grouping within a webcam directory, not an outdoor activity or distinct webcam topic."
+  },
+  {
+    "id": "oz:od:40010401000000000",
+    "name": "Adult Directories",
+    "disposition": "BROWSE",
+    "inMainstream": false,
+    "reason": "Directory of adult resources rather than a specific subject or activity."
+  },
+  {
+    "id": "oz:od:40010405000000000",
+    "name": "Link Sites",
+    "disposition": "BROWSE",
+    "inMainstream": false,
+    "reason": "Directory of links without a specific topic meaning."
+  },
+  {
+    "id": "oz:od:40030304000000000",
+    "name": "Official Sites",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Website listing directory rather than a comic subject."
+  },
+  {
+    "id": "oz:od:40030502000000000",
+    "name": "Directories and Lists",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Directory listing node without a particular creative subject."
+  },
+  {
+    "id": "oz:od:40040906000000000",
+    "name": "Miscellaneous Games",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Catch-all video-game directory with no particular game or practice."
+  },
+  {
+    "id": "oz:od:50010801000000000",
+    "name": "Art Directories",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Directory of art resources rather than a distinct art subject."
+  },
+  {
+    "id": "oz:od:75020807000000000",
+    "name": "Web Directories",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Directory of environmental websites rather than an environmental subject."
+  },
+  {
+    "id": "oz:od:20050611004000000",
+    "name": "Miscellaneous Homepages",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Miscellaneous homepage directory; no particular site's purpose or shared topic is specified."
+  },
+  {
+    "id": "oz:od:40070404005000000",
+    "name": "Specific Artists",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Directory label for artists without identifying an artist or creative practice."
+  },
+  {
+    "id": "oz:od:50010605017000000",
+    "name": "Otros Pintores",
+    "disposition": "BROWSE",
+    "inMainstream": true,
+    "reason": "Catch-all Other Painters directory label, not a particular artist."
+  }
+]

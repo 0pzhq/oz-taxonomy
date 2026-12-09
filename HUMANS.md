@@ -42,7 +42,7 @@ Someone who enjoys music might seek a teacher, offer expertise or look for colla
 
 ## Language
 
-MAINSTREAM-003 provides eighteen published taxonomy language editions of the same canonical inventory. The nine new European editions are available from this repository; the public website also has 18 editions. The separate production runtime catalog index lists nine locales; runtime and website language coverage are distinct. See the [language downloads](README.md#download-by-language) for the exact release files. Choose the language you prefer without creating a separate discovery vocabulary. Labels, search hints and descriptions may vary by locale; the same canonical ID identifies the corresponding record.
+The current MAINSTREAM and MASTER catalogs each provide eighteen language editions. Their new Role hints express natural ways to participate in a Topic and remain identical across languages. Every Topic still allows all 18 Roles. See the [language downloads](README.md#download-by-language) for the catalog files. Choose the language you prefer without creating a separate discovery vocabulary: labels, search words and descriptions may vary, while the same canonical ID identifies the corresponding record. Existing applications keep their compatible catalog version until their own software release adopts the new data.
 
 ## What the taxonomy is not
 

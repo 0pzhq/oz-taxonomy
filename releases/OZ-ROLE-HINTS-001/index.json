@@ -1,0 +1,17 @@
+{
+  "schema": "oz.catalog.role-hints.bundle-index.v1",
+  "release": "OZ-ROLE-HINTS-001",
+  "catalogs": {
+    "MASTER": {
+      "release": "OZ-MASTER-ROLES-001",
+      "indexUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/master/index.json"
+    },
+    "MAINSTREAM": {
+      "release": "OZ-MAINSTREAM-004",
+      "indexUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/mainstream/index.json"
+    }
+  },
+  "manifestUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json",
+  "mappingSha256": "baaf7487190d7b89d2e5ba2298bbbcbf8756b4be3a9904963975930df3dcd8f3",
+  "validationUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json"
+}

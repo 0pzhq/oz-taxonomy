@@ -1,0 +1,658 @@
+{
+  "status": "ACCEPTED_AND_APPLIED",
+  "reviewedDistinctEntries": 1090,
+  "acceptedProposals": 33,
+  "restoredSkips": 22,
+  "refinedHints": 11,
+  "proposals": [
+    {
+      "id": "oz:od:10040000000000000",
+      "shard": "technical",
+      "ordinal": 2,
+      "name": "Industries",
+      "before": {
+        "skipReason": "Bare industry directory grouping; the specific industries carry the participation meaning."
+      },
+      "afterRoleHints": [
+        "networking",
+        "expertise",
+        "exploring",
+        "looking-for",
+        "offering"
+      ],
+      "reason": "Industries is a meaningful business subject: sector exploration, professional knowledge, contacts and opportunities remain plausible without selecting a single industry. Breadth alone does not establish no logical Role.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:10070300000000000",
+      "shard": "technical",
+      "ordinal": 67,
+      "name": "Business and Industrial",
+      "before": {
+        "skipReason": "Broad quotation directory label with no specific business or instrument to participate around."
+      },
+      "afterRoleHints": [
+        "answers",
+        "expertise",
+        "learning",
+        "opinions"
+      ],
+      "reason": "The Quotes and Profiles path disambiguates this as business/industrial market information. A person seeking data, applying knowledge or discussing that information has a clear reason to use it, even though optional.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:20020400000000000",
+      "shard": "technical",
+      "ordinal": 111,
+      "name": "Genres",
+      "before": {
+        "skipReason": "Game-genre directory heading; individual genres provide the actual playable topics."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "learning",
+        "opinions",
+        "connecting",
+        "looking-for"
+      ],
+      "reason": "Game genres support exploration, comparison and recommendations independent of any one game. This BROWSE subject is more specific than an empty General directory.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:20020800000000000",
+      "shard": "technical",
+      "ordinal": 113,
+      "name": "Computer and Online Game Titles",
+      "before": {
+        "skipReason": "Directory of game titles rather than one playable game or a shared activity."
+      },
+      "afterRoleHints": [
+        "looking-for",
+        "exploring",
+        "opinions",
+        "connecting",
+        "answers"
+      ],
+      "reason": "Finding and comparing computer/online game titles is a plausible recommendation/discovery topic; the absence of a named single game does not eliminate logical roles.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:30080600000000000",
+      "shard": "technical",
+      "ordinal": 188,
+      "name": "Professional",
+      "before": {
+        "skipReason": "Unspecified professional resource heading; no distinct health subject or service is named."
+      },
+      "afterRoleHints": [
+        "expertise",
+        "answers",
+        "learning",
+        "networking"
+      ],
+      "reason": "The path and displayLabel Health: Professional identify professional health resources. Expertise, professional questions, learning and contacts are meaningful here; it is not an unqualified word without context.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:20040704000000000",
+      "shard": "technical",
+      "ordinal": 485,
+      "name": "Palmtop Models",
+      "before": {
+        "skipReason": "Palmtop model directory; individual named devices provide the concrete participation subjects."
+      },
+      "afterRoleHints": [
+        "answers",
+        "expertise",
+        "experiences",
+        "exploring",
+        "looking-for"
+      ],
+      "reason": "Palmtop Models supports device comparison, identification, owner experience and finding a model. Its optional status permits a clearly fitting hint even though it groups devices.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:20050611000000000",
+      "shard": "technical",
+      "ordinal": 531,
+      "name": "Interlinked Sites",
+      "before": {
+        "skipReason": "Resource-directory label for linked sites, without a distinct technical topic or use case."
+      },
+      "afterRoleHints": [
+        "connecting",
+        "creating",
+        "organizing",
+        "looking-for"
+      ],
+      "reason": "Interlinked Sites names a web-community/linked-site practice: connecting, creating or organizing such sites and finding them are plausible. The record is BROWSE rather than excluded STRUCTURE.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:30050103000000000",
+      "shard": "technical",
+      "ordinal": 749,
+      "name": "Children",
+      "before": {
+        "skipReason": "Repeated child-health directory heading; the parent and specific advice entries supply the meaningful topics."
+      },
+      "afterRoleHints": [
+        "experiences",
+        "seek-help",
+        "answers",
+        "expertise",
+        "offer-help"
+      ],
+      "reason": "The complete path makes Children a child-health subject. A repeated parent label does not remove the meaningful lived-experience, help and advice context.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:60100709000000000",
+      "shard": "technical",
+      "ordinal": 905,
+      "name": "Subjects",
+      "before": {
+        "skipReason": "School-subject directory heading; the individual subjects carry the teachable topics."
+      },
+      "afterRoleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "exploring"
+      ],
+      "reason": "Within primary and secondary education, Subjects denotes school subjects/curriculum. Learning, teaching expertise and questions remain logical across subjects.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:20010506002000000",
+      "shard": "technical",
+      "ordinal": 1005,
+      "name": "Network",
+      "before": {
+        "skipReason": "Repeated network-administration directory label; specific administration entries carry the distinct tasks."
+      },
+      "afterRoleHints": [
+        "expertise",
+        "seek-help",
+        "answers",
+        "offer-help",
+        "learning"
+      ],
+      "reason": "The full path disambiguates Network as network administration. Technical help, answers and expertise remain logical even if the label repeats part of its parent.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:40030600000000000",
+      "shard": "culture",
+      "ordinal": 30,
+      "name": "Comic Titles",
+      "before": {
+        "skipReason": "Directory of comic titles, not a particular work or practice."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "opinions",
+        "connecting",
+        "answers",
+        "looking-for"
+      ],
+      "reason": "Comic-title discovery, recommendations and discussion are meaningful without a single named work; this is not merely a context-free label.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:40060500000000000",
+      "shard": "culture",
+      "ordinal": 42,
+      "name": "Movie Genres",
+      "before": {
+        "skipReason": "Directory of movie genres; specific genres carry their own meaning."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "learning",
+        "opinions",
+        "expertise",
+        "debating"
+      ],
+      "reason": "Movie genres are themselves a meaningful field of exploration, criticism and study. Individual film/genre leaves are not required for a logical Role.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:40060800000000000",
+      "shard": "culture",
+      "ordinal": 44,
+      "name": "Movie Titles",
+      "before": {
+        "skipReason": "Directory of film titles, not a particular film."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "opinions",
+        "connecting",
+        "answers",
+        "looking-for"
+      ],
+      "reason": "People can seek film-title recommendations, compare opinions and connect through discoveries. Lack of one named film is not a sufficient skip reason.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:40070800000000000",
+      "shard": "culture",
+      "ordinal": 52,
+      "name": "Music Styles",
+      "before": {
+        "skipReason": "Directory of musical styles; individual styles carry topic meaning."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "learning",
+        "opinions",
+        "expertise",
+        "connecting"
+      ],
+      "reason": "Musical styles are a substantive topic for exploration, learning, opinions, expertise and connecting across tastes. Directory organization does not erase that meaning.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:50050400000000000",
+      "shard": "culture",
+      "ordinal": 92,
+      "name": "Historical Periods",
+      "before": {
+        "skipReason": "Directory of historical periods, not a particular period."
+      },
+      "afterRoleHints": [
+        "learning",
+        "exploring",
+        "expertise",
+        "debating",
+        "answers"
+      ],
+      "reason": "Historical periodization and comparison are coherent learning subjects. A person does not need to select a single period before a Role attaches.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:50070500000000000",
+      "shard": "culture",
+      "ordinal": 107,
+      "name": "Genres",
+      "before": {
+        "skipReason": "Directory of literary genres; the individual genre is the topic."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "learning",
+        "opinions",
+        "creating",
+        "expertise"
+      ],
+      "reason": "The literature path makes Genres substantive literary forms: readers compare genres and writers learn or create within them.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:40040910000000000",
+      "shard": "culture",
+      "ordinal": 242,
+      "name": "Video Game Titles",
+      "before": {
+        "skipReason": "Directory of game titles rather than a particular game."
+      },
+      "afterRoleHints": [
+        "looking-for",
+        "exploring",
+        "opinions",
+        "connecting",
+        "answers"
+      ],
+      "reason": "Video-game-title recommendations and discovery support looking-for, exploring, opinions, connecting and answers independently of one specific game.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:40070201000000000",
+      "shard": "culture",
+      "ordinal": 289,
+      "name": "Artists by Instrument",
+      "before": {
+        "skipReason": "Directory arranging performers by instrument, not an individual musical topic."
+      },
+      "afterRoleHints": [
+        "exploring",
+        "opinions",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "reason": "The classical-music path identifies performers grouped by instrument. Exploring performers, comparing interpretations and learning from expertise remain meaningful.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:50080801000000000",
+      "shard": "culture",
+      "ordinal": 598,
+      "name": "Forms",
+      "before": {
+        "skipReason": "Directory of theatrical forms rather than a named practice."
+      },
+      "afterRoleHints": [
+        "learning",
+        "exploring",
+        "creating",
+        "expertise",
+        "opinions"
+      ],
+      "reason": "The theater path disambiguates Forms as theatrical forms, a substantive area of learning, exploration and creation rather than an empty label.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:80100200000000000",
+      "shard": "society",
+      "ordinal": 150,
+      "name": "Sports Webrings",
+      "before": {
+        "skipReason": "Legacy directory of linked sports websites; no distinct sporting subject."
+      },
+      "afterRoleHints": [
+        "connecting",
+        "organizing",
+        "creating",
+        "looking-for"
+      ],
+      "reason": "Webrings connect groups of website owners around a shared interest. Sports-community linking, curation and discovery provide fitting roles; equivalent computer-webring references already receive hints.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:80110500000000000",
+      "shard": "society",
+      "ordinal": 153,
+      "name": "Soccer Resources",
+      "before": {
+        "skipReason": "Generic soccer resource directory rather than a specific shared subject."
+      },
+      "afterRoleHints": [
+        "looking-for",
+        "answers",
+        "expertise",
+        "offering"
+      ],
+      "reason": "Soccer resources can include coaching knowledge, venues and useful materials. Seeking, answering, supplying expertise or sharing a resource are logical; the subject remains identifiable.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:od:75010804000000000",
+      "shard": "society",
+      "ordinal": 269,
+      "name": "Intersex (Legacy Category)",
+      "before": {
+        "skipReason": "Explicit legacy directory label duplicates the adjacent current Intersex topic."
+      },
+      "afterRoleHints": [
+        "connecting",
+        "experiences",
+        "expressing",
+        "answers",
+        "learning"
+      ],
+      "reason": "The ID still names Intersex and is explicitly BROWSE. Legacy labeling or coexistence with a similar ID is not an exclusion under D6. Emphasize identity/community, lived experience, expression and understanding; no personal support need is implied by the identity itself. This wording incorporates the root review adjustment.",
+      "priority": "high"
+    },
+    {
+      "id": "act:help-services:arrange-help-with-a-delivery",
+      "shard": "activities",
+      "ordinal": 17,
+      "name": "Arrange Help With a Delivery",
+      "before": {
+        "roleHints": [
+          "organizing",
+          "seek-help",
+          "offer-help",
+          "looking-for",
+          "offering"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "offer-help",
+        "looking-for",
+        "offering",
+        "organizing"
+      ],
+      "reason": "Arranging a delivery helper primarily means needing practical help. Organizing can remain as a secondary coordination role, but the personal service need should lead.",
+      "priority": "medium"
+    },
+    {
+      "id": "act:help-services:arrange-scheduled-business-advice",
+      "shard": "activities",
+      "ordinal": 20,
+      "name": "Arrange Scheduled Business Advice",
+      "before": {
+        "roleHints": [
+          "organizing",
+          "seek-help",
+          "expertise",
+          "answers",
+          "looking-for"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "expertise",
+        "answers",
+        "looking-for",
+        "organizing"
+      ],
+      "reason": "The object is business advice, not running an event or group. Seek-help should lead, followed by expertise and answers; scheduling is secondary.",
+      "priority": "medium"
+    },
+    {
+      "id": "act:help-services:arrange-on-site-office-assistance",
+      "shard": "activities",
+      "ordinal": 21,
+      "name": "Arrange On-Site Office Assistance",
+      "before": {
+        "roleHints": [
+          "organizing",
+          "seek-help",
+          "offer-help",
+          "looking-for",
+          "offering"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "offer-help",
+        "looking-for",
+        "offering",
+        "organizing"
+      ],
+      "reason": "The on-site office-assistance context expresses a practical help/service need. Scheduling it does not make organizing the most natural participation role.",
+      "priority": "medium"
+    },
+    {
+      "id": "act:home-living:arrange-a-quick-indoor-plant-care-session",
+      "shard": "activities",
+      "ordinal": 38,
+      "name": "Arrange a Quick Indoor Plant-Care Session",
+      "before": {
+        "roleHints": [
+          "organizing",
+          "seek-help",
+          "expertise",
+          "offer-help",
+          "learning"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "expertise",
+        "offer-help",
+        "learning",
+        "organizing"
+      ],
+      "reason": "A quick plant-care session primarily concerns practical horticultural help/knowledge. Retain organizing last rather than promoting the verb Arrange over the service meaning.",
+      "priority": "medium"
+    },
+    {
+      "id": "act:buy-sell-share:ship-an-item-to-a-buyer",
+      "shard": "activities",
+      "ordinal": 53,
+      "name": "Ship an Item to a Buyer",
+      "before": {
+        "roleHints": [
+          "offering",
+          "seek-help",
+          "offer-help",
+          "expertise",
+          "looking-for"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "offer-help",
+        "looking-for",
+        "offering",
+        "expertise"
+      ],
+      "reason": "The stated action is shipping to an already identified buyer. Delivery assistance and logistics expertise fit more directly than treating the shipment as the initial offer of the item.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:activity:declutter-a-cupboard",
+      "shard": "activities",
+      "ordinal": 288,
+      "name": "Declutter a Cupboard",
+      "before": {
+        "roleHints": [
+          "seek-help",
+          "organizing",
+          "offer-help"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "companionship"
+      ],
+      "reason": "Organizing in the Role definition means running an event, group or effort; using it solely for arranging cupboard contents conflates two senses. Practical help, expertise and company are more direct.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:activity:organize-a-pantry",
+      "shard": "activities",
+      "ordinal": 289,
+      "name": "Organize a Pantry",
+      "before": {
+        "roleHints": [
+          "organizing",
+          "seek-help",
+          "offer-help",
+          "expertise"
+        ]
+      },
+      "afterRoleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "learning"
+      ],
+      "reason": "The pantry context and food-storage keywords describe home tidying. Seek-help, offer-help, expertise and learning fit that task without confusing the product organizing Role with arranging objects.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:activity:pitch-me-your-startup",
+      "shard": "activities",
+      "ordinal": 303,
+      "name": "Pitch Me Your Startup",
+      "before": {
+        "roleHints": [
+          "expressing",
+          "offering",
+          "expertise",
+          "networking",
+          "opinions"
+        ]
+      },
+      "afterRoleHints": [
+        "looking-for",
+        "expressing",
+        "offering",
+        "networking",
+        "opinions",
+        "expertise"
+      ],
+      "reason": "Pitch Me Your Startup includes the recipient seeking pitches as well as founders expressing/offering them. Put looking-for first so the request side is represented; retain the legitimate complementary founder roles.",
+      "priority": "medium"
+    },
+    {
+      "id": "oz:activity:explain-your-research-to-me",
+      "shard": "activities",
+      "ordinal": 495,
+      "name": "Explain Your Research to Me",
+      "before": {
+        "roleHints": [
+          "expertise",
+          "learning",
+          "answers",
+          "expressing"
+        ]
+      },
+      "afterRoleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "expressing"
+      ],
+      "reason": "Explain Your Research to Me is spoken by a person wanting to understand. Learning should precede expertise, while expertise/expressing still represent the researcher who explains.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:50060709000000000",
+      "shard": "culture",
+      "ordinal": 510,
+      "name": "Translation",
+      "before": {
+        "roleHints": [
+          "seek-help",
+          "expertise",
+          "offering",
+          "looking-for",
+          "offer-help",
+          "learning"
+        ]
+      },
+      "afterRoleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "seek-help",
+        "offer-help"
+      ],
+      "reason": "This Translation ID is under Language and Linguistics > Linguistic Studies, unlike business translation services. Lead with learning/expertise/answers; retain practical help without centering a commercial exchange.",
+      "priority": "high"
+    },
+    {
+      "id": "oz:od:60050402008009000",
+      "shard": "technical",
+      "ordinal": 1294,
+      "name": "U.S. and foreign space agencies",
+      "before": {
+        "roleHints": [
+          "looking-for",
+          "learning",
+          "expertise",
+          "opinions",
+          "networking"
+        ]
+      },
+      "afterRoleHints": [
+        "learning",
+        "exploring",
+        "answers",
+        "expertise",
+        "opinions"
+      ],
+      "reason": "This ID is under Astrophysics and Astronomy > Space science. Learning about and exploring space agencies is more direct than assuming an unspecified search for jobs, contacts or an agency service.",
+      "priority": "medium"
+    }
+  ]
+}

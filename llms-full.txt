@@ -1,10 +1,10 @@
 # OZ Taxonomy: consolidated public reference
 
-> A shared multilingual vocabulary for a reason to meet. MAINSTREAM-003 / OZ-EUROPE-E1-001: 7,625 canonical records in each of 18 language editions.
+> A shared multilingual vocabulary for a reason to meet. OZ-ROLE-HINTS-001: MAINSTREAM with 7,625 records and MASTER with 8,224, each in 18 languages with optional Role hints.
 
 Base URL: https://github.com/0pzhq/oz-taxonomy
 
-Editorial edition: 2026-12-08. This standalone reference synthesizes the existing taxonomy documentation and the updated OZ product orientation. The taxonomy index, frozen release artifacts and installed client contracts remain authoritative. No new catalog release is declared.
+Data release: 2026-12-09, OZ-ROLE-HINTS-001. This reference describes the additive Role-hint enrichment and its published data. Catalog indexes and immutable artifacts establish data identity; installed client contracts establish runtime compatibility.
 
 ## 1. Identity and purpose
 
@@ -14,9 +14,9 @@ A reason to meet. A reason to connect. Not another profile: a reason. FIND peopl
 
 The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
 
-MAINSTREAM-003 / OZ-EUROPE-E1-001 has 7,625 canonical records per locale, 18 language editions with identical canonical identifier sets, and English navigation with 17 entrances, 40 groups and 345 branches. The payload schema is oz.navigator.v4.expanded-review. The record count includes structural, contextual and reference records, not necessarily eligible participation Topics.
+OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. Each catalog keeps its existing IDs, translations, record order and navigation.
 
-The 18-edition repository index and the separate nine-locale production runtime distribution are different authorities. Agent v0.3.3 (OZ-052) pins the English MAINSTREAM-003 digest. Do not substitute a localized advisory artifact for the installed runtime catalog. The public website also has 18 language editions.
+The current public data indexes describe the new catalog releases. The separate runtime index and English endpoint at https://0pzhq.github.io/taxonomy/ remain on MAINSTREAM-003. That runtime index lists nine locales; the current client and Agent v0.3.3 (OZ-052) retain their exact existing catalog pins. Adopting Role hints in those consumers requires a separate compatible software release.
 
 The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
 
@@ -66,7 +66,7 @@ The graph retains source ancestry, localized paths, related records, aliases, fa
 
 ## 4. Payload contract and field meanings
 
-The payload schema is `oz.navigator.v4.expanded-review`; the catalog release is `OZ-MAINSTREAM-003`. The JSON version field is a schema identifier, not the catalog release.
+The payload schema remains `oz.navigator.v4.expanded-review`; current catalog releases are `OZ-MAINSTREAM-004` and `OZ-MASTER-ROLES-001`. The JSON `version` field identifies the schema. The payload `masterSha256` remains `72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`, identifying the original source master. Each enriched file has a new content digest in its catalog index.
 
 | Field | Interpretation |
 | --- | --- |
@@ -74,6 +74,7 @@ The payload schema is `oz.navigator.v4.expanded-review`; the catalog release is 
 | `l1` | Navigation entrances |
 | `items` | Indexed array of canonical records |
 | `items[].id` | Exact, case-sensitive canonical identifier |
+| `items[].roleHints` | Optional ordered array of 1–6 unique canonical Role IDs, best fit first; identical by ID across locales and inherited by MAINSTREAM from MASTER |
 | `n`, `displayLabel`, `d` | Name, optional display label, description |
 | `p`, `g`, `l` | Display path, group label, zero-based entrance index (`-1` means no assigned entrance in this release) |
 | `fac` | Optional facets |
@@ -86,7 +87,13 @@ The payload schema is `oz.navigator.v4.expanded-review`; the catalog release is 
 | `l1[].groups[].items`, `l1[].groups[].leaves` | Zero-based references into the current snapshot's `items` array |
 | `l1[].groups[].branches[]` | Branch metadata; `topic` is an item index or null, and `items` is an array of item indexes |
 
-Optional metadata may be absent or empty. Preserve its meanings; do not derive eligibility or legal suitability from editorial metadata alone. Array indexes are valid only in their snapshot. Navigation IDs and item IDs serve different purposes.
+Existing optional metadata may be absent or empty. `roleHints` is absent or nonempty according to the rules below. Preserve its meanings; do not derive eligibility or legal suitability from editorial metadata alone. Array indexes are valid only in their snapshot. Navigation IDs and item IDs serve different purposes.
+
+### Role hints
+
+The optional items[].roleHints array contains 1–6 unique canonical Role IDs, best fit first. It is data for natural suggestions and contextual ordering; every Topic still allows all 18 Roles. A missing field means no hint, and an empty array is never written. STRUCTURE and CONTEXT records never receive the field. MASTER owns each decision by exact ID; MAINSTREAM copies it unchanged, and all locales carry the identical ordered value. Resolve the entry's meaning and path before using a hint.
+
+The IDs remain language-neutral: looking-for, seek-help, answers; offering, offer-help, expertise; expressing, opinions, experiences; exploring, learning, debating; connecting, companionship, networking; creating, collaborating, organizing. The payload masterSha256 remains the original source-master identity; the enriched files have new content digests recorded in their indexes. Existing eligibility and adult flags are unchanged.
 
 ## 5. Canonical resolution and language
 
@@ -104,6 +111,23 @@ For search, use the verified full path, name, display label, description, intere
 
 ## 6. Release identity and data integrity
 
+The current release bundle is **OZ-ROLE-HINTS-001**.
+
+| Catalog | Release | Records per locale | Locales | Index |
+| --- | --- | ---: | ---: | --- |
+| MAINSTREAM | OZ-MAINSTREAM-004 | 7,625 | 18 | [index.json](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) |
+| MASTER | OZ-MASTER-ROLES-001 | 8,224 | 18 | [master-index.json](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json) |
+
+Both editions preserve the prior schema, IDs, record order, navigation, translations and eligibility metadata. MAINSTREAM retains eligible-ID SHA-256 c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6. Only the optional final roleHints member is added to applicable records.
+
+Retrieve current exact download URLs, uncompressed byte counts and SHA-256 digests from the selected index. The [release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json) additionally identifies deterministic gzip copies and each edition's original source identity. All 36 editions are published under releases/OZ-ROLE-HINTS-001/{master|mainstream}/. The current repository mainstream.json serves MAINSTREAM-004.
+
+The [authoritative decisions](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/decisions.json) record hints or an explained skip for every reviewed ID. The [baseline manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) pins source commits and hashes. The [independent validation report](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json) records C1–C11, byte preservation, parity and release integrity. The [data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md#reproduce-the-enrichment) documents the baseline restoration, raw-insertion builder and independent validator.
+
+### Retained MAINSTREAM-003 baseline
+
+The following identities describe the preserved previous release used by existing consumers.
+
 - Catalog: MAINSTREAM
 - Catalog ID: oz.catalog.navigator.mainstream
 - Release: OZ-MAINSTREAM-003
@@ -113,11 +137,11 @@ For search, use the verified full path, name, display label, description, intere
 - Default locale: en
 - Frozen eligible-ID SHA-256: `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`
 
-The [repository index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) supplies the authoritative expected byte sizes and checksums. This table mirrors the current index for convenience, not a new release.
+This historical table records MAINSTREAM-003. Current MAINSTREAM-004 sizes and digests are in the current repository index above.
 
 | Locale | Exact JSON bytes | SHA-256 | Download |
 | --- | ---: | --- | --- |
-| en | 4,629,506 | `0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json) |
+| en | 4,629,506 | `0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6` | [JSON](https://0pzhq.github.io/taxonomy/mainstream.json) |
 | he | 5,083,617 | `f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json) |
 | ru | 7,533,873 | `40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json) |
 | ja | 6,621,168 | `ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e` | [JSON](https://0pzhq.github.io/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json) |
@@ -136,7 +160,7 @@ The [repository index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/
 | cs | 5,815,288 | `fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json) |
 | sv | 5,685,487 | `ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898` | [JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json) |
 
-Use HTTPS publication channels and compare exact uncompressed UTF-8 JSON bytes. SHA-256 verifies agreement with a trusted expected digest, not publisher identity by itself. A stable main-branch URL is not immutable. Cache a verified snapshot and retain its version and digest. The English repository copy and production English release are documented as byte-identical for MAINSTREAM-003. The nine European payloads passed structural qualification; independent native-language review was not performed. Public availability is not store approval.
+Use HTTPS publication channels and compare exact uncompressed UTF-8 JSON bytes. SHA-256 verifies agreement with a trusted expected digest, not publisher identity by itself. A stable main-branch URL is not immutable. Cache a verified snapshot and retain its version and digest. The retained legacy runtime English endpoint serves the MAINSTREAM-003 bytes shown above. The current repository English copy serves MAINSTREAM-004 and has its own digest. The nine European payloads passed structural qualification; independent native-language review was not performed. Public availability is not store approval.
 
 ## 7. Practical retrieval procedure
 
@@ -159,7 +183,7 @@ Read the [Opportunity Zone advisory skill](https://raw.githubusercontent.com/0pz
 
 ## 9. Authorized runtime participation
 
-The current documented Agent release is v0.3.3, protocol OZ-052, Node.js 22+, with a persistent service and authenticated local HTTP/JSON interface. Its English MAINSTREAM-003 runtime pin is the production endpoint https://0pzhq.github.io/taxonomy/mainstream.json. The 18-locale advisory index is not the separate nine-locale production distribution.
+The current documented Agent release is v0.3.3, protocol OZ-052, Node.js 22+, with a persistent service and authenticated local HTTP/JSON interface. Its English MAINSTREAM-003 runtime pin is the retained endpoint https://0pzhq.github.io/taxonomy/mainstream.json. The current client and Agent keep their existing exact pins; consumer adoption of MAINSTREAM-004 or MASTER-ROLES-001 is a separate release. The public data indexes and the retained runtime distribution serve these distinct versions.
 
 Use the exact installed release's contracts and inspect the existing state directory, version, status and catalog readiness before startup or participation. Online startup can resume saved intent. Do not start or connect a service, disclose Persona attributes, create a Beacon or send an INTRO without appropriate authorization. Do not start a second process against the same state directory.
 
@@ -179,7 +203,7 @@ Do not infer private interests, consent, permissions, legal suitability, exact a
 
 This repository owns taxonomy meaning, catalog access, graph interpretation, versioned data and integrity. OZ Knowledge owns product meaning and editorial illustrations. OZ Agent owns the reasoning skill, executable client and operational/API contracts.
 
-This December 8 editorial update does not change index.json, mainstream.json, European release artifacts, IDs, digests, schema, release status or licensing. No new formal ontology or license is declared. Public retrieval does not by itself establish redistribution rights.
+The 9 December Role-hint release publishes new enriched payloads and indexes while preserving every existing record member, translation, ID, order, navigation block and eligibility flag. Previous immutable artifacts and consumer pins remain available. The current MAINSTREAM and MASTER indexes identify the new file digests; the payload schema and original source-master provenance remain unchanged. Existing licensing terms continue to apply.
 
 - [Taxonomy visual README](https://github.com/0pzhq/oz-taxonomy)
 - [Concise machine orientation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/llms.txt)
@@ -189,7 +213,9 @@ This December 8 editorial update does not change index.json, mainstream.json, Eu
 - [Agent integration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/AGENTS.md)
 - [Release and checksum record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md)
 - [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md)
-- [18-language release index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)
+- [18-language MAINSTREAM index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)
+- [18-language MASTER index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)
+- [Role-hints release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json)
 - [Separate runtime index](https://0pzhq.github.io/taxonomy/index.json)
 - [Unified OZ product orientation](https://0pzhq.github.io/llms.txt)
 - [Consolidated product knowledge](https://0pzhq.github.io/llms-full.txt)

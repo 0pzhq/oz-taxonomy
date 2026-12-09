@@ -1,0 +1,54 @@
+{
+  "MASTER": {
+    "BROWSE": {
+      "total": 4791,
+      "hinted": 4776,
+      "skipped": 15,
+      "notReviewed": 0
+    },
+    "ACTIVITY_WITHOUT_DISPOSITION": {
+      "total": 375,
+      "hinted": 375,
+      "skipped": 0,
+      "notReviewed": 0
+    },
+    "REFERENCE_OR_SPECIALIST_REFERENCE": {
+      "total": 110,
+      "hinted": 110,
+      "skipped": 0,
+      "notReviewed": 0
+    },
+    "STRUCTURE_OR_CONTEXT": {
+      "total": 2948,
+      "hinted": 0,
+      "skipped": 0,
+      "notReviewed": 2948
+    }
+  },
+  "MAINSTREAM": {
+    "BROWSE": {
+      "total": 4301,
+      "hinted": 4288,
+      "skipped": 13,
+      "notReviewed": 0
+    },
+    "ACTIVITY_WITHOUT_DISPOSITION": {
+      "total": 333,
+      "hinted": 333,
+      "skipped": 0,
+      "notReviewed": 0
+    },
+    "REFERENCE_OR_SPECIALIST_REFERENCE": {
+      "total": 109,
+      "hinted": 109,
+      "skipped": 0,
+      "notReviewed": 0
+    },
+    "STRUCTURE_OR_CONTEXT": {
+      "total": 2882,
+      "hinted": 0,
+      "skipped": 0,
+      "notReviewed": 2882
+    }
+  }
+}

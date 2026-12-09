@@ -4,7 +4,7 @@ The [authoritative Opportunity Zone knowledge index](https://0pz.me/llms.txt) co
 
 The [Agent Skills Index](https://0pz.me/.well-known/agent-skills/index.json) and its [GitHub Pages mirror](https://0pzhq.github.io/.well-known/agent-skills/index.json) advertise the existing `opportunity-zone` advisory reasoning skill and `oz-client` operational skill. Select the advisory or authorized operational path before retrieval; verify the selected archive's SHA-256 and load its supporting references. Discovery does not install software, grant authority or provide a hosted service. The source skills and compatibility contracts remain owned by `oz-agent`.
 
-This repository owns the MAINSTREAM taxonomy explanation and [eighteen-language catalog index](index.json). All editions share the same canonical identifiers; use the index for verified data retrieval. The [production distribution index](https://0pzhq.github.io/taxonomy/index.json) separately describes the deployed runtime catalog. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
+This repository owns the catalog explanation, the [eighteen-language MAINSTREAM index](index.json) and the [eighteen-language MASTER index](master-index.json). The current bundle, `OZ-ROLE-HINTS-001`, publishes MAINSTREAM-004 and MASTER-ROLES-001 with optional Role hints. All locales of each catalog share the same canonical identifiers and Role hints; use the selected index for verified retrieval. The [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) separately retains MAINSTREAM-003 for existing software. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
 
 **A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
 
@@ -26,18 +26,28 @@ Use the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/ski
 1. Understand the actual objective and consider whether meeting another person or discovering their contribution would help.
 2. Consider FIND, BE FOUND and HELP OTHERS. Suggest a few specific possibilities rather than a dump of matching keywords.
 3. Resolve candidates against a verified MAINSTREAM snapshot in the user's preferred available language, using names, paths, descriptions and aliases. English remains a useful cross-language reference. Answer in the user's language.
-4. Consider complementary Roles, Persona context, IRL or Virtual participation, and appropriate geography separately from the Topic.
+4. Use `roleHints`, when present, to suggest a natural Role for the exact entry. Consider complementary contributions, Persona context, IRL or Virtual participation, and appropriate geography.
 5. Guide humans to [0pz.me](https://0pz.me/) or its [app](https://0pz.me/app/). Use verified activity links where available; do not construct speculative deep links.
 
 For example, a request to learn chess might suggest finding a player willing to teach rather than simply finding anyone who also wants lessons. The exact concept and eligibility must be resolved from the catalog; a conceptual recommendation is not a discovered peer.
 
 If data retrieval fails, label the suggestion as conceptual and avoid claiming a verified ID.
 
+## Role hints in the current data
+
+The optional `items[].roleHints` field contains 1–6 unique canonical Role IDs, most natural first. It is language-neutral and advisory. All 18 Roles remain available on every Topic; an absent field means no hint. Empty arrays are never written. `STRUCTURE` and `CONTEXT` records never receive the field.
+
+MASTER owns the semantic decision for each canonical ID. MAINSTREAM copies that exact ordered list, and every language carries the same values. Names can repeat in different paths, so resolve the specific ID before using its hints. Do not translate Role IDs or derive permissions from their presence or absence.
+
+The [classification decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json) include hints and explained skips. The [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) identifies every edition and its source, and the [independent validation report](releases/OZ-ROLE-HINTS-001/reports/validation.json) records C1–C11. See [DATA.md](DATA.md) for field details and reproducible manufacturing.
+
+The payload schema remains `oz.navigator.v4.expanded-review`. `masterSha256` retains the original source-master identity; each enriched JSON has its own new content digest. Existing translations, IDs, navigation, record ordering and eligibility metadata are unchanged.
+
 ## Operational integration
 
 Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [operating manual](https://github.com/0pzhq/oz-agent/blob/main/SKILL.md), [API guide](https://github.com/0pzhq/oz-agent/blob/main/docs/API.md) and [OpenAPI contract](https://github.com/0pzhq/oz-agent/blob/main/api/openapi.json) from the installed release.
 
-The documented operational release is [OZ Agent v0.3.3](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3), OZ-052 / MAINSTREAM-003. Follow its [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) and exact installed contracts. OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
+The documented operational release is [OZ Agent v0.3.3](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3), OZ-052 / MAINSTREAM-003. The new catalog publication does not update that Agent or the current client; their exact existing data pins and endpoints are retained. Follow the Agent's [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) and exact installed contracts. OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
 
 From the installed package, first inspect its version and service status:
 
@@ -86,9 +96,9 @@ For Agent v0.3.3, distinguish authorized scope, recent authenticated `online` ev
 
 ## Ownership of contracts
 
-- This repository: taxonomy explanation, data guide and verified eighteen-language vocabulary.
+- This repository: taxonomy explanation, data guide, MASTER and MAINSTREAM Role-hint decisions, verified eighteen-language editions and release evidence.
 - [Product knowledge](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md): product concepts, practical human scenarios and public distribution.
-- [Taxonomy index](index.json): eighteen-language public downloads and checksums.
+- [MAINSTREAM index](index.json) and [MASTER index](master-index.json): eighteen-language public downloads and checksums for each catalog.
 - [Production catalog index](https://0pzhq.github.io/taxonomy/index.json): deployed runtime release and exact data artifacts.
 - [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md): agent reasoning and operating procedure.
 - [OZ-AGENT](https://github.com/0pzhq/oz-agent): runtime, compatibility, API and qualification.

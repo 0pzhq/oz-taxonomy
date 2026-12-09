@@ -1,6 +1,8 @@
 # Data access and schema
 
-The public MAINSTREAM taxonomy provides 18 language editions of the same 7,625 canonical records. This repository publishes the exact English release bytes in `mainstream.json` and nine European editions under `releases/OZ-EUROPE-E1-001/full/`. The [repository index](index.json) combines all eighteen download locations and checksums. The existing Opportunity Zone production distribution remains independently versioned; its inspected index lists nine locales. Consult the current index and the installed release for runtime compatibility. The 18 public website editions and 18 advisory catalog editions do not imply 18 runtime locales.
+The current release bundle, **OZ-ROLE-HINTS-001**, publishes MAINSTREAM (`OZ-MAINSTREAM-004`, 7,625 records) and MASTER (`OZ-MASTER-ROLES-001`, 8,224 records), each in 18 languages. Both catalogs add optional `roleHints` that identify natural ways to participate in a Topic. Existing names, translations, IDs, record order, navigation and eligibility metadata are preserved.
+
+Use the [MAINSTREAM index](index.json) or [MASTER index](master-index.json) to choose an edition and retrieve its exact files. The existing [runtime distribution](https://0pzhq.github.io/taxonomy/index.json) remains on MAINSTREAM-003, with nine locales in that index. Current client and Agent releases keep their existing exact catalog pins; adopting the new data is a separate consumer release.
 
 ## Start with a reason, resolve an exact concept
 
@@ -8,17 +10,19 @@ Human-facing examples and the [Visual Atlas](https://0pz.me/visual/en/) explain 
 
 ## Download
 
-- [English JSON (repository)](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): stable additional retrieval location for reading, search and advisory use.
-- [Stable English JSON (production distribution)](https://0pzhq.github.io/taxonomy/mainstream.json): the existing OZ-AGENT-003 runtime endpoint.
-- [18-language taxonomy index](index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)): locale codes, download URLs, exact byte sizes and SHA-256 digests.
-- [Production distribution index](https://0pzhq.github.io/taxonomy/index.json): current deployed runtime files and supported locales.
+- [English MAINSTREAM JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-004, with Role hints.
+- [18-language MAINSTREAM index](index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)): locale codes, versioned download URLs, exact byte sizes and SHA-256 digests.
+- [18-language MASTER index](master-index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)): the full 8,224-record editions, including all MASTER-only records.
+- [Release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json): identities of all 36 JSON editions, deterministic gzip downloads and their verified source baselines.
+- [Legacy runtime English JSON](https://0pzhq.github.io/taxonomy/mainstream.json): unchanged MAINSTREAM-003, retained for OZ Agent v0.3.3.
+- [Runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): unchanged runtime release and supported locales.
 - [Published schema documentation](https://0pzhq.github.io/taxonomy/README.md)
 
-Both English downloads are uncompressed UTF-8 JSON. For MAINSTREAM-003 they contain identical bytes. Verify either against the intended release's `locales.en.bytes` and `locales.en.sha256` before use. The repository URL follows `main`; it does not replace the configured runtime endpoint. If a stable URL no longer matches the intended release, use that release's verified versioned artifact instead. For reproducible work, use the versioned locale URL in the index rather than assuming that the stable English URL will always return the same version. Confirm the release and digest, then retain the verified bytes locally.
+The repository's English download now contains MAINSTREAM-004; the legacy runtime English endpoint still contains MAINSTREAM-003. Verify each file against the index for its intended release. Full downloads are compact UTF-8 JSON; the release also supplies deterministic gzip copies. For reproducible retrieval, use the versioned locale URL in the selected index and retain its verified bytes, release and digest.
 
 ## Graph shape
 
-The documented release uses the payload schema identifier `oz.navigator.v4.expanded-review`. The catalog release (`OZ-MAINSTREAM-003`) is supplied by the release index; it is distinct from the JSON `version` field.
+Both catalogs retain the payload schema identifier `oz.navigator.v4.expanded-review`. The catalog release (`OZ-MAINSTREAM-004` or `OZ-MASTER-ROLES-001`) is supplied by its index and is distinct from the JSON `version` field. The payload's `masterSha256` remains `72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`: it identifies the original source master, while the index records each enriched file's new content digest.
 
 | Field | Interpretation |
 | --- | --- |
@@ -26,6 +30,7 @@ The documented release uses the payload schema identifier `oz.navigator.v4.expan
 | `l1` | Navigation entrances |
 | `items` | Indexed array of canonical records |
 | `items[].id` | Exact, case-sensitive canonical identifier |
+| `items[].roleHints` | Optional ordered array of 1–6 unique Role IDs, best fit first; language-neutral hints with no restriction on Role choice |
 | `n`, `displayLabel`, `d` | Name, optional display label, description |
 | `p`, `g`, `l` | Display path, group label, zero-based entrance index (`-1` means no assigned entrance in this release) |
 | `fac` | Optional facets |
@@ -38,7 +43,30 @@ The documented release uses the payload schema identifier `oz.navigator.v4.expan
 | `l1[].groups[].items`, `l1[].groups[].leaves` | Zero-based references into the current snapshot's `items` array |
 | `l1[].groups[].branches[]` | Branch metadata; `topic` is an item index or null, and `items` is an array of item indexes |
 
-Optional fields may be absent or empty. Navigation nodes have their own IDs; do not assume they are canonical item IDs. Array indexes are snapshot-local, not permanent IDs. A valid catalog record is not necessarily an appropriate participation choice. Editorial metadata describes the data; it does not establish platform approval or a complete permission policy. Preserve opaque metadata and consult the compatible runtime for operational decisions.
+Existing optional metadata may be absent or empty; `roleHints` follows the nonempty-array rules below. Navigation nodes have their own IDs; do not assume they are canonical item IDs. Array indexes are snapshot-local, not permanent IDs. A valid catalog record is not necessarily an appropriate participation choice. Editorial metadata describes the data; it does not establish platform approval or a complete permission policy. Preserve opaque metadata and consult the compatible runtime for operational decisions.
+
+## Role hints
+
+`roleHints` suggests Roles that read naturally with the particular entry. The first is its most natural fit. All 18 Roles remain available on every Topic. An absent field means **no hint**; it never means that no Roles are allowed. An empty array is not written.
+
+The values use the client's canonical IDs and are identical, including order, for the same entry in every language. MAINSTREAM inherits the MASTER decision by ID. Entries with `disposition` equal to `STRUCTURE` or `CONTEXT` have no hints. Two entries with the same name may have different hints because their paths and meanings differ.
+
+| Group | Role IDs |
+| --- | --- |
+| Looking for | `looking-for`, `seek-help`, `answers` |
+| Offering | `offering`, `offer-help`, `expertise` |
+| Expressing | `expressing`, `opinions`, `experiences` |
+| Exploring | `exploring`, `learning`, `debating` |
+| Connecting | `connecting`, `companionship`, `networking` |
+| Creating | `creating`, `collaborating`, `organizing` |
+
+For example, the Borrow a Tool entry carries this fragment:
+
+```json
+{"id":"oz:activity:borrow-a-tool","roleHints":["looking-for","offering","seek-help","offer-help"]}
+```
+
+The enrichment supplies data for discovery copy or contextual ordering. It does not change client behavior, matching rules or admission policy. The [classification decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json) record each reviewed ID's ordered hints or its reason for being skipped.
 
 ## Resolve a natural-language query
 
@@ -67,8 +95,8 @@ def get(url):
 index = json.loads(get(INDEX))
 if (index["catalog"] != "MAINSTREAM"
         or index["catalogId"] != "oz.catalog.navigator.mainstream"
-        or index["release"] != "OZ-MAINSTREAM-003"
-        or index["distributionRevision"] != "OZ-EUROPE-E1-001"):
+        or index["release"] != "OZ-MAINSTREAM-004"
+        or index["distributionRevision"] != "OZ-ROLE-HINTS-001"):
     raise ValueError("Unexpected catalog identity")
 entry = index["locales"][LOCALE]
 raw = get(entry["url"])
@@ -119,6 +147,18 @@ for item in search("chess"):  # use search terms appropriate to LOCALE
 ```
 
 For repeated queries, keep the verified snapshot in a local cache rather than repeatedly downloading it or feeding the full multi-megabyte payload into an LLM context. This example is intentionally simple substring search over the documented schema, not the runtime's ranked search. It returns matching items, not canonical alias resolution, semantic ranking or participation decisions. It rejects a future incompatible schema rather than silently interpreting it.
+
+## Reproduce the enrichment
+
+The [baseline manifest](role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) pins source commits, source URLs, decoded sizes and SHA-256 digests. The restoration tool verifies both compressed transport bytes and decoded JSON when a source uses gzip. Run these commands from the repository root, choosing a fresh output directory:
+
+```sh
+python3 tools/acquire_role_hint_baselines.py --manifest role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json
+python3 tools/manufacture_role_hints.py --baseline-manifest role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json --decisions role-hints/OZ-ROLE-HINTS-001/decisions.json --output-dir /tmp/oz-role-hints-rebuild
+python3 tools/validate_role_hints.py --baseline-manifest role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json --release-dir /tmp/oz-role-hints-rebuild --decisions role-hints/OZ-ROLE-HINTS-001/decisions.json --output /tmp/oz-role-hints-validation.json
+```
+
+The builder inserts only a final `roleHints` member in eligible records, preserving every other original byte. It performs no semantic classification. The independent validator checks C1–C11, exact baseline recovery, navigation, locale parity and release integrity. See the published [validation report](releases/OZ-ROLE-HINTS-001/reports/validation.json) and [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json).
 
 ## Independent reuse
 

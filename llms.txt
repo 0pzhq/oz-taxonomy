@@ -1,10 +1,10 @@
 # OZ Taxonomy
 
-> The multilingual MAINSTREAM vocabulary for Opportunity Zone: 7,625 canonical records, 18 language editions, one shared discovery vocabulary.
+> The multilingual Opportunity Zone vocabulary: MAINSTREAM with 7,625 records and MASTER with 8,224, each in 18 languages with optional Role hints.
 
 Base URL: https://github.com/0pzhq/oz-taxonomy
 
-Editorial edition: 2026-12-08. Catalog and runtime compatibility are independently versioned.
+Data release: 2026-12-09, OZ-ROLE-HINTS-001. Catalog publication and runtime adoption are independently versioned.
 
 OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
 
@@ -12,17 +12,23 @@ A reason to meet. A reason to connect. Not another profile: a reason. FIND peopl
 
 The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
 
-MAINSTREAM-003 / OZ-EUROPE-E1-001 has 7,625 canonical records per locale, 18 language editions with identical canonical identifier sets, and English navigation with 17 entrances, 40 groups and 345 branches. The payload schema is oz.navigator.v4.expanded-review. The record count includes structural, contextual and reference records, not necessarily eligible participation Topics.
+OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. Each catalog keeps its existing IDs, translations, record order and navigation.
 
-The 18-edition repository index and the separate nine-locale production runtime distribution are different authorities. Agent v0.3.3 (OZ-052) pins the English MAINSTREAM-003 digest. Do not substitute a localized advisory artifact for the installed runtime catalog. The public website also has 18 language editions.
+The current public data indexes describe the new catalog releases. The separate runtime index and English endpoint at https://0pzhq.github.io/taxonomy/ remain on MAINSTREAM-003. That runtime index lists nine locales; the current client and Agent v0.3.3 (OZ-052) retain their exact existing catalog pins. Adopting Role hints in those consumers requires a separate compatible software release.
 
 The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
 
 ### Resolve a concept
 
-Read the 18-language repository index, choose the preferred available lowercase locale, retrieve its URL and verify exact bytes and SHA-256. Check catalog identity, release, locale, schema and record count. Search names, display labels, paths, descriptions, interest keywords and declared aliases in a cached verified snapshot. Disambiguate meaning before choosing an exact case-sensitive items[].id. Never treat an array index or navigation-only ID as a canonical Topic. Related source IDs are not automatically aliases. For live operation confirm membership and suitability in the compatible installed runtime.
+Read the selected 18-language MAINSTREAM or MASTER index, choose the preferred available lowercase locale, retrieve its URL and verify exact bytes and SHA-256. Check catalog identity, release, locale, schema and record count. Search names, display labels, paths, descriptions, interest keywords and declared aliases in a cached verified snapshot. Disambiguate meaning before choosing an exact case-sensitive items[].id. Never treat an array index or navigation-only ID as a canonical Topic. Related source IDs are not automatically aliases. For live operation confirm membership and suitability in the compatible installed runtime.
 
 For example, English Play Chess, Hebrew לשחק שחמט, Japanese チェスをする and German Schach spielen share oz:activity:play-chess. Two other Chess records have distinct IDs and paths. A matching label is not proof of the same concept.
+
+### Role hints
+
+The optional items[].roleHints array contains 1–6 unique canonical Role IDs, best fit first. It is data for natural suggestions and contextual ordering; every Topic still allows all 18 Roles. A missing field means no hint, and an empty array is never written. STRUCTURE and CONTEXT records never receive the field. MASTER owns each decision by exact ID; MAINSTREAM copies it unchanged, and all locales carry the identical ordered value. Resolve the entry's meaning and path before using a hint.
+
+The IDs remain language-neutral: looking-for, seek-help, answers; offering, offer-help, expertise; expressing, opinions, experiences; exploring, learning, debating; connecting, companionship, networking; creating, collaborating, organizing. The payload masterSha256 remains the original source-master identity; the enriched files have new content digests recorded in their indexes. Existing eligibility and adult flags are unchanged.
 
 ### Advisory and operational paths
 
@@ -41,12 +47,16 @@ Authorized live participation requires a compatible installed OZ Agent service, 
 
 ## Retrieve verified data
 
-- [18-language release index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): exact locale URLs, sizes, digests, release and schema.
-- [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): stable additional retrieval location; verify bytes.
+- [18-language MAINSTREAM index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): current OZ-MAINSTREAM-004 URLs, sizes, digests, release and schema.
+- [18-language MASTER index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json): current OZ-MASTER-ROLES-001, including all MASTER-only records.
+- [Role-hints release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json): all 36 full/gzip editions and source identities.
+- [Semantic decisions](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/decisions.json): ordered hints or explained skips by canonical ID.
+- [Independent validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json): C1–C11 and integrity results.
+- [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-004; verify against the current index.
 - [Data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md): schema and Python verification/search example.
-- [Release integrity](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md): exact SHA-256 values and compatibility.
-- [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md): nine additional language payloads; native-language review not performed.
-- [Separate runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): deployed artifacts, not the 18-language advisory index.
+- [Release integrity](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md): current and historical releases, integrity and compatibility.
+- [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md): historical MAINSTREAM-003 European editions and their original qualification.
+- [Separate runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): unchanged MAINSTREAM-003 runtime artifacts for existing consumers.
 
 ## Reason or participate with OZ
 

@@ -1,0 +1,284 @@
+{
+  "schema": "oz.role-hints.baselines.v1",
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "repositories": {
+    "0pzhq/oz-taxonomy": "f4e4cfc53610f64ffadbcf858009925b29396e3d",
+    "0pzhq/0pzhq.github.io": "2add97172c55b523ce262e4c4fbd2ab029842629"
+  },
+  "catalogs": {
+    "MASTER": {
+      "en": {
+        "path": "master/en.cd282d4bf4a38196c10962838af90363a48a409671b53727429df07d820313f5.json",
+        "sha256": "cd282d4bf4a38196c10962838af90363a48a409671b53727429df07d820313f5",
+        "bytes": 5018474,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/en.cd282d4bf4a38196c10962838af90363a48a409671b53727429df07d820313f5.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 337161,
+        "compressedSha256": "fb87094cf5a4a5aa9e3ae9ff68c1f8fa90d15a97da01da0001c4e515e222cb59"
+      },
+      "he": {
+        "path": "master/he.a8c3f4b84360191cfb7838c17381e74a8c2f7e335ce050cbe77356c4c5f7c489.json",
+        "sha256": "a8c3f4b84360191cfb7838c17381e74a8c2f7e335ce050cbe77356c4c5f7c489",
+        "bytes": 5517649,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/he.a8c3f4b84360191cfb7838c17381e74a8c2f7e335ce050cbe77356c4c5f7c489.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 383746,
+        "compressedSha256": "771e3a6bdeaac78999ca04d388ca7dcece7f99a9b2d66f539a8b44923dec91a9"
+      },
+      "ru": {
+        "path": "master/ru.7e1abb269f6e44441ad1cc9e14ffaa3e755a3fe69f2ba38500bc54168bb59be0.json",
+        "sha256": "7e1abb269f6e44441ad1cc9e14ffaa3e755a3fe69f2ba38500bc54168bb59be0",
+        "bytes": 8182165,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/ru.7e1abb269f6e44441ad1cc9e14ffaa3e755a3fe69f2ba38500bc54168bb59be0.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 520830,
+        "compressedSha256": "c78ea2019831d4a73fc5ac9fdf7a692f6b0e5c911e225b917089ceab61be7162"
+      },
+      "ja": {
+        "path": "master/ja.e9215167a7082115df2a82b6bf695fe137de4a6216dbb3d96e453f700388368d.json",
+        "sha256": "e9215167a7082115df2a82b6bf695fe137de4a6216dbb3d96e453f700388368d",
+        "bytes": 7164379,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/ja.e9215167a7082115df2a82b6bf695fe137de4a6216dbb3d96e453f700388368d.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 517537,
+        "compressedSha256": "c0f268b557e00c83abdcbfec1a718edb1cd458e0ce6fe14db26faff4245a23e4"
+      },
+      "ko": {
+        "path": "master/ko.ca79b4a2e919e3ddf7e2184c53c1efdc1ab526b8cc87e83d3d9d2bb767688657.json",
+        "sha256": "ca79b4a2e919e3ddf7e2184c53c1efdc1ab526b8cc87e83d3d9d2bb767688657",
+        "bytes": 5086669,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/ko.ca79b4a2e919e3ddf7e2184c53c1efdc1ab526b8cc87e83d3d9d2bb767688657.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 391291,
+        "compressedSha256": "fd8097e2fd71a3216bac106fb81ed0e4ebf1aeeb2df3302cc712d2c45ff9138b"
+      },
+      "zh-hans": {
+        "path": "master/zh-hans.d37756cba23b2649f39ef597f3e6bae00633eac7fad0dccce0010978b79397bb.json",
+        "sha256": "d37756cba23b2649f39ef597f3e6bae00633eac7fad0dccce0010978b79397bb",
+        "bytes": 4945982,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/zh-hans.d37756cba23b2649f39ef597f3e6bae00633eac7fad0dccce0010978b79397bb.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 387414,
+        "compressedSha256": "6fe4101b1e28060787ae23126d84fd899f59acc3af286dd2b21eda152caf62e9"
+      },
+      "es": {
+        "path": "master/es.66626538b71657ba22be2b40116572df85f33d6ded5fc86864e6ae480133d4fa.json",
+        "sha256": "66626538b71657ba22be2b40116572df85f33d6ded5fc86864e6ae480133d4fa",
+        "bytes": 5146606,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/es.66626538b71657ba22be2b40116572df85f33d6ded5fc86864e6ae480133d4fa.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 349948,
+        "compressedSha256": "da740b9546f09d1220e106b4ae279e9c1bdcb741d565706a5cd945396ae9bfaf"
+      },
+      "hi": {
+        "path": "master/hi.d8ce4988d2fdee959cb150e0b0862c7e529d4b9d10741f38dd9f8bfef76ec2cd.json",
+        "sha256": "d8ce4988d2fdee959cb150e0b0862c7e529d4b9d10741f38dd9f8bfef76ec2cd",
+        "bytes": 6406532,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/hi.d8ce4988d2fdee959cb150e0b0862c7e529d4b9d10741f38dd9f8bfef76ec2cd.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 413273,
+        "compressedSha256": "2dd7c42689656ee7830dbd81ca97f8085f1c5d0d8c303d45c552d4b0f661f74a"
+      },
+      "pt-br": {
+        "path": "master/pt-br.8dff1eb6848debbd3ed7a47d7c1edb42d2a347ba07c0193e4460a9ed7bcf8094.json",
+        "sha256": "8dff1eb6848debbd3ed7a47d7c1edb42d2a347ba07c0193e4460a9ed7bcf8094",
+        "bytes": 5162536,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/pt-br.8dff1eb6848debbd3ed7a47d7c1edb42d2a347ba07c0193e4460a9ed7bcf8094.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 359353,
+        "compressedSha256": "244969fd34ab0f1d33b54ed8152fea37e3353081cb6dd54eff1c4df162b1fd63"
+      },
+      "de": {
+        "path": "master/de.84b2b7940102a5439f56f12453f4107924feede5fad833cbbfa8f55324bea2eb.json",
+        "sha256": "84b2b7940102a5439f56f12453f4107924feede5fad833cbbfa8f55324bea2eb",
+        "bytes": 6304188,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/de.84b2b7940102a5439f56f12453f4107924feede5fad833cbbfa8f55324bea2eb.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 467313,
+        "compressedSha256": "404b3ea930064541f7afbe04592cad760c6d7b6dc588ace3b13d5acbbf123c7a"
+      },
+      "fr": {
+        "path": "master/fr.538fb00f03e7831f06bdbae801afd4ba23e6f495d6b4bbeee22ae59974789f60.json",
+        "sha256": "538fb00f03e7831f06bdbae801afd4ba23e6f495d6b4bbeee22ae59974789f60",
+        "bytes": 6383508,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/fr.538fb00f03e7831f06bdbae801afd4ba23e6f495d6b4bbeee22ae59974789f60.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 467671,
+        "compressedSha256": "842bf0561453a32f7600e7cccb7a701efbde1de86a7ae7d015e8a528c775a98b"
+      },
+      "it": {
+        "path": "master/it.5a03f612fde2cb60e9dea0b3b490c2ea22c518e186743bceebcb9bf289b2592c.json",
+        "sha256": "5a03f612fde2cb60e9dea0b3b490c2ea22c518e186743bceebcb9bf289b2592c",
+        "bytes": 6302402,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/it.5a03f612fde2cb60e9dea0b3b490c2ea22c518e186743bceebcb9bf289b2592c.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 461151,
+        "compressedSha256": "ee7ebeac34bcfdcd7a9302f51728e4af335dd14c929c4db9f606b920de0930a7"
+      },
+      "pl": {
+        "path": "master/pl.9ec761724a9e97a3bc6110bb1263b1c88059303ba6edd180275a81cc8f50f1ba.json",
+        "sha256": "9ec761724a9e97a3bc6110bb1263b1c88059303ba6edd180275a81cc8f50f1ba",
+        "bytes": 6337839,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/pl.9ec761724a9e97a3bc6110bb1263b1c88059303ba6edd180275a81cc8f50f1ba.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 477098,
+        "compressedSha256": "e7726a35769dd4603983db0d7645e46872c207c436e75076ab29745daf457aa2"
+      },
+      "uk": {
+        "path": "master/uk.e2f7a8237886cd4a7654fe2d490ce83f7a3122c4c8f90be01d7dff582c90a0ba.json",
+        "sha256": "e2f7a8237886cd4a7654fe2d490ce83f7a3122c4c8f90be01d7dff582c90a0ba",
+        "bytes": 7540131,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/uk.e2f7a8237886cd4a7654fe2d490ce83f7a3122c4c8f90be01d7dff582c90a0ba.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 525623,
+        "compressedSha256": "3948e4d8e9b24672c4c8df3eb00a08e9cca2706c3f726b7ab1f9d087288858cf"
+      },
+      "nl": {
+        "path": "master/nl.13e583cf4fb4a5b13cf8d0a0e99144127e96e077cb8c88ecd22a076136369ed4.json",
+        "sha256": "13e583cf4fb4a5b13cf8d0a0e99144127e96e077cb8c88ecd22a076136369ed4",
+        "bytes": 6302626,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/nl.13e583cf4fb4a5b13cf8d0a0e99144127e96e077cb8c88ecd22a076136369ed4.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 463360,
+        "compressedSha256": "f2d5de7cce36026b689d6adb3c22a090e57dce133e64983a7acd34ee38050b11"
+      },
+      "el": {
+        "path": "master/el.0f7688384051458aaaf780ddc96e4bd6b71d92ee237b31d5a1a1bc85170ecee5.json",
+        "sha256": "0f7688384051458aaaf780ddc96e4bd6b71d92ee237b31d5a1a1bc85170ecee5",
+        "bytes": 7800707,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/el.0f7688384051458aaaf780ddc96e4bd6b71d92ee237b31d5a1a1bc85170ecee5.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 533102,
+        "compressedSha256": "dda48f99c2237cb0c5c5c410112f2a7ffabebb04a8f344f05908712f13baaf8c"
+      },
+      "cs": {
+        "path": "master/cs.d0851b84c49783b57ffa3333beb83ef5c6f80ab1da691bccf7295128c9adc3cb.json",
+        "sha256": "d0851b84c49783b57ffa3333beb83ef5c6f80ab1da691bccf7295128c9adc3cb",
+        "bytes": 6305664,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/cs.d0851b84c49783b57ffa3333beb83ef5c6f80ab1da691bccf7295128c9adc3cb.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 473080,
+        "compressedSha256": "f0bcfc506f4d5c1a0b370a56aaa8d33c398ce41957f12a8b6c64dbacd09568d1"
+      },
+      "sv": {
+        "path": "master/sv.453550a870eac5a9dc52b842e7c817b3c76e3f4431d010bb49947333e07ba3c3.json",
+        "sha256": "453550a870eac5a9dc52b842e7c817b3c76e3f4431d010bb49947333e07ba3c3",
+        "bytes": 6165911,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/bootstrap/sv.453550a870eac5a9dc52b842e7c817b3c76e3f4431d010bb49947333e07ba3c3.json.gz",
+        "sourceEncoding": "gzip",
+        "compressedBytes": 460075,
+        "compressedSha256": "75c518e5329a5f4a753f1a6cbad086ee96cca433eb2414978304ce548a92bdd6"
+      }
+    },
+    "MAINSTREAM": {
+      "en": {
+        "path": "mainstream/en.0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6.json",
+        "sha256": "0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6",
+        "bytes": 4629506,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/mainstream.json"
+      },
+      "he": {
+        "path": "mainstream/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json",
+        "sha256": "f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101",
+        "bytes": 5083617,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/he.f0ed876171eef0d0f8878ef58cff04cb7150e2f279a640616d310544bcafb101.json"
+      },
+      "ru": {
+        "path": "mainstream/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json",
+        "sha256": "40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661",
+        "bytes": 7533873,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/ru.40f25a9dca2ab660832bf690381236ce84371e9af9cb72e941a0446c90dfa661.json"
+      },
+      "ja": {
+        "path": "mainstream/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json",
+        "sha256": "ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e",
+        "bytes": 6621168,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/ja.ed0fe68fa019c9d716dfe1b125e71dadab02e39f8562c006d8e864288fd5f84e.json"
+      },
+      "zh-hans": {
+        "path": "mainstream/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json",
+        "sha256": "11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe",
+        "bytes": 4566193,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/zh-hans.11ea5c531c25034932b9b6fa0602d726eab8fa63fba4c43ced64ab6ff9177ebe.json"
+      },
+      "ko": {
+        "path": "mainstream/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json",
+        "sha256": "3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499",
+        "bytes": 4692645,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/ko.3a2e5b8ab163c067dadd413f7110bd9761283a184d0b78cb153d17401dd99499.json"
+      },
+      "es": {
+        "path": "mainstream/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json",
+        "sha256": "f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38",
+        "bytes": 4747429,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/es.f8f0408d7dd5d2441029346fe30fa9a1f03626c0ffd887eded35461307a9bb38.json"
+      },
+      "pt-br": {
+        "path": "mainstream/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json",
+        "sha256": "88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0",
+        "bytes": 4759812,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/pt-br.88fa0b425a146b536aff1478a79f5479c10698c47fd56689e1a18316cae796b0.json"
+      },
+      "hi": {
+        "path": "mainstream/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json",
+        "sha256": "99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080",
+        "bytes": 5885221,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/0pzhq.github.io/2add97172c55b523ce262e4c4fbd2ab029842629/docs/app/catalog/mainstream/003/full/hi.99480af4e08fc6f87dd3e459a968b303fa8c700e27dc7609fc9024f751a55080.json"
+      },
+      "de": {
+        "path": "mainstream/de.1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992.json",
+        "sha256": "1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992",
+        "bytes": 5806802,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/de.1ebdd6371836ef3a29b7cccf2d830ee494c23c4782af38548daa72fca6661992.json"
+      },
+      "fr": {
+        "path": "mainstream/fr.137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232.json",
+        "sha256": "137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232",
+        "bytes": 5884630,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/fr.137fdc5611b9cc6002d6fa4a40362d0b73ec54f5e4fe9c99608ad4ea2cd9f232.json"
+      },
+      "it": {
+        "path": "mainstream/it.9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b.json",
+        "sha256": "9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b",
+        "bytes": 5810532,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/it.9e5523cdc59c9c6f9c13b55bbb88d8d243021ea162962c9a0b76fca35e069d6b.json"
+      },
+      "pl": {
+        "path": "mainstream/pl.13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21.json",
+        "sha256": "13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21",
+        "bytes": 5841729,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/pl.13dcc434a2b5b217387bd5a59636e65f71734634bf48070f12cfe76430583f21.json"
+      },
+      "uk": {
+        "path": "mainstream/uk.96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6.json",
+        "sha256": "96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6",
+        "bytes": 6932786,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/uk.96ee011fd5a99eb59180a47820573ed9e9d726c37d7f6c1d9306ba79587461a6.json"
+      },
+      "nl": {
+        "path": "mainstream/nl.c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82.json",
+        "sha256": "c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82",
+        "bytes": 5807877,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/nl.c80228e7cb9aee6787dd40c49aa5fa48a856a6d767e9e27dbb69d936ac17dd82.json"
+      },
+      "el": {
+        "path": "mainstream/el.f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd.json",
+        "sha256": "f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd",
+        "bytes": 7166079,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/el.f5d39f1744ac16158a4f0681cb53820b44aad379005149cb192fab011ab4f6cd.json"
+      },
+      "cs": {
+        "path": "mainstream/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json",
+        "sha256": "fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8",
+        "bytes": 5815288,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/cs.fbe5c9b9920dd2536b1d48fd6586d3b96ad644c1b3770261c31f9cf6fec0c7d8.json"
+      },
+      "sv": {
+        "path": "mainstream/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json",
+        "sha256": "ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898",
+        "bytes": 5685487,
+        "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/f4e4cfc53610f64ffadbcf858009925b29396e3d/releases/OZ-EUROPE-E1-001/full/sv.ffe9fc04056aa979230d9d3c57c6bd9455e973afb8f0459907df68bc4f244898.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "node": "v24.22.3",
+  "clientCommit": "4001357e1c959fc706047dab6af482dcbf496a53",
+  "source": "src/catalog/expanded.js",
+  "sourceGitBlob": "cdfceaccb8f7ef15ae3fff705a09f595d3166597",
+  "scope": "The unchanged client projection parses all new data and retains roleHints. Existing release hash pins remain unchanged and do not auto-adopt these artifacts.",
+  "files": [
+    {
+      "catalog": "MASTER",
+      "locale": "cs",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "de",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "el",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "en",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "es",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "fr",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "he",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "hi",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "it",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ja",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ko",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "nl",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pl",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ru",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "sv",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "uk",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "records": 8224,
+      "hintsRetained": 5261,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "records": 7625,
+      "hintsRetained": 4730,
+      "status": "PASS"
+    }
+  ]
+}
