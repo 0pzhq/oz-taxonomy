@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "edition": "E2",
+  "runId": 48648288461,
+  "method": "Recovered from machine-readable CI log envelopes; every original SHA-256 matched exactly.",
+  "reports": [
+    {
+      "path": "ci-browser-acceptance.json",
+      "sha256": "50750ac92f3b535f728cc55e5179eef7fd252b9a1546b6cbf56fc9850cb7051f",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-client-acceptance.json",
+      "sha256": "38aaf664e6feddc7aed4a16d9f85a95c876b057380600808286704e8366cca7c",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-independent-country-update.json",
+      "sha256": "b4cbf127337f93dce5fc0b4fca2a4cc418483740b7b6a32cb6d66dd9eef10f27",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-previous-edition-preservation.json",
+      "sha256": "c5b71ff655817f71a52d6c1a15e8da974203cba5b95a01073b34957831d40d1c",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-publication-byte-comparison.json",
+      "sha256": "3ef1aec72ec571b3a408f8d4c6ef3c4a2b60200e37030197dda92028a80efdea",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-qualification-summary.json",
+      "sha256": "b84d8818ea4b002bf13ebe4e0d5ba2548992df9e3bed6bf1a056ca0872a8c5f9",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-source-revisions.json",
+      "sha256": "4b22e7baf773749f5eb007856c608217894cf10f30a767e1c696658e0f7e5832",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-www-intake.json",
+      "sha256": "ff9135eddc163fdbaf4530b51ce73dcbe5c45784d8344348ce410d0faa319942",
+      "status": "EXACT_CI_BYTES"
+    }
+  ]
+}

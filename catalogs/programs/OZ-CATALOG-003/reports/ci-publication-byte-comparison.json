@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "publicFileCount": 130,
+  "committedPublicFileCount": 130,
+  "publicationReceiptMatches": true,
+  "publicationSha256": "4fafef174bbe701abf1f6797104b4d7d6a10d43221ccbdde01ae5f2170f0acb3",
+  "missingFiles": [],
+  "unexpectedFiles": [],
+  "changedFiles": [],
+  "comparison": "Exact byte equality of PUBLICATION.json and every public file, including prior immutable resources."
+}

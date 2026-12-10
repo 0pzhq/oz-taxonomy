@@ -1,17 +1,20 @@
 {
   "program": "OZ-CATALOG-003",
   "edition": "E2",
-  "status": "LOCAL_PASS_CI_PENDING",
+  "status": "PASS",
   "countries": {
     "KR": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -19,19 +22,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "IL": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -39,19 +48,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "JP": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -59,19 +74,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "IN": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -79,19 +100,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "DE": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -99,19 +126,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "FR": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -119,19 +152,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "BR": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -139,19 +178,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "AR": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -159,19 +204,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "MX": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -179,19 +230,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "IT": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -199,19 +256,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "CO": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -219,19 +282,25 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     },
     "PE": {
-      "status": "LOCAL_PASS_CI_PENDING",
+      "status": "PASS",
       "checks": [
         "serializedSchemaIntegrity",
         "actualClientModules",
         "wwwIntake",
         "previousEditionPreservation",
         "independentCountryUpdates",
-        "countryReproduction"
+        "countryReproduction",
+        "nativeBrowser",
+        "committedPublicationBytes",
+        "pinnedPublicationCI"
       ],
       "evidence": [
         "serialized-validation.json",
@@ -239,7 +308,10 @@
         "www-publication.json",
         "previous-edition-preservation.json",
         "independent-country-update.json",
-        "country-reproduction.json"
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication-byte-comparison.json",
+        "ci-qualification-summary.json"
       ],
       "nativeHumanReview": "NOT_PERFORMED"
     }
@@ -248,7 +320,9 @@
     "taxonomyBaseline": "1bc217f998c96738829e67a88eded90098b1a333",
     "masterSource": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
     "client": "ab26e9db9a3cdcc16591e5715adbd573418967ee",
-    "wwwBaseline": "152955eccb39e2598bad46fc84bfa7e8d2c8218d"
+    "wwwBaseline": "152955eccb39e2598bad46fc84bfa7e8d2c8218d",
+    "taxonomyQualified": "56bce54b643c2377b3626a9325d4d0e1de9d648a",
+    "wwwQualified": "f33ad031b6bb921757d5803046a1595036010931"
   },
   "totals": {
     "researchContributions": 1760,
@@ -308,7 +382,29 @@
       "evidence": "client-existing-tests.log"
     },
     "nativeBrowser": {
-      "status": "PENDING_CI"
+      "status": "PASS",
+      "evidence": "ci-browser-acceptance.json",
+      "sha256": "50750ac92f3b535f728cc55e5179eef7fd252b9a1546b6cbf56fc9850cb7051f"
+    },
+    "committedPublicationBytes": {
+      "status": "PASS",
+      "evidence": "ci-publication-byte-comparison.json",
+      "sha256": "3ef1aec72ec571b3a408f8d4c6ef3c4a2b60200e37030197dda92028a80efdea"
+    },
+    "pinnedPublicationCI": {
+      "status": "PASS",
+      "evidence": "ci-qualification-summary.json",
+      "sha256": "b84d8818ea4b002bf13ebe4e0d5ba2548992df9e3bed6bf1a056ca0872a8c5f9"
+    },
+    "taxonomyCI": {
+      "status": "PASS",
+      "evidence": "ci-taxonomy.json",
+      "sha256": "8c11164937a70469cf06c873d32b1fc5152b742fc557977d32d8cdf216dbd80a"
+    },
+    "ciReportRecovery": {
+      "status": "PASS",
+      "evidence": "ci-report-recovery.json",
+      "sha256": "73ca76a52705066c2a136d41dfe71744f98f9fb73bcd88e792a40eb95b0c3e30"
     }
   },
   "boundaries": {
@@ -318,6 +414,21 @@
     "additionalClientOverlayRequired": false,
     "liveBrokerParticipationTestPerformed": false,
     "browserLocal": "NOT_RUN",
-    "browserCI": "PENDING"
-  }
+    "browserCI": "PASS"
+  },
+  "qualificationRuns": {
+    "taxonomy": {
+      "runId": 48648004750,
+      "url": "https://github.com/0pzhq/oz-taxonomy/actions/runs/48648004750",
+      "status": "PASS"
+    },
+    "browserAndPublication": {
+      "runId": 48648288461,
+      "url": "https://github.com/ulaf/oz-www/actions/runs/48648288461",
+      "status": "PASS"
+    }
+  },
+  "browserQualificationScope": "Native fetch, gzip streaming, WebCrypto verification and actual IndexedDB persistence using unchanged catalog modules. No live broker, full HUD or real JOIN transaction is exercised.",
+  "publicationSha256": "4fafef174bbe701abf1f6797104b4d7d6a10d43221ccbdde01ae5f2170f0acb3",
+  "postQualificationChanges": "Technical reports, derived review documents and archive packaging only. No catalog authoring inputs, decisions, canonical IDs, factory output or pinned Client modules changed after qualification."
 }

@@ -1,6 +1,6 @@
 # OZ-CATALOG-003-E2 · manufacturing and qualification report
 
-The second candidate edition contains **1,760 research contributions**, **1,337 country Topic placements**, **782 distinct identities** and **2,674 English/native localized records**. It adds 540 contributions, 404 country placements and 150 shared regional identities to the frozen first edition. Local source and publication checks are complete; final native-browser CI evidence is pending at this source checkpoint.
+The second candidate edition contains **1,760 research contributions**, **1,337 country Topic placements**, **782 distinct identities** and **2,674 English/native localized records**. It adds 540 contributions, 404 country placements and 150 shared regional identities to the frozen first edition. Local qualification and both pinned GitHub CI runs passed against the final candidate bytes.
 
 ## Country results
 
@@ -33,7 +33,19 @@ The release contains 470 source records, 468 examined, including 150 additional 
 
 ## Technical qualification
 
-Status at this source checkpoint: PENDING_CI. Source compilation, schema/integrity, actual Client modules, WWW intake and complete first-edition preservation have passed locally. All 12 independent updates and country reproductions passed against the final frozen bytes, along with all 15 factory tests and 25 existing Client tests. The browser workflow checks exact committed publication bytes, native fetch, integrity, IndexedDB restart, OFF-state persistence and offline reactivation against the pinned Client. Final results and exact tested source pins will replace this checkpoint after CI. [Technical status](technical-summary.json)
+**PASS.** The exact committed candidate passed native Chromium fetch, gzip streaming, integrity verification, geographic country selection, IndexedDB restart, explicit OFF-state persistence after travel, offline reactivation and metadata retention for all twelve countries. The workflow reproduced all 130 public files and PUBLICATION.json byte for byte. The recorded PUBLICATION SHA-256 is `4fafef174bbe701abf1f6797104b4d7d6a10d43221ccbdde01ae5f2170f0acb3`.
+
+Both local and CI qualification passed source/schema/integrity validation, the existing WWW intake, all 15 factory tests, all 25 unchanged Client catalog tests, and all 12 independent country updates. The independent update test recorded 132 unchanged-other-country comparisons and 918 immutable-resource comparisons. All twelve separately manufactured country bundles match the combined candidate. Complete first-edition preservation passed locally and in CI.
+
+| Qualified input | Exact revision |
+| --- | --- |
+| Taxonomy | `56bce54b643c2377b3626a9325d4d0e1de9d648a` |
+| Website candidate | `f33ad031b6bb921757d5803046a1595036010931` |
+| Unchanged Client | `ab26e9db9a3cdcc16591e5715adbd573418967ee` |
+
+[Taxonomy CI 48648004750](https://github.com/0pzhq/oz-taxonomy/actions/runs/48648004750) · [Browser and publication CI 48648288461](https://github.com/ulaf/oz-www/actions/runs/48648288461) · [Technical summary](technical-summary.json) · [Exact recovered CI evidence](ci-report-recovery.json)
+
+The browser gate exercises unchanged catalog modules in a browser fixture. It does not exercise the complete HUD, a live broker or a real JOIN transaction. Native editorial approval and production deployment are separate from this technical pass. Subsequent report generation and the packaging correction that includes the cited test logs do not alter the qualified catalog bytes.
 
 ## Delivery
 

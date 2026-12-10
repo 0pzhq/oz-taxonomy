@@ -1,0 +1,118 @@
+{
+  "program": "OZ-CATALOG-003",
+  "edition": "E2",
+  "repository": "0pzhq/oz-taxonomy",
+  "testedCommit": "56bce54b643c2377b3626a9325d4d0e1de9d648a",
+  "runId": 48648004750,
+  "runUrl": "https://github.com/0pzhq/oz-taxonomy/actions/runs/48648004750",
+  "status": "PASS",
+  "factorySuiteLog": [
+    "2026-12-10T21:12:01.7926379Z Ran 15 tests in 77.783s",
+    "2026-12-10T21:12:01.7926569Z OK"
+  ],
+  "artifactRetention": {
+    "status": "COMPLETED",
+    "acceptanceEffect": "None. Supplementary artifact retention is optional; all qualification steps passed."
+  },
+  "jobs": [
+    {
+      "id": 149515356915,
+      "name": "manufacture",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48648004750,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Run python -m pip install jsonschema==4.26.0",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Run python tools/manufacture_catalogs.py --output-dir dist/catalog-release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run python tools/validate_catalogs.py dist/catalog-release --report dist/catalog-release/reports/validation.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run python tools/manufacture_catalogs.py --include-candidates --output-dir dist/catalog-review-candidate",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Run python tools/validate_catalogs.py dist/catalog-review-candidate --allow-candidates --report dist/catalog-review-candidate/reports/validation.json",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Run python -m unittest discover -s tests -p test_catalogs.py -v",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Preserve the complete first contemporary-culture edition",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 24
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 25
+        }
+      ]
+    }
+  ]
+}

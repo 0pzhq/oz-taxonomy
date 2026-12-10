@@ -29,13 +29,21 @@ PROGRAM_PATH = Path("catalogs/programs") / PROGRAM
 ROOT = Path(__file__).resolve().parents[3]
 COUNTRIES = ("KR", "IL", "JP", "IN", "DE", "FR", "BR", "AR", "MX", "IT", "CO", "PE")
 STAMP = (2026, 12, 10, 0, 0, 0)
-TEXT_SUFFIXES = {".json", ".csv", ".md", ".txt", ".html", ".py", ".mjs", ".js"}
+TEXT_SUFFIXES = {".json", ".csv", ".md", ".txt", ".html", ".py", ".mjs", ".js", ".log"}
 RESEARCH_SUFFIXES = {".json", ".csv", ".md", ".txt"}
 EXCLUDED_PARTS = {".git", "__pycache__", "node_modules", ".cache", ".pytest_cache",
                   "private", "space-snapshots", "space_snapshots", "raw-pages", "raw_pages"}
-TRACE = re.compile(rb"/(?:workspace/scratch|mnt/data|home/oai/share)/")
+TRACE = re.compile(rb"/(?:workspace/scratch|mnt/data|home/(?:oai/share|agent|runner))\b")
 RAW_KEYS = {"rawhtml", "rawtext", "publisherbody", "articlebody", "pagehtml",
             "responsebody", "spacesnapshot", "privatesnapshot"}
+OPERATIONAL_DIAGNOSTIC_EXCLUSIONS = {
+    "oz-taxonomy/" + PROGRAM_PATH.as_posix() + "/reports/edition1/browser-local-environment.json",
+    "research/europe_israel/browser-environment-check.json",
+}
+OPERATIONAL_DIAGNOSTIC_REASON = (
+    "Historical machine environment diagnostic, not a research source or candidate record; "
+    "original retained in source history and the complete first-edition archive."
+)
 
 
 def require(condition, message):
@@ -190,9 +198,19 @@ def source_dependencies(repo):
                                 for name, value in sorted(recorded.items())]}
 
 
+def omit_operational_diagnostic(name, exclusions):
+    if name not in OPERATIONAL_DIAGNOSTIC_EXCLUSIONS:
+        return False
+    require(exclusions is not None, "Operational diagnostic omission must be recorded")
+    exclusions.append({"path": name, "reason": OPERATIONAL_DIAGNOSTIC_REASON})
+    return True
+
+
 def add_tree(package, root, prefix, *, suffixes=None, research=False, exclusions=None):
     for name, path in walk(root, suffixes=suffixes, exclusions=exclusions, prefix=prefix):
-        package.add(prefix + name, Payload.file(path, inspect_research=research))
+        target = prefix + name
+        if not omit_operational_diagnostic(target, exclusions):
+            package.add(target, Payload.file(path, inspect_research=research))
 
 
 def publication_files(build):
@@ -323,7 +341,20 @@ def landing(title, links, notice):
             '<h1>' + html.escape(title) + '</h1><p>' + html.escape(notice) + '</p><ul>' + link_html + '</ul></html>\n')
 
 
-def shared_readme(dependency_info, preservation):
+def shared_readme(dependency_info, preservation, exclusions=()):
+    omitted_diagnostics = sorted(item["path"] for item in exclusions
+                                 if item["path"] in OPERATIONAL_DIAGNOSTIC_EXCLUSIONS)
+    diagnostic_notice = ""
+    if omitted_diagnostics:
+        diagnostic_notice = (
+            "## Omitted machine environment diagnostics\n\n"
+            "The following historical operational files are intentionally omitted from this delivery:\n\n"
+            + "".join("- `" + path + "`\n" for path in omitted_diagnostics)
+            + "\nThese are machine environment diagnostics, not research source or candidate records. "
+            "Their original files remain in source history and the complete first-edition archive. "
+            "The historical evidence folder's README explains that its results do not qualify E2. "
+            "`PACKAGING.json` records these exclusions; current technical evidence and its test logs are included.\n\n"
+        )
     return f"""# {DELIVERY} · Offline research and manufacturing archive
 
 Open `index.html`, then the twelve-country dashboard. Search and editorial review work offline.
@@ -344,11 +375,11 @@ contribution ambition in every country. Coverage reports identify examined and u
   decoded inspection editions and recorded manufacturing/technical evidence.
 - `artifacts/countries/`: actual independently reproduced country artifacts.
 - `artifacts/baseline/`: earlier publication resources used for preservation checks.
-- `PACKAGING.json`: pinned dependency inventory, preservation evidence, exclusions and scope.
+- `PACKAGING.json`: pinned dependency inventory, preservation evidence, distribution exclusions and scope.
 - `PACKAGE-INVENTORY.json` and `SHA256SUMS.txt`: exact content hashes, with explicit self-exclusions.
   The adjacent archive inventory also includes these two internal inventory files.
 
-## Reproduce catalogs without network access
+{diagnostic_notice}## Reproduce catalogs without network access
 
 Python 3.10 or newer is required. Catalog manufacture uses the Python standard library.
 From the extracted `oz-taxonomy` directory, choose new, empty output directories:
@@ -444,6 +475,7 @@ def assemble(args):
             sources[codes[0]] = (path, data)
     require(set(sources) == set(COUNTRIES), "Twelve compiled country sources are required")
     shared = Package(DELIVERY + "-offline-research-manufacturing.zip", "shared-offline-research-manufacturing")
+    exclusions = []
     for name, value in dependencies.items():
         shared.add("oz-taxonomy/" + name, value)
     factory = ["tools/manufacture_catalogs.py", "tools/manufacture_regions.py", "tools/validate_catalogs.py",
@@ -454,13 +486,15 @@ def assemble(args):
         if (repo / name).is_file():
             shared.add("oz-taxonomy/" + name, Payload.file(repo / name))
     for directory in ("catalogs/sources", "catalogs/governance", "catalogs/schema", "catalogs/fixtures", str(PROGRAM_PATH)):
-        add_tree(shared, repo / directory, "oz-taxonomy/" + directory + "/", suffixes=TEXT_SUFFIXES)
-    exclusions = []
+        add_tree(shared, repo / directory, "oz-taxonomy/" + directory + "/", suffixes=TEXT_SUFFIXES,
+                 exclusions=exclusions)
     old_inventories = {"SHA256SUMS", "SHA256SUMS.txt", "SOURCE_PACKAGE_FILES.json", "file-inventory.json"}
     for group in ("asia", "europe_israel", "latin_america"):
         for name, path in walk(research / group, suffixes=RESEARCH_SUFFIXES,
                                exclusions=exclusions, prefix="research/" + group + "/"):
             target = "research/" + group + "/" + name
+            if omit_operational_diagnostic(target, exclusions):
+                continue
             if path.name in old_inventories:
                 exclusions.append({"path": target, "reason": "Original workstream inventory includes omitted local helpers; archive inventory supersedes it"})
                 continue
@@ -496,14 +530,17 @@ def assemble(args):
         packages.append(package)
     packaging = {"program": PROGRAM, "delivery": DELIVERY, "publicationKind": "review-candidate", "zipTimestamp": "2026-12-10T00:00:00Z",
                  "sourceDependencies": source_info, "baselinePreservation": preservation,
-                 "reportConsistencyIssues": issues, "researchExclusions": sorted(exclusions, key=lambda x: x["path"]),
+                 "reportConsistencyIssues": issues,
+                 "researchExclusions": sorted((item for item in exclusions if item["path"].startswith("research/")),
+                                              key=lambda x: x["path"]),
+                 "distributionExclusions": sorted(exclusions, key=lambda x: x["path"]),
                  "approval": "Packaging changes no technical, native, rights or production approval status",
                  "compression": "ZIP Deflate level 9; precompressed gzip members stored; fixed ordering and mode 0644",
                  "runtime": {"manufacturing": "Python >=3.10, standard library; no network",
                              "schemaValidation": "Existing jsonschema dependency must be installed",
                              "clientReplay": "Separate pinned Client checkout and Node/browser dependencies"}}
     shared.generated("PACKAGING.json", pretty(packaging))
-    shared.generated("README.md", shared_readme(source_info, preservation))
+    shared.generated("README.md", shared_readme(source_info, preservation, exclusions))
     shared.generated("index.html", landing(DELIVERY + " · Offline release review",
         [("Browse twelve country catalogs", "oz-taxonomy/" + (PROGRAM_PATH / "reports/index.html").as_posix()),
          ("Offline reproduction and deployment instructions", "README.md"),
@@ -565,6 +602,7 @@ def write_release(packages, output, packaging):
             "# " + DELIVERY + " delivery\n\nAll archives are review candidates. Open the shared offline archive's index.html.\n\n"
             "The catalogs-only overlay contains only catalogs/ files, with no public/ wrapper; merge it additively into the existing website output root.\n"
             "Small country bundles require the matching shared offline archive for factory reproduction.\n"
+            "PACKAGING.json and the shared README explicitly record omitted historical machine environment diagnostics; original evidence remains in source history and the first-edition archive.\n"
             "Production deployment remains founder-owned. See each archive's README and the recorded qualification reports.\n\n"
             "SHA256SUMS.txt covers the exact delivered files except itself. FILE-INVENTORY.csv enumerates all ZIP members.\n",
             encoding="utf-8")
