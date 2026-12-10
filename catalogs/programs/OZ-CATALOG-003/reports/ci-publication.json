@@ -1,0 +1,1325 @@
+{
+  "program": "OZ-CATALOG-003",
+  "repository": "ulaf/oz-www",
+  "runId": 48631138626,
+  "runUrl": "https://github.com/ulaf/oz-www/actions/runs/48631138626",
+  "testedCommit": "6e430630ebdcafdb77441ee70cb03d0a41444301",
+  "testedTaxonomyCommit": "c6e42264302870476aa2acfbd8a5981bb747cebb",
+  "status": "PASS",
+  "jobs": [
+    {
+      "id": 149455075278,
+      "name": "qualify",
+      "status": "completed",
+      "conclusion": "success",
+      "run_id": 48631138626,
+      "logs_url": null,
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1
+        },
+        {
+          "name": "Require pinned inputs and existing private Client access",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2
+        },
+        {
+          "name": "Check out the publication candidate being qualified",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3
+        },
+        {
+          "name": "Check out the pinned public taxonomy source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Check out the pinned private Client source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Record and verify exact input revisions",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8
+        },
+        {
+          "name": "Install the existing schema validation dependency",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9
+        },
+        {
+          "name": "Install pinned Client dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10
+        },
+        {
+          "name": "Install browser qualification dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11
+        },
+        {
+          "name": "Install Playwright Chromium and runner dependencies",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12
+        },
+        {
+          "name": "Retain the committed candidate public resources before manufacturing",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13
+        },
+        {
+          "name": "Qualify native browser fetch, integrity and IndexedDB behavior",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14
+        },
+        {
+          "name": "Manufacture production globals and the twelve review candidates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15
+        },
+        {
+          "name": "Require exact committed publication bytes and retained immutable resources",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16
+        },
+        {
+          "name": "Verify existing WWW intake and preserved immutable catalogs",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17
+        },
+        {
+          "name": "Independently validate both publication purposes",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18
+        },
+        {
+          "name": "Run the existing catalog preservation and negative tests",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19
+        },
+        {
+          "name": "Verify twelve independent country updates",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20
+        },
+        {
+          "name": "Qualify candidate bytes with the actual pinned Client modules",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 21
+        },
+        {
+          "name": "Record qualification outcome",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 22
+        },
+        {
+          "name": "Upload exact candidate bytes and qualification evidence",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 23
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 42
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 43
+        },
+        {
+          "name": "Post Check out the pinned private Client source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 44
+        },
+        {
+          "name": "Post Check out the pinned public taxonomy source",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 45
+        },
+        {
+          "name": "Post Check out the publication candidate being qualified",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 46
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 47
+        }
+      ]
+    }
+  ],
+  "artifactRetention": {
+    "status": "UNAVAILABLE_GITHUB_QUOTA",
+    "acceptanceEffect": "None. Artifact retention is optional; acceptance steps all passed.",
+    "recovery": "Machine-readable report envelopes recovered from the completed job log."
+  },
+  "factorySuiteLog": [
+    "2026-12-10T19:53:44.4761571Z Ran 15 tests in 97.239s",
+    "2026-12-10T19:53:44.4762870Z OK"
+  ],
+  "evidenceRetrieval": "The following report values and original file SHA-256 values were emitted by the CI job. Reconstructed reports are verified against these hashes.",
+  "reports": [
+    {
+      "path": "browser-acceptance.json",
+      "sha256": "090eaab4bf33bb0f4997638b5e3de062609a5fd0df831ee4ae4145f0d3996853",
+      "report": {
+        "status": "PASS",
+        "clientRevision": "ab26e9db9a3cdcc16591e5715adbd573418967ee",
+        "phase": "complete",
+        "browserTestsStarted": true,
+        "browserExecutable": "playwright-default",
+        "scope": "Native fetch, gzip streaming, WebCrypto verification and actual IndexedDB persistence using unchanged catalog modules. No live broker, full HUD or real JOIN transaction is exercised.",
+        "countries": [
+          {
+            "country": "AR",
+            "locale": "es",
+            "selectableTopics": 66,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "BR",
+            "locale": "pt-br",
+            "selectableTopics": 66,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "CO",
+            "locale": "es",
+            "selectableTopics": 74,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "FR",
+            "locale": "fr",
+            "selectableTopics": 69,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "DE",
+            "locale": "de",
+            "selectableTopics": 87,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "IN",
+            "locale": "hi",
+            "selectableTopics": 91,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "IL",
+            "locale": "he",
+            "selectableTopics": 83,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "IT",
+            "locale": "it",
+            "selectableTopics": 81,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "JP",
+            "locale": "ja",
+            "selectableTopics": 76,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "KR",
+            "locale": "ko",
+            "selectableTopics": 101,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "MX",
+            "locale": "es",
+            "selectableTopics": 62,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          },
+          {
+            "country": "PE",
+            "locale": "es",
+            "selectableTopics": 77,
+            "nativeFetchAndVerification": "PASS",
+            "geoCountrySelection": "PASS",
+            "indexedDbRestart": "PASS",
+            "explicitOffAfterTravel": "PASS",
+            "offlineReactivation": "PASS",
+            "metadataRetention": "PASS",
+            "unrelatedParticipationSentinel": "UNCHANGED"
+          }
+        ],
+        "browser": "151.0.7922.34"
+      }
+    },
+    {
+      "path": "client-acceptance.json",
+      "sha256": "0c8d6307cf411ae06dc85943fcf9f7c3357176c7f05cc98e3c3dc11aa1bcdc75",
+      "report": {
+        "status": "PASS",
+        "clientRevision": "ab26e9db9a3cdcc16591e5715adbd573418967ee",
+        "registryGeneration": 2026121003,
+        "countries": [
+          {
+            "country": "AR",
+            "catalogId": "oz.catalog.region.ar",
+            "release": "OZ-CATALOG-003-AR-v1",
+            "selectableTopics": 66,
+            "localizedRecordsTested": 132,
+            "aliasesTested": 135,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "BR",
+            "catalogId": "oz.catalog.region.br",
+            "release": "OZ-CATALOG-003-BR-v1",
+            "selectableTopics": 66,
+            "localizedRecordsTested": 132,
+            "aliasesTested": 139,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "CO",
+            "catalogId": "oz.catalog.region.co",
+            "release": "OZ-CATALOG-003-CO-v1",
+            "selectableTopics": 74,
+            "localizedRecordsTested": 148,
+            "aliasesTested": 151,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "FR",
+            "catalogId": "oz.catalog.region.fr",
+            "release": "OZ-CATALOG-003-FR-v1",
+            "selectableTopics": 69,
+            "localizedRecordsTested": 138,
+            "aliasesTested": 326,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "DE",
+            "catalogId": "oz.catalog.region.de",
+            "release": "OZ-CATALOG-003-DE-v1",
+            "selectableTopics": 87,
+            "localizedRecordsTested": 174,
+            "aliasesTested": 391,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "IN",
+            "catalogId": "oz.catalog.region.in",
+            "release": "OZ-CATALOG-003-IN-v1",
+            "selectableTopics": 91,
+            "localizedRecordsTested": 182,
+            "aliasesTested": 174,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "IL",
+            "catalogId": "oz.catalog.region.il",
+            "release": "OZ-CATALOG-003-IL-v1",
+            "selectableTopics": 83,
+            "localizedRecordsTested": 166,
+            "aliasesTested": 349,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "IT",
+            "catalogId": "oz.catalog.region.it",
+            "release": "OZ-CATALOG-003-IT-v1",
+            "selectableTopics": 81,
+            "localizedRecordsTested": 162,
+            "aliasesTested": 386,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "JP",
+            "catalogId": "oz.catalog.region.jp",
+            "release": "OZ-CATALOG-003-JP-v1",
+            "selectableTopics": 76,
+            "localizedRecordsTested": 152,
+            "aliasesTested": 87,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "KR",
+            "catalogId": "oz.catalog.region.kr",
+            "release": "OZ-CATALOG-003-KR-v2",
+            "selectableTopics": 101,
+            "localizedRecordsTested": 202,
+            "aliasesTested": 195,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "MX",
+            "catalogId": "oz.catalog.region.mx",
+            "release": "OZ-CATALOG-003-MX-v1",
+            "selectableTopics": 62,
+            "localizedRecordsTested": 124,
+            "aliasesTested": 118,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          },
+          {
+            "country": "PE",
+            "catalogId": "oz.catalog.region.pe",
+            "release": "OZ-CATALOG-003-PE-v1",
+            "selectableTopics": 77,
+            "localizedRecordsTested": 154,
+            "aliasesTested": 170,
+            "geoIp": "PASS",
+            "manualOutsideCountry": "PASS",
+            "allOffMetadataRetention": "PASS",
+            "explicitOffAcrossTravelAndRestart": "PASS",
+            "nativeAcquisition": "PASS"
+          }
+        ],
+        "checks": [
+          "One-country update leaves other active manifest identities unchanged",
+          "Combined catalog composition deduplicates canonical identities",
+          "Existing restricted-channel eligibility remains MAINSTREAM only"
+        ],
+        "scope": "Unmodified catalog engine, integrity contract, graph projection, navigation and search; no broker or live participation test."
+      }
+    },
+    {
+      "path": "independent-country-update.json",
+      "sha256": "eef64b55ed1c6a900581de0a871931e20b2ab68c2ebfb62b7defabb2aec6ecbc",
+      "report": {
+        "program": "OZ-CATALOG-003",
+        "qualification": "independent-country-updates",
+        "status": "PASS",
+        "countries": [
+          {
+            "country": "AR",
+            "catalogId": "oz.catalog.region.ar",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-AR-v1",
+            "updatedRelease": "OZ-CATALOG-003-AR-v1-independent-update-probe",
+            "sourceSha256Before": "20a89fde95955bbaab42b7a98aa1906947503c85d29704f89f6cba4a04aa6fa8",
+            "sourceSha256After": "e5b7a59901aed1f5832a79bc53bc7b6004eb1cd9bb6d61728b272a7a05aa8139",
+            "manifestSha256Before": "b9dd43c3879c568907a876479f97d0e2a09f39173d3773478352d95d33fab64d",
+            "manifestSha256After": "0e83079a3c37f78c0418794a7e199a05885831c7fc777c93b193bb3603c3a3e6",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "6f198725f548daffd09f7028e79a608a6ae4edb2974f3f0b93c2fefa541b25f1",
+            "englishPayloadSha256After": "36ed5716440bb3c66c8ca0c49f6ec4204670899880cc0bcae4e9ccb74a4705f6",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 60,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "BR",
+            "catalogId": "oz.catalog.region.br",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-BR-v1",
+            "updatedRelease": "OZ-CATALOG-003-BR-v1-independent-update-probe",
+            "sourceSha256Before": "5bf5e76cba7a7908930d582c26caa368e15a0438c2df8952b4165ae28b5765d4",
+            "sourceSha256After": "9755ee6f7886cbf105b5994e756d85f78ad229f72ec79417d872d609fd9dda17",
+            "manifestSha256Before": "c5265b660c038d3bdac5ec28abd890f727b92e8962c0c79a833e895a2def95a1",
+            "manifestSha256After": "5e6e23c41974ee24bf96472d38b5dc18fdfe24684f5bd6d1cc76832171dbc52e",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "46ddc2dbea74d4a2edbfe4a41d5bc5be0b15a0b6df3f1e3991ab600918ef0b24",
+            "englishPayloadSha256After": "9cc1fa1da106682df35c4a63f5d037b236d7f8889a0053caaecd8292c1b9e779",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 63,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "CO",
+            "catalogId": "oz.catalog.region.co",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-CO-v1",
+            "updatedRelease": "OZ-CATALOG-003-CO-v1-independent-update-probe",
+            "sourceSha256Before": "465774faf7e398f26f0e31564bf842be89ccf7b5f768cb3e7a7092bb130f0c30",
+            "sourceSha256After": "12989e57b0335049bf23405347ecf83e0d4ad9f5e15f4a7201ccf0a88a5e6cbb",
+            "manifestSha256Before": "bd27f49f37588b08707cfcea6699408dc829beecf0bfafa5ec0e5019a973252e",
+            "manifestSha256After": "73390ac5a5d4baf2607c9a8fc52a400686205177f28b6107d629966126c4e538",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "0acf33c2042af0148c47a11812eb03dfc6420087d6a218d8521cb441fa8f1dbc",
+            "englishPayloadSha256After": "8dd7f85f19d10a81e2ff04cf54e74ca8df4e3638ca8efc94324f3c29e9d68131",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 66,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "FR",
+            "catalogId": "oz.catalog.region.fr",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-FR-v1",
+            "updatedRelease": "OZ-CATALOG-003-FR-v1-independent-update-probe",
+            "sourceSha256Before": "597d85c7e795373a2a50c9c97e5be2c87971ba487b4d4a7877764b78c350de21",
+            "sourceSha256After": "975e4538cad3f6174a1e935cd6f592b2d57a361330fe7fa637bd7aff390c34f3",
+            "manifestSha256Before": "2fba2188c6df0d6bbadea21ec9e9ddb64c4b3a8db3b4d9a7c2b3465ffd3474c2",
+            "manifestSha256After": "52a852f52f5ad883a091b05c84e63854b439342dbfe7f7c7f7fb9b9bd4958176",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "931f329c9e10ad373397fd0d59a956bde06e0cc63309d39c2ba47c144eac667b",
+            "englishPayloadSha256After": "4196fae87c22c7eedce90a5226820119e9547ee158a67526def3a55238a0ceb9",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 69,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "DE",
+            "catalogId": "oz.catalog.region.de",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-DE-v1",
+            "updatedRelease": "OZ-CATALOG-003-DE-v1-independent-update-probe",
+            "sourceSha256Before": "25566878a936c5f79ba598bf3398a5b0bae6e93933e0e9fb2f9eadf170880f08",
+            "sourceSha256After": "4cb95795f3ade3376f7c65d138cacd5c108521994bc4fe02f73d80f20af7b706",
+            "manifestSha256Before": "d42ed69a5459dd2ecbeda81b9cdea6d445e18e7500a81fe21268733d4e03c44a",
+            "manifestSha256After": "66fd579b86919ad7317a2104a2616311d77f588deae7f394a9d9de71cc430cf9",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "92836fb01344c3b94b27ef543c3b935a4df2ff0888a59d24cb54b78bd4e86ace",
+            "englishPayloadSha256After": "74a942877964137321fa13cbc5878c2a31f1d19be6dc4afd03d87691558b4749",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 72,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "IN",
+            "catalogId": "oz.catalog.region.in",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-IN-v1",
+            "updatedRelease": "OZ-CATALOG-003-IN-v1-independent-update-probe",
+            "sourceSha256Before": "64f6bae945fc1f8e2e1a947fbdbeb3c3857b571bb75baf1b5984f27a40e8f99e",
+            "sourceSha256After": "33c2ba773180ab9678a984e0293df378b99a7a6da1425f3ce4cb8c5f8f759d47",
+            "manifestSha256Before": "dba4194183cd6a5aed7d22be6bac9f2b24c12483d258ade06409f4ae94b33fbf",
+            "manifestSha256After": "f806046f1025e0c11fd58aa02e247c566314a8ae6a83f8be9f42214dcba6d5ef",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "ea44cf2e659c5f97724262149f18c6eb4a5b1eb041eb393d35c3eb9c23d3e903",
+            "englishPayloadSha256After": "87a4d23ed27b0f2a334c6aec61be1ed7b327ac7bc56ebd14eff2e7d580412920",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 75,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "IL",
+            "catalogId": "oz.catalog.region.il",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-IL-v1",
+            "updatedRelease": "OZ-CATALOG-003-IL-v1-independent-update-probe",
+            "sourceSha256Before": "6a869e609accd37081dfcafbb4b4bf9a54aa72f60667fdacb68dcd076e86d94a",
+            "sourceSha256After": "93a01c68fa744d6d335316fe2e7d1032bec654185c8b14b4af4c20396174eec9",
+            "manifestSha256Before": "a93b58ebd51402071308c2752500257db223c3fbcaabd931a913102ca8e792e8",
+            "manifestSha256After": "a69aba5590065ae36f47c048d0498a427c7a8dcb344455a9742b5190242535cf",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "f4653ebf17cb020b19334fe591dd1acb90aa628d22d3032445db327d44a17a10",
+            "englishPayloadSha256After": "bab408dde6a4ffd62be9e3f35d0164730f716338d1b2a4a83940acef3b98dd42",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 78,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "IT",
+            "catalogId": "oz.catalog.region.it",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-IT-v1",
+            "updatedRelease": "OZ-CATALOG-003-IT-v1-independent-update-probe",
+            "sourceSha256Before": "ae4f1fc841a2acd4f3d9a175f5a3a39b71630e9c2e91b60db10835cdc4e9d5ea",
+            "sourceSha256After": "fab87b847e15664ea2bd259485d8fd387f8c78ba4f82d0ec3b1192d1d12afd43",
+            "manifestSha256Before": "ec9d7a3d4f29b72e6892ba1582793e112e2bbfd37d4c6199af06fa777233b609",
+            "manifestSha256After": "83f6cad2b944fe38d2c12b34c4c38b7e363d4e64011dcdae000c0e6c93ae7d5f",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "78ff38771874f63c2ce2d2b0095f181c65a2fd36d24936f643506f02531c0397",
+            "englishPayloadSha256After": "51f3ddcc27017d1e699af05fd68497afa7427ea28a378e9685c9bbd9bee79ef7",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 81,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "JP",
+            "catalogId": "oz.catalog.region.jp",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-JP-v1",
+            "updatedRelease": "OZ-CATALOG-003-JP-v1-independent-update-probe",
+            "sourceSha256Before": "4b23d26dc73bb5da6d087e915623c86003a7b95440b9e768d6c3757ef5d17765",
+            "sourceSha256After": "dd09db22b8dac224eceffe65b4f1f6875d66485ffe790aa93b6e1dc3ed27562a",
+            "manifestSha256Before": "351c31721e42f4206580146fe938391d3bfcdc2b527d4aa4be37c9aea7d33991",
+            "manifestSha256After": "02b5b7b00314f11a8e9a475c8ec874bb85d0ef8c10a3c47b1b8a43b091c853ab",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "1c5e5151d1e9dd0adbd58918410958b1bb855e18bf27b55d31ed033673835cb1",
+            "englishPayloadSha256After": "b15bfebee8dccff512a844cd4e9751c93954200d4953413e6bd3372bf679d577",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 84,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "KR",
+            "catalogId": "oz.catalog.region.kr",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-KR-v2",
+            "updatedRelease": "OZ-CATALOG-003-KR-v2-independent-update-probe",
+            "sourceSha256Before": "7f6be44c8f4ff388da29605838289782c802d91b229072f393a2b1427d4ece42",
+            "sourceSha256After": "7fe56b60d9e80f479aa62a0d3c77d176caa824b42315e5ad1c37166ded9c076a",
+            "manifestSha256Before": "cca747ad668e848e27775cbce53e66ad4acd6c9700638538472cfc96549eb003",
+            "manifestSha256After": "58fb9da92ae360d208a4c42a71f3f7911bbe8839a87067684f63e9a738187f97",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "3cd4389cc235fb431c41827b1083cc1f7664d78a3243b1cd10fd8eab3b018775",
+            "englishPayloadSha256After": "08e355bd6fa8be9ad9ce593d2427f76292b289bdf6b8ae138b3261e1cf2f3553",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.mx",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 87,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "MX",
+            "catalogId": "oz.catalog.region.mx",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-MX-v1",
+            "updatedRelease": "OZ-CATALOG-003-MX-v1-independent-update-probe",
+            "sourceSha256Before": "addc3b715d7872bf589abc82f6aab4a4393ea7c18bdba0a2f7067832f79216ee",
+            "sourceSha256After": "e92d2f2844b6c5f0be3a3f568d3b803225aad482964567fe3f23e6cf9caff04a",
+            "manifestSha256Before": "d060dd25a7f695eb066b0b67274f4e5d1a60cb191aa445d3665e0aef8451b0ba",
+            "manifestSha256After": "026c1acd3b48e0d57ffc51b86bd29aa296ea31993a49dc718d0354d0b820d2dd",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "478fa2bebdbe0fb2759d322eee70352bcc74d48a7daf67ab48cc1dcd0b4ea7b1",
+            "englishPayloadSha256After": "7e5e3ffcc65c3792fd897e60b2865acc5e4f08216564acf97ab8d79bac737ffb",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.pe"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 90,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          },
+          {
+            "country": "PE",
+            "catalogId": "oz.catalog.region.pe",
+            "status": "PASS",
+            "previousRelease": "OZ-CATALOG-003-PE-v1",
+            "updatedRelease": "OZ-CATALOG-003-PE-v1-independent-update-probe",
+            "sourceSha256Before": "4d2b524861d4aff340e4780fcf9fce71610ace33c9a303dfe877fe863c3326ba",
+            "sourceSha256After": "2f58f59d5a20b864033a54277dcc16d08ef182b9fc9ebb9aca80f34767dec343",
+            "manifestSha256Before": "412536bf9865493017b8b4be5b800365abceb46bab474261ec82db58fd588218",
+            "manifestSha256After": "4386158bbefc6b30d5116634c806b7323f990ff99cee699606e635999e05099e",
+            "changedPayloadLocales": [
+              "en"
+            ],
+            "englishPayloadSha256Before": "1dc46486686293a206e31cbcd6f29b9dff683ec31c47cf3621bc00cd64471042",
+            "englishPayloadSha256After": "6546cd731dca6a738cd04813dce38dcc1e7624af965bdea2912ab98d406efc59",
+            "unchangedOtherCatalogIds": [
+              "oz.catalog.region.ar",
+              "oz.catalog.region.br",
+              "oz.catalog.region.co",
+              "oz.catalog.region.de",
+              "oz.catalog.region.fr",
+              "oz.catalog.region.il",
+              "oz.catalog.region.in",
+              "oz.catalog.region.it",
+              "oz.catalog.region.jp",
+              "oz.catalog.region.kr",
+              "oz.catalog.region.mx"
+            ],
+            "unchangedOtherCountryCount": 11,
+            "priorImmutableFilesVerified": 93,
+            "newImmutableFiles": 3,
+            "priorImmutableFilesPreserved": true,
+            "sourceProvenancePreserved": true,
+            "selectableIdentitiesPreserved": true
+          }
+        ],
+        "scope": "Regional factory only; temporary source edits, no production or browser actions.",
+        "mutation": "Each country release, publication time and one English description; program release metadata also advances.",
+        "taxonomySourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+        "programRelease": "OZ-CATALOG-003",
+        "sourceRelease": "OZ-ROLE-HINTS-001",
+        "sourceManifestSha256": "0917587ef24ccab07f06a925c196918aa97c3c0aaa7d43472106a0201809a114",
+        "inputFiles": [
+          {
+            "path": "catalogs/governance/canonical-additions.json",
+            "bytes": 286368,
+            "sha256": "a5852c3936401f5aea3e79a4250918f78a901060aa9a9cf66f8a989036d1969f"
+          },
+          {
+            "path": "catalogs/programs/OZ-CATALOG-003/qualify_independent_update.py",
+            "bytes": 13482,
+            "sha256": "483b4a393776ac346f7929ee7aaf8b850ccca5da785a16973ad8adf2b905ced4"
+          },
+          {
+            "path": "catalogs/release.json",
+            "bytes": 406,
+            "sha256": "9434f24ba2f87c41d2c0eb0b480c7557766483efd98b530116f95ffefe60b588"
+          },
+          {
+            "path": "catalogs/sources/argentina.v1.json",
+            "bytes": 146494,
+            "sha256": "20a89fde95955bbaab42b7a98aa1906947503c85d29704f89f6cba4a04aa6fa8"
+          },
+          {
+            "path": "catalogs/sources/brazil.v1.json",
+            "bytes": 157182,
+            "sha256": "5bf5e76cba7a7908930d582c26caa368e15a0438c2df8952b4165ae28b5765d4"
+          },
+          {
+            "path": "catalogs/sources/colombia.v1.json",
+            "bytes": 168924,
+            "sha256": "465774faf7e398f26f0e31564bf842be89ccf7b5f768cb3e7a7092bb130f0c30"
+          },
+          {
+            "path": "catalogs/sources/france.v1.json",
+            "bytes": 177816,
+            "sha256": "597d85c7e795373a2a50c9c97e5be2c87971ba487b4d4a7877764b78c350de21"
+          },
+          {
+            "path": "catalogs/sources/germany.v1.json",
+            "bytes": 200866,
+            "sha256": "25566878a936c5f79ba598bf3398a5b0bae6e93933e0e9fb2f9eadf170880f08"
+          },
+          {
+            "path": "catalogs/sources/india.v1.json",
+            "bytes": 232823,
+            "sha256": "64f6bae945fc1f8e2e1a947fbdbeb3c3857b571bb75baf1b5984f27a40e8f99e"
+          },
+          {
+            "path": "catalogs/sources/israel.v1.json",
+            "bytes": 208004,
+            "sha256": "6a869e609accd37081dfcafbb4b4bf9a54aa72f60667fdacb68dcd076e86d94a"
+          },
+          {
+            "path": "catalogs/sources/italy.v1.json",
+            "bytes": 204955,
+            "sha256": "ae4f1fc841a2acd4f3d9a175f5a3a39b71630e9c2e91b60db10835cdc4e9d5ea"
+          },
+          {
+            "path": "catalogs/sources/japan.v1.json",
+            "bytes": 202139,
+            "sha256": "4b23d26dc73bb5da6d087e915623c86003a7b95440b9e768d6c3757ef5d17765"
+          },
+          {
+            "path": "catalogs/sources/korea.v1.json",
+            "bytes": 260782,
+            "sha256": "7f6be44c8f4ff388da29605838289782c802d91b229072f393a2b1427d4ece42"
+          },
+          {
+            "path": "catalogs/sources/mexico.v1.json",
+            "bytes": 149418,
+            "sha256": "addc3b715d7872bf589abc82f6aab4a4393ea7c18bdba0a2f7067832f79216ee"
+          },
+          {
+            "path": "catalogs/sources/peru.v1.json",
+            "bytes": 187524,
+            "sha256": "4d2b524861d4aff340e4780fcf9fce71610ace33c9a303dfe877fe863c3326ba"
+          },
+          {
+            "path": "index.json",
+            "bytes": 14812,
+            "sha256": "20a2a44e7f22af4213e4d406fa356ae3d68c0a9489146daaefc47554dcd61c3d"
+          },
+          {
+            "path": "master-index.json",
+            "bytes": 14580,
+            "sha256": "e783a25635ffe9613458df58ffb3fe31df93dc44b6b88f6affeefaa897cbc90b"
+          },
+          {
+            "path": "releases/OZ-ROLE-HINTS-001/MANIFEST.json",
+            "bytes": 32089,
+            "sha256": "0917587ef24ccab07f06a925c196918aa97c3c0aaa7d43472106a0201809a114"
+          },
+          {
+            "path": "tools/manufacture_catalogs.py",
+            "bytes": 20769,
+            "sha256": "de60fff963fa9160d9e26583a836516445acddb5a5f320c009c7c36f0e434ba4"
+          },
+          {
+            "path": "tools/manufacture_regions.py",
+            "bytes": 11244,
+            "sha256": "8dd3b00064cb1f3746bc67db1bb4bc913e8cdc086bc2bfe648cdbf4a232a3bdd"
+          }
+        ],
+        "baselineCountryCount": 12,
+        "baselineEntries": [
+          {
+            "country": "AR",
+            "catalogId": "oz.catalog.region.ar",
+            "release": "OZ-CATALOG-003-AR-v1",
+            "manifest": {
+              "path": "/catalogs/countries/ar/releases/OZ-CATALOG-003-AR-v1/manifest.b9dd43c3879c568907a876479f97d0e2a09f39173d3773478352d95d33fab64d.json",
+              "sha256": "b9dd43c3879c568907a876479f97d0e2a09f39173d3773478352d95d33fab64d",
+              "bytes": 1904,
+              "currentPath": "/catalogs/countries/ar/manifest.json"
+            }
+          },
+          {
+            "country": "BR",
+            "catalogId": "oz.catalog.region.br",
+            "release": "OZ-CATALOG-003-BR-v1",
+            "manifest": {
+              "path": "/catalogs/countries/br/releases/OZ-CATALOG-003-BR-v1/manifest.c5265b660c038d3bdac5ec28abd890f727b92e8962c0c79a833e895a2def95a1.json",
+              "sha256": "c5265b660c038d3bdac5ec28abd890f727b92e8962c0c79a833e895a2def95a1",
+              "bytes": 1907,
+              "currentPath": "/catalogs/countries/br/manifest.json"
+            }
+          },
+          {
+            "country": "CO",
+            "catalogId": "oz.catalog.region.co",
+            "release": "OZ-CATALOG-003-CO-v1",
+            "manifest": {
+              "path": "/catalogs/countries/co/releases/OZ-CATALOG-003-CO-v1/manifest.bd27f49f37588b08707cfcea6699408dc829beecf0bfafa5ec0e5019a973252e.json",
+              "sha256": "bd27f49f37588b08707cfcea6699408dc829beecf0bfafa5ec0e5019a973252e",
+              "bytes": 1903,
+              "currentPath": "/catalogs/countries/co/manifest.json"
+            }
+          },
+          {
+            "country": "DE",
+            "catalogId": "oz.catalog.region.de",
+            "release": "OZ-CATALOG-003-DE-v1",
+            "manifest": {
+              "path": "/catalogs/countries/de/releases/OZ-CATALOG-003-DE-v1/manifest.d42ed69a5459dd2ecbeda81b9cdea6d445e18e7500a81fe21268733d4e03c44a.json",
+              "sha256": "d42ed69a5459dd2ecbeda81b9cdea6d445e18e7500a81fe21268733d4e03c44a",
+              "bytes": 1902,
+              "currentPath": "/catalogs/countries/de/manifest.json"
+            }
+          },
+          {
+            "country": "FR",
+            "catalogId": "oz.catalog.region.fr",
+            "release": "OZ-CATALOG-003-FR-v1",
+            "manifest": {
+              "path": "/catalogs/countries/fr/releases/OZ-CATALOG-003-FR-v1/manifest.2fba2188c6df0d6bbadea21ec9e9ddb64c4b3a8db3b4d9a7c2b3465ffd3474c2.json",
+              "sha256": "2fba2188c6df0d6bbadea21ec9e9ddb64c4b3a8db3b4d9a7c2b3465ffd3474c2",
+              "bytes": 1901,
+              "currentPath": "/catalogs/countries/fr/manifest.json"
+            }
+          },
+          {
+            "country": "IL",
+            "catalogId": "oz.catalog.region.il",
+            "release": "OZ-CATALOG-003-IL-v1",
+            "manifest": {
+              "path": "/catalogs/countries/il/releases/OZ-CATALOG-003-IL-v1/manifest.a93b58ebd51402071308c2752500257db223c3fbcaabd931a913102ca8e792e8.json",
+              "sha256": "a93b58ebd51402071308c2752500257db223c3fbcaabd931a913102ca8e792e8",
+              "bytes": 1901,
+              "currentPath": "/catalogs/countries/il/manifest.json"
+            }
+          },
+          {
+            "country": "IN",
+            "catalogId": "oz.catalog.region.in",
+            "release": "OZ-CATALOG-003-IN-v1",
+            "manifest": {
+              "path": "/catalogs/countries/in/releases/OZ-CATALOG-003-IN-v1/manifest.dba4194183cd6a5aed7d22be6bac9f2b24c12483d258ade06409f4ae94b33fbf.json",
+              "sha256": "dba4194183cd6a5aed7d22be6bac9f2b24c12483d258ade06409f4ae94b33fbf",
+              "bytes": 1900,
+              "currentPath": "/catalogs/countries/in/manifest.json"
+            }
+          },
+          {
+            "country": "IT",
+            "catalogId": "oz.catalog.region.it",
+            "release": "OZ-CATALOG-003-IT-v1",
+            "manifest": {
+              "path": "/catalogs/countries/it/releases/OZ-CATALOG-003-IT-v1/manifest.ec9d7a3d4f29b72e6892ba1582793e112e2bbfd37d4c6199af06fa777233b609.json",
+              "sha256": "ec9d7a3d4f29b72e6892ba1582793e112e2bbfd37d4c6199af06fa777233b609",
+              "bytes": 1900,
+              "currentPath": "/catalogs/countries/it/manifest.json"
+            }
+          },
+          {
+            "country": "JP",
+            "catalogId": "oz.catalog.region.jp",
+            "release": "OZ-CATALOG-003-JP-v1",
+            "manifest": {
+              "path": "/catalogs/countries/jp/releases/OZ-CATALOG-003-JP-v1/manifest.351c31721e42f4206580146fe938391d3bfcdc2b527d4aa4be37c9aea7d33991.json",
+              "sha256": "351c31721e42f4206580146fe938391d3bfcdc2b527d4aa4be37c9aea7d33991",
+              "bytes": 1900,
+              "currentPath": "/catalogs/countries/jp/manifest.json"
+            }
+          },
+          {
+            "country": "KR",
+            "catalogId": "oz.catalog.region.kr",
+            "release": "OZ-CATALOG-003-KR-v2",
+            "manifest": {
+              "path": "/catalogs/countries/kr/releases/OZ-CATALOG-003-KR-v2/manifest.cca747ad668e848e27775cbce53e66ad4acd6c9700638538472cfc96549eb003.json",
+              "sha256": "cca747ad668e848e27775cbce53e66ad4acd6c9700638538472cfc96549eb003",
+              "bytes": 1901,
+              "currentPath": "/catalogs/countries/kr/manifest.json"
+            }
+          },
+          {
+            "country": "MX",
+            "catalogId": "oz.catalog.region.mx",
+            "release": "OZ-CATALOG-003-MX-v1",
+            "manifest": {
+              "path": "/catalogs/countries/mx/releases/OZ-CATALOG-003-MX-v1/manifest.d060dd25a7f695eb066b0b67274f4e5d1a60cb191aa445d3665e0aef8451b0ba.json",
+              "sha256": "d060dd25a7f695eb066b0b67274f4e5d1a60cb191aa445d3665e0aef8451b0ba",
+              "bytes": 1901,
+              "currentPath": "/catalogs/countries/mx/manifest.json"
+            }
+          },
+          {
+            "country": "PE",
+            "catalogId": "oz.catalog.region.pe",
+            "release": "OZ-CATALOG-003-PE-v1",
+            "manifest": {
+              "path": "/catalogs/countries/pe/releases/OZ-CATALOG-003-PE-v1/manifest.412536bf9865493017b8b4be5b800365abceb46bab474261ec82db58fd588218.json",
+              "sha256": "412536bf9865493017b8b4be5b800365abceb46bab474261ec82db58fd588218",
+              "bytes": 1899,
+              "currentPath": "/catalogs/countries/pe/manifest.json"
+            }
+          }
+        ],
+        "baselineImmutableFiles": 60,
+        "finalImmutableFiles": 96,
+        "countryUpdatesVerified": 12,
+        "unchangedCountryComparisons": 132,
+        "immutablePreservationComparisons": 918,
+        "authoritativeInputsUnchanged": true
+      }
+    },
+    {
+      "path": "publication-byte-comparison.json",
+      "sha256": "d219008d902529d253c03c81789e961d0e654763086f575f4280ceb967b96e02",
+      "report": {
+        "status": "PASS",
+        "publicFileCount": 94,
+        "committedPublicFileCount": 94,
+        "publicationReceiptMatches": true,
+        "publicationSha256": "baf6bcac19a411ed5d19a0a3770e682a6e013ce7ab914a31af3935db135c9c2b",
+        "missingFiles": [],
+        "unexpectedFiles": [],
+        "changedFiles": [],
+        "comparison": "Exact byte equality of PUBLICATION.json and every public file, including prior immutable resources."
+      }
+    },
+    {
+      "path": "qualification-summary.json",
+      "sha256": "9438812c6fa38338c3c9553a50fd600306f27e0715330a7133c44443b7da3a05",
+      "report": {
+        "program": "OZ-CATALOG-003",
+        "status": "PASS",
+        "checks": {
+          "committedPublicationBytes": "PASS",
+          "wwwIntake": "PASS",
+          "productionValidation": "PASS",
+          "candidateValidation": "PASS",
+          "independentCountryUpdates": "PASS",
+          "actualClientModules": "PASS",
+          "nativeBrowser": "PASS"
+        },
+        "publicationKind": "review-candidate",
+        "deploymentPerformed": false,
+        "nativeEditorialApprovalClaimed": false
+      }
+    },
+    {
+      "path": "source-revisions.json",
+      "sha256": "627d2ec88c5f2dd6afed1b600c504fb1db27fb0baa9e3cb6a650921e5caa8d8a",
+      "report": {
+        "program": "OZ-CATALOG-003",
+        "publicationKind": "review-candidate",
+        "revisions": {
+          "oz-www": "6e430630ebdcafdb77441ee70cb03d0a41444301",
+          "oz-taxonomy": "c6e42264302870476aa2acfbd8a5981bb747cebb",
+          "oz-client": "ab26e9db9a3cdcc16591e5715adbd573418967ee"
+        },
+        "playwrightVersion": "1.62.1",
+        "runId": "48631138626",
+        "deploymentPerformed": false
+      }
+    },
+    {
+      "path": "www-intake.json",
+      "sha256": "f81ff8b23fb55662a9eeaeb33f6aa0926d8808a9f843844cd0a0125448e4d2c4",
+      "report": {
+        "status": "PASS",
+        "scope": "Existing WWW catalog validation and staging; no deployment.",
+        "checks": [
+          "candidate-requires-explicit-opt-in",
+          "previous-registry-identities-and-global-entries-preserved",
+          "catalog-only-stage-preserves-website-client-geography-and-legacy-bytes",
+          "immutable-collision-rejects-before-registry-move"
+        ],
+        "preservedImmutableFiles": [
+          "catalogs/global/anything/objects/cs.01c2f994612b22c21f14f80023748ab0c9c12bf924621396eb30817759742298.json.gz",
+          "catalogs/global/anything/objects/de.fcaa3cab82bd5533cbc78451d033d0a811c68b8a4be76c435808db6a003cc7bc.json.gz",
+          "catalogs/global/anything/objects/el.a2a84e04921a2a9fded5b46f7147cd8cb4b83bacaa75966de7da718dc9c8a3d0.json.gz",
+          "catalogs/global/anything/objects/en.3fa38e55e66dd7cafcef9dad742e44055d2594a40364be3ed684e6be3543546d.json.gz",
+          "catalogs/global/anything/objects/es.9f21b10d1c52cf4f95775ad191150391464a9462a167e2ad5d9dedafe32f2d17.json.gz",
+          "catalogs/global/anything/objects/fr.33f02ac4235f3627aeac5a50f93a699c373aa6bba9106e6ebe273af0308dc527.json.gz",
+          "catalogs/global/anything/objects/he.e7afb50d8a0f4d9a4eb4c7608e99bbe779f213fe38dc47402fdf874194a4b410.json.gz",
+          "catalogs/global/anything/objects/hi.9d1e74ce1e9f1512bef1da24cd108b8a851f684372470476616c6d80cb368869.json.gz",
+          "catalogs/global/anything/objects/it.0678d32cfe0527e1bc176d0008da84abb08831e646cfd6def913c852bf969998.json.gz",
+          "catalogs/global/anything/objects/ja.5135033dcece39ed49b06cba4383f3bce893c5d3186ce782ffff21f515236f3a.json.gz",
+          "catalogs/global/anything/objects/ko.5fce99c29dae31e232cdca1877246c9a254158ebe24bc7328bd6338f39bc1989.json.gz",
+          "catalogs/global/anything/objects/nl.5232371ed26dd5fd3d02f5f0ac3ec491c653ee09029f9807c92f87a7739d014e.json.gz",
+          "catalogs/global/anything/objects/pl.75b8468e46df5e4b6087ec84707d483c80ebfafbed9f322e386769fc19aa23f5.json.gz",
+          "catalogs/global/anything/objects/pt-br.75bc4ce3e0f2ca22587ef1256cf6abb6ed1148c49abba1dbd726b0b442b8e7b0.json.gz",
+          "catalogs/global/anything/objects/ru.dcab5cda7661513a26187d4f40af7d929f85843302c671313d575fa21bccfe59.json.gz",
+          "catalogs/global/anything/objects/sv.13d34a8817f1594338c3bf8be4f31407ff250968737025e421831abde3cf0b6a.json.gz",
+          "catalogs/global/anything/objects/uk.27576d263f24168a61555652998bd0c0a646e7f20abb9704397b14ed4fc3295c.json.gz",
+          "catalogs/global/anything/objects/zh-hans.1e7b11ca3aac1b03fbc7aab505a530fb744ce2b82653227398d326baf7d03a1a.json.gz",
+          "catalogs/global/mainstream/objects/cs.9b4ece9e7f7aac6c154a0ac2c55cdd41d8dc1ceed16c1f540ba3ac54a0717c16.json.gz",
+          "catalogs/global/mainstream/objects/de.5d39331c43a550e7d12ec5fc08c6780d9e106661db985a777b9f77c7b018b3b7.json.gz",
+          "catalogs/global/mainstream/objects/el.6e69cd5ee616096c57f4a8650178067ca0aea6c323d84d643895b0d61089c177.json.gz",
+          "catalogs/global/mainstream/objects/en.1b3662f25bc4fc9eb753c429af32bd30730eb097a26eb866a22514c70dd9cb67.json.gz",
+          "catalogs/global/mainstream/objects/es.5fe9b10adda0b761c74d31e2d02af24d789fbb0129894148b601f6c43f6fa168.json.gz",
+          "catalogs/global/mainstream/objects/fr.a3894331b6b6319cbeaed5cebb8d11b7356eaf9bb33e8586a39ed847bb09a89b.json.gz",
+          "catalogs/global/mainstream/objects/he.ff7bb60f5b7db116f1386da81bbd4f8626f9ed88a637859ec2c21ed78896d2f9.json.gz",
+          "catalogs/global/mainstream/objects/hi.71f4f5424baa75cc60214cf2f8b1d116f4b4df8db186645e57d9ce5b506ba24e.json.gz",
+          "catalogs/global/mainstream/objects/it.8ad22434e0585111e987b8179a8249fd264df7334fe77720ba6074a19cd13289.json.gz",
+          "catalogs/global/mainstream/objects/ja.20743cc8ca4626330622348791a559e48f9513b12fcc9fdca8c28702a9c20dc2.json.gz",
+          "catalogs/global/mainstream/objects/ko.01742bf561a707483f43a0645ff960d5ae19e2c8b103a564279568cbee157411.json.gz",
+          "catalogs/global/mainstream/objects/nl.e1d918ba1e17ae540fe6d539b644c98cf1e38ca0d7dcb56115ba8cb484a21915.json.gz",
+          "catalogs/global/mainstream/objects/pl.55c790fc0c3b423c79d082d7d7fd394d8e0a73e3ee0f1794fb73c647c397c50b.json.gz",
+          "catalogs/global/mainstream/objects/pt-br.f237c6facd9557e31838bda7a267e3d0ed4007cf0085af5b1db4e674e0c9ac0f.json.gz",
+          "catalogs/global/mainstream/objects/ru.83b5688f660ebfa0aafca7963fe0f4327cd80c7777e46aa91592a8be351d80ea.json.gz",
+          "catalogs/global/mainstream/objects/sv.9fee822b69255544cb947dffbbae3a73f0f92699b508b886f2e4e5fe5e37ed7b.json.gz",
+          "catalogs/global/mainstream/objects/uk.6622a98df97373e93ed539b1ae1c894beb0a86888e381037ff3db05b12fbe31b.json.gz",
+          "catalogs/global/mainstream/objects/zh-hans.379de14c80a97966cd91c17e189308c9aebfa18dafd1d386f2f184f2e26937ff.json.gz"
+        ],
+        "currentCatalogs": 14,
+        "publicFiles": 94,
+        "publicationSha256": "baf6bcac19a411ed5d19a0a3770e682a6e013ce7ab914a31af3935db135c9c2b"
+      }
+    }
+  ]
+}

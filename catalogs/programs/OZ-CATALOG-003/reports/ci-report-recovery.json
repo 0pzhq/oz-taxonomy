@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "method": "Reconstructed from machine-readable CI log envelopes and required exact original SHA-256 equality.",
+  "reports": [
+    {
+      "path": "ci-browser-acceptance.json",
+      "sha256": "090eaab4bf33bb0f4997638b5e3de062609a5fd0df831ee4ae4145f0d3996853",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-client-acceptance.json",
+      "sha256": "0c8d6307cf411ae06dc85943fcf9f7c3357176c7f05cc98e3c3dc11aa1bcdc75",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-independent-country-update.json",
+      "sha256": "eef64b55ed1c6a900581de0a871931e20b2ab68c2ebfb62b7defabb2aec6ecbc",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-publication-byte-comparison.json",
+      "sha256": "d219008d902529d253c03c81789e961d0e654763086f575f4280ceb967b96e02",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-qualification-summary.json",
+      "sha256": "9438812c6fa38338c3c9553a50fd600306f27e0715330a7133c44443b7da3a05",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-source-revisions.json",
+      "sha256": "627d2ec88c5f2dd6afed1b600c504fb1db27fb0baa9e3cb6a650921e5caa8d8a",
+      "status": "EXACT_CI_BYTES"
+    },
+    {
+      "path": "ci-www-intake.json",
+      "sha256": "f81ff8b23fb55662a9eeaeb33f6aa0926d8808a9f843844cd0a0125448e4d2c4",
+      "status": "EXACT_CI_BYTES"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "program": "OZ-CATALOG-003",
+  "status": "PASS",
+  "checks": {
+    "committedPublicationBytes": "PASS",
+    "wwwIntake": "PASS",
+    "productionValidation": "PASS",
+    "candidateValidation": "PASS",
+    "independentCountryUpdates": "PASS",
+    "actualClientModules": "PASS",
+    "nativeBrowser": "PASS"
+  },
+  "publicationKind": "review-candidate",
+  "deploymentPerformed": false,
+  "nativeEditorialApprovalClaimed": false
+}
