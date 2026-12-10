@@ -1,0 +1,4499 @@
+{
+  "schema": "oz-regional-source-1",
+  "catalogId": "oz.catalog.region.br",
+  "name": {
+    "en": "BRAZIL",
+    "pt-br": "Brasil"
+  },
+  "description": {
+    "en": "Contemporary interests, relationships and shared experiences in Brazil.",
+    "pt-br": "Interesses, relações e experiências para compartilhar na vida contemporânea do Brasil."
+  },
+  "countryCodes": [
+    "BR"
+  ],
+  "languages": [
+    "en",
+    "pt-br"
+  ],
+  "release": "OZ-CATALOG-003-BR-v1",
+  "publishedAt": "2026-12-10T18:00:00Z",
+  "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
+  "masterBaseline": {
+    "repository": "0pzhq/oz-taxonomy",
+    "commit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "release": "OZ-ROLE-HINTS-001",
+    "masterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb"
+  },
+  "review": {
+    "sourceResearch": "COMPLETED_FOR_RECORDED_COVERAGE",
+    "canonicalCollisionCheck": "COMPLETED",
+    "editorialSemanticReview": "COMPLETED_BY_AGENT",
+    "nativeHumanReview": "NOT_PERFORMED",
+    "outstandingItems": [
+      "Native human tone, usage, ambiguity and regional applicability review remains outstanding.",
+      "Final rights/publication review remains outstanding; only factual labels and original prose are included.",
+      "Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage."
+    ]
+  },
+  "rights": {
+    "contentOrigin": "Original functional descriptions authored for OZ; names are cultural terms or preserved MASTER labels.",
+    "sourceReuse": "Facts and bibliography only; no copied source descriptions, source images, lyrics, music, choreography, program posters or logos.",
+    "sourceLicenses": "Per-source assessments record observed licenses or absence of an established reuse grant. No permissive license is inferred merely because a publisher is public."
+  },
+  "sources": [
+    {
+      "id": "BR-META24",
+      "country": "BR",
+      "name": "Instagram 'Vem na Trend 2024’: veja todas as tendências que a Geração Z vai viver na plataforma | Sobre a Meta",
+      "url": "https://about.fb.com/br/news/2023/12/instagram-vem-na-trend-2024-moda-beleza-namoros-amizades-e-muito-mais-veja-todas-as-tendencias-que-a-geracao-z-vai-viver-no-instagram-em-2024/",
+      "publisher": "Meta / Instagram with WGSN",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2023-12-04",
+      "accessed": "2026-12-10",
+      "available_inventory": "Seven public trend sections; multi-country survey of ages 16–24",
+      "examined": "Public report body, fashion/social/relationships/lifestyle/food/fandom/activism sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Forecasts and multi-country findings distinguished from Brazil-specific observations",
+      "web_refs": [
+        "turn394225850view0"
+      ],
+      "candidate_count": 12,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 7,
+        "RELATED": 2,
+        "REUSE": 1
+      },
+      "title": "Instagram 'Vem na Trend 2024’: veja todas as tendências que a Geração Z vai viver na plataforma | Sobre a Meta",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2023-12-04",
+      "availableInventory": "Seven public trend sections; multi-country survey of ages 16–24",
+      "actualCoverage": "Public report body, fashion/social/relationships/lifestyle/food/fandom/activism sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn394225850view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 12,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-SLANG25",
+      "country": "BR",
+      "name": "Dicionário de gírias da Geração Z: edição 2025",
+      "url": "https://www.conversarcomadolescente.com.br/post/dicion%C3%A1rio-de-g%C3%ADrias-da-gera%C3%A7%C3%A3o-z-atualizado-2025",
+      "publisher": "Como conversar com adolescentes / Paloma Garcia",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2025-03-25",
+      "accessed": "2026-12-10",
+      "available_inventory": "Publisher advertises more than 100 slang expressions",
+      "examined": "Public relationship section and selected behavior entries",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Explanatory secondary source; not a representative corpus",
+      "web_refs": [
+        "turn519098208view2"
+      ],
+      "candidate_count": 10,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "RELATED": 8
+      },
+      "title": "Dicionário de gírias da Geração Z: edição 2025",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-03-25",
+      "availableInventory": "Publisher advertises more than 100 slang expressions",
+      "actualCoverage": "Public relationship section and selected behavior entries",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn519098208view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 10,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-UNIAO26",
+      "country": "BR",
+      "name": "Gírias marcam vida social dos jovens — A União - Jornal, Editora e Gráfica",
+      "url": "https://auniao.pb.gov.br/noticias/caderno_paraiba/girias-marcam-vida-social-dos-jovens",
+      "publisher": "Jornal A União / Governo da Paraíba",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-06-15",
+      "accessed": "2026-12-10",
+      "available_inventory": "One report with interviews across generations",
+      "examined": "Public body and discussion of current versus fading expressions",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Small interview sample, João Pessoa/Paraíba context",
+      "web_refs": [
+        "turn394225850view2"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "REUSE": 1,
+        "RELATED": 2,
+        "DEFER": 2,
+        "REJECT": 1
+      },
+      "title": "Gírias marcam vida social dos jovens — A União - Jornal, Editora e Gráfica",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-06-15",
+      "availableInventory": "One report with interviews across generations",
+      "actualCoverage": "Public body and discussion of current versus fading expressions",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn394225850view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-SENAC26",
+      "country": "BR",
+      "name": "Senac Santos no Festival Transformar 2026 – Eventos Senac São Paulo",
+      "url": "https://eventos.sp.senac.br/evento/senac-santos-no-festival-transformar-2026/",
+      "publisher": "Senac São Paulo",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-11-11",
+      "accessed": "2026-12-10",
+      "available_inventory": "Festival program across design, fashion, arts and food",
+      "examined": "Public program; nine selected practices across the listed workshops",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Single Santos event; medical and nutrition efficacy claims omitted.",
+      "web_refs": [
+        "turn424392993view1"
+      ],
+      "candidate_count": 9,
+      "dispositions": {
+        "REUSE": 2,
+        "PLACEMENT": 7
+      },
+      "title": "Senac Santos no Festival Transformar 2026 – Eventos Senac São Paulo",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-11",
+      "availableInventory": "Festival program across design, fashion, arts and food",
+      "actualCoverage": "Public program; nine selected practices across the listed workshops",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn424392993view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 9,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-DAORA26",
+      "country": "BR",
+      "name": "Prefeitura de São Paulo abre inscrições para oficinas gratuitas de férias da Rede Daora com cursos em audiovisual, música, moda, fotografia e produção cultural - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura",
+      "url": "https://prefeitura.sp.gov.br/web/cultura/w/prefeitura-de-s%C3%A3o-paulo-abre-inscri%C3%A7%C3%B5es-para-oficinas-gratuitas-de-f%C3%A9rias-da-rede-daora-com-cursos-em-audiovisual-m%C3%BAsica-moda-fotografia-e-produ%C3%A7%C3%A3o-cultural",
+      "publisher": "Secretaria Municipal de Cultura e Economia Criativa de São Paulo",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-07",
+      "accessed": "2026-12-10",
+      "available_inventory": "Over 20 public creative workshops across three locations",
+      "examined": "Public descriptions and list; nine distinct practices selected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Age 14+; workshops are opportunities, not estimates of population preference.",
+      "web_refs": [
+        "turn290379255view0"
+      ],
+      "candidate_count": 9,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 7
+      },
+      "title": "Prefeitura de São Paulo abre inscrições para oficinas gratuitas de férias da Rede Daora com cursos em audiovisual, música, moda, fotografia e produção cultural - Secretaria Municipal de Cultura e Economia Criativa - Prefeitura",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07",
+      "availableInventory": "Over 20 public creative workshops across three locations",
+      "actualCoverage": "Public descriptions and list; nine distinct practices selected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn290379255view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 9,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-CRJ26",
+      "country": "BR",
+      "name": "Centro de Referência das Juventudes | Prefeitura de Belo Horizonte",
+      "url": "https://prefeitura.pbh.gov.br/direitos-humanos/equipamentos/crj",
+      "publisher": "Prefeitura de Belo Horizonte",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "updated 2026-11-29",
+      "accessed": "2026-12-10",
+      "available_inventory": "Youth-center public calendar and programs; historical sections also present",
+      "examined": "Current-page May youth programming and citizenship descriptions; nine practices sampled",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Page combines anniversary programming and a separate 2025 fixed-agenda section; do not treat every listing as a future event.",
+      "web_refs": [
+        "turn290379255view3"
+      ],
+      "candidate_count": 9,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 3,
+        "PLACEMENT": 5,
+        "REUSE": 1
+      },
+      "title": "Centro de Referência das Juventudes | Prefeitura de Belo Horizonte",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "updated 2026-11-29",
+      "availableInventory": "Youth-center public calendar and programs; historical sections also present",
+      "actualCoverage": "Current-page May youth programming and citizenship descriptions; nine practices sampled",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn290379255view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 9,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-ENCONTRO26",
+      "country": "BR",
+      "name": "Socialização saudável: corridas e treinos substituem bares no Brasil | Gshow",
+      "url": "https://gshow.globo.com/google/amp/comportamento/noticia/ser-saudavel-e-a-nova-moda-corridas-treinos-e-coffee-parties-mudam-a-forma-de-socializar.ghtml",
+      "publisher": "Gshow / Globo",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-07-16",
+      "accessed": "2026-12-10",
+      "available_inventory": "One report with sports/social interviews",
+      "examined": "Social sporting celebrations, youth lifestyle and coffee-party sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Qualitative trend evidence; medical efficacy claims and national extrapolations omitted.",
+      "web_refs": [
+        "turn824219746view0"
+      ],
+      "candidate_count": 7,
+      "dispositions": {
+        "PLACEMENT": 2,
+        "CANDIDATE_TOPIC": 4,
+        "RELATED": 1
+      },
+      "title": "Socialização saudável: corridas e treinos substituem bares no Brasil | Gshow",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-16",
+      "availableInventory": "One report with sports/social interviews",
+      "actualCoverage": "Social sporting celebrations, youth lifestyle and coffee-party sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn824219746view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 7,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-SLAM26",
+      "country": "BR",
+      "name": "Brazil - Os slams como eventos e práticas de letramento literário: das ruas para as escolas, das escolas para as universidades Os <i>slams</i> como eventos e práticas de letramento literário: das ruas para as escolas, das escolas para as universidades",
+      "url": "https://new.scielo.br/j/tla/a/ZXCT9xTx69mFVNSCDMsdw7q/?lang=pt",
+      "publisher": "Trabalhos em Linguística Aplicada / SciELO",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "One research article covering school, street and university slam",
+      "examined": "Current 2023–2026 practice sections and methodological framing",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Selected practices only; no participant biographies or copyrighted poems collected.",
+      "web_refs": [
+        "turn824219746view3"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 3
+      },
+      "title": "Brazil - Os slams como eventos e práticas de letramento literário: das ruas para as escolas, das escolas para as universidades Os <i>slams</i> como eventos e práticas de letramento literário: das ruas para as escolas, das escolas para as universidades",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "One research article covering school, street and university slam",
+      "actualCoverage": "Current 2023–2026 practice sections and methodological framing",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn824219746view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-PERIFA24",
+      "country": "BR",
+      "name": "Programação 2024 - Perifacon",
+      "url": "https://perifacon.com.br/programacao-2024/",
+      "publisher": "PerifaCon",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2024",
+      "accessed": "2026-12-10",
+      "available_inventory": "Convention program with 3005 extracted lines",
+      "examined": "Selected public panel headings; women creators, peripheral geek and local football themes",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Only program themes examined, not all event listings. Creator biographies excluded.",
+      "web_refs": [
+        "turn283054874view0"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 1
+      },
+      "title": "Programação 2024 - Perifacon",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024",
+      "availableInventory": "Convention program with 3005 extracted lines",
+      "actualCoverage": "Selected public panel headings; women creators, peripheral geek and local football themes",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn283054874view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-TRABALHO26",
+      "country": "BR",
+      "name": "Gerações Z e millennials priorizam estabilidade e bem-estar e veem IA como aliada na vida pessoal e profissional, aponta estudo da Deloitte",
+      "url": "https://www.deloitte.com/br/pt/about/press-room/gen-z-millennial-survey.html",
+      "publisher": "Deloitte Brasil",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "Brazil segment: 804 respondents; public report has work, finance and wellbeing sections",
+      "examined": "Brazil-specific findings and methodology summary",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Commercial survey; findings describe respondents, not every Brazilian youth",
+      "web_refs": [
+        "turn933189668view1"
+      ],
+      "candidate_count": 7,
+      "dispositions": {
+        "PLACEMENT": 5,
+        "RELATED": 2
+      },
+      "title": "Gerações Z e millennials priorizam estabilidade e bem-estar e veem IA como aliada na vida pessoal e profissional, aponta estudo da Deloitte",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "Brazil segment: 804 respondents; public report has work, finance and wellbeing sections",
+      "actualCoverage": "Brazil-specific findings and methodology summary",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn933189668view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 7,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-OFFLINE25",
+      "country": "BR",
+      "name": "Jovens brasileiros valorizam o offline e o propósito individual, aponta estudo – propmark",
+      "url": "https://propmark.com.br/mercado/jovens-brasileiros-valorizam-o-offline-e-o-proposito-individual-aponta-estudo/",
+      "publisher": "Propmark reporting McCann Truth Central / Snap",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2025-08-05",
+      "accessed": "2026-12-10",
+      "available_inventory": "2024 international study; public Brazil-focused summary",
+      "examined": "Brazil-specific hobby, identity, home and career findings",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Original report not examined; national sample detail absent in this report",
+      "web_refs": [
+        "turn219274698view3"
+      ],
+      "candidate_count": 7,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 4,
+        "RELATED": 1
+      },
+      "title": "Jovens brasileiros valorizam o offline e o propósito individual, aponta estudo – propmark",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-08-05",
+      "availableInventory": "2024 international study; public Brazil-focused summary",
+      "actualCoverage": "Brazil-specific hobby, identity, home and career findings",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn219274698view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 7,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-VINCULOS26",
+      "country": "BR",
+      "name": "Como outras gerações enxergam vínculos da Geração Z e como os jovens descrevem suas relações | VEJA",
+      "url": "https://veja.abril.com.br/brasil/como-outras-geracoes-enxergam-vinculos-da-geracao-z-e-como-os-jovens-descrevem-suas-relacoes/",
+      "publisher": "VEJA reporting Beats / Toluna",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-09-22",
+      "accessed": "2026-12-10",
+      "available_inventory": "Survey of 1,000 people; 500 ages 18–24",
+      "examined": "Public findings on friendship, presence and pre-party gatherings",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Brand-commissioned study; avoid national generalization or product promotion",
+      "web_refs": [
+        "turn219274698view2"
+      ],
+      "candidate_count": 2,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "RELATED": 1
+      },
+      "title": "Como outras gerações enxergam vínculos da Geração Z e como os jovens descrevem suas relações | VEJA",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-22",
+      "availableInventory": "Survey of 1,000 people; 500 ages 18–24",
+      "actualCoverage": "Public findings on friendship, presence and pre-party gatherings",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn219274698view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-TIKTOK26",
+      "country": "BR",
+      "name": "Descoberta no TikTok: o que os jovens exploraram em 2026 - Newsroom | TikTok",
+      "url": "https://newsroom.tiktok.com/descoberta-no-tiktok-o-que-os-jovens-exploraram-em-2026?lang=pt-BR",
+      "publisher": "TikTok newsroom",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-11-20",
+      "accessed": "2026-12-10",
+      "available_inventory": "Five Brazil-specific interest observations within global discovery report",
+      "examined": "Brazil running, anime, crochet, reading and travel sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Platform-owned aggregate evidence; global trends are not automatically Brazilian",
+      "web_refs": [
+        "turn956609644view0"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "PLACEMENT": 5
+      },
+      "title": "Descoberta no TikTok: o que os jovens exploraram em 2026 - Newsroom | TikTok",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-20",
+      "availableInventory": "Five Brazil-specific interest observations within global discovery report",
+      "actualCoverage": "Brazil running, anime, crochet, reading and travel sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn956609644view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-FICANTE25",
+      "country": "BR",
+      "name": "“Ficante fixo” é só medo de compromisso? - MGS News - O portal de Dourados e todo Mato grosso do Sul",
+      "url": "https://www.mgsnews.com.br/ficante-fixo-e-so-medo-de-compromisso",
+      "publisher": "MGS News, Mato Grosso do Sul",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2025-06-27",
+      "accessed": "2026-12-10",
+      "available_inventory": "One vernacular relationship discussion",
+      "examined": "Indexed description of frequency, intimacy and routine without namoro",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Full page is script-only in retrieval; definition corroborates, but does not establish a nationally uniform sense",
+      "web_refs": [
+        "turn242746746search0"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "“Ficante fixo” é só medo de compromisso? - MGS News - O portal de Dourados e todo Mato grosso do Sul",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-06-27",
+      "availableInventory": "One vernacular relationship discussion",
+      "actualCoverage": "Indexed description of frequency, intimacy and routine without namoro",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn242746746search0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-CHARME26",
+      "country": "BR",
+      "name": "Programação - Sesc São Paulo",
+      "url": "https://www.sescsp.org.br/programacao/danca-charme-8/",
+      "publisher": "Sesc São Paulo",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-11",
+      "accessed": "2026-12-10",
+      "available_inventory": "Dança Charme participatory program, November–December 2026",
+      "examined": "Indexed official description and dated sessions",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "One São Paulo community program; no national estimate",
+      "web_refs": [
+        "turn588219428search0"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "PLACEMENT": 1
+      },
+      "title": "Programação - Sesc São Paulo",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11",
+      "availableInventory": "Dança Charme participatory program, November–December 2026",
+      "actualCoverage": "Indexed official description and dated sessions",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn588219428search0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-SAMBAROCK26",
+      "country": "BR",
+      "name": "Programação - Sesc São Paulo",
+      "url": "https://www.sescsp.org.br/programacao/corpo-em-movimento-samba-rock/",
+      "publisher": "Sesc São Paulo",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-12",
+      "accessed": "2026-12-10",
+      "available_inventory": "Open Samba Rock program, four December sessions",
+      "examined": "Official program description and dates",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "First session December 5 precedes access; later sessions remain scheduled",
+      "web_refs": [
+        "turn588219428search1"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "PLACEMENT": 1
+      },
+      "title": "Programação - Sesc São Paulo",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-12",
+      "availableInventory": "Open Samba Rock program, four December sessions",
+      "actualCoverage": "Official program description and dates",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn588219428search1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-BREGA25",
+      "country": "BR",
+      "name": "Passinho do Futuro | Instituto Guia Social",
+      "url": "https://institutoguiasocial.org/projetos/passinho-do-futuro/",
+      "publisher": "Instituto Guia Social",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2025",
+      "accessed": "2026-12-10",
+      "available_inventory": "Passinho do Futuro program in Recife",
+      "examined": "Program methods, participant ages and completed 2025 status",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Provider self-report; no independently audited participation totals",
+      "web_refs": [
+        "turn588219428search5"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "PLACEMENT": 5
+      },
+      "title": "Passinho do Futuro | Instituto Guia Social",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025",
+      "availableInventory": "Passinho do Futuro program in Recife",
+      "actualCoverage": "Program methods, participant ages and completed 2025 status",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn588219428search5"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-BAHIA26",
+      "country": "BR",
+      "name": "‘Adolescências Negras em Movimento’ reúne jovens em oficinas e cortejo no Pelourinho | SECOM - Secretaria de Comunicação Social",
+      "url": "https://www.ba.gov.br/comunicacao/noticias/2026-12/386207/adolescencias-negras-em-movimento-reune-jovens-em-oficinas-e-cortejo-no",
+      "publisher": "Governo da Bahia / SECOM",
+      "languages": [
+        "pt-br"
+      ],
+      "date": "2026-12-03",
+      "accessed": "2026-12-10",
+      "available_inventory": "Six workshops and a public procession for about 150 young participants",
+      "examined": "Public program and cultural-identity discussion",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Child and adolescent art education; not solely Gen Z; identities of participants not collected",
+      "web_refs": [
+        "turn588219428search4"
+      ],
+      "candidate_count": 4,
+      "dispositions": {
+        "PLACEMENT": 2,
+        "CANDIDATE_TOPIC": 2
+      },
+      "title": "‘Adolescências Negras em Movimento’ reúne jovens em oficinas e cortejo no Pelourinho | SECOM - Secretaria de Comunicação Social",
+      "language": [
+        "pt-br"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-12-03",
+      "availableInventory": "Six workshops and a public procession for about 150 young participants",
+      "actualCoverage": "Public program and cultural-identity discussion",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn588219428search4"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "oz:concept:secondhand-fashion",
+      "type": "I",
+      "englishName": "Secondhand fashion",
+      "canonicalDefinition": "Finding, choosing and wearing previously owned clothing; vintage age is not required and exchange is not the only acquisition method.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed thrifting describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Secondhand fashion",
+          "description": "Explore secondhand clothes together.",
+          "aliases": [
+            "Thrift shopping"
+          ],
+          "searchKeywords": [
+            "Thrift shopping"
+          ]
+        },
+        "pt-br": {
+          "name": "Brechó",
+          "description": "Buscar roupas usadas em companhia.",
+          "aliases": [
+            "garimpo de brechó"
+          ],
+          "searchKeywords": [
+            "Brechó",
+            "garimpo de brechó"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Fashion — All topics > Shopping and Lifestyle > Fashion",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "The source supports making and personalising fashion but does not require previously used materials. Preserve Fashion as the broader placement without imposing upcycling.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "exploring",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24",
+        "BR-SENAC26",
+        "BR-BAHIA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fashion",
+          "description": "Alter clothing and explore style.",
+          "aliases": [
+            "DIY fashion",
+            "Personal style expression",
+            "Headwrap styling"
+          ],
+          "searchKeywords": [
+            "DIY fashion",
+            "Personal style expression",
+            "Headwrap styling"
+          ]
+        },
+        "pt-br": {
+          "name": "Moda",
+          "description": "Transformar peças e experimentar estilos.",
+          "aliases": [
+            "Moda faça você mesmo",
+            "moda DIY",
+            "Imagem pessoal",
+            "Torço e turbante",
+            "turbante"
+          ],
+          "searchKeywords": [
+            "Moda faça você mesmo",
+            "Imagem pessoal",
+            "Torço e turbante",
+            "moda DIY",
+            "turbante"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:outfit-repeating",
+      "type": "I",
+      "englishName": "Outfit repeating",
+      "canonicalDefinition": "Outfit repeating: Share ways to rewear favorite outfits.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed outfit repeating describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Outfit repeating",
+          "description": "Reimagine familiar clothing combinations.",
+          "aliases": [],
+          "searchKeywords": [
+            "Outfit repeating"
+          ]
+        },
+        "pt-br": {
+          "name": "Repetir looks",
+          "description": "Reinventar combinações com roupas conhecidas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Repetir looks"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70020304000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Perfumes and Fragrances — All topics > Shopping and Lifestyle > Beauty > Cosmetics > Perfumes and Fragrances",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "categoryIndex": 5,
+      "group": "Find & Exchange Things",
+      "groupId": "l2:buy-sell-share:find-exchange-things",
+      "existingIdsReviewed": [
+        "oz:od:70020304000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "opinions",
+        "experiences",
+        "exploring"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Perfumes and Fragrances",
+          "description": "Discuss scent and identity.",
+          "aliases": [
+            "Signature fragrance"
+          ],
+          "searchKeywords": [
+            "Signature fragrance"
+          ]
+        },
+        "pt-br": {
+          "name": "Perfumes e fragrâncias",
+          "description": "Conversar sobre aromas e identidade.",
+          "aliases": [
+            "Perfume assinatura"
+          ],
+          "searchKeywords": [
+            "Perfume assinatura"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040503003000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet Humor — All topics > Media and Entertainment > Games and Humor > Humor > Computers > Internet Humor",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24",
+        "BR-UNIAO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet Humor",
+          "description": "Find common ground through shared humor.",
+          "aliases": [
+            "Bonding over memes",
+            "Internet humor"
+          ],
+          "searchKeywords": [
+            "Bonding over memes",
+            "Internet humor"
+          ]
+        },
+        "pt-br": {
+          "name": "Humor na internet",
+          "description": "Compartilhar humor para descobrir afinidades.",
+          "aliases": [
+            "Memes como afinidade",
+            "Humor de internet"
+          ],
+          "searchKeywords": [
+            "Memes como afinidade",
+            "Humor de internet"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40100000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Television — All topics > Media and Entertainment > Television",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40100000000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "companionship",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Television",
+          "description": "Exchange theories about favorite series.",
+          "aliases": [
+            "Television fandom"
+          ],
+          "searchKeywords": [
+            "Television fandom"
+          ]
+        },
+        "pt-br": {
+          "name": "Televisão",
+          "description": "Trocar teorias e conversar sobre séries.",
+          "aliases": [
+            "Fandom de séries"
+          ],
+          "searchKeywords": [
+            "Fandom de séries"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010706000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Music Related — All topics > Society and Culture > Cultures and Groups > Subcultures > Music Related",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75010706000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "connecting",
+        "opinions",
+        "expressing",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Music Related",
+          "description": "Share enthusiasm for artists and bands.",
+          "aliases": [
+            "Music fandom"
+          ],
+          "searchKeywords": [
+            "Music fandom"
+          ]
+        },
+        "pt-br": {
+          "name": "Relacionadas à música",
+          "description": "Compartilhar entusiasmo por artistas e bandas.",
+          "aliases": [
+            "Fandom musical"
+          ],
+          "searchKeywords": [
+            "Fandom musical"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010901000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Cooking — All topics > Society and Culture > Cultures and Groups > Vegetarians > Cooking",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75010901000000000"
+      ],
+      "mappingReason": "Current plant-based cooking interest maps to vegetarian Cooking, without assigning a vegan personal identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "experiences",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cooking",
+          "description": "Try plant-based ingredients with others.",
+          "aliases": [
+            "Plant-based food exploration"
+          ],
+          "searchKeywords": [
+            "Plant-based food exploration"
+          ]
+        },
+        "pt-br": {
+          "name": "Culinária",
+          "description": "Experimentar ingredientes vegetais em companhia.",
+          "aliases": [
+            "Comida vegetal"
+          ],
+          "searchKeywords": [
+            "Comida vegetal"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:self-employment",
+      "type": "I",
+      "englishName": "Self-employment",
+      "canonicalDefinition": "Working independently and exchanging practical experience and peer support, including freelance work.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Self-employment",
+          "description": "Exchange experiences of working independently.",
+          "aliases": [],
+          "searchKeywords": [
+            "Self-employment"
+          ]
+        },
+        "pt-br": {
+          "name": "Trabalho por conta própria",
+          "description": "Compartilhar experiências de trabalho independente.",
+          "aliases": [
+            "trabalho autônomo"
+          ],
+          "searchKeywords": [
+            "Trabalho por conta própria",
+            "trabalho autônomo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75090100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Activism — All topics > Society and Culture > Politics > Activism",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75090100000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "organizing",
+        "collaborating",
+        "connecting",
+        "opinions",
+        "debating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-META24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Activism",
+          "description": "Discuss and collaborate on online causes.",
+          "aliases": [
+            "Digital activism"
+          ],
+          "searchKeywords": [
+            "Digital activism"
+          ]
+        },
+        "pt-br": {
+          "name": "Ativismo",
+          "description": "Conversar e colaborar em causas nas redes.",
+          "aliases": [
+            "Ativismo digital"
+          ],
+          "searchKeywords": [
+            "Ativismo digital"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:ficante-fixo",
+      "type": "I",
+      "englishName": "Ficante fixo",
+      "canonicalDefinition": "Recurring romantic involvement with a relatively consistent person without adopting the formal status of a dating couple; informality need not imply uncertainty about the arrangement.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "Source-backed ficante fixo describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-FICANTE25",
+        "BR-SLANG25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Ficante fixo",
+          "description": "Recurring romantic involvement without formal dating.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ficante fixo"
+          ]
+        },
+        "pt-br": {
+          "name": "Ficante fixo",
+          "description": "Vínculo recorrente de ficadas sem assumir namoro.",
+          "aliases": [
+            "ficante"
+          ],
+          "searchKeywords": [
+            "Ficante fixo",
+            "ficante"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:situationship",
+      "type": "I",
+      "englishName": "Situationship",
+      "canonicalDefinition": "A romantic or emotionally intimate connection with couple-like expectations whose relationship status or commitments have not been jointly defined.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "The source describes an undefined romantic connection. Cross-country native evidence supports a shared canonical meaning, with casi algo retained as Mexican wording and context; ficante fixo remains separately governed because recurring informal involvement need not be undefined.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SLANG25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Situationship",
+          "description": "Discuss relationships without shared definition.",
+          "aliases": [
+            "Undefined romantic relationship"
+          ],
+          "searchKeywords": [
+            "Undefined romantic relationship"
+          ]
+        },
+        "pt-br": {
+          "name": "Situationship",
+          "description": "Conversar sobre vínculos sem definição compartilhada.",
+          "aliases": [],
+          "searchKeywords": [
+            "Situationship"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030805000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Scrapbooking — All topics > Recreation and Travel > Crafts > Other Crafts > Scrapbooking",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030805000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Scrapbooking",
+          "description": "Arrange memories with images and cutouts.",
+          "aliases": [],
+          "searchKeywords": [
+            "Scrapbooking"
+          ]
+        },
+        "pt-br": {
+          "name": "Scrapbooking",
+          "description": "Organizar lembranças com imagens e recortes.",
+          "aliases": [
+            "Scrapbook"
+          ],
+          "searchKeywords": [
+            "Scrapbook"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-street-art",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make Street Art — Arts & Culture → Visual Arts & Making → Make Street Art",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-street-art"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make Street Art",
+          "description": "Create posters that engage the city.",
+          "aliases": [
+            "Street poster art"
+          ],
+          "searchKeywords": [
+            "Street poster art"
+          ]
+        },
+        "pt-br": {
+          "name": "Fazer arte de rua",
+          "description": "Criar cartazes para conversar com a cidade.",
+          "aliases": [
+            "Lambe-lambe"
+          ],
+          "searchKeywords": [
+            "Lambe-lambe"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080103000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Clowns — All topics > Arts and Humanities > Performing Arts > Circus Arts > Clowns",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080103000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "expertise",
+        "looking-for",
+        "offering",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Clowns",
+          "description": "Explore humor and presence together.",
+          "aliases": [
+            "Clown practice"
+          ],
+          "searchKeywords": [
+            "Clown practice"
+          ]
+        },
+        "pt-br": {
+          "name": "Palhaços",
+          "description": "Explorar humor e presença em grupo.",
+          "aliases": [
+            "Vivência de clown"
+          ],
+          "searchKeywords": [
+            "Vivência de clown"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Photography — All topics > Arts and Humanities > Art > Photography",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26",
+        "BR-DAORA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photography",
+          "description": "Discover new views of the city.",
+          "aliases": [
+            "Smartphone photography",
+            "Drone photography"
+          ],
+          "searchKeywords": [
+            "Smartphone photography",
+            "Drone photography"
+          ]
+        },
+        "pt-br": {
+          "name": "Fotografia",
+          "description": "Descobrir outros olhares sobre a cidade.",
+          "aliases": [
+            "Fotografia de celular",
+            "Fotografia com drone"
+          ],
+          "searchKeywords": [
+            "Fotografia de celular",
+            "Fotografia com drone"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:upcycling",
+      "type": "I",
+      "englishName": "Upcycling",
+      "canonicalDefinition": "Upcycling: Give old materials new uses.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe"
+      ],
+      "mappingReason": "Source-backed upcycling describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "localized": {
+        "en": {
+          "name": "Upcycling",
+          "description": "Turn used denim into new pieces.",
+          "aliases": [
+            "Denim upcycling"
+          ],
+          "searchKeywords": [
+            "Denim upcycling"
+          ]
+        },
+        "pt-br": {
+          "name": "Upcycling de jeans",
+          "description": "Transformar jeans usados em novas peças.",
+          "aliases": [],
+          "searchKeywords": [
+            "Upcycling de jeans"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030703000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Embroidery — All topics > Recreation and Travel > Crafts > Needlework > Embroidery",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030703000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Embroidery",
+          "description": "Stitch images and exchange techniques.",
+          "aliases": [
+            "Free embroidery"
+          ],
+          "searchKeywords": [
+            "Free embroidery"
+          ]
+        },
+        "pt-br": {
+          "name": "Bordado",
+          "description": "Bordar imagens e compartilhar técnicas.",
+          "aliases": [
+            "Bordado livre"
+          ],
+          "searchKeywords": [
+            "Bordado livre"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:contemporary-caicara-cooking",
+      "type": "I",
+      "englishName": "Contemporary Caiçara cooking",
+      "canonicalDefinition": "Contemporary Caiçara cooking: Explore coastal flavors with others.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000"
+      ],
+      "mappingReason": "Source-backed contemporary caiçara cooking describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "localized": {
+        "en": {
+          "name": "Contemporary Caiçara cooking",
+          "description": "Explore coastal flavors with others.",
+          "aliases": [],
+          "searchKeywords": [
+            "Contemporary Caiçara cooking"
+          ]
+        },
+        "pt-br": {
+          "name": "Cozinha caiçara contemporânea",
+          "description": "Experimentar sabores do litoral em companhia.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cozinha caiçara contemporânea"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-mocktails",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make Mocktails — Food & Drink → Dining & Drinks → Make Mocktails",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:make-mocktails"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "exploring",
+        "expressing",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SENAC26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make Mocktails",
+          "description": "Create drinks and share combinations.",
+          "aliases": [
+            "Alcohol-free mixology"
+          ],
+          "searchKeywords": [
+            "Alcohol-free mixology"
+          ]
+        },
+        "pt-br": {
+          "name": "Fazer coquetéis sem álcool",
+          "description": "Inventar bebidas e compartilhar combinações.",
+          "aliases": [
+            "Coquetelaria sem álcool",
+            "mocktails"
+          ],
+          "searchKeywords": [
+            "Coquetelaria sem álcool",
+            "mocktails"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:podcast-creation",
+      "type": "I",
+      "englishName": "Podcast creation",
+      "canonicalDefinition": "Podcast creation: Record conversations and stories with a distinctive voice.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed podcast creation describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Podcast creation",
+          "description": "Give local stories a shared voice.",
+          "aliases": [
+            "Community podcasting"
+          ],
+          "searchKeywords": [
+            "Community podcasting"
+          ]
+        },
+        "pt-br": {
+          "name": "Podcast de quebrada",
+          "description": "Dar voz a histórias do território.",
+          "aliases": [
+            "podcast"
+          ],
+          "searchKeywords": [
+            "Podcast de quebrada",
+            "podcast"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40100800000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Video Production — All topics > Media and Entertainment > Television > Video Production",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40100800000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26",
+        "BR-BREGA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Video Production",
+          "description": "Create stories for social platforms.",
+          "aliases": [
+            "Short-video creation",
+            "Music-video collaboration"
+          ],
+          "searchKeywords": [
+            "Short-video creation",
+            "Music-video collaboration"
+          ]
+        },
+        "pt-br": {
+          "name": "Produção de vídeos",
+          "description": "Criar narrativas para compartilhar nas redes.",
+          "aliases": [
+            "Vídeos curtos",
+            "Produção de videoclipes"
+          ],
+          "searchKeywords": [
+            "Vídeos curtos",
+            "Produção de videoclipes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070401000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "DJs — All topics > Media and Entertainment > Music > Industry > DJs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070401000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "creating",
+        "collaborating",
+        "networking"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26",
+        "BR-CRJ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "DJs",
+          "description": "Mix music and exchange influences.",
+          "aliases": [
+            "DJ mixing",
+            "Women DJ communities"
+          ],
+          "searchKeywords": [
+            "DJ mixing",
+            "Women DJ communities"
+          ]
+        },
+        "pt-br": {
+          "name": "DJs",
+          "description": "Misturar músicas e trocar referências.",
+          "aliases": [
+            "DJ na prática",
+            "DJ",
+            "Mulheres DJs"
+          ],
+          "searchKeywords": [
+            "DJ na prática",
+            "Mulheres DJs",
+            "DJ"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070709000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Composition — All topics > Media and Entertainment > Music > Reference and Resources > Composition",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070709000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Composition",
+          "description": "Combine samples, loops and ideas.",
+          "aliases": [
+            "Beat making"
+          ],
+          "searchKeywords": [
+            "Beat making"
+          ]
+        },
+        "pt-br": {
+          "name": "Composição",
+          "description": "Combinar samples, loops e ideias.",
+          "aliases": [
+            "Produção de beats"
+          ],
+          "searchKeywords": [
+            "Produção de beats"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20060100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Audio — All topics > Computers and Internet > Multimedia and Design > Audio",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20060100000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Audio",
+          "description": "Create soundscapes for games.",
+          "aliases": [
+            "Game sound design"
+          ],
+          "searchKeywords": [
+            "Game sound design"
+          ]
+        },
+        "pt-br": {
+          "name": "Áudio",
+          "description": "Criar atmosferas sonoras para jogos.",
+          "aliases": [
+            "Som para games"
+          ],
+          "searchKeywords": [
+            "Som para games"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011008000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Illustration — All topics > Arts and Humanities > Art > Visual Arts > Illustration",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011008000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Illustration",
+          "description": "Draw playable worlds and characters.",
+          "aliases": [
+            "Game illustration"
+          ],
+          "searchKeywords": [
+            "Game illustration"
+          ]
+        },
+        "pt-br": {
+          "name": "Ilustração",
+          "description": "Desenhar mundos e personagens jogáveis.",
+          "aliases": [
+            "Ilustração para games"
+          ],
+          "searchKeywords": [
+            "Ilustração para games"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20070000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Programming — All topics > Computers and Internet > Programming",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Programming",
+          "description": "Explore coding with AI tools.",
+          "aliases": [
+            "AI-assisted coding"
+          ],
+          "searchKeywords": [
+            "AI-assisted coding"
+          ]
+        },
+        "pt-br": {
+          "name": "Programação",
+          "description": "Explorar programação com ferramentas de IA.",
+          "aliases": [
+            "Programar com IA"
+          ],
+          "searchKeywords": [
+            "Programar com IA"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-event-making",
+      "type": "I",
+      "englishName": "Community event creation",
+      "canonicalDefinition": "Planning, producing, hosting or proposing shared cultural and social events, whether one-off or recurring.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club",
+        "oz:activity:organize-a-block-party"
+      ],
+      "mappingReason": "Making or hosting an event does not require founding a club or using the specific block-party format.",
+      "roleHints": [
+        "organizing",
+        "collaborating",
+        "creating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-DAORA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Community event creation",
+          "description": "Create cultural events and projects.",
+          "aliases": [
+            "Cultural event production"
+          ],
+          "searchKeywords": [
+            "Cultural event production"
+          ]
+        },
+        "pt-br": {
+          "name": "Produção cultural",
+          "description": "Construir encontros e projetos culturais.",
+          "aliases": [],
+          "searchKeywords": [
+            "Produção cultural"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:passinho-dance",
+      "type": "I",
+      "englishName": "Passinho",
+      "canonicalDefinition": "Share steps and neighborhood expression. Named dance practice: Passinho.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Passinho",
+          "description": "Share steps and neighborhood expression.",
+          "aliases": [
+            "Passinho dance"
+          ],
+          "searchKeywords": [
+            "Passinho dance"
+          ]
+        },
+        "pt-br": {
+          "name": "Passinho",
+          "description": "Compartilhar passos e expressão da quebrada.",
+          "aliases": [],
+          "searchKeywords": [
+            "Passinho"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:forro-dancing",
+      "type": "I",
+      "englishName": "Forró",
+      "canonicalDefinition": "Find company for forró dancing. Named dance practice: Forró.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Forró",
+          "description": "Find company for forró dancing.",
+          "aliases": [
+            "Forró dancing"
+          ],
+          "searchKeywords": [
+            "Forró dancing"
+          ]
+        },
+        "pt-br": {
+          "name": "Forró em grupo",
+          "description": "Encontrar companhia para dançar forró.",
+          "aliases": [
+            "forró"
+          ],
+          "searchKeywords": [
+            "Forró em grupo",
+            "forró"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011007000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Graffiti — All topics > Arts and Humanities > Art > Visual Arts > Graffiti",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011007000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Graffiti",
+          "description": "Create images in dialogue with the city.",
+          "aliases": [
+            "Graffiti creation"
+          ],
+          "searchKeywords": [
+            "Graffiti creation"
+          ]
+        },
+        "pt-br": {
+          "name": "Grafite",
+          "description": "Criar imagens em diálogo com a cidade.",
+          "aliases": [],
+          "searchKeywords": [
+            "Grafite"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:drag-performance",
+      "type": "I",
+      "englishName": "Drag performance",
+      "canonicalDefinition": "Creating and performing expressive characters through drag as a stage and community art.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080000000000000",
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Drag performance",
+          "description": "Explore character, gender and stage presence.",
+          "aliases": [],
+          "searchKeywords": [
+            "Drag performance"
+          ]
+        },
+        "pt-br": {
+          "name": "Arte drag",
+          "description": "Explorar personagem, gênero e presença cênica.",
+          "aliases": [
+            "drag queen"
+          ],
+          "searchKeywords": [
+            "Arte drag",
+            "drag queen"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "type": "I",
+      "englishName": "Expressive makeup",
+      "canonicalDefinition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70020300000000000",
+        "oz:od:50080000000000000"
+      ],
+      "mappingReason": "Creative application and character expression are distinct from the existing cosmetics product category. Stage use is one context, not a condition of participation.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Expressive makeup",
+          "description": "Use color and faces for expression.",
+          "aliases": [
+            "Creative makeup"
+          ],
+          "searchKeywords": [
+            "Creative makeup"
+          ]
+        },
+        "pt-br": {
+          "name": "Maquiagem artística",
+          "description": "Usar cor e rosto como expressão.",
+          "aliases": [],
+          "searchKeywords": [
+            "Maquiagem artística"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60020701000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Climate Change — All topics > Science and Education > Earth Sciences > Meteorology > Climate Change",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Science & Research",
+      "groupId": "l2:learning-ideas:science-research",
+      "existingIdsReviewed": [
+        "oz:od:60020701000000000"
+      ],
+      "mappingReason": "Collaborative contemporary climate learning/action placed under Climate Change; no proprietary workshop material reproduced.",
+      "roleHints": [
+        "learning",
+        "debating",
+        "expertise",
+        "opinions",
+        "organizing",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Climate Change",
+          "description": "Develop local responses to environmental challenges.",
+          "aliases": [
+            "Youth climate action"
+          ],
+          "searchKeywords": [
+            "Youth climate action"
+          ]
+        },
+        "pt-br": {
+          "name": "Mudanças climáticas",
+          "description": "Construir respostas locais para desafios ambientais.",
+          "aliases": [
+            "Juventude climática"
+          ],
+          "searchKeywords": [
+            "Juventude climática"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011010006000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Video Art — All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Video Art",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010006000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Video Art",
+          "description": "Transform surfaces through projected imagery.",
+          "aliases": [
+            "Projection mapping"
+          ],
+          "searchKeywords": [
+            "Projection mapping"
+          ]
+        },
+        "pt-br": {
+          "name": "Videoarte",
+          "description": "Transformar superfícies com imagem projetada.",
+          "aliases": [
+            "Projeção mapeada"
+          ],
+          "searchKeywords": [
+            "Projeção mapeada"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70040000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Food and Drink — All topics > Shopping and Lifestyle > Food and Drink",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040000000000000"
+      ],
+      "mappingReason": "Food is the existing shared subject; regional copy records the specific contemporary discussion context.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "learning",
+        "expertise",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CRJ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Food and Drink",
+          "description": "Discuss belonging through food.",
+          "aliases": [
+            "Food and identity"
+          ],
+          "searchKeywords": [
+            "Food and identity"
+          ]
+        },
+        "pt-br": {
+          "name": "Comidas e bebidas",
+          "description": "Conversar sobre pertencimento a partir da comida.",
+          "aliases": [
+            "Comida e identidade"
+          ],
+          "searchKeywords": [
+            "Comida e identidade"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Running — All topics > Sports > Other Sports > Running",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090900000000000"
+      ],
+      "mappingReason": "A social participation form of existing Running; retain local community expression.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "organizing",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-ENCONTRO26",
+        "BR-TIKTOK26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Running",
+          "description": "Run and talk at a shared pace.",
+          "aliases": [
+            "Social running clubs"
+          ],
+          "searchKeywords": [
+            "Social running clubs"
+          ]
+        },
+        "pt-br": {
+          "name": "Corrida",
+          "description": "Correr e conversar no mesmo ritmo.",
+          "aliases": [
+            "Crew de corrida",
+            "Corrida em grupo",
+            "grupo de corrida",
+            "run club",
+            "running"
+          ],
+          "searchKeywords": [
+            "Crew de corrida",
+            "Corrida em grupo",
+            "grupo de corrida",
+            "run club",
+            "running"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Cycling — All topics > Sports > Other Sports > Cycling",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090300000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-ENCONTRO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cycling",
+          "description": "Cycle with music and company.",
+          "aliases": [
+            "Indoor cycling"
+          ],
+          "searchKeywords": [
+            "Indoor cycling"
+          ]
+        },
+        "pt-br": {
+          "name": "Ciclismo",
+          "description": "Pedalar com música e companhia.",
+          "aliases": [
+            "Pedal indoor"
+          ],
+          "searchKeywords": [
+            "Pedal indoor"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:beach-tennis",
+      "type": "I",
+      "englishName": "Beach tennis",
+      "canonicalDefinition": "Playing beach tennis on sand with partners or a recreational group.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:activity:compete-in-a-friendly-challenge"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-ENCONTRO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "localized": {
+        "en": {
+          "name": "Beach tennis",
+          "description": "Play on sand and meet partners.",
+          "aliases": [],
+          "searchKeywords": [
+            "Beach tennis"
+          ]
+        },
+        "pt-br": {
+          "name": "Beach tennis",
+          "description": "Jogar na areia e conhecer parceiros.",
+          "aliases": [],
+          "searchKeywords": [
+            "Beach tennis"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:coffee-rave",
+      "type": "I",
+      "englishName": "Coffee raves",
+      "canonicalDefinition": "Coffee raves: Dance at daytime coffee parties.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Source-backed coffee raves describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-ENCONTRO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Coffee raves",
+          "description": "Dance at daytime coffee gatherings.",
+          "aliases": [
+            "Coffee dance parties"
+          ],
+          "searchKeywords": [
+            "Coffee dance parties"
+          ]
+        },
+        "pt-br": {
+          "name": "Coffee party",
+          "description": "Dançar de dia em encontros com café.",
+          "aliases": [
+            "coffee rave"
+          ],
+          "searchKeywords": [
+            "Coffee party",
+            "coffee rave"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:alcohol-free-social-partying",
+      "type": "I",
+      "englishName": "Alcohol-free socializing",
+      "canonicalDefinition": "Enjoying parties, gatherings and other social outings where drinking alcohol is not part of the plan.",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "groupId": "l2:health-wellbeing:emotional-wellbeing",
+      "existingIdsReviewed": [
+        "oz:activity:spend-an-evening-offline"
+      ],
+      "mappingReason": "Source-backed alcohol-free social partying describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "experiences",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-ENCONTRO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 15,
+      "group": "Emotional Wellbeing",
+      "localized": {
+        "en": {
+          "name": "Alcohol-free socializing",
+          "description": "Find company for alcohol-free outings.",
+          "aliases": [],
+          "searchKeywords": [
+            "Alcohol-free socializing"
+          ]
+        },
+        "pt-br": {
+          "name": "Rolê sem álcool",
+          "description": "Encontrar companhia para sair sem beber.",
+          "aliases": [
+            "rolê sóbrio"
+          ],
+          "searchKeywords": [
+            "Rolê sem álcool",
+            "rolê sóbrio"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:read-poetry-aloud",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Read Poetry Aloud — Arts & Culture → Film, Books & Stories → Read Poetry Aloud",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:read-poetry-aloud"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "experiences",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SLAM26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Read Poetry Aloud",
+          "description": "Perform original poetry and hear others.",
+          "aliases": [
+            "Poetry slam"
+          ],
+          "searchKeywords": [
+            "Poetry slam"
+          ]
+        },
+        "pt-br": {
+          "name": "Ler poesia em voz alta",
+          "description": "Apresentar poesia autoral e escutar outras vozes.",
+          "aliases": [
+            "Slam",
+            "poetry slam"
+          ],
+          "searchKeywords": [
+            "Slam",
+            "poetry slam"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Poetry — All topics > Arts and Humanities > Literature > Poetry",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "connecting",
+        "opinions",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SLAM26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Poetry",
+          "description": "Create and connect through peripheral experiences.",
+          "aliases": [
+            "Peripheral poetry communities"
+          ],
+          "searchKeywords": [
+            "Peripheral poetry communities"
+          ]
+        },
+        "pt-br": {
+          "name": "Poesia",
+          "description": "Criar e conversar a partir da periferia.",
+          "aliases": [
+            "Poesia periférica"
+          ],
+          "searchKeywords": [
+            "Poesia periférica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070808000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Rap — All topics > Media and Entertainment > Music > Music Styles > Rap",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070808000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "debating",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-SLAM26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rap",
+          "description": "Share music and contemporary Indigenous perspectives.",
+          "aliases": [
+            "Indigenous-language rap"
+          ],
+          "searchKeywords": [
+            "Indigenous-language rap"
+          ]
+        },
+        "pt-br": {
+          "name": "Rap",
+          "description": "Compartilhar música e perspectivas indígenas atuais.",
+          "aliases": [
+            "Rap indígena"
+          ],
+          "searchKeywords": [
+            "Rap indígena"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fandom-community",
+      "type": "I",
+      "englishName": "Fandom communities",
+      "canonicalDefinition": "Social identification and connection through a shared cultural enthusiasm or fictional world, across media and fan practices.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Broad fan pursuits cover more than anime and manga. Reuse the shared fandom-community meaning; retain locally specific otaku communities separately.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-PERIFA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Fandom communities",
+          "description": "Connect through geek life in peripheral communities.",
+          "aliases": [
+            "Peripheral geek communities"
+          ],
+          "searchKeywords": [
+            "Peripheral geek communities"
+          ]
+        },
+        "pt-br": {
+          "name": "Geek de quebrada",
+          "description": "Encontrar afinidade geek a partir da periferia.",
+          "aliases": [
+            "nerd de quebrada"
+          ],
+          "searchKeywords": [
+            "Geek de quebrada",
+            "nerd de quebrada"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:content-creation",
+      "type": "I",
+      "englishName": "Content creation",
+      "canonicalDefinition": "Content creation: Make digital content and exchange ideas and practices.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed content creation describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-PERIFA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Content creation",
+          "description": "Share projects and digital creation experiences.",
+          "aliases": [
+            "Women content creators"
+          ],
+          "searchKeywords": [
+            "Women content creators"
+          ]
+        },
+        "pt-br": {
+          "name": "Mulheres criadoras",
+          "description": "Compartilhar projetos e experiências de criação digital.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mulheres criadoras"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80110000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Soccer — All topics > Sports > Soccer",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80110000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-PERIFA24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Soccer",
+          "description": "Play and follow neighborhood amateur football.",
+          "aliases": [
+            "Neighborhood amateur football"
+          ],
+          "searchKeywords": [
+            "Neighborhood amateur football"
+          ]
+        },
+        "pt-br": {
+          "name": "Futebol",
+          "description": "Jogar e acompanhar o futebol dos bairros.",
+          "aliases": [
+            "Futebol de várzea"
+          ],
+          "searchKeywords": [
+            "Futebol de várzea"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:work-life-balance",
+      "type": "I",
+      "englishName": "Work–life balance",
+      "canonicalDefinition": "Exploring the place of work alongside personal life, relationships and time away from work; boundaries and arrangements may differ.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TRABALHO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Work–life balance",
+          "description": "Exchange ways to protect personal time.",
+          "aliases": [
+            "Work-life balance"
+          ],
+          "searchKeywords": [
+            "Work-life balance"
+          ]
+        },
+        "pt-br": {
+          "name": "Equilíbrio entre trabalho e vida",
+          "description": "Trocar estratégias para preservar tempo pessoal.",
+          "aliases": [],
+          "searchKeywords": [
+            "Equilíbrio entre trabalho e vida"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:career-skills-learning",
+      "type": "I",
+      "englishName": "Learning skills for work",
+      "canonicalDefinition": "Learning and developing skills for work with peers, without promising employment or income outcomes.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TRABALHO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Learning skills for work",
+          "description": "Share routes toward professional development.",
+          "aliases": [
+            "Career learning"
+          ],
+          "searchKeywords": [
+            "Career learning"
+          ]
+        },
+        "pt-br": {
+          "name": "Aprendizado de carreira",
+          "description": "Compartilhar caminhos de desenvolvimento profissional.",
+          "aliases": [],
+          "searchKeywords": [
+            "Aprendizado de carreira"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60050303001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Artificial intelligence — All topics > Science and Education > Exact Sciences > Mathematics and Computing > Computer Science > Artificial intelligence",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Science & Research",
+      "groupId": "l2:learning-ideas:science-research",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "debating",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TRABALHO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Artificial intelligence",
+          "description": "Explore tools and discuss workplace uses.",
+          "aliases": [
+            "AI at work"
+          ],
+          "searchKeywords": [
+            "AI at work"
+          ]
+        },
+        "pt-br": {
+          "name": "Inteligência artificial",
+          "description": "Experimentar ferramentas e discutir usos profissionais.",
+          "aliases": [
+            "IA no trabalho"
+          ],
+          "searchKeywords": [
+            "IA no trabalho"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60110302000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Financial Planning — All topics > Science and Education > Social Sciences > Management > Financial Planning",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:od:60110302000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "experiences",
+        "seek-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TRABALHO26",
+        "BR-BREGA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Financial Planning",
+          "description": "Discuss plans and realistic budgets.",
+          "aliases": [
+            "Financial stability aspirations",
+            "Everyday financial literacy"
+          ],
+          "searchKeywords": [
+            "Financial stability aspirations",
+            "Everyday financial literacy"
+          ]
+        },
+        "pt-br": {
+          "name": "Planejamento financeiro",
+          "description": "Conversar sobre planos e orçamento possível.",
+          "aliases": [
+            "Estabilidade financeira",
+            "Educação financeira cotidiana"
+          ],
+          "searchKeywords": [
+            "Estabilidade financeira",
+            "Educação financeira cotidiana"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:10050000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Jobs and Careers — All topics > Business > Jobs and Careers",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:od:10050000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "networking",
+        "seek-help",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TRABALHO26",
+        "BR-BREGA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jobs and Careers",
+          "description": "Share what makes work meaningful.",
+          "aliases": [
+            "Meaningful work",
+            "Creative earning strategies"
+          ],
+          "searchKeywords": [
+            "Meaningful work",
+            "Creative earning strategies"
+          ]
+        },
+        "pt-br": {
+          "name": "Empregos e carreiras",
+          "description": "Compartilhar o que dá sentido ao trabalho.",
+          "aliases": [
+            "Trabalho com propósito",
+            "Monetização criativa"
+          ],
+          "searchKeywords": [
+            "Trabalho com propósito",
+            "Monetização criativa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:spend-an-evening-offline",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Spend an Evening Offline — People & Relationships → Connections & Friendship → Spend an Evening Offline",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:spend-an-evening-offline"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "connecting",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-OFFLINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Spend an Evening Offline",
+          "description": "Share interests away from screens.",
+          "aliases": [
+            "Offline hobbies"
+          ],
+          "searchKeywords": [
+            "Offline hobbies"
+          ]
+        },
+        "pt-br": {
+          "name": "Passar uma noite desconectado",
+          "description": "Compartilhar interesses com menos tempo de tela.",
+          "aliases": [
+            "Hobbies fora das telas"
+          ],
+          "searchKeywords": [
+            "Hobbies fora das telas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:explore-a-career-change",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Explore a Career Change — Work & Money → Careers & Work Life → Explore a Career Change",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-career-change"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "exploring",
+        "answers",
+        "experiences",
+        "looking-for",
+        "networking",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-OFFLINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Explore a Career Change",
+          "description": "Exchange experiences across different career paths.",
+          "aliases": [
+            "Multiple career paths"
+          ],
+          "searchKeywords": [
+            "Multiple career paths"
+          ]
+        },
+        "pt-br": {
+          "name": "Explorar uma mudança de carreira",
+          "description": "Trocar experiências entre diferentes percursos profissionais.",
+          "aliases": [
+            "Múltiplas carreiras"
+          ],
+          "searchKeywords": [
+            "Múltiplas carreiras"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anime-fandom",
+      "type": "I",
+      "englishName": "Anime fandom",
+      "canonicalDefinition": "Anime screenings: Watch anime together.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed anime screenings describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-OFFLINE25",
+        "BR-TIKTOK26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Anime fandom",
+          "description": "Discuss Japanese animation and favorites.",
+          "aliases": [],
+          "searchKeywords": [
+            "Anime fandom"
+          ]
+        },
+        "pt-br": {
+          "name": "Fãs de anime",
+          "description": "Conversar sobre animação japonesa e favoritos.",
+          "aliases": [
+            "anime"
+          ],
+          "searchKeywords": [
+            "Fãs de anime",
+            "anime"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:manga-readers",
+      "type": "I",
+      "englishName": "Manga",
+      "canonicalDefinition": "Manga readers: Discuss manga and their fictional worlds.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed manga readers describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-OFFLINE25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Manga",
+          "description": "Exchange manga reading discoveries.",
+          "aliases": [
+            "Manga fandom"
+          ],
+          "searchKeywords": [
+            "Manga fandom"
+          ]
+        },
+        "pt-br": {
+          "name": "Fãs de mangá",
+          "description": "Trocar leituras e descobertas de mangá.",
+          "aliases": [
+            "mangá"
+          ],
+          "searchKeywords": [
+            "Fãs de mangá",
+            "mangá"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Video Games — All topics > Media and Entertainment > Games and Humor > Video Games",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040900000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-OFFLINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Video Games",
+          "description": "Connect through games and gaming culture.",
+          "aliases": [
+            "Gamer identity"
+          ],
+          "searchKeywords": [
+            "Gamer identity"
+          ]
+        },
+        "pt-br": {
+          "name": "Videogames",
+          "description": "Conectar por jogos e cultura gamer.",
+          "aliases": [
+            "Identidade gamer",
+            "gamer"
+          ],
+          "searchKeywords": [
+            "Identidade gamer",
+            "gamer"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030701000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Crochet — All topics > Recreation and Travel > Crafts > Needlework > Crochet",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030701000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TIKTOK26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Crochet",
+          "description": "Make pieces and exchange crafting techniques.",
+          "aliases": [],
+          "searchKeywords": [
+            "Crochet"
+          ]
+        },
+        "pt-br": {
+          "name": "Crochê",
+          "description": "Fazer peças e trocar técnicas manuais.",
+          "aliases": [],
+          "searchKeywords": [
+            "Crochê"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:booktok-community",
+      "type": "I",
+      "englishName": "BookTok",
+      "canonicalDefinition": "BookTok community: Share reading recommendations and enthusiasm through short videos.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Source-backed booktok community describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TIKTOK26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "BookTok",
+          "description": "Exchange reading discoveries and recommendations.",
+          "aliases": [
+            "BookTok reading communities"
+          ],
+          "searchKeywords": [
+            "BookTok reading communities"
+          ]
+        },
+        "pt-br": {
+          "name": "BookTok Brasil",
+          "description": "Trocar leituras e conversar sobre recomendações.",
+          "aliases": [
+            "booktokbrasil"
+          ],
+          "searchKeywords": [
+            "BookTok Brasil",
+            "booktokbrasil"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90110700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Travel Tips — All topics > Recreation and Travel > Travel Agencies and Information > Travel Tips",
+      "categoryId": "oz:l1:mainstream:travel-places",
+      "categoryIndex": 6,
+      "group": "Trips & Destinations",
+      "groupId": "l2:travel-places:trips-destinations",
+      "existingIdsReviewed": [
+        "oz:od:90110700000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "answers",
+        "experiences",
+        "expertise",
+        "seek-help",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-TIKTOK26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Travel Tips",
+          "description": "Share routes and travel experiences.",
+          "aliases": [
+            "Peer travel planning"
+          ],
+          "searchKeywords": [
+            "Peer travel planning"
+          ]
+        },
+        "pt-br": {
+          "name": "Dicas de viagem",
+          "description": "Compartilhar roteiros e experiências de viagem.",
+          "aliases": [],
+          "searchKeywords": [
+            "Dicas de viagem"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080200000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Dance — All topics > Arts and Humanities > Performing Arts > Dance",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Arts and Humanities > Performing Arts > Dance. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for",
+        "learning",
+        "expressing",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-CHARME26",
+        "BR-SAMBAROCK26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Dance",
+          "description": "Share steps and Black music together.",
+          "aliases": [
+            "Charme dancing",
+            "Samba-rock dancing"
+          ],
+          "searchKeywords": [
+            "Charme dancing",
+            "Samba-rock dancing"
+          ]
+        },
+        "pt-br": {
+          "name": "Dança",
+          "description": "Compartilhar passos e música negra em grupo.",
+          "aliases": [
+            "Dança charme",
+            "black charme",
+            "Samba-rock",
+            "samba rock"
+          ],
+          "searchKeywords": [
+            "Dança charme",
+            "Samba-rock",
+            "black charme",
+            "samba rock"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:brega-funk-culture",
+      "type": "I",
+      "englishName": "Brega-funk culture",
+      "canonicalDefinition": "Contemporary music and creative expression around Pernambuco brega-funk, including community production and participation.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806003000000",
+        "oz:od:40070804000000000"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-BREGA25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Brega-funk culture",
+          "description": "Share music and expression from Pernambuco's scene.",
+          "aliases": [],
+          "searchKeywords": [
+            "Brega-funk culture"
+          ]
+        },
+        "pt-br": {
+          "name": "Brega funk",
+          "description": "Compartilhar música e expressão da cena pernambucana.",
+          "aliases": [
+            "bregafunk"
+          ],
+          "searchKeywords": [
+            "Brega funk",
+            "bregafunk"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:10100900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Marketing — All topics > Business > Services > Marketing",
+      "categoryId": "oz:l1:mainstream:help-services",
+      "categoryIndex": 1,
+      "group": "Professional Help",
+      "groupId": "l2:help-services:professional-help",
+      "existingIdsReviewed": [
+        "oz:od:10100900000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Business > Services > Marketing. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "expertise",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-BREGA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Marketing",
+          "description": "Discuss presenting projects and artistic identity.",
+          "aliases": [
+            "Creative personal branding",
+            "Digital marketing collaboration"
+          ],
+          "searchKeywords": [
+            "Creative personal branding",
+            "Digital marketing collaboration"
+          ]
+        },
+        "pt-br": {
+          "name": "Marketing",
+          "description": "Conversar sobre apresentar projetos e identidade artística.",
+          "aliases": [
+            "Marca pessoal criativa",
+            "Marketing digital colaborativo"
+          ],
+          "searchKeywords": [
+            "Marca pessoal criativa",
+            "Marketing digital colaborativo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drums and Percussion — All topics > Media and Entertainment > Music > Instruments > Drums and Percussion",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Instruments > Drums and Percussion. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-BAHIA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drums and Percussion",
+          "description": "Share rhythms and learn to play together.",
+          "aliases": [
+            "Group percussion"
+          ],
+          "searchKeywords": [
+            "Group percussion"
+          ]
+        },
+        "pt-br": {
+          "name": "Bateria e percussão",
+          "description": "Compartilhar ritmos e aprender a tocar juntos.",
+          "aliases": [
+            "Percussão em grupo"
+          ],
+          "searchKeywords": [
+            "Percussão em grupo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010200000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Ethnic Groups — All topics > Society and Culture > Cultures and Groups > Ethnic Groups",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75010200000000000"
+      ],
+      "mappingReason": "Contemporary Afro-Brazilian cultural identity is a contextual placement within Ethnic Groups; do not substitute the African American identity.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "exploring",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-BAHIA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ethnic Groups",
+          "description": "Discuss roots, expression and belonging.",
+          "aliases": [
+            "Afro-Brazilian identity"
+          ],
+          "searchKeywords": [
+            "Afro-Brazilian identity"
+          ]
+        },
+        "pt-br": {
+          "name": "Grupos étnicos",
+          "description": "Conversar sobre raízes, expressão e pertencimento.",
+          "aliases": [
+            "Identidade afro-brasileira"
+          ],
+          "searchKeywords": [
+            "Identidade afro-brasileira"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-cultural-tradition",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Cultural Tradition — Community & Causes → Community & Belonging → Share a Cultural Tradition",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-cultural-tradition"
+      ],
+      "mappingReason": "A documented living arts procession shares cultural expression publicly; participation is supported without requiring event organisation.",
+      "roleHints": [
+        "experiences",
+        "expressing",
+        "connecting",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-BAHIA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Cultural Tradition",
+          "description": "Bring collective creations into public gatherings.",
+          "aliases": [
+            "Community arts processions"
+          ],
+          "searchKeywords": [
+            "Community arts processions"
+          ]
+        },
+        "pt-br": {
+          "name": "Compartilhar uma tradição cultural",
+          "description": "Levar criações coletivas para um encontro na rua.",
+          "aliases": [
+            "Cortejo artístico"
+          ],
+          "searchKeywords": [
+            "Cortejo artístico"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  ]
+}

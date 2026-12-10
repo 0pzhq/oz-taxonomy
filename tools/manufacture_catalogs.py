@@ -316,8 +316,11 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
                   "sha256": source_manifest["catalogs"][src_catalog]["locales"]["en"]["fullSha256"],
                   "taxonomyRevision": config["sourceRevision"],
                   "provenance": indexes[src_catalog]["releaseManifest"]}
+        global_config = {**config,
+                         "release": config.get("globalRelease", config["release"]),
+                         "publishedAt": config.get("globalPublishedAt", config["publishedAt"])}
         entry, manifest = publish_catalog(
-            output, config, catalog_id=("oz.catalog.navigator.mainstream" if kind == "mainstream" else "oz.catalog.global.anything"),
+            output, global_config, catalog_id=("oz.catalog.navigator.mainstream" if kind == "mainstream" else "oz.catalog.global.anything"),
             name=name, kind=kind, path="global/" + kind, editions=editions, source=source,
             description=("The approved global discovery vocabulary." if kind == "mainstream" else "Additional Topics from MASTER beyond MAINSTREAM."))
         registry["catalogs"].append(entry)

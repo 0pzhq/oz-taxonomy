@@ -1,12 +1,14 @@
 {
-  "release": "OZ-CATALOG-002",
-  "generation": 2026121001,
-  "publishedAt": "2026-12-10T00:00:00Z",
+  "release": "OZ-CATALOG-003",
+  "generation": 2026121003,
+  "publishedAt": "2026-12-10T18:00:00Z",
   "sourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
   "registryId": "oz.catalogs.public",
   "publisher": {
     "id": "0pzhq",
     "name": "0PZ",
     "provenance": "https://github.com/0pzhq/oz-taxonomy"
-  }
+  },
+  "globalRelease": "OZ-CATALOG-002",
+  "globalPublishedAt": "2026-12-10T00:00:00Z"
 }

@@ -1,0 +1,309 @@
+{
+  "schema": "oz.taxonomy.canonical-additions.v1",
+  "authority": "0pzhq/oz-taxonomy",
+  "decision": "OZ-CATALOG-002",
+  "sourceCommit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+  "scope": "Governed regional extension to the pinned MASTER; merged into a future MASTER release through the same stable canonical IDs.",
+  "review": {
+    "authorization": "Founder-authorized OZ-CATALOG-002 regional manufacturing",
+    "semanticReview": "Two engineering agents reviewed existing IDs, scope equivalence and source provenance.",
+    "nativeHumanReview": "NOT_PERFORMED"
+  },
+  "tombstones": [],
+  "concepts": [
+    {
+      "id": "oz:activity:sing-at-a-noraebang",
+      "type": "A",
+      "canonicalDefinition": "Choose songs and sing together or take turns in a karaoke room.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:sing-a-duet"
+      ],
+      "mappingReason": "A room-based karaoke outing permits solos and groups; it is not equivalent to performing a two-voice duet.",
+      "roleHints": [
+        "companionship",
+        "expressing",
+        "organizing",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K01"
+      ]
+    },
+    {
+      "id": "oz:activity:unwind-at-a-jjimjilbang",
+      "type": "A",
+      "canonicalDefinition": "Spend an unhurried break together in the shared resting areas of a Korean jjimjilbang.",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "groupId": "l2:health-wellbeing:emotional-wellbeing",
+      "existingIdsReviewed": [
+        "act:health-wellbeing:try-a-group-relaxation-session-in-person"
+      ],
+      "mappingReason": "A culturally specific shared bathhouse leisure setting, not a guided relaxation session or a medical treatment.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K02"
+      ]
+    },
+    {
+      "id": "oz:activity:visit-a-fan-birthday-cafe",
+      "type": "A",
+      "canonicalDefinition": "Visit a fan-organized cafe event celebrating an artist's birthday and meet people who share that interest.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles"
+      ],
+      "mappingReason": "A birthday celebration organized by a fandom is an event format, not generic collecting or an ordinary birthday party.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "organizing",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K03"
+      ]
+    },
+    {
+      "id": "oz:activity:join-a-random-play-dance",
+      "type": "A",
+      "canonicalDefinition": "Join in when a familiar song excerpt plays and share the floor with other dancers.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:learn-a-dance",
+        "oz:activity:go-dancing"
+      ],
+      "mappingReason": "Random-play participation is a recognizable event mechanic, distinct from learning choreography or a general dance outing.",
+      "roleHints": [
+        "expressing",
+        "companionship",
+        "connecting",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K04"
+      ]
+    },
+    {
+      "id": "oz:activity:take-four-cut-photo-booth-pictures",
+      "type": "A",
+      "canonicalDefinition": "Choose poses together and make a short strip of pictures in a self-service photo booth.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "A participatory photo-booth session is a specific action, not a second identity for the broad photography interest. Generic wording avoids a commercial brand.",
+      "roleHints": [
+        "companionship",
+        "creating",
+        "expressing",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K05",
+        "K06"
+      ]
+    },
+    {
+      "id": "oz:activity:play-yutnori",
+      "type": "A",
+      "canonicalDefinition": "Make teams and play yutnori, taking turns throwing the sticks and moving pieces around the board.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-board-game-night",
+        "oz:od:40040100000000000"
+      ],
+      "mappingReason": "The specific Korean game has no existing canonical game identity; broad board-game topics are related but not equivalent.",
+      "roleHints": [
+        "companionship",
+        "organizing",
+        "learning",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K06"
+      ]
+    },
+    {
+      "id": "oz:activity:make-and-share-kimchi",
+      "type": "A",
+      "canonicalDefinition": "Prepare kimchi together, share the work and divide the finished food among participants or neighbours.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:swap-homemade-food"
+      ],
+      "mappingReason": "Kimjang combines collective preparation with sharing; trading separately prepared food is not the same activity.",
+      "roleHints": [
+        "collaborating",
+        "learning",
+        "offering",
+        "organizing",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K07",
+        "K08"
+      ]
+    },
+    {
+      "id": "oz:activity:paint-minhwa",
+      "type": "A",
+      "canonicalDefinition": "Learn or practise Korean folk painting and work on a minhwa picture alongside others.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Minhwa is a specific visual-art practice, not equivalent to generic gift making.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K09"
+      ]
+    },
+    {
+      "id": "oz:activity:make-hanji-crafts",
+      "type": "A",
+      "canonicalDefinition": "Use Korean hanji paper to make a craft object and exchange techniques while working together.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:fold-origami",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "The material-based craft includes more than paper folding and need not be a gift; neither existing action is semantically equivalent.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K09"
+      ]
+    },
+    {
+      "id": "oz:activity:try-on-hanbok",
+      "type": "A",
+      "canonicalDefinition": "Try on hanbok together, explore how it is worn and take photos if you wish.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:swap-clothes",
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "Experiencing a specific form of traditional dress is neither clothing exchange nor generic photography.",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "companionship",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K09"
+      ]
+    },
+    {
+      "id": "oz:activity:join-a-templestay",
+      "type": "A",
+      "canonicalDefinition": "Take part in a Korean Buddhist temple's visitor program and share time experiencing its daily routines and culture.",
+      "categoryId": "oz:l1:mainstream:travel-places",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "act:health-wellbeing:try-a-group-relaxation-session-in-person"
+      ],
+      "mappingReason": "A temple-hosted cultural program has a distinct setting and practice; no health benefit or religious commitment is implied.",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "companionship",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K10"
+      ]
+    },
+    {
+      "id": "oz:activity:learn-samulnori",
+      "type": "A",
+      "canonicalDefinition": "Learn the patterns of samulnori and practise coordinating Korean percussion parts with other players.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:play-a-tiny-living-room-concert"
+      ],
+      "mappingReason": "Learning a specific Korean percussion ensemble is not equivalent to putting on a general small concert.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "collaborating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "K11"
+      ]
+    }
+  ]
+}

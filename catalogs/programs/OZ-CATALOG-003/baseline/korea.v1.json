@@ -1,0 +1,1554 @@
+{
+  "schema": "oz-regional-source-1",
+  "catalogId": "oz.catalog.region.kr",
+  "name": {
+    "en": "KOREA",
+    "ko": "한국"
+  },
+  "countryCodes": [
+    "KR"
+  ],
+  "languages": [
+    "en",
+    "ko"
+  ],
+  "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
+  "masterBaseline": {
+    "repository": "0pzhq/oz-taxonomy",
+    "commit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "release": "OZ-ROLE-HINTS-001",
+    "masterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb"
+  },
+  "review": {
+    "sourceResearch": "COMPLETED",
+    "canonicalCollisionCheck": "COMPLETED",
+    "editorialSemanticReview": "COMPLETED_BY_AGENT",
+    "nativeHumanReview": "NOT_PERFORMED",
+    "outstandingItems": [
+      "All 24 Korean labels and original descriptions need a native human tone/idiom pass before claiming native-reviewed status.",
+      "Confirm discoverability and preferred spacing for 생카, 랜덤플레이 댄스, 네 컷 사진, 포카 교환, and 스터디 메이트 with Seoul users.",
+      "No external subject-matter reviewer has approved the cultural descriptions of kimjang, minhwa, hanji, samulnori or Templestay."
+    ]
+  },
+  "rights": {
+    "contentOrigin": "Original functional descriptions authored for OZ; names are cultural terms or preserved MASTER labels.",
+    "sourceReuse": "Facts and bibliography only; no copied source descriptions, source images, lyrics, music, choreography, program posters or logos.",
+    "sourceLicenses": "Per-source assessments record observed licenses or absence of an established reuse grant. No permissive license is inferred merely because a publisher is public."
+  },
+  "items": [
+    {
+      "id": "oz:activity:sing-at-a-noraebang",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Choose songs and sing together or take turns in a karaoke room.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:sing-a-duet"
+      ],
+      "mappingReason": "A room-based karaoke outing permits solos and groups; it is not equivalent to performing a two-voice duet.",
+      "localized": {
+        "en": {
+          "name": "Sing at a Noraebang",
+          "description": "Choose songs and sing together or take turns in a karaoke room.",
+          "aliases": [
+            "noraebang",
+            "karaoke room"
+          ]
+        },
+        "ko": {
+          "name": "노래방에서 함께 노래하기",
+          "description": "노래방에서 곡을 고르고 번갈아 부르거나 함께 노래해요.",
+          "aliases": [
+            "노래방",
+            "노래방 모임"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "expressing",
+        "organizing",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K01"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:unwind-at-a-jjimjilbang",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Spend an unhurried break together in the shared resting areas of a Korean jjimjilbang.",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "categoryIndex": 15,
+      "group": "Emotional Wellbeing",
+      "groupId": "l2:health-wellbeing:emotional-wellbeing",
+      "existingIdsReviewed": [
+        "act:health-wellbeing:try-a-group-relaxation-session-in-person"
+      ],
+      "mappingReason": "A culturally specific shared bathhouse leisure setting, not a guided relaxation session or a medical treatment.",
+      "localized": {
+        "en": {
+          "name": "Unwind at a Jjimjilbang",
+          "description": "Spend an unhurried break together in the shared resting areas of a Korean jjimjilbang.",
+          "aliases": [
+            "jjimjilbang",
+            "Korean bathhouse rest"
+          ]
+        },
+        "ko": {
+          "name": "찜질방에서 쉬기",
+          "description": "찜질방의 공용 휴게 공간에서 함께 느긋하게 쉬어요.",
+          "aliases": [
+            "찜질방",
+            "찜질방 휴식"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K02"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:visit-a-fan-birthday-cafe",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Visit a fan-organized cafe event celebrating an artist's birthday and meet people who share that interest.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles"
+      ],
+      "mappingReason": "A birthday celebration organized by a fandom is an event format, not generic collecting or an ordinary birthday party.",
+      "localized": {
+        "en": {
+          "name": "Visit a Fan Birthday Cafe",
+          "description": "Visit a fan-organized cafe event celebrating an artist's birthday and meet people who share that interest.",
+          "aliases": [
+            "fan birthday cafe",
+            "birthday cafe tour",
+            "saengka"
+          ]
+        },
+        "ko": {
+          "name": "생일 카페 함께 가기",
+          "description": "좋아하는 아티스트의 생일을 기념하는 팬 카페 행사에 가서 같은 관심사를 가진 사람들과 만나요.",
+          "aliases": [
+            "생일 카페",
+            "생일카페",
+            "생카",
+            "생카 투어"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "organizing",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K03"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:join-a-random-play-dance",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Join in when a familiar song excerpt plays and share the floor with other dancers.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:learn-a-dance",
+        "oz:activity:go-dancing"
+      ],
+      "mappingReason": "Random-play participation is a recognizable event mechanic, distinct from learning choreography or a general dance outing.",
+      "localized": {
+        "en": {
+          "name": "Join a Random Play Dance",
+          "description": "Join in when a familiar song excerpt plays and share the floor with other dancers.",
+          "aliases": [
+            "random play dance",
+            "K-pop random dance"
+          ]
+        },
+        "ko": {
+          "name": "랜덤플레이 댄스 참여하기",
+          "description": "익숙한 노래 구간이 나오면 함께 나가 춤추고, 다른 참가자들과 무대를 나눠요.",
+          "aliases": [
+            "랜덤플레이 댄스",
+            "랜덤 플레이 댄스",
+            "랜덤댄스"
+          ]
+        }
+      },
+      "roleHints": [
+        "expressing",
+        "companionship",
+        "connecting",
+        "organizing"
+      ],
+      "sourceIds": [
+        "K04"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:take-four-cut-photo-booth-pictures",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Choose poses together and make a short strip of pictures in a self-service photo booth.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "A participatory photo-booth session is a specific action, not a second identity for the broad photography interest. Generic wording avoids a commercial brand.",
+      "localized": {
+        "en": {
+          "name": "Take Four-Cut Photo Booth Pictures",
+          "description": "Choose poses together and make a short strip of pictures in a self-service photo booth.",
+          "aliases": [
+            "four-cut photos",
+            "photo booth pictures",
+            "four-frame photos"
+          ]
+        },
+        "ko": {
+          "name": "네 컷 사진 찍기",
+          "description": "셀프 사진 부스에서 함께 포즈를 정하고 네 컷 사진으로 추억을 남겨요.",
+          "aliases": [
+            "네 컷 사진",
+            "네컷사진",
+            "셀프 사진 부스"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "creating",
+        "expressing",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K05",
+        "K06"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:play-yutnori",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Make teams and play yutnori, taking turns throwing the sticks and moving pieces around the board.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-board-game-night",
+        "oz:od:40040100000000000"
+      ],
+      "mappingReason": "The specific Korean game has no existing canonical game identity; broad board-game topics are related but not equivalent.",
+      "localized": {
+        "en": {
+          "name": "Play Yutnori",
+          "description": "Make teams and play yutnori, taking turns throwing the sticks and moving pieces around the board.",
+          "aliases": [
+            "yutnori",
+            "yut game"
+          ]
+        },
+        "ko": {
+          "name": "윷놀이 하기",
+          "description": "편을 나눠 윷을 던지고 말을 움직이며 함께 윷놀이를 해요.",
+          "aliases": [
+            "윷놀이",
+            "윷"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "organizing",
+        "learning",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K06"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-and-share-kimchi",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Prepare kimchi together, share the work and divide the finished food among participants or neighbours.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:swap-homemade-food"
+      ],
+      "mappingReason": "Kimjang combines collective preparation with sharing; trading separately prepared food is not the same activity.",
+      "localized": {
+        "en": {
+          "name": "Make and Share Kimchi",
+          "description": "Prepare kimchi together, share the work and divide the finished food among participants or neighbours.",
+          "aliases": [
+            "kimjang",
+            "community kimchi making"
+          ]
+        },
+        "ko": {
+          "name": "김장하고 나누기",
+          "description": "함께 재료를 손질하고 김치를 담가, 참가자나 이웃과 나눠요.",
+          "aliases": [
+            "김장",
+            "김장 나눔",
+            "함께 김치 담그기"
+          ]
+        }
+      },
+      "roleHints": [
+        "collaborating",
+        "learning",
+        "offering",
+        "organizing",
+        "companionship"
+      ],
+      "sourceIds": [
+        "K07",
+        "K08"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:paint-minhwa",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Learn or practise Korean folk painting and work on a minhwa picture alongside others.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Minhwa is a specific visual-art practice, not equivalent to generic gift making.",
+      "localized": {
+        "en": {
+          "name": "Paint Minhwa",
+          "description": "Learn or practise Korean folk painting and work on a minhwa picture alongside others.",
+          "aliases": [
+            "minhwa",
+            "Korean folk painting"
+          ]
+        },
+        "ko": {
+          "name": "민화 그리기",
+          "description": "민화의 소재와 색을 배우거나 연습하며 함께 그림을 그려요.",
+          "aliases": [
+            "민화",
+            "민화 채색",
+            "민화 그리기"
+          ]
+        }
+      },
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship"
+      ],
+      "sourceIds": [
+        "K09"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-hanji-crafts",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Use Korean hanji paper to make a craft object and exchange techniques while working together.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:fold-origami",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "The material-based craft includes more than paper folding and need not be a gift; neither existing action is semantically equivalent.",
+      "localized": {
+        "en": {
+          "name": "Make Hanji Crafts",
+          "description": "Use Korean hanji paper to make a craft object and exchange techniques while working together.",
+          "aliases": [
+            "hanji craft",
+            "Korean paper craft"
+          ]
+        },
+        "ko": {
+          "name": "한지 공예 하기",
+          "description": "한지로 소품을 만들고, 함께 작업하며 만드는 방법을 나눠요.",
+          "aliases": [
+            "한지 공예",
+            "한지 소품 만들기"
+          ]
+        }
+      },
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "sourceIds": [
+        "K09"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-on-hanbok",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Try on hanbok together, explore how it is worn and take photos if you wish.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:swap-clothes",
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "Experiencing a specific form of traditional dress is neither clothing exchange nor generic photography.",
+      "localized": {
+        "en": {
+          "name": "Try on Hanbok",
+          "description": "Try on hanbok together, explore how it is worn and take photos if you wish.",
+          "aliases": [
+            "hanbok experience",
+            "try hanbok"
+          ]
+        },
+        "ko": {
+          "name": "한복 입어보기",
+          "description": "함께 한복을 입어보고 입는 방법을 알아봐요. 원하면 사진도 남겨요.",
+          "aliases": [
+            "한복 체험",
+            "한복 입기"
+          ]
+        }
+      },
+      "roleHints": [
+        "exploring",
+        "learning",
+        "companionship",
+        "experiences"
+      ],
+      "sourceIds": [
+        "K09"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:join-a-templestay",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Take part in a Korean Buddhist temple's visitor program and share time experiencing its daily routines and culture.",
+      "categoryId": "oz:l1:mainstream:travel-places",
+      "categoryIndex": 6,
+      "group": "Stay & Explore",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "act:health-wellbeing:try-a-group-relaxation-session-in-person"
+      ],
+      "mappingReason": "A temple-hosted cultural program has a distinct setting and practice; no health benefit or religious commitment is implied.",
+      "localized": {
+        "en": {
+          "name": "Join a Templestay",
+          "description": "Take part in a Korean Buddhist temple's visitor program and share time experiencing its daily routines and culture.",
+          "aliases": [
+            "templestay",
+            "temple stay"
+          ]
+        },
+        "ko": {
+          "name": "템플스테이 참여하기",
+          "description": "사찰의 방문객 프로그램에 참여해 일상과 문화를 경험하는 시간을 함께해요.",
+          "aliases": [
+            "템플스테이",
+            "사찰 체험"
+          ]
+        }
+      },
+      "roleHints": [
+        "exploring",
+        "learning",
+        "companionship",
+        "experiences"
+      ],
+      "sourceIds": [
+        "K10"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:learn-samulnori",
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "type": "A",
+      "canonicalDefinition": "Learn the patterns of samulnori and practise coordinating Korean percussion parts with other players.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:play-a-tiny-living-room-concert"
+      ],
+      "mappingReason": "Learning a specific Korean percussion ensemble is not equivalent to putting on a general small concert.",
+      "localized": {
+        "en": {
+          "name": "Learn Samulnori",
+          "description": "Learn the patterns of samulnori and practise coordinating Korean percussion parts with other players.",
+          "aliases": [
+            "samulnori",
+            "Korean percussion ensemble"
+          ]
+        },
+        "ko": {
+          "name": "사물놀이 배우기",
+          "description": "사물놀이 장단을 배우고 다른 연주자들과 타악기의 소리를 맞춰봐요.",
+          "aliases": [
+            "사물놀이",
+            "사물놀이 장단"
+          ]
+        }
+      },
+      "roleHints": [
+        "learning",
+        "expertise",
+        "collaborating",
+        "expressing"
+      ],
+      "sourceIds": [
+        "K11"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:go-on-a-picnic",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Go on a Picnic",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:go-on-a-picnic"
+      ],
+      "mappingReason": "Picnic is the exact existing action; Hangang is a contextual search term, not a separate matching identity or a required location.",
+      "localized": {
+        "en": {
+          "name": "Go on a Picnic",
+          "description": "Bring a simple meal and spend time outdoors together; a riverside picnic is one local way to join in.",
+          "aliases": [],
+          "searchKeywords": [
+            "riverside picnic",
+            "Hangang picnic"
+          ]
+        },
+        "ko": {
+          "name": "피크닉 가기",
+          "description": "간단한 먹을거리를 챙겨 야외에서 함께 쉬어요. 한강변 피크닉처럼 가까운 장소부터 정해봐요.",
+          "aliases": [],
+          "searchKeywords": [
+            "피크닉",
+            "한강 피크닉",
+            "돗자리"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "organizing",
+        "offering",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K12"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:crawl-the-street-food-stalls",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Crawl the Street-Food Stalls",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:crawl-the-street-food-stalls"
+      ],
+      "mappingReason": "Korean market snacks are regional examples of the existing street-food crawl.",
+      "localized": {
+        "en": {
+          "name": "Crawl the Street-Food Stalls",
+          "description": "Walk between food stalls together and try the snacks that interest you.",
+          "aliases": [],
+          "searchKeywords": [
+            "market food walk",
+            "bunsik",
+            "street snacks"
+          ]
+        },
+        "ko": {
+          "name": "길거리 음식 가게 탐방하기",
+          "description": "먹거리 가판을 함께 둘러보고 먹고 싶은 간식을 골라 맛봐요.",
+          "aliases": [],
+          "searchKeywords": [
+            "시장 먹거리",
+            "분식",
+            "길거리 음식"
+          ]
+        }
+      },
+      "roleHints": [
+        "exploring",
+        "companionship",
+        "connecting",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K13"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:join-a-gaming-party",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Join a Gaming Party",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:join-a-gaming-party"
+      ],
+      "mappingReason": "PC-bang play is a venue example of an existing gaming party; no country-specific gaming identity is created.",
+      "localized": {
+        "en": {
+          "name": "Join a Gaming Party",
+          "description": "Get a group together for multiplayer games, online or at a shared gaming venue such as a PC bang.",
+          "aliases": [],
+          "searchKeywords": [
+            "PC bang",
+            "multiplayer party",
+            "gaming cafe"
+          ]
+        },
+        "ko": {
+          "name": "게임 파티 참여하기",
+          "description": "온라인이나 PC방 같은 게임 공간에서 함께 게임할 사람들을 모아요.",
+          "aliases": [],
+          "searchKeywords": [
+            "PC방",
+            "피시방",
+            "게임 파티"
+          ]
+        }
+      },
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "looking-for",
+        "organizing"
+      ],
+      "sourceIds": [
+        "K14"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:learn-a-dance",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Learn a Dance",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Learning K-pop choreography is a regional example of learning a dance, not a new canonical activity.",
+      "localized": {
+        "en": {
+          "name": "Learn a Dance",
+          "description": "Learn a dance with someone, including a K-pop cover if that is what you want to practise.",
+          "aliases": [],
+          "searchKeywords": [
+            "K-pop cover dance",
+            "dance practice"
+          ]
+        },
+        "ko": {
+          "name": "춤 배우기",
+          "description": "함께 춤을 배워요. 연습하고 싶은 케이팝 안무가 있다면 곡을 정해봐요.",
+          "aliases": [],
+          "searchKeywords": [
+            "케이팝 안무",
+            "커버댄스",
+            "댄스 연습"
+          ]
+        }
+      },
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ],
+      "sourceIds": [
+        "K03",
+        "K04"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:run-a-board-game-night",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Run a Board-Game Night",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-board-game-night"
+      ],
+      "mappingReason": "An exact existing organizing action; the regional catalog adds Korean discovery vocabulary without changing identity.",
+      "localized": {
+        "en": {
+          "name": "Run a Board-Game Night",
+          "description": "Choose some tabletop games and organize a relaxed session for people to play together.",
+          "aliases": [],
+          "searchKeywords": [
+            "board game meetup"
+          ]
+        },
+        "ko": {
+          "name": "보드게임 모임 진행하기",
+          "description": "함께 할 보드게임을 골라 편하게 즐기는 모임을 열어요.",
+          "aliases": [],
+          "searchKeywords": [
+            "보드게임 모임",
+            "보드게임 동아리"
+          ]
+        }
+      },
+      "roleHints": [
+        "organizing",
+        "offering",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ],
+      "sourceIds": [
+        "K15"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:solve-an-escape-room",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Solve an Escape Room",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:solve-an-escape-room"
+      ],
+      "mappingReason": "방탈출 is the established local expression for the existing escape-room action.",
+      "localized": {
+        "en": {
+          "name": "Solve an Escape Room",
+          "description": "Form a team and solve an escape-room scenario by sharing clues and ideas.",
+          "aliases": [],
+          "searchKeywords": [
+            "escape room team"
+          ]
+        },
+        "ko": {
+          "name": "방탈출 게임 풀기",
+          "description": "팀을 이뤄 단서와 생각을 나누며 방탈출 문제를 풀어요.",
+          "aliases": [],
+          "searchKeywords": [
+            "방탈출",
+            "방탈출 모임"
+          ]
+        }
+      },
+      "roleHints": [
+        "collaborating",
+        "companionship",
+        "looking-for",
+        "answers",
+        "learning"
+      ],
+      "sourceIds": [
+        "K16"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:trade-collectibles",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Trade Collectibles",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles"
+      ],
+      "mappingReason": "Fan cards are an example of collectibles, not a distinct network matching identity. Source supports the fan-card context; this catalog proposes the exchange opportunity.",
+      "localized": {
+        "en": {
+          "name": "Trade Collectibles",
+          "description": "Find someone to exchange collectibles with; fan photo cards are one possible shared interest.",
+          "aliases": [],
+          "searchKeywords": [
+            "fan photo cards",
+            "photocard exchange"
+          ]
+        },
+        "ko": {
+          "name": "수집품 거래하기",
+          "description": "서로 모은 물건을 교환할 사람을 찾아요. 포토카드처럼 공통으로 모으는 물건부터 이야기해봐요.",
+          "aliases": [],
+          "searchKeywords": [
+            "포토카드",
+            "포카 교환",
+            "굿즈 교환"
+          ]
+        }
+      },
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "connecting",
+        "experiences",
+        "expertise"
+      ],
+      "sourceIds": [
+        "K03"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:study-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Study Together",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:study-together"
+      ],
+      "mappingReason": "스터디 is local search vocabulary for the existing study-together action; no university or age restriction is inferred from source examples.",
+      "localized": {
+        "en": {
+          "name": "Study Together",
+          "description": "Agree on a study goal and make time to work alongside someone.",
+          "aliases": [],
+          "searchKeywords": [
+            "study group",
+            "study partner"
+          ]
+        },
+        "ko": {
+          "name": "함께 공부하기",
+          "description": "공부 목표를 정하고 함께 공부할 시간을 마련해요.",
+          "aliases": [],
+          "searchKeywords": [
+            "스터디",
+            "공부 모임",
+            "스터디 메이트"
+          ]
+        }
+      },
+      "roleHints": [
+        "learning",
+        "companionship",
+        "collaborating",
+        "expertise",
+        "answers"
+      ],
+      "sourceIds": [
+        "K18"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:swap-languages",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Swap Languages",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:swap-languages"
+      ],
+      "mappingReason": "Exact semantic match; country, language and the participant's identity remain independent.",
+      "localized": {
+        "en": {
+          "name": "Swap Languages",
+          "description": "Take turns practising each other's languages and help one another with everyday conversation.",
+          "aliases": [],
+          "searchKeywords": [
+            "language exchange",
+            "Korean conversation exchange"
+          ]
+        },
+        "ko": {
+          "name": "언어 교환하기",
+          "description": "서로 배우고 싶은 언어를 번갈아 연습하며 일상 대화를 도와줘요.",
+          "aliases": [],
+          "searchKeywords": [
+            "언어 교환",
+            "언어교환",
+            "한국어 회화"
+          ]
+        }
+      },
+      "roleHints": [
+        "learning",
+        "expertise",
+        "connecting",
+        "companionship",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K17"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:co-work-for-an-hour",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Co-Work for an Hour",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Existing one-hour duration is retained; source merely establishes locally used coworking spaces.",
+      "localized": {
+        "en": {
+          "name": "Co-Work for an Hour",
+          "description": "Set aside an hour to work alongside another person and keep each other company.",
+          "aliases": [],
+          "searchKeywords": [
+            "coworking",
+            "focus hour"
+          ]
+        },
+        "ko": {
+          "name": "한 시간 함께 일하기",
+          "description": "한 시간을 정해 각자의 일을 함께 하며 서로의 작업 친구가 되어줘요.",
+          "aliases": [],
+          "searchKeywords": [
+            "코워킹",
+            "함께 작업",
+            "집중 작업"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "networking",
+        "connecting",
+        "collaborating",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K18"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:go-for-a-slow-run",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Go for a Slow Run",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:activity:go-for-a-slow-run"
+      ],
+      "mappingReason": "Existing slow pace is preserved; generic or competitive running crews are not treated as equivalent.",
+      "localized": {
+        "en": {
+          "name": "Go for a Slow Run",
+          "description": "Choose an easy pace and run with someone who wants a relaxed session.",
+          "aliases": [],
+          "searchKeywords": [
+            "easy group run",
+            "social jogging"
+          ]
+        },
+        "ko": {
+          "name": "가볍게 달리기",
+          "description": "편한 속도를 정하고 가볍게 달릴 사람과 함께 뛰어요.",
+          "aliases": [],
+          "searchKeywords": [
+            "가벼운 러닝",
+            "느린 달리기",
+            "조깅 모임"
+          ]
+        }
+      },
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for"
+      ],
+      "sourceIds": [
+        "K19"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:start-a-two-person-book-club",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Start a Two-Person Book Club",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club"
+      ],
+      "mappingReason": "Two-person scope remains explicit; the broader Korean reading-club source motivates local usefulness without changing the canonical definition.",
+      "localized": {
+        "en": {
+          "name": "Start a Two-Person Book Club",
+          "description": "Choose a book with one other person and make time to exchange your thoughts.",
+          "aliases": [],
+          "searchKeywords": [
+            "two-person book club",
+            "reading partner"
+          ]
+        },
+        "ko": {
+          "name": "둘만의 독서 모임 시작하기",
+          "description": "한 사람과 함께 책을 고르고 읽은 뒤 생각을 나누는 시간을 정해요.",
+          "aliases": [],
+          "searchKeywords": [
+            "둘만의 독서 모임",
+            "독서 친구"
+          ]
+        }
+      },
+      "roleHints": [
+        "organizing",
+        "companionship",
+        "connecting",
+        "opinions",
+        "debating"
+      ],
+      "sourceIds": [
+        "K20"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  ],
+  "sources": [
+    {
+      "id": "K01",
+      "title": "국립국어원 한국어기초사전 노래방",
+      "publisher": "National Institute of Korean Language",
+      "url": "https://krdict.korean.go.kr/kor/dicSearch/SearchView?ParaWordNo=40105",
+      "language": "ko",
+      "retrievalRef": "turn565768570view0",
+      "supports": "Term and singing-room meaning only. No dictionary definition or example copied.",
+      "reuseAssessment": "Text policy is CC BY-SA 2.0 KR unless separately marked; multimedia has separate terms. Policy read at https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo. No licensed text reused.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K02",
+      "title": "서울에서 찾는 여름의 쉼표",
+      "publisher": "Seoul Tourism Organization / Visit Seoul",
+      "url": "https://korean.visitseoul.net/editorspicks/Finding-Stillness-in-the-Summers-of-Seoul-New-Travel-Trends/KONc372a2",
+      "language": "ko",
+      "retrievalRef": "turn894504934view4",
+      "supports": "Jjimjilbang as shared resting space; no venue recommendation reproduced.",
+      "reuseAssessment": "No reuse license established; factual research only, no text or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K03",
+      "title": "케이팝 댄스 챌린지와 생일 카페가 말해주는 것들",
+      "publisher": "Korean Foundation for International Cultural Exchange (한국국제문화교류진흥원)",
+      "url": "https://www.archivecenter.net/hallyuresearch/archive/collection/ArchiveCollectionView.do?con_id=4497",
+      "language": "ko",
+      "retrievalRef": "turn894504934view0",
+      "supports": "Fan-run birthday cafés, 생카 투어, fan-made cards and dance challenges.",
+      "reuseAssessment": "No reuse license established; original activity descriptions only; no article text, artist images, cards, music or choreography redistributed.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K04",
+      "title": "2025 한강페스티벌 랜덤플레이 댄스",
+      "publisher": "Seoul Metropolitan Government",
+      "url": "https://www.seoul.go.kr/festa/hangang/y2025/event-introduction/participation-program?article=39340",
+      "language": "ko",
+      "retrievalRef": "turn894504934view7",
+      "supports": "Random song excerpts, entry at countdown and participant dancing.",
+      "reuseAssessment": "No item-level reuse license established; facts and source link only.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K05",
+      "title": "변신 거듭하는 네 컷 사진, 8년째 인기 여전",
+      "publisher": "Pusan National University Channel PNU",
+      "url": "https://pdf.channelpnu.pusan.ac.kr/1650/16501650.pdf",
+      "language": "ko",
+      "retrievalRef": "turn894504934view1",
+      "supports": "First-hand reporting of self-service four-cut photo booths and peer photo taking; article on PDF page 12.",
+      "reuseAssessment": "No reuse license established; no article text or photographs republished. Generic 네 컷 사진 used instead of a brand label.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K06",
+      "title": "2024 갑진년 설맞이 한마당 보도자료",
+      "publisher": "National Folk Museum of Korea",
+      "url": "https://www.nfm.go.kr/site/home/press/press_240201.pdf",
+      "language": "ko",
+      "retrievalRef": "turn100643995view0",
+      "supports": "Yutnori practiced by friends and families; source date 2024-02-01.",
+      "reuseAssessment": "No item-level license established from retrieved PDF; factual research only, no PDF text or images republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K07",
+      "title": "김장문화 유네스코 인류무형유산 등재 10주년 김장 행사",
+      "publisher": "Korea Heritage Service",
+      "url": "https://khs.go.kr/newsBbz/selectNewsBbzView.do?mn=NS_01_02&newsItemId=155704518&sectionId=b_sec_1",
+      "language": "ko",
+      "retrievalRef": "turn224010210search6",
+      "supports": "Collective kimchi preparation and sharing; complete indexed article retrieved, direct page read failed.",
+      "reuseAssessment": "No item-level license established; facts only. No press-release text or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K08",
+      "title": "Kimjang making and sharing kimchi in the Republic of Korea",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "url": "https://ich.unesco.org/en/decisions/8.COM/8.23",
+      "language": "en",
+      "retrievalRef": "turn902359203search1",
+      "supports": "Corroborates kimjang as collective food practice and sharing among neighbours.",
+      "reuseAssessment": "No reuse grant assumed; original descriptions, no UNESCO prose or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K09",
+      "title": "전통문화체험 프로그램",
+      "publisher": "Seoul Global Cultural Center",
+      "url": "https://seoulculturalcenter.com/ko/cultural-experiences.html",
+      "language": "ko",
+      "retrievalRef": "turn894504934view8",
+      "supports": "Direct program provider describes minhwa painting, hanji crafts and hanbok experience.",
+      "reuseAssessment": "No reuse license established; facts only; no source prose or illustrations republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K10",
+      "title": "템플스테이 주요 프로그램 소개",
+      "publisher": "Cultural Corps of Korean Buddhism / Templestay",
+      "url": "https://ayw.templestay.com/fe/MI000000000000000020/html/view.do",
+      "language": "ko",
+      "retrievalRef": "turn894504934view9",
+      "supports": "Direct program provider describes temple stay activities including temple culture, meditation and tea conversation.",
+      "reuseAssessment": "No reuse license established; no program text, therapeutic claims or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K11",
+      "title": "장구와 사물놀이 체험",
+      "publisher": "Gangnam Global Village Center / Seoul Foreign Resident Portal",
+      "url": "https://global.seoul.go.kr/web/news/news/bordContDetail.do?brd_no=2&lang=KO&mode=W&post_no=48F4398B3B60003AE063C0A8A023DBA5",
+      "language": "ko",
+      "retrievalRef": "turn195140062view2",
+      "supports": "Direct program provider documents learning traditional percussion and group samulnori.",
+      "reuseAssessment": "Page explicitly marks KOGL Type 2 (attribution, noncommercial). Its expression and media are excluded; only cultural activity facts inform original descriptions.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K12",
+      "title": "음식으로 만나는 서울",
+      "publisher": "Seoul Tourism Organization / Visit Seoul",
+      "url": "https://korean.visitseoul.net/editorspicks/2026-seoulfood/KONxh7mcn",
+      "language": "ko",
+      "retrievalRef": "turn894504934view5",
+      "supports": "Hangang picnic and food sharing context. Alcohol-specific 치맥 is deliberately not added to unrestricted aliases.",
+      "reuseAssessment": "No reuse license established; no source text or images republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K13",
+      "title": "서울 시장의 먹거리 소개",
+      "publisher": "Seoul Tourism Organization / Visit Seoul",
+      "url": "https://korean.visitseoul.net/restaurants/서울-한식을-가까이서-보며-맛볼-수-있는-서울-시장의-먹거리-소개/KON032753",
+      "language": "ko",
+      "retrievalRef": "turn100643995view2",
+      "supports": "Market snacks and food walks; generic concepts only, no venue, pricing or opening-hour promises.",
+      "reuseAssessment": "No reuse license established; factual research only, no article text or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K14",
+      "title": "종각 롤파크 LCK 경기장 굿즈 PC방",
+      "publisher": "Seoul Tourism Organization / Visit Seoul",
+      "url": "https://korean.visitseoul.net/entertainment/LoL-Park/KOPm73wet",
+      "language": "ko",
+      "retrievalRef": "turn894504934view6",
+      "supports": "PC-bang gaming and esports social context; no branded topic or venue recommendation added.",
+      "reuseAssessment": "No reuse license established; no source text, logos or media republished.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K15",
+      "title": "서울청년센터 마포 보드게임 동아리",
+      "publisher": "Seoul Youth Center Mapo / Seoul Public Service Reservation",
+      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?reSvc=N&rsv_svc_id=S261023142145295135",
+      "language": "ko",
+      "retrievalRef": "turn894504934view11",
+      "supports": "Direct organizer documents social board-game sessions for peers.",
+      "reuseAssessment": "No item-level reuse license established; original general activity description only, not the event notice.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K16",
+      "title": "남산골 야외 방탈출 도깨비의 시그널",
+      "publisher": "Seoul Metropolitan Government citizen reporter",
+      "url": "https://mediahub.seoul.go.kr/archives/2016421",
+      "language": "ko",
+      "retrievalRef": "turn565768570view4",
+      "supports": "First-person reporting of collaborative escape-style puzzles; no current event availability claim.",
+      "reuseAssessment": "Source contains separately credited third-party photographs; all source prose and media excluded.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K17",
+      "title": "SISA 언어문화교환 프로그램",
+      "publisher": "Seoul National University / SNU International Student Association",
+      "url": "https://www.snu.ac.kr/snunow/events?bbsidx=167093&md=v",
+      "language": "ko",
+      "retrievalRef": "turn565768570view2",
+      "supports": "Direct organizer notice documents university peer language exchange.",
+      "reuseAssessment": "Footer says all rights reserved; no event copy or poster reused.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K18",
+      "title": "청년공간 찾아보기 SK텔레콤 행복 비즈카페",
+      "publisher": "Seoul Metropolitan Government Youth Portal",
+      "url": "https://youth.seoul.go.kr/infoData/spacInfo/view.do?infoDataStngId=246&key=2309200006",
+      "language": "ko",
+      "retrievalRef": "turn565768570view3",
+      "supports": "Public listing documents study and coworking spaces; generic source context, no venue recommendation.",
+      "reuseAssessment": "No item-level reuse license established; source text and images excluded.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K19",
+      "title": "7979 서울 러닝크루",
+      "publisher": "Seoul Metropolitan Government Sports",
+      "url": "https://sports.seoul.go.kr/main/SP04100000_user/program_view.do",
+      "language": "ko",
+      "retrievalRef": "turn894504934view10",
+      "supports": "Direct organizer describes peer city running; mapped slow-run topic retains its relaxed pace, not all running crews.",
+      "reuseAssessment": "No item-level reuse license established; no event copy, logo or media reused.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    },
+    {
+      "id": "K20",
+      "title": "서울청년센터 마포 독서동아리",
+      "publisher": "Seoul Youth Center Mapo / Seoul Metropolitan Government",
+      "url": "https://youth.seoul.go.kr/infoData/sprtInfo/view.do?key=2309130006&sprtInfoId=75449",
+      "language": "ko",
+      "retrievalRef": "turn100643995view3",
+      "supports": "Direct organizer documents informal reading and discussion; two-person canonical topic retains two-person scope.",
+      "reuseAssessment": "No item-level reuse license established; original general activity description only.",
+      "retrieved": "2026-12-10",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false
+    }
+  ]
+}
