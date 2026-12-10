@@ -319,10 +319,15 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
         global_config = {**config,
                          "release": config.get("globalRelease", config["release"]),
                          "publishedAt": config.get("globalPublishedAt", config["publishedAt"])}
+        # A global catalog is described in every language it is published in.
+        descriptions = json.loads((repo / "catalogs/governance/catalog-descriptions.json").read_text(encoding="utf-8"))[kind]
+        require(set(descriptions) == set(editions), f"Catalog description languages differ from editions: {name}")
+        require(all(isinstance(text, str) and text.strip() for text in descriptions.values()), f"Missing catalog description: {name}")
         entry, manifest = publish_catalog(
             output, global_config, catalog_id=("oz.catalog.navigator.mainstream" if kind == "mainstream" else "oz.catalog.global.anything"),
             name=name, kind=kind, path="global/" + kind, editions=editions, source=source,
-            description=("The approved global discovery vocabulary." if kind == "mainstream" else "Additional Topics from MASTER beyond MAINSTREAM."))
+            description=descriptions["en"],
+            localized={locale: {"name": name, "description": descriptions[locale]} for locale in editions})
         registry["catalogs"].append(entry)
         reports["catalogs"][name] = {"id": entry["id"], "sourceRecordCount": len(sources[src_catalog]["en"]["items"]),
                                      "recordCount": len(editions["en"]["items"]), "selectableCount": len(selected),
