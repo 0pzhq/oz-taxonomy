@@ -1,0 +1,6322 @@
+{
+  "basis": "Reviewed equivalent meanings or explicit placements. English label similarity alone is not an equivalence rule.",
+  "concepts": [
+    {
+      "id": "oz:activity:brew-coffee-together",
+      "countries": [
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-94fdac5c9a19",
+          "nativeLabel": "바리스타 취미",
+          "englishLabel": "Coffee brewing",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-fdf5742f75a1",
+          "nativeLabel": "Barismo",
+          "englishLabel": "Coffee preparation together",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:build-a-3d-printed-part",
+      "countries": [
+        "AR",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-85fc2bece301",
+          "nativeLabel": "3D प्रिंटिंग",
+          "englishLabel": "3D printing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-7663c694f0e7",
+          "nativeLabel": "Impresión 3D",
+          "englishLabel": "3D printing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:build-a-model",
+      "countries": [
+        "CO",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-bc90567e76bd",
+          "nativeLabel": "लेगो कला",
+          "englishLabel": "Brick-building art",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-6c8044a68729",
+          "nativeLabel": "एरोमॉडलिंग",
+          "englishLabel": "Aeromodelling",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-e6423fbd8e7d",
+          "nativeLabel": "Robots imaginarios",
+          "englishLabel": "Imaginary robot making",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:build-a-robot",
+      "countries": [
+        "AR",
+        "IN",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-c5158ee5e54e",
+          "nativeLabel": "ロボットづくり",
+          "englishLabel": "Building robots",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-8c4562ac2728",
+          "nativeLabel": "रोबोट बनाना",
+          "englishLabel": "Building robots",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-c9ae2d6328a7",
+          "nativeLabel": "Robótica creativa",
+          "englishLabel": "Creative robotics",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:clean-up-a-shared-space",
+      "countries": [
+        "DE",
+        "FR",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-cdaae070ceb0",
+          "nativeLabel": "플로깅",
+          "englishLabel": "Plogging",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "KR",
+          "candidateId": "KR-c61042f00958",
+          "nativeLabel": "동네 환경 기록",
+          "englishLabel": "Neighborhood environmental documentation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0047",
+          "nativeLabel": "Clean-up",
+          "englishLabel": "Neighbourhood cleanup",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0033",
+          "nativeLabel": "Ramassage de déchets",
+          "englishLabel": "Neighbourhood cleanup",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:compost-together",
+      "countries": [
+        "CO",
+        "IL",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0091",
+          "nativeLabel": "קומפוסט קהילתי",
+          "englishLabel": "Community composting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-983a64c71546",
+          "nativeLabel": "घरेलू कम्पोस्टिंग",
+          "englishLabel": "Home composting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-86c859737756",
+          "nativeLabel": "Compostaje",
+          "englishLabel": "Composting together",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:exchange-books",
+      "countries": [
+        "DE",
+        "IN",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-129558d542f5",
+          "nativeLabel": "किताबें साझा करना",
+          "englishLabel": "Book sharing",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0057",
+          "nativeLabel": "Bookcrossing",
+          "englishLabel": "Bookcrossing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0091",
+          "nativeLabel": "Bookcrossing",
+          "englishLabel": "Bookcrossing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:explore-a-career-change",
+      "countries": [
+        "BR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0080",
+          "nativeLabel": "Reconversion professionnelle",
+          "englishLabel": "Career change peers",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-f00d23e5171c",
+          "nativeLabel": "Múltiplas carreiras",
+          "englishLabel": "Multiple career paths",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:find-a-travel-buddy",
+      "countries": [
+        "IN",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-0431bcb973e4",
+          "nativeLabel": "यात्रा के साथी",
+          "englishLabel": "Travel companions",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0011",
+          "nativeLabel": "Viaggi di gruppo",
+          "englishLabel": "Group travel",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0012",
+          "nativeLabel": "Partire da soli in gruppo",
+          "englishLabel": "Solo joiner group travel",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0013",
+          "nativeLabel": "Weekend fuori",
+          "englishLabel": "Weekend getaway companions",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:go-dancing",
+      "countries": [
+        "FR",
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-fbd74e7c4430",
+          "nativeLabel": "कैंपस प्रॉम",
+          "englishLabel": "Campus prom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0011",
+          "nativeLabel": "Danse",
+          "englishLabel": "Social dancing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-ccfb21d247ce",
+          "nativeLabel": "Baile social",
+          "englishLabel": "Social dancing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:invent-a-game",
+      "countries": [
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-f0e407498aae",
+          "nativeLabel": "謎解き制作",
+          "englishLabel": "Designing puzzles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0036",
+          "nativeLabel": "Game design",
+          "englishLabel": "Game design collaboration",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:jam-together",
+      "countries": [
+        "CO",
+        "DE",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-fe627f7db095",
+          "nativeLabel": "밴드 합주",
+          "englishLabel": "Playing in a band",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0013",
+          "nativeLabel": "Musiksession",
+          "englishLabel": "Music jam",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-a35b6055dc91",
+          "nativeLabel": "Fusión musical",
+          "englishLabel": "Musical fusion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-a05cab337d04",
+          "nativeLabel": "Bandas de rock",
+          "englishLabel": "Rock-band collaboration",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:join-a-gaming-party",
+      "countries": [
+        "DE",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0003",
+          "nativeLabel": "Gemeinsam zocken",
+          "englishLabel": "Social gaming",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-7db44a5099cc",
+          "nativeLabel": "Gaming en comunidad",
+          "englishLabel": "Gaming gatherings",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:join-a-public-debate",
+      "countries": [
+        "IN",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-a9227236cca2",
+          "nativeLabel": "토론 모임",
+          "englishLabel": "Debate circles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-62a211b2fc9f",
+          "nativeLabel": "मंच बहस",
+          "englishLabel": "Debating",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:learn-a-dance",
+      "countries": [
+        "AR",
+        "DE",
+        "JP",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-2295d9290a19",
+          "nativeLabel": "K-POPコピーダンス",
+          "englishLabel": "K-pop cover dancing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0079",
+          "nativeLabel": "K-Pop Dance",
+          "englishLabel": "K-pop cover dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-0d2de56d03fb",
+          "nativeLabel": "Dance covers de K-pop",
+          "englishLabel": "K-pop cover dancing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-fecaeb4dedf3",
+          "nativeLabel": "K-pop dance cover",
+          "englishLabel": "K-pop dance covers",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-7ad1e174e104",
+          "nativeLabel": "Danzas urbanas",
+          "englishLabel": "Urban dance",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-new-friend",
+      "countries": [
+        "FR",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0016",
+          "nativeLabel": "Sorties amicales",
+          "englishLabel": "Friendship outings",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0009",
+          "nativeLabel": "Fare nuove amicizie",
+          "englishLabel": "Friendship outings",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-short-film",
+      "countries": [
+        "AR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0057",
+          "nativeLabel": "Court métrage",
+          "englishLabel": "Short-film making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-494ce3c07298",
+          "nativeLabel": "Cortos entre amigos",
+          "englishLabel": "Collaborative short filmmaking",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-track-together",
+      "countries": [
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0078",
+          "nativeLabel": "Songwriting",
+          "englishLabel": "Songwriting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0083",
+          "nativeLabel": "Registrazione musicale",
+          "englishLabel": "Music recording",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-website",
+      "countries": [
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-2b9a25ee5b52",
+          "nativeLabel": "वेब डेवलपमेंट",
+          "englishLabel": "Web development",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-27af9bb13b9a",
+          "nativeLabel": "Portafolio web",
+          "englishLabel": "Personal portfolio websites",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-zine",
+      "countries": [
+        "AR",
+        "CO",
+        "IL",
+        "KR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-fd1b3a9218d9",
+          "nativeLabel": "진 만들기",
+          "englishLabel": "Zine making",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "KR",
+          "candidateId": "KR-8851f268dca3",
+          "nativeLabel": "동아리 회지 만들기",
+          "englishLabel": "Making a club zine",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0068",
+          "nativeLabel": "כתב עת עצמאי",
+          "englishLabel": "Independent literary magazine",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-f540281af3e4",
+          "nativeLabel": "Fanzines",
+          "englishLabel": "Zine making",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-589df35ec346",
+          "nativeLabel": "Fanzines hechos en casa",
+          "englishLabel": "Homemade zines",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-8f019e3d8ade",
+          "nativeLabel": "Fanzines de recetas",
+          "englishLabel": "Recipe zines",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-39d6525184dd",
+          "nativeLabel": "Fanzine casero",
+          "englishLabel": "Homemade zines",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:make-street-art",
+      "countries": [
+        "BR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-8b6347b4d197",
+          "nativeLabel": "Lambe-lambe",
+          "englishLabel": "Street poster art",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-3ad94d6e797e",
+          "nativeLabel": "Cartelismo",
+          "englishLabel": "Street poster art",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-fdcd6cd210c8",
+          "nativeLabel": "Murales colectivos",
+          "englishLabel": "Collective mural painting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-960236faba19",
+          "nativeLabel": "Decorar la cuadra",
+          "englishLabel": "Neighborhood street decorating",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:meet-for-coffee",
+      "countries": [
+        "DE",
+        "JP",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-714c8673cb80",
+          "nativeLabel": "カフェ会",
+          "englishLabel": "Café conversation gatherings",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0021",
+          "nativeLabel": "Kaffee und Kuchen",
+          "englishLabel": "Coffee-and-cake social",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-bf4a707788bd",
+          "nativeLabel": "Café after office",
+          "englishLabel": "After-work coffee socials",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-ad019c391fb3",
+          "nativeLabel": "Cafés de temática coreana",
+          "englishLabel": "Korean-themed café outings",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:paint-together",
+      "countries": [
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-ae69afb6bb6a",
+          "nativeLabel": "साथ पेंटिंग",
+          "englishLabel": "Community painting",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-282960bfd4c5",
+          "nativeLabel": "Pintura",
+          "englishLabel": "Painting together",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:read-aloud-together",
+      "countries": [
+        "AR",
+        "IN",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-9687c2d58621",
+          "nativeLabel": "読み聞かせ",
+          "englishLabel": "Reading aloud",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-17ad0512c660",
+          "nativeLabel": "साथ पढ़कर सुनाना",
+          "englishLabel": "Reading aloud together",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-827cfd5a220d",
+          "nativeLabel": "Lecturas performáticas",
+          "englishLabel": "Performance readings",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:share-a-table",
+      "countries": [
+        "FR",
+        "IL",
+        "IT",
+        "KR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-b85868315786",
+          "nativeLabel": "감튀모임",
+          "englishLabel": "Fries meetups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0009",
+          "nativeLabel": "ערב פודיז",
+          "englishLabel": "Foodie social gathering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0018",
+          "nativeLabel": "Sortie resto",
+          "englishLabel": "Restaurant companions",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-e3572977b4d2",
+          "nativeLabel": "Mesa compartida",
+          "englishLabel": "Shared-table social meals",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-f0d06cdc3929",
+          "nativeLabel": "Comida coreana en compañía",
+          "englishLabel": "Korean-food social meals",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0006",
+          "nativeLabel": "Cene sociali",
+          "englishLabel": "Social dining",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:solve-a-neighborhood-problem",
+      "countries": [
+        "DE",
+        "IL",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0057",
+          "nativeLabel": "יוזמה שכונתית",
+          "englishLabel": "Neighbourhood initiative",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0024",
+          "nativeLabel": "Nachbarschaftshilfe",
+          "englishLabel": "Neighbourhood mutual aid",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-bbff6fece760",
+          "nativeLabel": "Redes de apoyo vecinal",
+          "englishLabel": "Neighborhood mutual aid",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-0fda0ab2bb19",
+          "nativeLabel": "Apoyo vecinal",
+          "englishLabel": "Neighborhood mutual aid",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:solve-an-escape-room",
+      "countries": [
+        "AR",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-3f82dae8af72",
+          "nativeLabel": "リアル脱出ゲーム",
+          "englishLabel": "Live escape games",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-b74fcfda398c",
+          "nativeLabel": "Salas de escape",
+          "englishLabel": "Escape-room teams",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:study-together",
+      "countries": [
+        "IL",
+        "IN",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-d3da933c5a6a",
+          "nativeLabel": "카공",
+          "englishLabel": "Café studying",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0005",
+          "nativeLabel": "לומדים ביחד",
+          "englishLabel": "Study companionship",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-9f620c94e86f",
+          "nativeLabel": "साथ पढ़ाई",
+          "englishLabel": "Peer study",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:swap-clothes",
+      "countries": [
+        "DE",
+        "IL",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0094",
+          "nativeLabel": "החלפת בגדים",
+          "englishLabel": "Clothes swap",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0045",
+          "nativeLabel": "Kleidertausch",
+          "englishLabel": "Clothes swap",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0088",
+          "nativeLabel": "Swap party",
+          "englishLabel": "Clothes swap",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:swap-favorite-songs",
+      "countries": [
+        "DE",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-9a2a418a4a1f",
+          "nativeLabel": "संगीत साझा करना",
+          "englishLabel": "Sharing music",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0042",
+          "nativeLabel": "Playlist-Tausch",
+          "englishLabel": "Playlist sharing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:swap-languages",
+      "countries": [
+        "DE",
+        "IL",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0055",
+          "nativeLabel": "חילופי שפות",
+          "englishLabel": "Language exchange",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0016",
+          "nativeLabel": "Tandemsprachen",
+          "englishLabel": "Language exchange",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-2693ba7f6cea",
+          "nativeLabel": "Intercambio de idiomas",
+          "englishLabel": "Language exchange",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:try-open-mic-night",
+      "countries": [
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0080",
+          "nativeLabel": "Offene Bühne",
+          "englishLabel": "Open mic performance",
+          "disposition": "ALIAS"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0084",
+          "nativeLabel": "Open mic",
+          "englishLabel": "Open mic performance",
+          "disposition": "ALIAS"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:volunteer-for-a-cause",
+      "countries": [
+        "CO",
+        "DE",
+        "FR",
+        "IL",
+        "IN",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0043",
+          "nativeLabel": "התנדבות בכנס",
+          "englishLabel": "Convention volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-64d744dca876",
+          "nativeLabel": "श्रमदान",
+          "englishLabel": "Community volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0025",
+          "nativeLabel": "Ehrenamt",
+          "englishLabel": "Volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0027",
+          "nativeLabel": "Bénévolat de proximité",
+          "englishLabel": "Local volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0030",
+          "nativeLabel": "Collecte alimentaire",
+          "englishLabel": "Food collection volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0031",
+          "nativeLabel": "Visites contre l'isolement",
+          "englishLabel": "Social companionship volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0032",
+          "nativeLabel": "Protection des animaux",
+          "englishLabel": "Animal-welfare volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0034",
+          "nativeLabel": "Bénévolat numérique",
+          "englishLabel": "Digital volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-dfd305af298e",
+          "nativeLabel": "Donación de bicicletas",
+          "englishLabel": "Bicycle donation projects",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0062",
+          "nativeLabel": "Volontariato ambientale",
+          "englishLabel": "Environmental volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0063",
+          "nativeLabel": "Volontariato culturale",
+          "englishLabel": "Cultural volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0064",
+          "nativeLabel": "Volontariato internazionale",
+          "englishLabel": "International volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-3cf42fd44a43",
+          "nativeLabel": "Voluntariado juvenil",
+          "englishLabel": "Youth volunteering",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-72588c1033b3",
+          "nativeLabel": "Restauración ecológica",
+          "englishLabel": "Ecosystem restoration volunteering",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:activity:watch-the-stars",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-e0105de7a77e",
+          "nativeLabel": "천체 관측",
+          "englishLabel": "Stargazing",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-a7b33f25e28a",
+          "nativeLabel": "天体観測",
+          "englishLabel": "Stargazing",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-6a3bd4340e7c",
+          "nativeLabel": "星見合宿",
+          "englishLabel": "Stargazing trips",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:alcohol-free-social-partying",
+      "countries": [
+        "BR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0046",
+          "nativeLabel": "Fête sans alcool",
+          "englishLabel": "Alcohol-free social partying",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-449ccf4992d8",
+          "nativeLabel": "Rolê sem álcool",
+          "englishLabel": "Alcohol-free socializing",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:anime-fandom",
+      "countries": [
+        "BR",
+        "FR",
+        "IL",
+        "KR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-9d70aa62bbc1",
+          "nativeLabel": "애니메이션 상영회",
+          "englishLabel": "Anime screenings",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0022",
+          "nativeLabel": "אנימה",
+          "englishLabel": "Anime fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0051",
+          "nativeLabel": "Fandom anime",
+          "englishLabel": "Anime fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-0bb5f5c24a9b",
+          "nativeLabel": "Fãs de anime",
+          "englishLabel": "Anime fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-312f89dd2fdf",
+          "nativeLabel": "Fandom de anime",
+          "englishLabel": "Anime fandom",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:beatboxing",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0076",
+          "nativeLabel": "Beatboxing",
+          "englishLabel": "Beatboxing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0069",
+          "nativeLabel": "Beatbox",
+          "englishLabel": "Beatboxing",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:book-clubs",
+      "countries": [
+        "DE",
+        "IL",
+        "IN",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-d3aebd9bad46",
+          "nativeLabel": "자유도서 북클럽",
+          "englishLabel": "Bring-your-own-book clubs",
+          "disposition": "NEW"
+        },
+        {
+          "country": "KR",
+          "candidateId": "KR-2239bdb6949b",
+          "nativeLabel": "즉석독서모임",
+          "englishLabel": "Drop-in reading circles",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0019",
+          "nativeLabel": "מועדון קריאה",
+          "englishLabel": "Book club",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-43d1f3422a71",
+          "nativeLabel": "बुक क्लब",
+          "englishLabel": "Book clubs",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0041",
+          "nativeLabel": "Buchclub",
+          "englishLabel": "Book club",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-6afb7ab50c6d",
+          "nativeLabel": "Club de lectura",
+          "englishLabel": "Book clubs",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-fe46d81e04f3",
+          "nativeLabel": "Club de lectura híbrido",
+          "englishLabel": "Hybrid reading clubs",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:book-events",
+      "countries": [
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-b2527320d1d6",
+          "nativeLabel": "아트북페어",
+          "englishLabel": "Art-book fairs",
+          "disposition": "NEW"
+        },
+        {
+          "country": "KR",
+          "candidateId": "KR-a50a85c0a6f2",
+          "nativeLabel": "출판사 팝업",
+          "englishLabel": "Publisher pop-ups",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-d587a8d16e8c",
+          "nativeLabel": "Recorrido de feria del libro",
+          "englishLabel": "Book-fair outings",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-4fb0e7997594",
+          "nativeLabel": "Rock y literatura",
+          "englishLabel": "Rock-and-literature encounters",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:booktok-community",
+      "countries": [
+        "BR",
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0053",
+          "nativeLabel": "BookTok",
+          "englishLabel": "BookTok community",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-19a4a2639b0b",
+          "nativeLabel": "BookTok Brasil",
+          "englishLabel": "BookTok reading communities",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0029",
+          "nativeLabel": "BookTok",
+          "englishLabel": "BookTok community",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:career-skills-learning",
+      "countries": [
+        "BR",
+        "FR",
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-9cdd9427f67c",
+          "nativeLabel": "अपस्किलिंग",
+          "englishLabel": "Upskilling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0082",
+          "nativeLabel": "Développement des compétences",
+          "englishLabel": "Peer skills development",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-11f5ecb5326b",
+          "nativeLabel": "Aprendizado de carreira",
+          "englishLabel": "Career learning",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-5208fabf6c7c",
+          "nativeLabel": "Aprender en la carrera",
+          "englishLabel": "Career learning",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:climbing",
+      "countries": [
+        "DE",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-73d084de8d70",
+          "nativeLabel": "클라이밍",
+          "englishLabel": "Climbing partners",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0008",
+          "nativeLabel": "Klettern",
+          "englishLabel": "Climbing",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:coffee-rave",
+      "countries": [
+        "BR",
+        "FR",
+        "IN",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-68681e6041ea",
+          "nativeLabel": "कॉफ़ी रेव",
+          "englishLabel": "Coffee raves",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0045",
+          "nativeLabel": "Coffee rave",
+          "englishLabel": "Coffee rave",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d6664200f476",
+          "nativeLabel": "Coffee party",
+          "englishLabel": "Coffee dance parties",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-d6664200f476",
+          "nativeLabel": "Coffee party",
+          "englishLabel": "Coffee dance parties",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:community-event-making",
+      "countries": [
+        "BR",
+        "FR",
+        "IL",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0067",
+          "nativeLabel": "הפקת תרבות",
+          "englishLabel": "Cultural event organising",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-129e9f5dcff6",
+          "nativeLabel": "謎解きイベント運営",
+          "englishLabel": "Running puzzle events",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-7ecb606e81c0",
+          "nativeLabel": "イベント裏方",
+          "englishLabel": "Behind-the-scenes event work",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0019",
+          "nativeLabel": "Organiser une sortie",
+          "englishLabel": "Community outing organising",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-8f77d9844d25",
+          "nativeLabel": "Produção cultural",
+          "englishLabel": "Cultural event production",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0010",
+          "nativeLabel": "Host di esperienze",
+          "englishLabel": "Community event hosting",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0057",
+          "nativeLabel": "Organizzazione culturale",
+          "englishLabel": "Cultural event organising",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:content-creation",
+      "countries": [
+        "BR",
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-e796b53278eb",
+          "nativeLabel": "콘텐츠 크리에이터",
+          "englishLabel": "Content creation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-46f8be0d92e7",
+          "nativeLabel": "कंटेंट बनाना",
+          "englishLabel": "Content creation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-5e0c5d7422d3",
+          "nativeLabel": "Mulheres criadoras",
+          "englishLabel": "Women content creators",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0030",
+          "nativeLabel": "Content creator",
+          "englishLabel": "Content creation",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:cosplay",
+      "countries": [
+        "CO",
+        "DE",
+        "IL",
+        "IN",
+        "IT",
+        "KR",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-c60bbe084df3",
+          "nativeLabel": "코스프레",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0028",
+          "nativeLabel": "קוספליי",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-a0d1955a57e8",
+          "nativeLabel": "कॉस्प्ले",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0059",
+          "nativeLabel": "Cosplay",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-a4272011eaa9",
+          "nativeLabel": "Cosplay",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0039",
+          "nativeLabel": "Cosplay",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-28f71f84e053",
+          "nativeLabel": "Cosplay positivo",
+          "englishLabel": "Body-positive cosplay",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-a4272011eaa9",
+          "nativeLabel": "Cosplay",
+          "englishLabel": "Cosplay",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:coworking",
+      "countries": [
+        "IL",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0013",
+          "nativeLabel": "קואורקינג",
+          "englishLabel": "Coworking",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0068",
+          "nativeLabel": "Coworking",
+          "englishLabel": "Coworking",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:dubbing-fandom",
+      "countries": [
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-0032a9c0ca9b",
+          "nativeLabel": "Fandom del doblaje",
+          "englishLabel": "Dubbing fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-0032a9c0ca9b",
+          "nativeLabel": "Fandom del doblaje",
+          "englishLabel": "Dubbing fandom",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:esports",
+      "countries": [
+        "DE",
+        "FR",
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-854e39ed8058",
+          "nativeLabel": "e스포츠",
+          "englishLabel": "Esports",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-ac2b80329abd",
+          "nativeLabel": "ईस्पोर्ट्स",
+          "englishLabel": "Esports",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0028",
+          "nativeLabel": "E-Sport schauen",
+          "englishLabel": "Esports spectatorship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0053",
+          "nativeLabel": "E-sport",
+          "englishLabel": "Esports spectatorship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0040",
+          "nativeLabel": "Watch party e-sport",
+          "englishLabel": "Esports watch party",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "countries": [
+        "BR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0072",
+          "nativeLabel": "Maquillage de scène",
+          "englishLabel": "Stage makeup",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d0cf488b9b69",
+          "nativeLabel": "Maquiagem artística",
+          "englishLabel": "Creative makeup",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:fandom-community",
+      "countries": [
+        "BR",
+        "DE",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-b6ca3ecc20bf",
+          "nativeLabel": "オタ活",
+          "englishLabel": "Fan pursuits",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0040",
+          "nativeLabel": "Fandom als Identität",
+          "englishLabel": "Fandom identity",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-e612a1a0600d",
+          "nativeLabel": "Geek de quebrada",
+          "englishLabel": "Peripheral geek communities",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0043",
+          "nativeLabel": "Raduno fandom",
+          "englishLabel": "Fandom meetups",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:film-conversation",
+      "countries": [
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-a7bbe72cc3c7",
+          "nativeLabel": "영화 토론",
+          "englishLabel": "Film discussion",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-2409807f5e98",
+          "nativeLabel": "फ़िल्मी बातें",
+          "englishLabel": "Film conversation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0092",
+          "nativeLabel": "Cineforum",
+          "englishLabel": "Film discussion club",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:home-hangouts",
+      "countries": [
+        "AR",
+        "IL"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0001",
+          "nativeLabel": "מפגשים בבית",
+          "englishLabel": "Home hangouts",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-c91f5b8013f0",
+          "nativeLabel": "Juntada en casa",
+          "englishLabel": "Home hangouts",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:informal-hangouts",
+      "countries": [
+        "AR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-ce4d765171a9",
+          "nativeLabel": "Plaza con amigos",
+          "englishLabel": "Park hangouts",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-6aae902449bb",
+          "nativeLabel": "Janguear",
+          "englishLabel": "Hanging out",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-127dc0c0f92d",
+          "nativeLabel": "Mesa del chisme",
+          "englishLabel": "Neighborhood conversation circles",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:k-pop-fandom",
+      "countries": [
+        "IN",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-3fda4fabe2a5",
+          "nativeLabel": "K-POPアイドル",
+          "englishLabel": "K-pop idol fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-4fbf42244a8e",
+          "nativeLabel": "के-पॉप",
+          "englishLabel": "K-pop fandom",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:live-music-attendance",
+      "countries": [
+        "AR",
+        "DE",
+        "FR",
+        "IN",
+        "JP",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-455ca14c359a",
+          "nativeLabel": "ライブ参戦",
+          "englishLabel": "Attending live shows",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-75f1ebae32cd",
+          "nativeLabel": "音楽フェス",
+          "englishLabel": "Music festivals",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-40f181303845",
+          "nativeLabel": "लाइव कॉन्सर्ट",
+          "englishLabel": "Live concerts",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0032",
+          "nativeLabel": "Konzerte",
+          "englishLabel": "Concert companions",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0007",
+          "nativeLabel": "Concerts",
+          "englishLabel": "Concert companions",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-65569618d44f",
+          "nativeLabel": "Ir a recitales",
+          "englishLabel": "Live-concert outings",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-1ea9b530b7b9",
+          "nativeLabel": "Música sinfónica en comunidad",
+          "englishLabel": "Community symphonic listening",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:livestream-creation",
+      "countries": [
+        "AR",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-1e32eb9897a7",
+          "nativeLabel": "配信仲間",
+          "englishLabel": "Livestreaming peers",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-622998da66e1",
+          "nativeLabel": "Streaming",
+          "englishLabel": "Livestream creation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0056",
+          "nativeLabel": "Streaming di eventi",
+          "englishLabel": "Event streaming",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:local-art-community",
+      "countries": [
+        "CO",
+        "IL"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0017",
+          "nativeLabel": "אמנות מקומית",
+          "englishLabel": "Local art community",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-8d4c6f7b494d",
+          "nativeLabel": "Cooperación entre colectivos",
+          "englishLabel": "Creative collective cooperation",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:local-reuse-and-exchange",
+      "countries": [
+        "DE",
+        "IL",
+        "IN",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0093",
+          "nativeLabel": "שוק קח־תן",
+          "englishLabel": "Community swap fair",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0095",
+          "nativeLabel": "ארון נתינה",
+          "englishLabel": "Community sharing cabinet",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-5a689ab73749",
+          "nativeLabel": "रीयूज़ संग्रह अभियान",
+          "englishLabel": "Reusable-goods collection",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0022",
+          "nativeLabel": "Flohmarktbesuch",
+          "englishLabel": "Flea-market browsing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0034",
+          "nativeLabel": "Gebraucht verkaufen",
+          "englishLabel": "Secondhand exchange",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0090",
+          "nativeLabel": "Mercatino sociale",
+          "englishLabel": "Community secondhand market",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:manga-readers",
+      "countries": [
+        "BR",
+        "FR",
+        "IL",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0023",
+          "nativeLabel": "מנגה",
+          "englishLabel": "Manga readers",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0052",
+          "nativeLabel": "Manga",
+          "englishLabel": "Manga readers",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-0ba7636a570b",
+          "nativeLabel": "Fãs de mangá",
+          "englishLabel": "Manga fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-6dcdd428d6ad",
+          "nativeLabel": "Fandom de manga",
+          "englishLabel": "Manga fandom",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-d852e2d9be35",
+          "nativeLabel": "Manga",
+          "englishLabel": "Manga fandom",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:media-literacy-community",
+      "countries": [
+        "DE",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0085",
+          "nativeLabel": "Medienkritik",
+          "englishLabel": "Media literacy community",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-780b893f9ece",
+          "nativeLabel": "Verificación colaborativa",
+          "englishLabel": "Collaborative fact-checking",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-3bd855f542f4",
+          "nativeLabel": "Alfabetización digital crítica",
+          "englishLabel": "Critical digital literacy",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:mentoring",
+      "countries": [
+        "FR",
+        "IL"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0084",
+          "nativeLabel": "מנטורינג מקצועי",
+          "englishLabel": "Career mentoring",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0029",
+          "nativeLabel": "Mentorat",
+          "englishLabel": "Mentoring",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:nostalgia-community",
+      "countries": [
+        "IL",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0012",
+          "nativeLabel": "מפגש נוסטלגיה",
+          "englishLabel": "Nostalgia community",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-39990e249cd4",
+          "nativeLabel": "नब्बे के दशक की यादें",
+          "englishLabel": "Nineties nostalgia",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:pickleball",
+      "countries": [
+        "IL",
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0089",
+          "nativeLabel": "פיקלבול",
+          "englishLabel": "Pickleball",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-1f47d1be6bc4",
+          "nativeLabel": "पिकलबॉल",
+          "englishLabel": "Pickleball",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-339bf06416e0",
+          "nativeLabel": "Pickleball",
+          "englishLabel": "Pickleball",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:pilates",
+      "countries": [
+        "FR",
+        "IL"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0092",
+          "nativeLabel": "פילאטיס",
+          "englishLabel": "Pilates",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0076",
+          "nativeLabel": "Pilates",
+          "englishLabel": "Pilates",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:podcast-creation",
+      "countries": [
+        "BR",
+        "CO",
+        "IL",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0015",
+          "nativeLabel": "הקלטת פודקאסט",
+          "englishLabel": "Podcast creation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-6bc0538a354c",
+          "nativeLabel": "Podcast de quebrada",
+          "englishLabel": "Community podcasting",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0074",
+          "nativeLabel": "Podcasting",
+          "englishLabel": "Podcast creation",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-27777202ce5e",
+          "nativeLabel": "Podcast creativo",
+          "englishLabel": "Creative podcasting",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:queer-community",
+      "countries": [
+        "DE",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-4b10e0603b9f",
+          "nativeLabel": "クィア・コミュニティ",
+          "englishLabel": "Queer community",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0087",
+          "nativeLabel": "Queere Community",
+          "englishLabel": "Queer community",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:repair-cafe-community",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0044",
+          "nativeLabel": "Repair-Café",
+          "englishLabel": "Repair cafe",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0042",
+          "nativeLabel": "Repair café",
+          "englishLabel": "Repair cafe",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:risograph-printing",
+      "countries": [
+        "AR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-f50c4c72b13c",
+          "nativeLabel": "Risografía",
+          "englishLabel": "Risograph printing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-f50c4c72b13c",
+          "nativeLabel": "Risografía",
+          "englishLabel": "Risograph printing",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:sauna-leisure",
+      "countries": [
+        "JP",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-734f148c61f1",
+          "nativeLabel": "사우나 취향",
+          "englishLabel": "Sauna enthusiasts",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-34a358451747",
+          "nativeLabel": "サウナ仲間",
+          "englishLabel": "Sauna companions",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:screen-printing",
+      "countries": [
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-3da79bacefab",
+          "nativeLabel": "Serigrafía",
+          "englishLabel": "Screen printing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-8ac68a145670",
+          "nativeLabel": "Serigrafía y memoria",
+          "englishLabel": "Screenprinting for collective memory",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:secondhand-fashion",
+      "countries": [
+        "BR",
+        "FR",
+        "IN",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-b06448217b35",
+          "nativeLabel": "थ्रिफ़्टिंग",
+          "englishLabel": "Thrifting",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0035",
+          "nativeLabel": "Friperie",
+          "englishLabel": "Secondhand fashion browsing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-bf0316d19bf3",
+          "nativeLabel": "Brechó",
+          "englishLabel": "Thrift shopping",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-760b51cb7d54",
+          "nativeLabel": "Ropa de paca",
+          "englishLabel": "Thrift shopping",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:self-employment",
+      "countries": [
+        "BR",
+        "IN",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-f2dac0d946ca",
+          "nativeLabel": "फ़्रीलांसिंग",
+          "englishLabel": "Freelance work",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-cce042450d98",
+          "nativeLabel": "Trabalho por conta própria",
+          "englishLabel": "Self-employment",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0049",
+          "nativeLabel": "Mettersi in proprio",
+          "englishLabel": "Self-employment peers",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:shared-flat-life",
+      "countries": [
+        "DE",
+        "FR",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0090",
+          "nativeLabel": "WG-Leben",
+          "englishLabel": "Shared-flat life",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0083",
+          "nativeLabel": "Vie en colocation",
+          "englishLabel": "Shared-flat life",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0087",
+          "nativeLabel": "Vita con coinquilini",
+          "englishLabel": "Shared-flat life",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:shared-screen-viewing",
+      "countries": [
+        "AR",
+        "DE",
+        "FR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0033",
+          "nativeLabel": "Film- und Serienabend",
+          "englishLabel": "Shared film and series night",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0001",
+          "nativeLabel": "Soirée ciné",
+          "englishLabel": "Cinema companions",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-888a66d8dbfb",
+          "nativeLabel": "Ir al cine",
+          "englishLabel": "Cinema outings",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-9c15b6226d33",
+          "nativeLabel": "Cine comunitario",
+          "englishLabel": "Community cinema",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:shipping",
+      "countries": [
+        "AR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-68af7c478a5d",
+          "nativeLabel": "Shippear",
+          "englishLabel": "Shipping",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-68af7c478a5d",
+          "nativeLabel": "Shippear",
+          "englishLabel": "Shipping",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:side-hustles",
+      "countries": [
+        "IN",
+        "JP",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-a58361b3516a",
+          "nativeLabel": "부업",
+          "englishLabel": "Side hustles",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-d0d8ec4470b7",
+          "nativeLabel": "副業",
+          "englishLabel": "Side hustles",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-3a1b540c0283",
+          "nativeLabel": "साइड हसल",
+          "englishLabel": "Side hustles",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:silent-reading-club",
+      "countries": [
+        "FR",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-a849cc753bdb",
+          "nativeLabel": "साइलेंट रीडिंग",
+          "englishLabel": "Silent reading together",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-04a09b6cfa4e",
+          "nativeLabel": "वाचनकट्टा",
+          "englishLabel": "Outdoor reading circles",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0048",
+          "nativeLabel": "Lecture silencieuse ensemble",
+          "englishLabel": "Silent reading club",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:situationship",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IL",
+        "IT",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0076",
+          "nativeLabel": "סיטואיישנשיפ",
+          "englishLabel": "Situationship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0063",
+          "nativeLabel": "Situationship",
+          "englishLabel": "Situationship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0065",
+          "nativeLabel": "Situationship",
+          "englishLabel": "Situationship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-86f4acae5826",
+          "nativeLabel": "Situationship",
+          "englishLabel": "Undefined romantic relationship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-1077922d1b2b",
+          "nativeLabel": "Casi algo",
+          "englishLabel": "Casi algo",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0002",
+          "nativeLabel": "Situationship",
+          "englishLabel": "Undefined romantic relationship",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-a23ba6609673",
+          "nativeLabel": "Casi algo",
+          "englishLabel": "Undefined romantic relationship",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:spontaneous-meetups",
+      "countries": [
+        "AR",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-9211bb54afd4",
+          "nativeLabel": "번개모임",
+          "englishLabel": "Spontaneous meetups",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-925df245b434",
+          "nativeLabel": "Plan espontáneo",
+          "englishLabel": "Spontaneous plans",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:tabletop-roleplaying",
+      "countries": [
+        "AR",
+        "CO",
+        "IL",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0036",
+          "nativeLabel": "משחקי תפקידים שולחניים",
+          "englishLabel": "Tabletop roleplaying",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-94313ffa3533",
+          "nativeLabel": "TRPG",
+          "englishLabel": "Tabletop roleplaying",
+          "disposition": "NEW"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-9d1526a95f8f",
+          "nativeLabel": "Rol de mesa",
+          "englishLabel": "Tabletop role-playing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0031",
+          "nativeLabel": "Giochi di ruolo",
+          "englishLabel": "Tabletop roleplaying",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-9d1526a95f8f",
+          "nativeLabel": "Rol de mesa",
+          "englishLabel": "Tabletop role-playing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-a85e94273f33",
+          "nativeLabel": "Rol de superhéroes",
+          "englishLabel": "Superhero tabletop role-playing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-4ce3b38dda84",
+          "nativeLabel": "Rol de fantasía",
+          "englishLabel": "Fantasy tabletop role-playing",
+          "disposition": "NEW"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-e3098ea5dca4",
+          "nativeLabel": "Rol de supervivencia",
+          "englishLabel": "Survival tabletop role-playing",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:upcycling",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IL",
+        "IN",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-a0b651c2722c",
+          "nativeLabel": "업사이클링",
+          "englishLabel": "Upcycling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0052",
+          "nativeLabel": "שדרוג רהיטים",
+          "englishLabel": "Furniture upcycling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-6236b6bdda18",
+          "nativeLabel": "थ्रिफ़्ट फ़्लिप",
+          "englishLabel": "Thrift flipping",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-ca72efc5a812",
+          "nativeLabel": "कबाड़ से जुगाड़",
+          "englishLabel": "Upcycling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0048",
+          "nativeLabel": "Upcycling",
+          "englishLabel": "Upcycling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0043",
+          "nativeLabel": "Upcycling",
+          "englishLabel": "Upcycling",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-7843e2f8c80d",
+          "nativeLabel": "Upcycling de jeans",
+          "englishLabel": "Denim upcycling",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:video-game-tournament",
+      "countries": [
+        "FR",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0054",
+          "nativeLabel": "Tournois gaming",
+          "englishLabel": "Gaming tournaments",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0082",
+          "nativeLabel": "Torneo videoludico",
+          "englishLabel": "Video game tournament",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:voice-message-culture",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0070",
+          "nativeLabel": "Sprachnachrichten",
+          "englishLabel": "Voice-message culture",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0061",
+          "nativeLabel": "Culture des vocaux",
+          "englishLabel": "Voice-message communication",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:concept:work-life-balance",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IN",
+        "JP",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-fbd4af10086f",
+          "nativeLabel": "워라밸",
+          "englishLabel": "Work-life balance",
+          "disposition": "NEW"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-646148f94c2a",
+          "nativeLabel": "ワークライフバランス",
+          "englishLabel": "Work-life balance",
+          "disposition": "NEW"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-f746f26afae0",
+          "nativeLabel": "वर्क-लाइफ़ बैलेंस",
+          "englishLabel": "Work-life balance",
+          "disposition": "NEW"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0103",
+          "nativeLabel": "Work-Life-Balance",
+          "englishLabel": "Work-life balance discussion",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0078",
+          "nativeLabel": "Équilibre de vie",
+          "englishLabel": "Work-life balance discussion",
+          "disposition": "NEW"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0079",
+          "nativeLabel": "Déconnexion du travail",
+          "englishLabel": "Switching off from work",
+          "disposition": "NEW"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-23cd153be556",
+          "nativeLabel": "Equilíbrio entre trabalho e vida",
+          "englishLabel": "Work-life balance",
+          "disposition": "NEW"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-924955a78eb8",
+          "nativeLabel": "Equilibrio entre trabajo y vida",
+          "englishLabel": "Work-life balance",
+          "disposition": "NEW"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:10050000000000000",
+      "countries": [
+        "BR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-e0efe78adcc9",
+          "nativeLabel": "Trabalho com propósito",
+          "englishLabel": "Meaningful work",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d2a4a831dbee",
+          "nativeLabel": "Monetização criativa",
+          "englishLabel": "Creative earning strategies",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-4cfc8ede19a4",
+          "nativeLabel": "Redes profesionales",
+          "englishLabel": "Professional networking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-2bd597d7d41e",
+          "nativeLabel": "Flexibilidad laboral",
+          "englishLabel": "Flexible working lifestyles",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:10050500000000000",
+      "countries": [
+        "FR",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-2325be897409",
+          "nativeLabel": "취준생",
+          "englishLabel": "Jobseeker life",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0081",
+          "nativeLabel": "Recherche d'emploi entre pairs",
+          "englishLabel": "Job-search peer support",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-1e7be5ed761e",
+          "nativeLabel": "Búsqueda laboral digital",
+          "englishLabel": "Digital job searching",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:10061000000000000",
+      "countries": [
+        "AR",
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-6e728cb4723e",
+          "nativeLabel": "Editoriales independientes",
+          "englishLabel": "Independent publishing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-96dc2f0fab0c",
+          "nativeLabel": "Edición por fotocopia",
+          "englishLabel": "Photocopied publishing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-2083967a881d",
+          "nativeLabel": "Edición independiente",
+          "englishLabel": "Independent publishing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:10100900000000000",
+      "countries": [
+        "BR",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-5bf863f0eb8c",
+          "nativeLabel": "퍼스널 브랜딩",
+          "englishLabel": "Personal branding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-07774fc211ee",
+          "nativeLabel": "Marca pessoal criativa",
+          "englishLabel": "Creative personal branding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-e425692e5fb7",
+          "nativeLabel": "Marketing digital colaborativo",
+          "englishLabel": "Digital marketing collaboration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-da3526612970",
+          "nativeLabel": "Marketing digital",
+          "englishLabel": "Digital marketing collaboration",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:20060100000000000",
+      "countries": [
+        "AR",
+        "BR"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-77782b2cf935",
+          "nativeLabel": "Som para games",
+          "englishLabel": "Game sound design",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-ee6f8db94ca4",
+          "nativeLabel": "Sonido para videojuegos",
+          "englishLabel": "Game sound design",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:20070000000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "IL",
+        "IN",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0079",
+          "nativeLabel": "וייב קודינג",
+          "englishLabel": "Vibe coding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0082",
+          "nativeLabel": "קהילת מתכנתות",
+          "englishLabel": "Women in programming",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-458e99e7aa81",
+          "nativeLabel": "プログラミング仲間",
+          "englishLabel": "Programming peers",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-8674a42c325e",
+          "nativeLabel": "प्रोग्रामिंग साथी",
+          "englishLabel": "Programming peers",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-ee5f051df918",
+          "nativeLabel": "Programar com IA",
+          "englishLabel": "AI-assisted coding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-41fb12308924",
+          "nativeLabel": "Programación en comunidad",
+          "englishLabel": "Community coding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0046",
+          "nativeLabel": "Low-code e no-code",
+          "englishLabel": "Low-code building",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:30040000000000000",
+      "countries": [
+        "AR",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-19cceb143448",
+          "nativeLabel": "Gymbro",
+          "englishLabel": "Gym-centered identity",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-447688b76faa",
+          "nativeLabel": "Gymrat",
+          "englishLabel": "Gym-centered identity",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-baa63fa8751f",
+          "nativeLabel": "Calistenia",
+          "englishLabel": "Calisthenics",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40030000000000000",
+      "countries": [
+        "CO",
+        "IL",
+        "IN",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0029",
+          "nativeLabel": "קומיקס",
+          "englishLabel": "Comics community",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-b0cecd8528bd",
+          "nativeLabel": "कॉमिक्स के साथी",
+          "englishLabel": "Comics community",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-de0cadca0a7c",
+          "nativeLabel": "Cómic independiente",
+          "englishLabel": "Independent comics",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-1fb2d290a2d6",
+          "nativeLabel": "Novela gráfica",
+          "englishLabel": "Graphic novels",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40030501000000000",
+      "countries": [
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-3bf6d4dddf6f",
+          "nativeLabel": "漫画制作",
+          "englishLabel": "Making comics",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0078",
+          "nativeLabel": "Disegno di fumetti",
+          "englishLabel": "Comics creation",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040100000000000",
+      "countries": [
+        "AR",
+        "CO",
+        "DE",
+        "IL",
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-7c0d03f06973",
+          "nativeLabel": "보드게임 모임",
+          "englishLabel": "Board-game meetups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0038",
+          "nativeLabel": "משחקי לוח",
+          "englishLabel": "Board games",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-b90fb0ebdc3b",
+          "nativeLabel": "बोर्ड गेम कैफ़े",
+          "englishLabel": "Board-game café meetups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0001",
+          "nativeLabel": "Brettspielrunde",
+          "englishLabel": "Board games",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-548a728cf6ed",
+          "nativeLabel": "Club de juegos de mesa",
+          "englishLabel": "Board-game clubs",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0008",
+          "nativeLabel": "Serata giochi",
+          "englishLabel": "Board-game social",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-548a728cf6ed",
+          "nativeLabel": "Club de juegos de mesa",
+          "englishLabel": "Board-game clubs",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040200000000000",
+      "countries": [
+        "DE",
+        "IL",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0039",
+          "nativeLabel": "משחקי קלפים",
+          "englishLabel": "Card games",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0007",
+          "nativeLabel": "Kartenspielrunde",
+          "englishLabel": "Card games",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0033",
+          "nativeLabel": "Giochi di carte",
+          "englishLabel": "Card games",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040203000000000",
+      "countries": [
+        "CO",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-4d81ebdcd6b5",
+          "nativeLabel": "트레이딩 카드 게임",
+          "englishLabel": "Trading card games",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-0817b34e75c5",
+          "nativeLabel": "Cartas coleccionables",
+          "englishLabel": "Trading card games",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040501000000000",
+      "countries": [
+        "FR",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-bce58934f720",
+          "nativeLabel": "कॉमेडी",
+          "englishLabel": "Comedy community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0022",
+          "nativeLabel": "Stand-up",
+          "englishLabel": "Stand-up comedy",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040503003000000",
+      "countries": [
+        "BR",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-928c47eeda55",
+          "nativeLabel": "Memes como afinidade",
+          "englishLabel": "Bonding over memes",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-4a7f4e7c24b9",
+          "nativeLabel": "Humor de internet",
+          "englishLabel": "Internet humor",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-7ed6ec9e6586",
+          "nativeLabel": "Shitpost",
+          "englishLabel": "Absurd internet posting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-fa9ac631cf2c",
+          "nativeLabel": "Memes políticos",
+          "englishLabel": "Political meme culture",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0004",
+          "nativeLabel": "Brain rot",
+          "englishLabel": "Brainrot meme culture",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40040803000000000",
+      "countries": [
+        "AR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-c2fca64fd6ff",
+          "nativeLabel": "Probar juegos nuevos",
+          "englishLabel": "Board-game playtesting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-cec1d22c1303",
+          "nativeLabel": "Diseñar juegos",
+          "englishLabel": "Board-game design",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-b511097dbb4e",
+          "nativeLabel": "Prototipos jugables",
+          "englishLabel": "Playable game prototyping",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-7fd6da6d8ebb",
+          "nativeLabel": "Desarrollo de videojuegos",
+          "englishLabel": "Game development communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-a3a7a034a2ab",
+          "nativeLabel": "Testing de videojuegos",
+          "englishLabel": "Game testing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-e4acd00f0b7b",
+          "nativeLabel": "Diseñar juegos de mesa",
+          "englishLabel": "Board-game design",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-c4110e887837",
+          "nativeLabel": "Probar juegos colombianos",
+          "englishLabel": "Board-game playtesting",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40060601000000000",
+      "countries": [
+        "AR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-fa0ac5f35ebf",
+          "nativeLabel": "Animación tradicional",
+          "englishLabel": "Traditional animation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-6190be890971",
+          "nativeLabel": "Animación",
+          "englishLabel": "Animation creation",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070000000000000",
+      "countries": [
+        "DE",
+        "IL",
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0059",
+          "nativeLabel": "סט דיג׳יי",
+          "englishLabel": "DJ sets",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-559cda37e032",
+          "nativeLabel": "तमिल फ़िल्म संगीत",
+          "englishLabel": "Tamil film music",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-8b13ac31d27f",
+          "nativeLabel": "पुराने गानों की नई खोज",
+          "englishLabel": "Rediscovering older songs",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0074",
+          "nativeLabel": "DJ-Sets",
+          "englishLabel": "DJ sets",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-2e0038f470b4",
+          "nativeLabel": "Música independiente peruana",
+          "englishLabel": "Peruvian independent music",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-8cec3ce8b5b4",
+          "nativeLabel": "Encuentros de nuevas bandas",
+          "englishLabel": "Emerging-band showcases",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070401000000000",
+      "countries": [
+        "BR",
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-fc743c6846dc",
+          "nativeLabel": "DJ na prática",
+          "englishLabel": "DJ mixing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-811993b89059",
+          "nativeLabel": "Mulheres DJs",
+          "englishLabel": "Women DJ communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-572d9d05003c",
+          "nativeLabel": "Sonideras",
+          "englishLabel": "Women DJ communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-eaa9904ade0e",
+          "nativeLabel": "Mezcla DJ",
+          "englishLabel": "DJ mixing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-882a3eebeec4",
+          "nativeLabel": "Tornamesismo",
+          "englishLabel": "Turntablism",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070500000000000",
+      "countries": [
+        "AR",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-961f819ecd80",
+          "nativeLabel": "Luthería colectiva",
+          "englishLabel": "Instrument building",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0085",
+          "nativeLabel": "Strumenti da materiali recuperati",
+          "englishLabel": "Recycled instrument making",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070501000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "CO",
+        "IT",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-998fcb2e5ab6",
+          "nativeLabel": "Percussão em grupo",
+          "englishLabel": "Group percussion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-a9e5bcd4b12e",
+          "nativeLabel": "Percusión brasileña",
+          "englishLabel": "Brazilian percussion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0053",
+          "nativeLabel": "Batteria",
+          "englishLabel": "Drumming",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0054",
+          "nativeLabel": "Percussioni",
+          "englishLabel": "Percussion ensemble",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-a19352313834",
+          "nativeLabel": "Percusión corporal",
+          "englishLabel": "Body percussion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-5a88bf7f09bc",
+          "nativeLabel": "Batucada",
+          "englishLabel": "Brazilian percussion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-661bc6017974",
+          "nativeLabel": "Percusión en grupo",
+          "englishLabel": "Group percussion",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070709000000000",
+      "countries": [
+        "BR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-12787d551316",
+          "nativeLabel": "Produção de beats",
+          "englishLabel": "Beat making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-44f6d0d65090",
+          "nativeLabel": "Composición de canciones",
+          "englishLabel": "Songwriting circle",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070806007002000",
+      "countries": [
+        "AR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-58afc96f3c39",
+          "nativeLabel": "Folk latinoamericano actual",
+          "englishLabel": "Contemporary Latin American folk",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-ef5b08c1a056",
+          "nativeLabel": "Música criolla en vivo",
+          "englishLabel": "Live música criolla",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070806011002000",
+      "countries": [
+        "CO",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "CO",
+          "candidateId": "CO-9aeb213a044b",
+          "nativeLabel": "Ensamble vocal",
+          "englishLabel": "Vocal ensemble",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-b28f4320b58c",
+          "nativeLabel": "Coro universitario",
+          "englishLabel": "Campus vocal ensemble",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070807000000000",
+      "countries": [
+        "FR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0003",
+          "nativeLabel": "Variété française",
+          "englishLabel": "French popular-song fandom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-fd4545cff20b",
+          "nativeLabel": "Pop andino",
+          "englishLabel": "Andean pop",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-03a0f623dcd9",
+          "nativeLabel": "Q-pop",
+          "englishLabel": "Quechua pop",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-3a4f20ef4d9a",
+          "nativeLabel": "Indie pop",
+          "englishLabel": "Indie pop",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070808000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "CO",
+        "DE",
+        "FR",
+        "IN",
+        "IT",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-4ae9c590d95b",
+          "nativeLabel": "हिन्दी रैप",
+          "englishLabel": "Hindi rap community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0075",
+          "nativeLabel": "Rappen",
+          "englishLabel": "Rap writing and performance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0002",
+          "nativeLabel": "Rap français",
+          "englishLabel": "French rap fandom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-6520887f5a81",
+          "nativeLabel": "Rap indígena",
+          "englishLabel": "Indigenous-language rap",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-e1e3f370a302",
+          "nativeLabel": "Cypher",
+          "englishLabel": "Rap cyphers",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-07602bd8d892",
+          "nativeLabel": "Batallas escritas",
+          "englishLabel": "Written rap battles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-3608a116438c",
+          "nativeLabel": "Freestyle",
+          "englishLabel": "Freestyle rap",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-3fc0ac62fb70",
+          "nativeLabel": "Rap originario",
+          "englishLabel": "Indigenous-language rap",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-46a7e5869611",
+          "nativeLabel": "Rap mexicano actual",
+          "englishLabel": "Contemporary Mexican rap",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0077",
+          "nativeLabel": "Scrittura rap",
+          "englishLabel": "Rap writing and performance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-6f8189cfef18",
+          "nativeLabel": "Rap local",
+          "englishLabel": "Local rap scenes",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-91f3b98cf6b1",
+          "nativeLabel": "Rap en quechua",
+          "englishLabel": "Indigenous-language rap",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40070810001000000",
+      "countries": [
+        "CO",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "CO",
+          "candidateId": "CO-d94484bd09a0",
+          "nativeLabel": "Música alternativa",
+          "englishLabel": "Alternative music communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-8e1a11cc4f79",
+          "nativeLabel": "Shoegaze",
+          "englishLabel": "Shoegaze",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40100000000000000",
+      "countries": [
+        "BR",
+        "IN",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-490f60129b93",
+          "nativeLabel": "연프",
+          "englishLabel": "Dating reality-show fandom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-d77b92baa85d",
+          "nativeLabel": "के-ड्रामा",
+          "englishLabel": "K-drama fandom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-44798e7b0263",
+          "nativeLabel": "Fandom de séries",
+          "englishLabel": "Television fandom",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-0176e03df3fb",
+          "nativeLabel": "K-dramas",
+          "englishLabel": "Korean drama fandom",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:40100800000000000",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IT",
+        "JP",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-c415c465a993",
+          "nativeLabel": "動画制作",
+          "englishLabel": "Video production",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0084",
+          "nativeLabel": "Jugendfilmproduktion",
+          "englishLabel": "Youth filmmaking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0026",
+          "nativeLabel": "Vidéo créative",
+          "englishLabel": "Creative video making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-883e1c4e7b18",
+          "nativeLabel": "Vídeos curtos",
+          "englishLabel": "Short-video creation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d2e0015dd7a7",
+          "nativeLabel": "Produção de videoclipes",
+          "englishLabel": "Music-video collaboration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0073",
+          "nativeLabel": "Videomaking",
+          "englishLabel": "Video making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-813e4259086c",
+          "nativeLabel": "Contenido digital en quechua",
+          "englishLabel": "Quechua digital creation",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50010304000000000",
+      "countries": [
+        "IN",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-55da5679f446",
+          "nativeLabel": "제품 디자인",
+          "englishLabel": "Product design",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-b38e70dcd081",
+          "nativeLabel": "प्रोडक्ट डिज़ाइन",
+          "englishLabel": "Product design",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50010600000000000",
+      "countries": [
+        "FR",
+        "IL",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0042",
+          "nativeLabel": "ציור על חולצות",
+          "englishLabel": "T-shirt painting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0013",
+          "nativeLabel": "Peinture",
+          "englishLabel": "Painting community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-a41500555c85",
+          "nativeLabel": "Pintura experimental",
+          "englishLabel": "Experimental painting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0021",
+          "nativeLabel": "Pittura",
+          "englishLabel": "Painting community",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50010700000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "CO",
+        "DE",
+        "IN",
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-49eebb97526d",
+          "nativeLabel": "ぬいぐるみ撮影",
+          "englishLabel": "Plush photography",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-ea5f15020782",
+          "nativeLabel": "फ़ोटोग्राफ़ी",
+          "englishLabel": "Photography",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0004",
+          "nativeLabel": "Fotowalk",
+          "englishLabel": "Photowalk",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-e6194f755761",
+          "nativeLabel": "Fotografia de celular",
+          "englishLabel": "Smartphone photography",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-bd586f8f3bd6",
+          "nativeLabel": "Fotografia com drone",
+          "englishLabel": "Drone photography",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-4f39e8b5e8c9",
+          "nativeLabel": "Fotolibros",
+          "englishLabel": "Photobooks",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0076",
+          "nativeLabel": "Fotografia",
+          "englishLabel": "Photography",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-2b7e697d5060",
+          "nativeLabel": "Fotonovela",
+          "englishLabel": "Photo stories",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011002000000000",
+      "countries": [
+        "CO",
+        "IL",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0048",
+          "nativeLabel": "קרמיקה",
+          "englishLabel": "Ceramics",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0049",
+          "nativeLabel": "זיגוג קרמי",
+          "englishLabel": "Ceramic glazing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-7f628247697d",
+          "nativeLabel": "Alfarería vidriada",
+          "englishLabel": "Glazed pottery",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0015",
+          "nativeLabel": "Ceramica",
+          "englishLabel": "Ceramics",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-fe8001403ebf",
+          "nativeLabel": "Cerámica en compañía",
+          "englishLabel": "Social pottery making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-3a96d122573c",
+          "nativeLabel": "Kintsugi",
+          "englishLabel": "Kintsugi repair",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011007000000000",
+      "countries": [
+        "BR",
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0051",
+          "nativeLabel": "Graffiti und Urban Art",
+          "englishLabel": "Urban art",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0073",
+          "nativeLabel": "Graffiti",
+          "englishLabel": "Graffiti",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-85c7bd963431",
+          "nativeLabel": "Grafite",
+          "englishLabel": "Graffiti creation",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0081",
+          "nativeLabel": "Street art",
+          "englishLabel": "Street art",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011008000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "CO",
+        "JP",
+        "KR",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-ad0917190004",
+          "nativeLabel": "디지털 일러스트",
+          "englishLabel": "Digital illustration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-ea9d7261a975",
+          "nativeLabel": "イラスト制作",
+          "englishLabel": "Illustration",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-bcc67335b40b",
+          "nativeLabel": "Ilustração para games",
+          "englishLabel": "Game illustration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-8ac95085f34b",
+          "nativeLabel": "Cuentos ilustrados",
+          "englishLabel": "Illustrated storytelling",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-df1c5a339098",
+          "nativeLabel": "Arte para videojuegos",
+          "englishLabel": "Game illustration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-2197913efa14",
+          "nativeLabel": "Ferias de ilustración",
+          "englishLabel": "Illustration fairs",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-6b99f8d5054e",
+          "nativeLabel": "Ilustración literaria",
+          "englishLabel": "Literary illustration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-e28b59d29968",
+          "nativeLabel": "Ilustración fan",
+          "englishLabel": "Fan illustration",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011010004000000",
+      "countries": [
+        "AR",
+        "CO",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-4afecba62845",
+          "nativeLabel": "कबाड़ से कला",
+          "englishLabel": "Art from discarded materials",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-4e4928ba8ddc",
+          "nativeLabel": "Multimedia creativa",
+          "englishLabel": "Creative multimedia",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-134134d3ed8f",
+          "nativeLabel": "Arte con reciclaje",
+          "englishLabel": "Recycled-material art",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011010006000000",
+      "countries": [
+        "BR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-c71bb5f065a6",
+          "nativeLabel": "Projeção mapeada",
+          "englishLabel": "Projection mapping",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-cf1163158f24",
+          "nativeLabel": "Videodanza",
+          "englishLabel": "Screendance",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50011100000000000",
+      "countries": [
+        "AR",
+        "FR",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-348fe25fe8eb",
+          "nativeLabel": "박물관 투어",
+          "englishLabel": "Museum visits",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0008",
+          "nativeLabel": "Musées",
+          "englishLabel": "Museum companions",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-5cc63f08be80",
+          "nativeLabel": "Museos en compañía",
+          "englishLabel": "Museum outings",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50060000000000000",
+      "countries": [
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-5752e4690d3d",
+          "nativeLabel": "Revitalización lingüística",
+          "englishLabel": "Language revitalization communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-f654eb1a2f01",
+          "nativeLabel": "Activismo lingüístico",
+          "englishLabel": "Language revitalization",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50070302000000000",
+      "countries": [
+        "AR",
+        "CO",
+        "FR",
+        "IL",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-141d3845927d",
+          "nativeLabel": "문예 합평",
+          "englishLabel": "Creative-writing critique",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0040",
+          "nativeLabel": "סיפורת ספקולטיבית",
+          "englishLabel": "Speculative fiction writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0046",
+          "nativeLabel": "תכנון עלילה",
+          "englishLabel": "Story plotting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0056",
+          "nativeLabel": "כתיבה אישית משותפת",
+          "englishLabel": "Reflective writing circle",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0025",
+          "nativeLabel": "Écriture créative",
+          "englishLabel": "Creative writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-ae4c8daa40c9",
+          "nativeLabel": "Literatura experimental",
+          "englishLabel": "Experimental writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-8bbff090822e",
+          "nativeLabel": "Creación de personajes",
+          "englishLabel": "Character creation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-5a3474f4bcf2",
+          "nativeLabel": "Escritura desde archivos",
+          "englishLabel": "Archive-based writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-89d8f785247d",
+          "nativeLabel": "Escrituras híbridas",
+          "englishLabel": "Hybrid writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-dbd4bc95b15a",
+          "nativeLabel": "Escrituras afrocentradas",
+          "englishLabel": "Afro-centered writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-a61c83beb871",
+          "nativeLabel": "Escritura creativa universitaria",
+          "englishLabel": "Campus creative writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-82b92caed2c6",
+          "nativeLabel": "Guiones breves en quechua",
+          "englishLabel": "Quechua collaborative scripts",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50070700000000000",
+      "countries": [
+        "BR",
+        "FR",
+        "IL",
+        "IN",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0069",
+          "nativeLabel": "שירה רב־לשונית",
+          "englishLabel": "Multilingual poetry community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-dadd8f4dc46d",
+          "nativeLabel": "कविता",
+          "englishLabel": "Poetry",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0023",
+          "nativeLabel": "Slam",
+          "englishLabel": "Spoken-word poetry",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d6dfac69201f",
+          "nativeLabel": "Poesia periférica",
+          "englishLabel": "Peripheral poetry communities",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-8ed8fadac0e6",
+          "nativeLabel": "Poesía independiente",
+          "englishLabel": "Independent poetry",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50071000000000000",
+      "countries": [
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-3a978656916b",
+          "nativeLabel": "तमिल साहित्य मंडली",
+          "englishLabel": "Tamil literature circles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-3faf31b2df39",
+          "nativeLabel": "Literatura coreana",
+          "englishLabel": "Korean literature reading",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080100000000000",
+      "countries": [
+        "AR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0077",
+          "nativeLabel": "Initiation au cirque",
+          "englishLabel": "Circus practice",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-299b6c9b7a80",
+          "nativeLabel": "Circo comunitario",
+          "englishLabel": "Community circus",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080101000000000",
+      "countries": [
+        "AR",
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-1f28319b2e8e",
+          "nativeLabel": "Acrobacias",
+          "englishLabel": "Acrobatics",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-4508048b60bf",
+          "nativeLabel": "Acrodanza",
+          "englishLabel": "Acro dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-1f28319b2e8e",
+          "nativeLabel": "Acrobacias",
+          "englishLabel": "Acrobatics",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080103000000000",
+      "countries": [
+        "BR",
+        "CO",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-ee8d2196f9be",
+          "nativeLabel": "Vivência de clown",
+          "englishLabel": "Clown practice",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-30ef84114440",
+          "nativeLabel": "Clown",
+          "englishLabel": "Clown practice",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-30ef84114440",
+          "nativeLabel": "Clown",
+          "englishLabel": "Clown practice",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080105000000000",
+      "countries": [
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-5f569ff136a3",
+          "nativeLabel": "Malabares",
+          "englishLabel": "Juggling",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-5f569ff136a3",
+          "nativeLabel": "Malabares",
+          "englishLabel": "Juggling",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080200000000000",
+      "countries": [
+        "BR",
+        "IN",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-9ed330cfde4b",
+          "nativeLabel": "스트릿댄스",
+          "englishLabel": "Street dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-8e086a1ef452",
+          "nativeLabel": "स्ट्रीट डांस बैटल",
+          "englishLabel": "Street-dance battles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-f959028f91b6",
+          "nativeLabel": "Dança charme",
+          "englishLabel": "Charme dancing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-6d0d2f845864",
+          "nativeLabel": "Samba-rock",
+          "englishLabel": "Samba-rock dancing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080202004000000",
+      "countries": [
+        "CO",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-c7d17b1fc40e",
+          "nativeLabel": "Salsa social",
+          "englishLabel": "Salsa dancing",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-e82c4a7890a8",
+          "nativeLabel": "Salsa en parche",
+          "englishLabel": "Salsa dancing",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080204000000000",
+      "countries": [
+        "AR",
+        "CO",
+        "IN",
+        "JP",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-b2ad7242a819",
+          "nativeLabel": "よさこいソーラン",
+          "englishLabel": "Yosakoi Soran dancing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-7f0cb69cb790",
+          "nativeLabel": "गरबा",
+          "englishLabel": "Garba",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-02beace0347b",
+          "nativeLabel": "Danza folclórica actual",
+          "englishLabel": "Contemporary folk-dance participation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-79a17d0a262f",
+          "nativeLabel": "Danza africana",
+          "englishLabel": "African dance participation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-4a227b6be3a7",
+          "nativeLabel": "Danzas colombianas",
+          "englishLabel": "Colombian folk-dance participation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-88a834aeca86",
+          "nativeLabel": "Danzas afroperuanas",
+          "englishLabel": "Afro-Peruvian dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-00805e8579d7",
+          "nativeLabel": "Danzas andinas y amazónicas",
+          "englishLabel": "Andean and Amazonian dance participation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-a9f3b1503c87",
+          "nativeLabel": "Marinera",
+          "englishLabel": "Marinera dancing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080207000000000",
+      "countries": [
+        "AR",
+        "CO"
+      ],
+      "contributions": [
+        {
+          "country": "AR",
+          "candidateId": "AR-2f51371e68eb",
+          "nativeLabel": "Contact improvisación",
+          "englishLabel": "Contact improvisation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-edf60e84620b",
+          "nativeLabel": "Danza jazz",
+          "englishLabel": "Jazz dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-b8948385eb92",
+          "nativeLabel": "Danza contemporánea",
+          "englishLabel": "Contemporary dance",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-b8948385eb92",
+          "nativeLabel": "Danza contemporánea",
+          "englishLabel": "Contemporary dance",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080208001000000",
+      "countries": [
+        "AR",
+        "DE",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0077",
+          "nativeLabel": "Breaking",
+          "englishLabel": "Breaking",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-3244623d4899",
+          "nativeLabel": "Breaking",
+          "englishLabel": "Breaking",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-3244623d4899",
+          "nativeLabel": "Breaking",
+          "englishLabel": "Breaking",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080400000000000",
+      "countries": [
+        "DE",
+        "IL",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-ab7e7c11ba39",
+          "nativeLabel": "뮤지컬",
+          "englishLabel": "Musical theatre",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0033",
+          "nativeLabel": "מחזמר קהילתי",
+          "englishLabel": "Community musical theatre",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0030",
+          "nativeLabel": "Musical-Fans",
+          "englishLabel": "Musical theatre fandom",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:50080800000000000",
+      "countries": [
+        "AR",
+        "FR",
+        "IL",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0016",
+          "nativeLabel": "חזרות למשחק",
+          "englishLabel": "Acting rehearsal",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0014",
+          "nativeLabel": "Théâtre",
+          "englishLabel": "Theatre community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-8f18988064ea",
+          "nativeLabel": "Taller barrial de teatro",
+          "englishLabel": "Neighborhood theatre",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-4ff2adb21dd2",
+          "nativeLabel": "Microteatro",
+          "englishLabel": "Microtheatre",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-d94282e37f20",
+          "nativeLabel": "Impro teatral",
+          "englishLabel": "Theatre improvisation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-4b6d072cebec",
+          "nativeLabel": "Teatro independiente",
+          "englishLabel": "Independent theatre audiences",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-8da9785f06f4",
+          "nativeLabel": "Comedia del arte",
+          "englishLabel": "Commedia dell'arte",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-d94282e37f20",
+          "nativeLabel": "Impro teatral",
+          "englishLabel": "Theatre improvisation",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:60020701000000000",
+      "countries": [
+        "BR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0085",
+          "nativeLabel": "Fresque du Climat",
+          "englishLabel": "Climate Fresk participation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-8f508867f2d3",
+          "nativeLabel": "Juventude climática",
+          "englishLabel": "Youth climate action",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:60040600000000000",
+      "countries": [
+        "DE",
+        "IN"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-74e7cb6df08d",
+          "nativeLabel": "इलेक्ट्रॉनिक्स",
+          "englishLabel": "Electronics making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0091",
+          "nativeLabel": "Löten lernen",
+          "englishLabel": "Soldering practice",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0093",
+          "nativeLabel": "Eigene Makrotastatur",
+          "englishLabel": "DIY macropad building",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0094",
+          "nativeLabel": "Luftqualität messen",
+          "englishLabel": "Community air-quality sensing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:60050303001000000",
+      "countries": [
+        "AR",
+        "BR",
+        "DE",
+        "FR",
+        "IL",
+        "IN",
+        "IT",
+        "JP",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-0705bb06bcb8",
+          "nativeLabel": "트라이에이터",
+          "englishLabel": "AI-assisted creative experimenting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0080",
+          "nativeLabel": "כתיבת פרומפטים",
+          "englishLabel": "Creative AI prompting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-ad24ad94cb4e",
+          "nativeLabel": "AIミーム制作",
+          "englishLabel": "AI meme creation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-62a19ce9b24b",
+          "nativeLabel": "AIを使う仕事",
+          "englishLabel": "AI-assisted work",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-b372830b3512",
+          "nativeLabel": "AIと学ぶ",
+          "englishLabel": "Learning with AI",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-ddb33e1f484c",
+          "nativeLabel": "एआई प्रोजेक्ट",
+          "englishLabel": "AI projects",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-92122da48239",
+          "nativeLabel": "एआई कौशल",
+          "englishLabel": "AI skills",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0035",
+          "nativeLabel": "KI im Alltag",
+          "englishLabel": "Everyday AI exploration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0060",
+          "nativeLabel": "Prompts créatifs",
+          "englishLabel": "Creative AI prompting",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-d88ca32e7ef4",
+          "nativeLabel": "IA no trabalho",
+          "englishLabel": "AI at work",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-f39ef90da0c9",
+          "nativeLabel": "Explorar inteligencia artificial",
+          "englishLabel": "Exploring artificial intelligence",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0045",
+          "nativeLabel": "Intelligenza artificiale quotidiana",
+          "englishLabel": "Everyday AI exploration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0047",
+          "nativeLabel": "Agenti IA",
+          "englishLabel": "AI agents community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0048",
+          "nativeLabel": "Etica dell'IA",
+          "englishLabel": "AI ethics discussion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0072",
+          "nativeLabel": "IA personale al lavoro",
+          "englishLabel": "Personal AI at work",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:60110302000000000",
+      "countries": [
+        "BR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-d0a5b7d3e617",
+          "nativeLabel": "Estabilidade financeira",
+          "englishLabel": "Financial stability aspirations",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-ceb287cb1a1c",
+          "nativeLabel": "Educação financeira cotidiana",
+          "englishLabel": "Everyday financial literacy",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-04e714b570a1",
+          "nativeLabel": "Finanzas para empezar",
+          "englishLabel": "Everyday financial literacy",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-939060dcc384",
+          "nativeLabel": "Autonomía económica",
+          "englishLabel": "Economic independence aspirations",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70030000000000000",
+      "countries": [
+        "BR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-33a43f544381",
+          "nativeLabel": "Moda faça você mesmo",
+          "englishLabel": "DIY fashion",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-f49ad06fbab5",
+          "nativeLabel": "Imagem pessoal",
+          "englishLabel": "Personal style expression",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-fc4743559628",
+          "nativeLabel": "Torço e turbante",
+          "englishLabel": "Headwrap styling",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-91252d0e6d31",
+          "nativeLabel": "Ofni",
+          "englishLabel": "Outfit culture",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-5ddfa95d4985",
+          "nativeLabel": "Aesthetic personal",
+          "englishLabel": "Personal aesthetic",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-8e1cf84441ba",
+          "nativeLabel": "Moda sin etiquetas de género",
+          "englishLabel": "Gender-open clothing exploration",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70040000000000000",
+      "countries": [
+        "BR",
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-3fb8426689f3",
+          "nativeLabel": "빵 투어",
+          "englishLabel": "Bakery exploring",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-c5cacb08332b",
+          "nativeLabel": "फ़ूडी",
+          "englishLabel": "Food enthusiasts",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-64a40d08e5e6",
+          "nativeLabel": "Comida e identidade",
+          "englishLabel": "Food and identity",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0094",
+          "nativeLabel": "Cibo del futuro",
+          "englishLabel": "Food innovation discussion",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70040203000000000",
+      "countries": [
+        "FR",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0049",
+          "nativeLabel": "Café de spécialité",
+          "englishLabel": "Specialty-coffee community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-d4e5f1f12db6",
+          "nativeLabel": "Café de especialidad",
+          "englishLabel": "Specialty coffee exploration",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-adb46156044d",
+          "nativeLabel": "Catación de café",
+          "englishLabel": "Coffee tasting",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70040700000000000",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0009",
+          "nativeLabel": "Gemeinsam kochen",
+          "englishLabel": "Cooking together",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0012",
+          "nativeLabel": "Cuisine à plusieurs",
+          "englishLabel": "Cooking together",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70040706000000000",
+      "countries": [
+        "IN",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-561d9d874b81",
+          "nativeLabel": "제과제빵",
+          "englishLabel": "Baking",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-e45b2ceebdbf",
+          "nativeLabel": "बेकिंग",
+          "englishLabel": "Baking together",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-0f9630d7ca8d",
+          "nativeLabel": "Pastelería para emprender",
+          "englishLabel": "Baking microbusinesses",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:70050000000000000",
+      "countries": [
+        "CO",
+        "DE",
+        "FR",
+        "IL",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0090",
+          "nativeLabel": "גינה קהילתית",
+          "englishLabel": "Community gardening",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0023",
+          "nativeLabel": "Urban Gardening",
+          "englishLabel": "Urban gardening",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0010",
+          "nativeLabel": "Jardinage partagé",
+          "englishLabel": "Community gardening",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-bc1368374eb7",
+          "nativeLabel": "Huertos urbanos",
+          "englishLabel": "Urban gardening",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-7987ece9f678",
+          "nativeLabel": "Huertas comunitarias",
+          "englishLabel": "Community gardens",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75010205000000000",
+      "countries": [
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-776a9d01397f",
+          "nativeLabel": "Identidad indígena digital",
+          "englishLabel": "Digital Indigenous self-expression",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-d931b8ae89b3",
+          "nativeLabel": "Liderazgo de mujeres indígenas",
+          "englishLabel": "Indigenous women community leadership",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-5449245a0d0d",
+          "nativeLabel": "Identidad andina urbana",
+          "englishLabel": "Urban Andean identity",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75010301003000000",
+      "countries": [
+        "CO",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "CO",
+          "candidateId": "CO-14558d57e8e9",
+          "nativeLabel": "Escrituras disidentes",
+          "englishLabel": "Queer writing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-8fbdb9f13d6a",
+          "nativeLabel": "Lectura LGBT+",
+          "englishLabel": "LGBTQ+ reading circles",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75010309001000000",
+      "countries": [
+        "DE",
+        "IL"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0077",
+          "nativeLabel": "ביסקסואליות",
+          "englishLabel": "Bisexual identity",
+          "disposition": "ALIAS"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0089",
+          "nativeLabel": "Bisexuelle Perspektiven",
+          "englishLabel": "Bisexual identity",
+          "disposition": "ALIAS"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75010706002000000",
+      "countries": [
+        "DE",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-1c1e80c3a2a3",
+          "nativeLabel": "힙합",
+          "englishLabel": "Hip-hop community",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0052",
+          "nativeLabel": "Hip-Hop-Kultur",
+          "englishLabel": "Hip-hop culture",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75020900000000000",
+      "countries": [
+        "CO",
+        "FR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0086",
+          "nativeLabel": "Sobriété numérique en groupe",
+          "englishLabel": "Digital sustainability community",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-b025334a6195",
+          "nativeLabel": "Arte ambiental",
+          "englishLabel": "Environmental art",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-db14a2fb0b92",
+          "nativeLabel": "Bioemprendimiento comunitario",
+          "englishLabel": "Community conservation enterprise",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75070300000000000",
+      "countries": [
+        "IT",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-fc9ef14168e3",
+          "nativeLabel": "難民問題を学ぶ",
+          "englishLabel": "Learning about displacement",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0058",
+          "nativeLabel": "Diritti umani",
+          "englishLabel": "Human-rights discussion",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75090100000000000",
+      "countries": [
+        "BR",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "BR",
+          "candidateId": "BR-efddc9ab7f15",
+          "nativeLabel": "Ativismo digital",
+          "englishLabel": "Digital activism",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-d257d9799040",
+          "nativeLabel": "Activismo digital",
+          "englishLabel": "Digital activism",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-b0360e3319f9",
+          "nativeLabel": "Fandom y protesta",
+          "englishLabel": "Fandom-based civic expression",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-462dccb54ab2",
+          "nativeLabel": "Participación juvenil",
+          "englishLabel": "Youth civic participation",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:75120303004000000",
+      "countries": [
+        "AR",
+        "FR"
+      ],
+      "contributions": [
+        {
+          "country": "FR",
+          "candidateId": "FR-0075",
+          "nativeLabel": "Yoga collectif",
+          "englishLabel": "Group yoga",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-bd60c73609ef",
+          "nativeLabel": "Yoga en el barrio",
+          "englishLabel": "Neighborhood yoga",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80020000000000000",
+      "countries": [
+        "AR",
+        "DE"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0002",
+          "nativeLabel": "Basketball",
+          "englishLabel": "Basketball",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-6883eec8df5f",
+          "nativeLabel": "Básquet 3x3",
+          "englishLabel": "Three-on-three basketball",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80090300000000000",
+      "countries": [
+        "AR",
+        "BR",
+        "DE",
+        "IN",
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-f192601ec8bd",
+          "nativeLabel": "साइक्लिंग टोली",
+          "englishLabel": "Social cycling groups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0014",
+          "nativeLabel": "Radtour",
+          "englishLabel": "Social cycling",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-43dfbc21d393",
+          "nativeLabel": "Pedal indoor",
+          "englishLabel": "Indoor cycling",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-d87b65a66b5b",
+          "nativeLabel": "Pumptrack",
+          "englishLabel": "Pumptrack riding",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-523b47a1ae83",
+          "nativeLabel": "Rodadas feministas",
+          "englishLabel": "Feminist cycling groups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-de70ed381df3",
+          "nativeLabel": "Aprender a rodar",
+          "englishLabel": "Beginner cycling together",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-2f25b1ebefb1",
+          "nativeLabel": "Bicicleteada",
+          "englishLabel": "Community cycling rides",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80090302000000000",
+      "countries": [
+        "AR",
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0082",
+          "nativeLabel": "BMX",
+          "englishLabel": "BMX riding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-93bea687e1c9",
+          "nativeLabel": "BMX",
+          "englishLabel": "BMX riding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0061",
+          "nativeLabel": "BMX",
+          "englishLabel": "BMX riding",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80090702003000000",
+      "countries": [
+        "AR",
+        "DE"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0015",
+          "nativeLabel": "Skaten",
+          "englishLabel": "Skating",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-9bee373977e1",
+          "nativeLabel": "Patines de cuatro ruedas",
+          "englishLabel": "Quad skating",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80090703002000000",
+      "countries": [
+        "AR",
+        "DE",
+        "FR",
+        "IT",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-fff87d760f37",
+          "nativeLabel": "스케이트보드",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0081",
+          "nativeLabel": "Skateboarding",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0073",
+          "nativeLabel": "Skateboard",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-4b6ffee8080f",
+          "nativeLabel": "Skate",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0060",
+          "nativeLabel": "Skateboard",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-4b6ffee8080f",
+          "nativeLabel": "Skate",
+          "englishLabel": "Skateboarding",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80090900000000000",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IL",
+        "IN",
+        "IT",
+        "KR",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-a95b6ec156b1",
+          "nativeLabel": "러닝크루",
+          "englishLabel": "Social running crews",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IL",
+          "candidateId": "IL-0006",
+          "nativeLabel": "קבוצת ריצה",
+          "englishLabel": "Social running club",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-e7e4b15b30df",
+          "nativeLabel": "रनिंग और नाश्ता",
+          "englishLabel": "Run-and-breakfast meetups",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0010",
+          "nativeLabel": "Lauftreff",
+          "englishLabel": "Social running club",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0044",
+          "nativeLabel": "Run club",
+          "englishLabel": "Social running club",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-1cb19a704cc3",
+          "nativeLabel": "Crew de corrida",
+          "englishLabel": "Social running clubs",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0026",
+          "nativeLabel": "Running club",
+          "englishLabel": "Social running club",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-8150917ebbb5",
+          "nativeLabel": "Grupo de running",
+          "englishLabel": "Social running clubs",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80091101000000000",
+      "countries": [
+        "DE",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0098",
+          "nativeLabel": "Kanufahren",
+          "englishLabel": "Canoeing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0079",
+          "nativeLabel": "Canoa",
+          "englishLabel": "Canoeing",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:80110000000000000",
+      "countries": [
+        "BR",
+        "CO",
+        "DE"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0005",
+          "nativeLabel": "Fußball",
+          "englishLabel": "Football",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-eaec036cfb96",
+          "nativeLabel": "Futebol de várzea",
+          "englishLabel": "Neighborhood amateur football",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-243bebd8c8f6",
+          "nativeLabel": "Banquitas",
+          "englishLabel": "Small-goal street football",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90020000000000000",
+      "countries": [
+        "IN",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-46cd70837cea",
+          "nativeLabel": "फ़ैन कलेक्टिबल्स",
+          "englishLabel": "Fan collectibles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-c0b5fc0288cc",
+          "nativeLabel": "Coleccionismo geek",
+          "englishLabel": "Geek collecting",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90020800000000000",
+      "countries": [
+        "MX",
+        "PE"
+      ],
+      "contributions": [
+        {
+          "country": "MX",
+          "candidateId": "MX-436618292182",
+          "nativeLabel": "Escucha de vinilos",
+          "englishLabel": "Vinyl listening sessions",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-13c67c0374de",
+          "nativeLabel": "Intercambio de vinilos",
+          "englishLabel": "Record swaps",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-436618292182",
+          "nativeLabel": "Escucha de vinilos",
+          "englishLabel": "Vinyl listening sessions",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "PE",
+          "candidateId": "PE-3986e0d96aa8",
+          "nativeLabel": "Vinileras",
+          "englishLabel": "Women vinyl communities",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030701000000000",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IN",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-8dfe80d782e6",
+          "nativeLabel": "क्रोशे",
+          "englishLabel": "Crochet circles",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0061",
+          "nativeLabel": "Häkeln",
+          "englishLabel": "Crochet",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0040",
+          "nativeLabel": "Crochet",
+          "englishLabel": "Crochet",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-0f4a8309d6d2",
+          "nativeLabel": "Crochê",
+          "englishLabel": "Crochet",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0014",
+          "nativeLabel": "Uncinetto",
+          "englishLabel": "Crochet",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030703000000000",
+      "countries": [
+        "BR",
+        "IN",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "IN",
+          "candidateId": "IN-9caee5a225db",
+          "nativeLabel": "कढ़ाई",
+          "englishLabel": "Embroidery circles",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-a16df1ce0864",
+          "nativeLabel": "Bordado livre",
+          "englishLabel": "Free embroidery",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-2590dfd31b6e",
+          "nativeLabel": "Bordado a mano",
+          "englishLabel": "Hand embroidery",
+          "disposition": "REUSE"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0023",
+          "nativeLabel": "Ricamo",
+          "englishLabel": "Embroidery",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030706000000000",
+      "countries": [
+        "AR",
+        "IN",
+        "IT",
+        "KR"
+      ],
+      "contributions": [
+        {
+          "country": "KR",
+          "candidateId": "KR-7b0be76c6542",
+          "nativeLabel": "뜨개 모임",
+          "englishLabel": "Knitting circles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IN",
+          "candidateId": "IN-80227832b412",
+          "nativeLabel": "बुनाई साथ में",
+          "englishLabel": "Knitting circles",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "AR",
+          "candidateId": "AR-f5ad2bf29873",
+          "nativeLabel": "Taller de tejido",
+          "englishLabel": "Knitting circle",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0022",
+          "nativeLabel": "Knitting bar",
+          "englishLabel": "Knitting cafe social",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0024",
+          "nativeLabel": "Maglia",
+          "englishLabel": "Knitting",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030710000000000",
+      "countries": [
+        "IL",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IL",
+          "candidateId": "IL-0031",
+          "nativeLabel": "תפירת קוספליי",
+          "englishLabel": "Costume sewing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0018",
+          "nativeLabel": "Cucito",
+          "englishLabel": "Sewing",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0099",
+          "nativeLabel": "Fursuit making",
+          "englishLabel": "Fursuit making",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030803002000000",
+      "countries": [
+        "CO",
+        "IT"
+      ],
+      "contributions": [
+        {
+          "country": "IT",
+          "candidateId": "IT-0019",
+          "nativeLabel": "Candele artigianali",
+          "englishLabel": "Candle making",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "CO",
+          "candidateId": "CO-c3b7506aef90",
+          "nativeLabel": "Velas en cerámica",
+          "englishLabel": "Ceramic-container candle making",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90030805000000000",
+      "countries": [
+        "BR",
+        "JP"
+      ],
+      "contributions": [
+        {
+          "country": "JP",
+          "candidateId": "JP-1f1c22d9d230",
+          "nativeLabel": "トレカデコ",
+          "englishLabel": "Photocard decorating",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-5bcee18426b7",
+          "nativeLabel": "お薬手帳デコ",
+          "englishLabel": "Notebook-cover fan decorating",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "JP",
+          "candidateId": "JP-7c3d8b03d8f3",
+          "nativeLabel": "BeReal.ノート",
+          "englishLabel": "Everyday-photo scrapbooks",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "BR",
+          "candidateId": "BR-fc4199762705",
+          "nativeLabel": "Scrapbook",
+          "englishLabel": "Scrapbooking",
+          "disposition": "REUSE"
+        }
+      ]
+    },
+    {
+      "id": "oz:od:90070300000000000",
+      "countries": [
+        "DE",
+        "FR",
+        "IT",
+        "MX"
+      ],
+      "contributions": [
+        {
+          "country": "DE",
+          "candidateId": "DE-0019",
+          "nativeLabel": "Wandern",
+          "englishLabel": "Group hiking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0099",
+          "nativeLabel": "Nachtwanderung",
+          "englishLabel": "Night hiking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "DE",
+          "candidateId": "DE-0101",
+          "nativeLabel": "Orientierung mit Karte",
+          "englishLabel": "Map-and-compass navigation",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "FR",
+          "candidateId": "FR-0017",
+          "nativeLabel": "Rando entre amis",
+          "englishLabel": "Group hiking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "MX",
+          "candidateId": "MX-b44a174324f0",
+          "nativeLabel": "Sendereada",
+          "englishLabel": "Social nature hiking",
+          "disposition": "PLACEMENT"
+        },
+        {
+          "country": "IT",
+          "candidateId": "IT-0025",
+          "nativeLabel": "Trekking di gruppo",
+          "englishLabel": "Group hiking",
+          "disposition": "PLACEMENT"
+        }
+      ]
+    }
+  ]
+}

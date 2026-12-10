@@ -55,8 +55,11 @@ class CatalogReleaseTests(unittest.TestCase):
             inspect_publication(self.candidate, ROOT)
         report = inspect_publication(self.candidate, ROOT, allow_candidates=True)
         self.assertEqual(report["publicationKind"], "review-candidate")
-        self.assertEqual(report["localizedPayloads"], 38)
-        self.assertEqual(report["catalogs"]["KOREA"]["selectableCount"], 24)
+        regional = [parse(p.read_bytes()) for p in (ROOT / "catalogs/sources").glob("*.json")]
+        self.assertEqual(len(regional), 12)
+        self.assertEqual(report["localizedPayloads"], 36 + sum(len(s["languages"]) for s in regional))
+        for source in regional:
+            self.assertEqual(report["catalogs"][source["name"]["en"]]["selectableCount"], len(source["items"]))
 
     def test_production_and_candidate_directories_cannot_be_mixed(self):
         with self.assertRaisesRegex(ValueError, "separate output directories"):
@@ -148,12 +151,43 @@ class CatalogReleaseTests(unittest.TestCase):
     def test_korea_governed_reuse_and_native_review_truth(self):
         source = parse((ROOT / "catalogs/sources/korea.v1.json").read_bytes())
         ledger = parse((ROOT / "catalogs/governance/canonical-additions.json").read_bytes())
-        self.assertEqual(sum(i["canonicalStatus"] == "EXISTING_MASTER" for i in source["items"]), 12)
-        self.assertEqual({i["id"] for i in source["items"] if i["canonicalStatus"] == "NEW_REGIONAL_CANONICAL"},
-                         {i["id"] for i in ledger["concepts"]})
+        baseline = parse((ROOT / "catalogs/programs/OZ-CATALOG-003/baseline/korea.v1.json").read_bytes())
+        current = {r["id"]: r for r in source["items"]}
+        self.assertEqual(len(baseline["items"]), 24)
+        for row in baseline["items"]:
+            self.assertIn(row["id"], current)
+            for field in ("canonicalStatus", "type", "canonicalDefinition", "roleHints", "eligibility"):
+                self.assertEqual(row[field], current[row["id"]][field])
+            for locale, text in row["localized"].items():
+                self.assertEqual(text["name"], current[row["id"]]["localized"][locale]["name"])
+                self.assertEqual(text["description"], current[row["id"]]["localized"][locale]["description"])
+                for field in ("aliases", "searchKeywords"):
+                    self.assertLessEqual(set(text.get(field, [])),
+                                         set(current[row["id"]]["localized"][locale].get(field, [])),
+                                         f"Korea baseline {field} lost for {row['id']} ({locale})")
+        self.assertLessEqual({i["id"] for i in source["items"] if i["canonicalStatus"] == "NEW_REGIONAL_CANONICAL"},
+                             {i["id"] for i in ledger["concepts"]})
         self.assertEqual(source["review"]["nativeHumanReview"], "NOT_PERFORMED")
         self.assertEqual(source["languages"], ["en", "ko"])
         self.assertFalse(any(s["copiedSourceText"] or s["copiedMedia"] for s in source["sources"]))
+
+    def test_independent_country_versions_and_preserved_global_release(self):
+        registry = parse((self.candidate / "public/catalogs/catalogs.json").read_bytes())
+        sources = {parse(p.read_bytes())["catalogId"]: parse(p.read_bytes())
+                   for p in (ROOT / "catalogs/sources").glob("*.json")}
+        releases = set()
+        for entry in registry["catalogs"]:
+            manifest = parse(resource(self.candidate / "public", entry["manifest"]["path"]).read_bytes())
+            if entry["type"] == "regional":
+                source = sources[entry["id"]]
+                self.assertEqual(entry["release"], source["release"])
+                self.assertEqual(manifest["publishedAt"], source["publishedAt"])
+                self.assertEqual(set(entry["localized"]), set(source["languages"]))
+                releases.add(entry["release"])
+            else:
+                self.assertEqual(entry["release"], "OZ-CATALOG-002")
+                self.assertEqual(manifest["publishedAt"], "2026-12-10T00:00:00Z")
+        self.assertEqual(len(releases), 12)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,4262 @@
+{
+  "schema": "oz-regional-source-1",
+  "catalogId": "oz.catalog.region.mx",
+  "name": {
+    "en": "MEXICO",
+    "es": "México"
+  },
+  "description": {
+    "en": "Contemporary interests, relationships and shared experiences in Mexico.",
+    "es": "Intereses, vínculos y experiencias para compartir en el México de hoy."
+  },
+  "countryCodes": [
+    "MX"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "release": "OZ-CATALOG-003-MX-v1",
+  "publishedAt": "2026-12-10T18:00:00Z",
+  "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
+  "masterBaseline": {
+    "repository": "0pzhq/oz-taxonomy",
+    "commit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "release": "OZ-ROLE-HINTS-001",
+    "masterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb"
+  },
+  "review": {
+    "sourceResearch": "COMPLETED_FOR_RECORDED_COVERAGE",
+    "canonicalCollisionCheck": "COMPLETED",
+    "editorialSemanticReview": "COMPLETED_BY_AGENT",
+    "nativeHumanReview": "NOT_PERFORMED",
+    "outstandingItems": [
+      "Native human tone, usage, ambiguity and regional applicability review remains outstanding.",
+      "Final rights/publication review remains outstanding; only factual labels and original prose are included.",
+      "Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage."
+    ]
+  },
+  "rights": {
+    "contentOrigin": "Original functional descriptions authored for OZ; names are cultural terms or preserved MASTER labels.",
+    "sourceReuse": "Facts and bibliography only; no copied source descriptions, source images, lyrics, music, choreography, program posters or logos.",
+    "sourceLicenses": "Per-source assessments record observed licenses or absence of an established reuse grant. No permissive license is inferred merely because a publisher is public."
+  },
+  "sources": [
+    {
+      "id": "MX-REL26",
+      "country": "MX",
+      "name": "Entre los liguecillos, los “casi algo” y los vínculos confusos | Laura Angélica Rojas Orozco",
+      "url": "https://www.revistadelauniversidad.mx/articles/f84f8ca4-44c7-46d7-b3f0-db0286a0f2f0/entre-los-liguecillos-los-casi-algo-y-los-vinculos-confusos",
+      "publisher": "Revista de la Universidad de México / UNAM",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-05",
+      "accessed": "2026-12-10",
+      "available_inventory": "One essay; questionnaire administered to 43 Gen Z Valley of Mexico respondents",
+      "examined": "Public article on relationship labels and distinctions",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Small regional sample. Source uses poligamia loosely; editorial terminology requires review.",
+      "web_refs": [
+        "turn536968001view0"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "ALIAS": 1,
+        "DEFER": 3
+      },
+      "title": "Entre los liguecillos, los “casi algo” y los vínculos confusos | Laura Angélica Rojas Orozco",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05",
+      "availableInventory": "One essay; questionnaire administered to 43 Gen Z Valley of Mexico respondents",
+      "actualCoverage": "Public article on relationship labels and distinctions",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn536968001view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-DICT26",
+      "country": "MX",
+      "name": "Diccionario de la generación Z | Melanie del Carmen Salgado López",
+      "url": "https://www.revistadelauniversidad.mx/articles/77cb18ca-3855-41fd-bef2-48a7d5cf4737/diccionario-de-la-generacion-z",
+      "publisher": "Revista de la Universidad de México / UNAM, Melanie Salgado",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-05",
+      "accessed": "2026-12-10",
+      "available_inventory": "Public generational glossary based on questionnaires; excludes most gaming/relationship vocabulary",
+      "examined": "All public glossary entries inspected; selected socially meaningful senses retained",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Questionnaire sample size not stated in this article; several entries are reactions rather than topics",
+      "web_refs": [
+        "turn519098208view0"
+      ],
+      "candidate_count": 12,
+      "dispositions": {
+        "RELATED": 5,
+        "PLACEMENT": 3,
+        "DEFER": 3,
+        "REJECT": 1
+      },
+      "title": "Diccionario de la generación Z | Melanie del Carmen Salgado López",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05",
+      "availableInventory": "Public generational glossary based on questionnaires; excludes most gaming/relationship vocabulary",
+      "actualCoverage": "All public glossary entries inspected; selected socially meaningful senses retained",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn519098208view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 12,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-AESTH26",
+      "country": "MX",
+      "name": "Jóvenes mexicanas y TikTok: aesthetics y aspiracionismo en la red socio-digital - Revista Tlatelolco",
+      "url": "https://puedjs.unam.mx/revista_tlatelolco/jovenes-mexicanas-y-tiktok-aesthetics-y-aspiracionismo-en-la-red-socio-digital/",
+      "publisher": "Revista Tlatelolco / PUEDJS UNAM",
+      "languages": [
+        "es"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "One scholarly article, received March 2025 and accepted October 2025",
+      "examined": "Sections describing aesthetics and aspirational pressures",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Analytical perspective rather than a popularity ranking; do not repeat stereotypes as facts",
+      "web_refs": [
+        "turn536968001view2"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "PLACEMENT": 3,
+        "RELATED": 3
+      },
+      "title": "Jóvenes mexicanas y TikTok: aesthetics y aspiracionismo en la red socio-digital - Revista Tlatelolco",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "One scholarly article, received March 2025 and accepted October 2025",
+      "actualCoverage": "Sections describing aesthetics and aspirational pressures",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn536968001view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-FARO25",
+      "country": "MX",
+      "name": "Fábrica de Artes y Oficios (FARO) Tecómitl : Casas y centros culturales México : Sistema de Información Cultural-Secretaría de Cultura",
+      "url": "https://sic.gob.mx/ficha.php?disciplina=&table=centro_cultural&table_id=3062",
+      "publisher": "Secretaría de Cultura, Sistema de Información Cultural",
+      "languages": [
+        "es"
+      ],
+      "date": "2025-08-28",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public community center record with ten named workshops",
+      "examined": "Activities section and record update date",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Milpa Alta/Nahua community context; workshop availability must not imply national uniformity.",
+      "web_refs": [
+        "turn410334646view1"
+      ],
+      "candidate_count": 8,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "PLACEMENT": 6,
+        "REUSE": 1
+      },
+      "title": "Fábrica de Artes y Oficios (FARO) Tecómitl : Casas y centros culturales México : Sistema de Información Cultural-Secretaría de Cultura",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-08-28",
+      "availableInventory": "One public community center record with ten named workshops",
+      "actualCoverage": "Activities section and record update date",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn410334646view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-ANIMOLE26",
+      "country": "MX",
+      "name": "AniMole 4 - La Mole Convention",
+      "url": "https://lamole.com.mx/animole-4/",
+      "publisher": "La Mole Convention",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-09",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public AniMole convention hub with program/alley links",
+      "examined": "Public overview and named fandom/creative sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Not all linked activities examined; attendance from previous editions not used as current counts.",
+      "web_refs": [
+        "turn283054874view4"
+      ],
+      "candidate_count": 8,
+      "dispositions": {
+        "PLACEMENT": 6,
+        "CANDIDATE_TOPIC": 2
+      },
+      "title": "AniMole 4 - La Mole Convention",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09",
+      "availableInventory": "One public AniMole convention hub with program/alley links",
+      "actualCoverage": "Public overview and named fandom/creative sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn283054874view4"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-COFFEE25",
+      "country": "MX",
+      "name": "¿Qué es una coffee party y dónde asistir en la CDMX?",
+      "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/restaurantes/que-es-una-coffee-party-y-donde-asistir-en-la-cdmx",
+      "publisher": "Time Out México",
+      "languages": [
+        "es"
+      ],
+      "date": "2025-04-25",
+      "accessed": "2026-12-10",
+      "available_inventory": "One report with five café-event examples",
+      "examined": "Public description of coffee parties, vinyl exchange and listening formats",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Venue information not copied into catalog; no claim every event is permanently available.",
+      "web_refs": [
+        "turn227681610view3"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "PLACEMENT": 4
+      },
+      "title": "¿Qué es una coffee party y dónde asistir en la CDMX?",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-04-25",
+      "availableInventory": "One report with five café-event examples",
+      "actualCoverage": "Public description of coffee parties, vinyl exchange and listening formats",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn227681610view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-ACTIVISMO26",
+      "country": "MX",
+      "name": "El activismo creativo de la juventud mexicana | Sofía Mondragón",
+      "url": "https://www.revistadelauniversidad.mx/articles/a0c013f6-e512-48d8-8e31-8976fa8f7a97/el-activismo-creativo-de-la-juventud-mexicana",
+      "publisher": "Revista de la Universidad de México / UNAM",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-05",
+      "accessed": "2026-12-10",
+      "available_inventory": "One native youth essay and bibliography",
+      "examined": "Digital participation, meme-making and verification sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Author interpretation is not a population survey; political allegations are not reproduced.",
+      "web_refs": [
+        "turn576986233view0"
+      ],
+      "candidate_count": 4,
+      "dispositions": {
+        "REUSE": 1,
+        "PLACEMENT": 2,
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "El activismo creativo de la juventud mexicana | Sofía Mondragón",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05",
+      "availableInventory": "One native youth essay and bibliography",
+      "actualCoverage": "Digital participation, meme-making and verification sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn576986233view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-RAP",
+      "country": "MX",
+      "name": "Rap originario. La voz de las juventudes en el reconocimiento de las lenguas y culturas originarias de México[1] – Ichan Tecolotl",
+      "url": "https://ichan.ciesas.edu.mx/rap-originario-la-voz-de-las-juventudes-en-el-reconocimiento-de-las-lenguas-y-culturas-originarias-de-mexico1/",
+      "publisher": "CIESAS / Ichan Tecolotl",
+      "languages": [
+        "es"
+      ],
+      "date": "undated; fieldwork includes2016",
+      "accessed": "2026-12-10",
+      "available_inventory": "One sociolinguistic essay; at least50 artists and15 languages claimed",
+      "examined": "Concept and linguistic/aesthetic discussion inspected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Older fieldwork; contemporary continuity corroborated by2026 regional reporting. Counts are source claims, not harvested entries.",
+      "web_refs": [
+        "turn576986233view2"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 3
+      },
+      "title": "Rap originario. La voz de las juventudes en el reconocimiento de las lenguas y culturas originarias de México[1] – Ichan Tecolotl",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "undated; fieldwork includes2016",
+      "availableInventory": "One sociolinguistic essay; at least50 artists and15 languages claimed",
+      "actualCoverage": "Concept and linguistic/aesthetic discussion inspected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn576986233view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-RAP26",
+      "country": "MX",
+      "name": "Jóvenes rescatan las lenguas indígenas en el Edomex con rap, libros y redes sociales - El Sol de Toluca",
+      "url": "https://oem.com.mx/elsoldetoluca/local/jovenes-rescatan-las-lenguas-indigenas-en-el-edomex-con-rap-libros-y-redes-sociales-30318519",
+      "publisher": "El Sol de Toluca",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-07-18",
+      "accessed": "2026-12-10",
+      "available_inventory": "One article on youth language practices in Estado de México",
+      "examined": "Accessible title, introduction and indexed public excerpt; full body not delivered",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Limited extraction. Supports continuity of rap/books/social media, not detailed language counts.",
+      "web_refs": [
+        "turn600256662view3"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 3
+      },
+      "title": "Jóvenes rescatan las lenguas indígenas en el Edomex con rap, libros y redes sociales - El Sol de Toluca",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-18",
+      "availableInventory": "One article on youth language practices in Estado de México",
+      "actualCoverage": "Accessible title, introduction and indexed public excerpt; full body not delivered",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn600256662view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-PUEBLA26",
+      "country": "MX",
+      "name": "# Periodo OTOÑO 2026",
+      "url": "https://sayc.puebla.gob.mx/images/2026/Convocatorias/Talleres%20de%20Inicicacion%20OTONO%202026%20completos.pdf#page=4",
+      "publisher": "Secretaría de Arte y Cultura de Puebla",
+      "languages": [
+        "es"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "Autumn workshop prospectus,995 extracted lines",
+      "examined": "Visual arts, animation, circus, theatre, dance and music tables sampled",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Course levels and age cohorts are not counted as distinct concepts; only nine practices selected.",
+      "web_refs": [
+        "turn600256662view0"
+      ],
+      "candidate_count": 9,
+      "dispositions": {
+        "PLACEMENT": 7,
+        "REUSE": 2
+      },
+      "title": "# Periodo OTOÑO 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "Autumn workshop prospectus,995 extracted lines",
+      "actualCoverage": "Visual arts, animation, circus, theatre, dance and music tables sampled",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn600256662view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 9,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-RODADAS26",
+      "country": "MX",
+      "name": "Las Parias Argüenderas: bicicleta y territorio en Tláhuac",
+      "url": "https://www.somoselmedio.com/parias-bicicleta-territorio-tlahuac/",
+      "publisher": "Somos El Medio",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-08-09",
+      "accessed": "2026-12-10",
+      "available_inventory": "One reported Tláhuac community case",
+      "examined": "Public discussion of riding, picnics, support and shared goals",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Specific women/disidencias collective; no national prevalence claim",
+      "web_refs": [
+        "turn786292298view0"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "PLACEMENT": 5,
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "Las Parias Argüenderas: bicicleta y territorio en Tláhuac",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-08-09",
+      "availableInventory": "One reported Tláhuac community case",
+      "actualCoverage": "Public discussion of riding, picnics, support and shared goals",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn786292298view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-SONIDERO25",
+      "country": "MX",
+      "name": "La Jornada: Miles de asistentes abarrotaron el Zócalo capitalino por baile sonidero",
+      "url": "https://web.jornada.com.mx/2025/03/23/espectaculos/a06n1esp",
+      "publisher": "La Jornada",
+      "languages": [
+        "es"
+      ],
+      "date": "2025-03-23",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public report of a large participatory event",
+      "examined": "Dance forms, sound-system practice and women DJs",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Mexico City and neighboring municipalities; event attendance is not national prevalence",
+      "web_refs": [
+        "turn786292298view2"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 3,
+        "REUSE": 1,
+        "PLACEMENT": 1
+      },
+      "title": "La Jornada: Miles de asistentes abarrotaron el Zócalo capitalino por baile sonidero",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-03-23",
+      "availableInventory": "One public report of a large participatory event",
+      "actualCoverage": "Dance forms, sound-system practice and women DJs",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn786292298view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-PACA26",
+      "country": "MX",
+      "name": "Precio, moda y ecologismo principales factores por lo que los jóvenes compran ropa de paca - El Sol de Tulancingo",
+      "url": "https://oem.com.mx/elsoldetulancingo/local/precio-moda-y-ecologismo-principales-factores-por-lo-que-los-jovenes-compran-ropa-de-paca-30125256",
+      "publisher": "El Sol de Tulancingo",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-06",
+      "accessed": "2026-12-10",
+      "available_inventory": "One report with local youth interviews",
+      "examined": "Indexed article evidence on secondhand clothing, price and personal style",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Full page body incompletely returned; narrow factual extraction only",
+      "web_refs": [
+        "turn786292298search13"
+      ],
+      "candidate_count": 2,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1,
+        "PLACEMENT": 1
+      },
+      "title": "Precio, moda y ecologismo principales factores por lo que los jóvenes compran ropa de paca - El Sol de Tulancingo",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-06",
+      "availableInventory": "One report with local youth interviews",
+      "actualCoverage": "Indexed article evidence on secondhand clothing, price and personal style",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn786292298search13"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-JOVENES26",
+      "country": "MX",
+      "name": "Fundación SM presentó Jóvenes en México 2026, el informe nacional más amplio y actual sobre la población juvenil - Fundación SM - México",
+      "url": "https://mx.fundacion-sm.org/actualidad/noticias/fundacion-sm-presento-jovenes-en-mexico-2026el-informe-nacional-mas-amplio-y-actual-sobre-la-poblacion-juvenil/",
+      "publisher": "Fundación SM México",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-08-12",
+      "accessed": "2026-12-10",
+      "available_inventory": "National youth study; public presentation covers education, work, relationships and participation",
+      "examined": "Public summary; full report not systematically inspected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Do not reproduce disputed employment statistics; themes are research leads, not universal identities",
+      "web_refs": [
+        "turn496032677view1"
+      ],
+      "candidate_count": 7,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 3,
+        "PLACEMENT": 1,
+        "RELATED": 3
+      },
+      "title": "Fundación SM presentó Jóvenes en México 2026, el informe nacional más amplio y actual sobre la población juvenil - Fundación SM - México",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-08-12",
+      "availableInventory": "National youth study; public presentation covers education, work, relationships and participation",
+      "actualCoverage": "Public summary; full report not systematically inspected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn496032677view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 7,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-PERREO26",
+      "country": "MX",
+      "name": "Habrá flow y perreo con entrada libre en el Monumento a la Revolución: Alemán, Cachirula y más",
+      "url": "https://www.chilango.com/que-hacer/aleman-cachirula-y-loojan-festival-flow-y-perreo-ciudad-es-juventudes-fecha-hora/amp/",
+      "publisher": "Chilango",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-11-24",
+      "accessed": "2026-12-10",
+      "available_inventory": "Announced youth festival program for December 13, 2026",
+      "examined": "Public genre and dance programming",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Future event as of access date; announcement is evidence of current cultural programming, not completed attendance",
+      "web_refs": [
+        "turn956609644view7"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 1
+      },
+      "title": "Habrá flow y perreo con entrada libre en el Monumento a la Revolución: Alemán, Cachirula y más",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-24",
+      "availableInventory": "Announced youth festival program for December 13, 2026",
+      "actualCoverage": "Public genre and dance programming",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn956609644view7"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-MESA26",
+      "country": "MX",
+      "name": "No comas solo. Ven a compartir la mesa. | Meetup",
+      "url": "https://www.meetup.com/es-es/no-comas-solo-ven-a-compartir-la-mesa/",
+      "publisher": "Public Meetup community listing",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-12",
+      "accessed": "2026-12-10",
+      "available_inventory": "Community overview and eleven advertised future events",
+      "examined": "Public Spanish description and one December event preview",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Listing counts vary; future gatherings are announcements; no member profiles or private content collected",
+      "web_refs": [
+        "turn137329960search2"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 3
+      },
+      "title": "No comas solo. Ven a compartir la mesa. | Meetup",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-12",
+      "availableInventory": "Community overview and eleven advertised future events",
+      "actualCoverage": "Public Spanish description and one December event preview",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn137329960search2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-SENDEREADA26",
+      "country": "MX",
+      "name": "Colectivo Morras convoca sendereada a la presa San Antonio – Antena San Luis",
+      "url": "https://antenasanluis.mx/antena-os-1297-colectivo-morras-convoca-sendereada-a-la-presa-san-antonio/",
+      "publisher": "Antena San Luis",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-09-12",
+      "accessed": "2026-12-10",
+      "available_inventory": "One women-led nature collective outing",
+      "examined": "Public goals: hiking, conversation and environmental knowledge",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Regional collective; route logistics are not catalog content",
+      "web_refs": [
+        "turn137329960search5"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 2,
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "Colectivo Morras convoca sendereada a la presa San Antonio – Antena San Luis",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-12",
+      "availableInventory": "One women-led nature collective outing",
+      "actualCoverage": "Public goals: hiking, conversation and environmental knowledge",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn137329960search5"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "MX-FANZINE25",
+      "country": "MX",
+      "name": "Fanzine VOCES",
+      "url": "https://www.chopo.unam.mx/01ESPECIAL/fanzine/feria-fanzines-2025.html",
+      "publisher": "Museo Universitario del Chopo / UNAM",
+      "languages": [
+        "es"
+      ],
+      "date": "2025-12-07",
+      "accessed": "2026-12-10",
+      "available_inventory": "Nationally distributed creator fair and participatory program",
+      "examined": "Public program: print methods, archives and food-linked publishing",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Projects span multiple Mexican states; no complete proprietary exhibitor inventory copied",
+      "web_refs": [
+        "turn137329960search7"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "PLACEMENT": 6
+      },
+      "title": "Fanzine VOCES",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-12-07",
+      "availableInventory": "Nationally distributed creator fair and participatory program",
+      "actualCoverage": "Public program: print methods, archives and food-linked publishing",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn137329960search7"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "oz:concept:situationship",
+      "type": "I",
+      "englishName": "Situationship",
+      "canonicalDefinition": "A romantic or emotionally intimate connection with couple-like expectations whose relationship status or commitments have not been jointly defined.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "The source describes an undefined romantic connection. Cross-country native evidence supports a shared canonical meaning, with casi algo retained as Mexican wording and context; ficante fixo remains separately governed because recurring informal involvement need not be undefined.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-REL26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Situationship",
+          "description": "Partner-like bond without explicitly agreed commitment.",
+          "aliases": [
+            "Casi algo"
+          ],
+          "searchKeywords": [
+            "Casi algo"
+          ]
+        },
+        "es": {
+          "name": "Casi algo",
+          "description": "Vínculo de pareja sin compromiso explícitamente acordado.",
+          "aliases": [],
+          "searchKeywords": [
+            "Casi algo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:30040000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Fitness — All topics > Health > Fitness",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:30040000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "companionship",
+        "looking-for",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-DICT26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fitness",
+          "description": "Share a gym-centered lifestyle.",
+          "aliases": [
+            "Gym-centered identity"
+          ],
+          "searchKeywords": [
+            "Gym-centered identity"
+          ]
+        },
+        "es": {
+          "name": "Fitness",
+          "description": "Compartir la vida alrededor del gimnasio.",
+          "aliases": [
+            "Gymrat"
+          ],
+          "searchKeywords": [
+            "Gymrat"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040503003000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet Humor — All topics > Media and Entertainment > Games and Humor > Humor > Computers > Internet Humor",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-DICT26",
+        "MX-ACTIVISMO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet Humor",
+          "description": "Share deliberately absurd online humor.",
+          "aliases": [
+            "Absurd internet posting",
+            "Political meme culture"
+          ],
+          "searchKeywords": [
+            "Absurd internet posting",
+            "Political meme culture"
+          ]
+        },
+        "es": {
+          "name": "Humor por Internet",
+          "description": "Compartir humor digital deliberadamente absurdo.",
+          "aliases": [
+            "Shitpost",
+            "Memes políticos"
+          ],
+          "searchKeywords": [
+            "Shitpost",
+            "Memes políticos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Fashion — All topics > Shopping and Lifestyle > Fashion",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "exploring",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-DICT26",
+        "MX-AESTH26",
+        "MX-PACA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fashion",
+          "description": "Share clothing combinations and personal style.",
+          "aliases": [
+            "Outfit culture",
+            "Personal aesthetic",
+            "Gender-open clothing exploration"
+          ],
+          "searchKeywords": [
+            "Outfit culture",
+            "Personal aesthetic",
+            "Gender-open clothing exploration"
+          ]
+        },
+        "es": {
+          "name": "Moda",
+          "description": "Compartir combinaciones de ropa y estilo personal.",
+          "aliases": [
+            "Ofni",
+            "outfit",
+            "Aesthetic personal",
+            "Moda sin etiquetas de género"
+          ],
+          "searchKeywords": [
+            "Ofni",
+            "Aesthetic personal",
+            "Moda sin etiquetas de género",
+            "outfit"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:clean-girl-aesthetic",
+      "type": "I",
+      "englishName": "Clean girl aesthetic",
+      "canonicalDefinition": "Clean girl aesthetic: Explore a polished, understated visual aesthetic.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed clean girl aesthetic describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-AESTH26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Clean girl aesthetic",
+          "description": "Explore a polished, understated visual aesthetic.",
+          "aliases": [],
+          "searchKeywords": [
+            "Clean girl aesthetic"
+          ]
+        },
+        "es": {
+          "name": "Clean girl",
+          "description": "Explorar una estética de apariencia pulida y sencilla.",
+          "aliases": [],
+          "searchKeywords": [
+            "Clean girl"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:coquette-aesthetic",
+      "type": "I",
+      "englishName": "Coquette aesthetic",
+      "canonicalDefinition": "Coquette aesthetic: Share styles with bows and romantic references.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed coquette aesthetic describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-AESTH26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Coquette aesthetic",
+          "description": "Share styles with bows and romantic references.",
+          "aliases": [],
+          "searchKeywords": [
+            "Coquette aesthetic"
+          ]
+        },
+        "es": {
+          "name": "Coquette",
+          "description": "Compartir estilos con lazos y referencias románticas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Coquette"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:backstrap-weaving",
+      "type": "I",
+      "englishName": "Backstrap weaving",
+      "canonicalDefinition": "Backstrap weaving: Weave and share techniques together.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed backstrap weaving describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Backstrap weaving",
+          "description": "Weave and share techniques together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Backstrap weaving"
+          ]
+        },
+        "es": {
+          "name": "Telar de cintura",
+          "description": "Tejer y compartir técnicas en comunidad.",
+          "aliases": [],
+          "searchKeywords": [
+            "Telar de cintura"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:learning-nahuatl",
+      "type": "I",
+      "englishName": "Learning Nahuatl",
+      "canonicalDefinition": "Learning Nahuatl: Practice a living language together.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:swap-languages",
+        "oz:od:50060000000000000"
+      ],
+      "mappingReason": "Source-backed learning nahuatl describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "learning",
+        "expressing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Learning Nahuatl",
+          "description": "Practice a living language together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Learning Nahuatl"
+          ]
+        },
+        "es": {
+          "name": "Aprender náhuatl",
+          "description": "Practicar una lengua viva en compañía.",
+          "aliases": [
+            "náhuatl"
+          ],
+          "searchKeywords": [
+            "Aprender náhuatl",
+            "náhuatl"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030703000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Embroidery — All topics > Recreation and Travel > Crafts > Needlework > Embroidery",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030703000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Embroidery",
+          "description": "Stitch designs while sharing conversation.",
+          "aliases": [
+            "Hand embroidery"
+          ],
+          "searchKeywords": [
+            "Hand embroidery"
+          ]
+        },
+        "es": {
+          "name": "Bordado",
+          "description": "Crear puntadas y conversar mientras se borda.",
+          "aliases": [
+            "Bordado a mano"
+          ],
+          "searchKeywords": [
+            "Bordado a mano"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030801000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Glass — All topics > Recreation and Travel > Crafts > Other Crafts > Glass",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030801000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Glass",
+          "description": "Combine glass, light and design.",
+          "aliases": [
+            "Stained glass making"
+          ],
+          "searchKeywords": [
+            "Stained glass making"
+          ]
+        },
+        "es": {
+          "name": "Vidrio",
+          "description": "Combinar vidrio, luz y diseño.",
+          "aliases": [
+            "Vitral"
+          ],
+          "searchKeywords": [
+            "Vitral"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70050000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Gardening — All topics > Shopping and Lifestyle > Gardening",
+      "categoryId": "oz:l1:mainstream:home-living",
+      "categoryIndex": 3,
+      "group": "Garden & Daily Living",
+      "groupId": "l2:home-living:garden-daily-living",
+      "existingIdsReviewed": [
+        "oz:od:70050000000000000"
+      ],
+      "mappingReason": "Ongoing tending and shared gardening are supported; establishing a new garden is not required.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "looking-for",
+        "offering",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gardening",
+          "description": "Grow food and share its care.",
+          "aliases": [
+            "Urban gardening"
+          ],
+          "searchKeywords": [
+            "Urban gardening"
+          ]
+        },
+        "es": {
+          "name": "Jardín",
+          "description": "Cultivar alimentos y compartir cuidados.",
+          "aliases": [
+            "Huertos urbanos"
+          ],
+          "searchKeywords": [
+            "Huertos urbanos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:printmaking",
+      "type": "I",
+      "englishName": "Printmaking",
+      "canonicalDefinition": "Printmaking: Create images through plates and printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed printmaking describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Printmaking",
+          "description": "Create images through plates and printing.",
+          "aliases": [],
+          "searchKeywords": [
+            "Printmaking"
+          ]
+        },
+        "es": {
+          "name": "Grabado",
+          "description": "Crear imágenes mediante matrices e impresión.",
+          "aliases": [],
+          "searchKeywords": [
+            "Grabado"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:screen-printing",
+      "type": "I",
+      "englishName": "Screen printing",
+      "canonicalDefinition": "Creating printed images through a prepared screen, including personal projects, collective art and community expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed screen printing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Screen printing",
+          "description": "Print designs for personal projects.",
+          "aliases": [],
+          "searchKeywords": [
+            "Screen printing"
+          ]
+        },
+        "es": {
+          "name": "Serigrafía",
+          "description": "Estampar diseños para proyectos propios.",
+          "aliases": [],
+          "searchKeywords": [
+            "Serigrafía"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:shared-screen-viewing",
+      "type": "I",
+      "englishName": "Watching films and series together",
+      "canonicalDefinition": "Watching films or television episodes with others in a shared social session, including cinema outings, community screenings and home viewing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060000000000000",
+        "oz:od:40100000000000000",
+        "oz:activity:watch-a-terrible-movie"
+      ],
+      "mappingReason": "Shared viewing has one common identity across regional screening and series-night contexts. Current Movies and Television are broad interests, while Watch a Terrible Movie imposes a specific film judgment; earlier group-screening actions are retired and cannot be reused as selectable Topics.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Watching films and series together",
+          "description": "Watch films and discuss them together.",
+          "aliases": [
+            "Community cinema"
+          ],
+          "searchKeywords": [
+            "Community cinema"
+          ]
+        },
+        "es": {
+          "name": "Cine comunitario",
+          "description": "Ver películas y conversar en comunidad.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cine comunitario"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anime-fandom",
+      "type": "I",
+      "englishName": "Anime fandom",
+      "canonicalDefinition": "Anime screenings: Watch anime together.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed anime screenings describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Anime fandom",
+          "description": "Share series, theories and enthusiasm.",
+          "aliases": [],
+          "searchKeywords": [
+            "Anime fandom"
+          ]
+        },
+        "es": {
+          "name": "Fandom de anime",
+          "description": "Compartir series, teorías y entusiasmo.",
+          "aliases": [
+            "anime"
+          ],
+          "searchKeywords": [
+            "Fandom de anime",
+            "anime"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:manga-readers",
+      "type": "I",
+      "englishName": "Manga",
+      "canonicalDefinition": "Manga readers: Discuss manga and their fictional worlds.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed manga readers describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Manga",
+          "description": "Read and discuss manga.",
+          "aliases": [
+            "Manga fandom"
+          ],
+          "searchKeywords": [
+            "Manga fandom"
+          ]
+        },
+        "es": {
+          "name": "Fandom de manga",
+          "description": "Leer y conversar sobre manga.",
+          "aliases": [
+            "manga"
+          ],
+          "searchKeywords": [
+            "Fandom de manga",
+            "manga"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:cosplay",
+      "type": "I",
+      "englishName": "Cosplay",
+      "canonicalDefinition": "Cosplay: Express a favorite character.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed cosplay describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Cosplay",
+          "description": "Create and wear characters with others.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cosplay"
+          ]
+        },
+        "es": {
+          "name": "Cosplay",
+          "description": "Crear y vestir personajes con otras personas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cosplay"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90021200000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Toys — All topics > Recreation and Travel > Collecting > Toys",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:90021200000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Toys",
+          "description": "Explore figures and collectible design.",
+          "aliases": [
+            "Designer toy culture"
+          ],
+          "searchKeywords": [
+            "Designer toy culture"
+          ]
+        },
+        "es": {
+          "name": "Juguetes",
+          "description": "Conocer figuras y compartir diseño coleccionable.",
+          "aliases": [
+            "Art toys"
+          ],
+          "searchKeywords": [
+            "Art toys"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comics — All topics > Media and Entertainment > Comics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comics",
+          "description": "Connect through independent comics and creators.",
+          "aliases": [
+            "Independent comics"
+          ],
+          "searchKeywords": [
+            "Independent comics"
+          ]
+        },
+        "es": {
+          "name": "Cómics",
+          "description": "Conectar con historietas y creadores independientes.",
+          "aliases": [
+            "Cómic independiente"
+          ],
+          "searchKeywords": [
+            "Cómic independiente"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:dubbing-fandom",
+      "type": "I",
+      "englishName": "Dubbing fandom",
+      "canonicalDefinition": "Following and discussing dubbed performances, character voices and public appearances by dubbing performers; acting participation is not implied.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Dubbing fandom",
+          "description": "Discuss voices and performed characters.",
+          "aliases": [],
+          "searchKeywords": [
+            "Dubbing fandom"
+          ]
+        },
+        "es": {
+          "name": "Fandom del doblaje",
+          "description": "Conversar sobre voces y personajes interpretados.",
+          "aliases": [
+            "doblaje"
+          ],
+          "searchKeywords": [
+            "Fandom del doblaje",
+            "doblaje"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011008000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Illustration — All topics > Arts and Humanities > Art > Visual Arts > Illustration",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011008000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Arts and Humanities > Art > Visual Arts > Illustration. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Illustration",
+          "description": "Share artwork and discover artists.",
+          "aliases": [
+            "Illustration fairs"
+          ],
+          "searchKeywords": [
+            "Illustration fairs"
+          ]
+        },
+        "es": {
+          "name": "Ilustración",
+          "description": "Compartir obras y descubrir artistas.",
+          "aliases": [
+            "Ferias de ilustración"
+          ],
+          "searchKeywords": [
+            "Ferias de ilustración"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90020400000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comics — All topics > Recreation and Travel > Collecting > Comics",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:90020400000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ANIMOLE26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comics",
+          "description": "Exchange reading, editions and discoveries.",
+          "aliases": [
+            "Comic collecting"
+          ],
+          "searchKeywords": [
+            "Comic collecting"
+          ]
+        },
+        "es": {
+          "name": "Cómics",
+          "description": "Intercambiar lecturas, ediciones y hallazgos.",
+          "aliases": [
+            "Coleccionar cómics"
+          ],
+          "searchKeywords": [
+            "Coleccionar cómics"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:coffee-rave",
+      "type": "I",
+      "englishName": "Coffee raves",
+      "canonicalDefinition": "Coffee raves: Dance at daytime coffee parties.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Source-backed coffee raves describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-COFFEE25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Coffee raves",
+          "description": "Dance by day with coffee and music.",
+          "aliases": [
+            "Coffee dance parties"
+          ],
+          "searchKeywords": [
+            "Coffee dance parties"
+          ]
+        },
+        "es": {
+          "name": "Coffee party",
+          "description": "Bailar de día con café y música.",
+          "aliases": [
+            "coffee rave",
+            "tardeada con café"
+          ],
+          "searchKeywords": [
+            "Coffee party",
+            "coffee rave",
+            "tardeada con café"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90020800000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Music — All topics > Recreation and Travel > Collecting > Music",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:90020800000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "experiences",
+        "connecting",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-COFFEE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Music",
+          "description": "Share records and listen closely.",
+          "aliases": [
+            "Vinyl listening sessions",
+            "Record swaps"
+          ],
+          "searchKeywords": [
+            "Vinyl listening sessions",
+            "Record swaps"
+          ]
+        },
+        "es": {
+          "name": "Música",
+          "description": "Compartir discos y escuchar con atención.",
+          "aliases": [
+            "Escucha de vinilos",
+            "Intercambio de vinilos"
+          ],
+          "searchKeywords": [
+            "Escucha de vinilos",
+            "Intercambio de vinilos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:meet-for-coffee",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Meet for Coffee — People & Relationships → Connections & Friendship → Meet for Coffee",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-COFFEE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Meet for Coffee",
+          "description": "End the workday with music and conversation.",
+          "aliases": [
+            "After-work coffee socials"
+          ],
+          "searchKeywords": [
+            "After-work coffee socials"
+          ]
+        },
+        "es": {
+          "name": "Quedar para tomar un café",
+          "description": "Cerrar la jornada con música y conversación.",
+          "aliases": [
+            "Café after office"
+          ],
+          "searchKeywords": [
+            "Café after office"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70040203000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Coffee — All topics > Shopping and Lifestyle > Food and Drink > Beverages > Coffee",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:od:70040203000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-COFFEE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Coffee",
+          "description": "Discuss coffee and try preparations.",
+          "aliases": [
+            "Specialty coffee exploration"
+          ],
+          "searchKeywords": [
+            "Specialty coffee exploration"
+          ]
+        },
+        "es": {
+          "name": "Café",
+          "description": "Conversar sobre café y probar preparaciones.",
+          "aliases": [
+            "Café de especialidad"
+          ],
+          "searchKeywords": [
+            "Café de especialidad"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75090100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Activism — All topics > Society and Culture > Politics > Activism",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75090100000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "organizing",
+        "collaborating",
+        "connecting",
+        "opinions",
+        "debating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ACTIVISMO26",
+        "MX-JOVENES26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Activism",
+          "description": "Organize and express causes online.",
+          "aliases": [
+            "Digital activism",
+            "Fandom-based civic expression",
+            "Youth civic participation"
+          ],
+          "searchKeywords": [
+            "Digital activism",
+            "Fandom-based civic expression",
+            "Youth civic participation"
+          ]
+        },
+        "es": {
+          "name": "Activismo",
+          "description": "Organizarse y expresar causas en redes.",
+          "aliases": [
+            "Activismo digital",
+            "Fandom y protesta",
+            "Participación juvenil"
+          ],
+          "searchKeywords": [
+            "Activismo digital",
+            "Fandom y protesta",
+            "Participación juvenil"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:media-literacy-community",
+      "type": "I",
+      "englishName": "Media literacy community",
+      "canonicalDefinition": "Media literacy community: Examine news, claims and online content together.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed media literacy community describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-ACTIVISMO26",
+        "MX-JOVENES26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Media literacy community",
+          "description": "Compare information before sharing it.",
+          "aliases": [
+            "Collaborative fact-checking",
+            "Critical digital literacy"
+          ],
+          "searchKeywords": [
+            "Collaborative fact-checking",
+            "Critical digital literacy"
+          ]
+        },
+        "es": {
+          "name": "Verificación colaborativa",
+          "description": "Contrastar información antes de compartirla.",
+          "aliases": [
+            "Alfabetización digital crítica"
+          ],
+          "searchKeywords": [
+            "Verificación colaborativa",
+            "Alfabetización digital crítica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070808000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Rap — All topics > Media and Entertainment > Music > Music Styles > Rap",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070808000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "debating",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RAP",
+        "MX-RAP26",
+        "MX-PERREO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rap",
+          "description": "Create music through living languages and identities.",
+          "aliases": [
+            "Indigenous-language rap",
+            "Contemporary Mexican rap"
+          ],
+          "searchKeywords": [
+            "Indigenous-language rap",
+            "Contemporary Mexican rap"
+          ]
+        },
+        "es": {
+          "name": "Rap",
+          "description": "Crear música desde lenguas e identidades vivas.",
+          "aliases": [
+            "Rap originario",
+            "Rap mexicano actual"
+          ],
+          "searchKeywords": [
+            "Rap originario",
+            "Rap mexicano actual"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50060000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Language and Linguistics — All topics > Arts and Humanities > Language and Linguistics",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50060000000000000"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "connecting",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RAP",
+        "MX-RAP26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Language and Linguistics",
+          "description": "Share a language across generations and spaces.",
+          "aliases": [
+            "Language revitalization communities"
+          ],
+          "searchKeywords": [
+            "Language revitalization communities"
+          ]
+        },
+        "es": {
+          "name": "Lenguaje y lingüística",
+          "description": "Compartir una lengua entre generaciones y espacios.",
+          "aliases": [
+            "Revitalización lingüística"
+          ],
+          "searchKeywords": [
+            "Revitalización lingüística"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010205000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Indigenous Peoples — All topics > Society and Culture > Cultures and Groups > Ethnic Groups > Indigenous Peoples",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75010205000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "expressing",
+        "learning",
+        "exploring"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RAP",
+        "MX-RAP26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Indigenous Peoples",
+          "description": "Express belonging through online creation.",
+          "aliases": [
+            "Digital Indigenous self-expression"
+          ],
+          "searchKeywords": [
+            "Digital Indigenous self-expression"
+          ]
+        },
+        "es": {
+          "name": "Pueblos indígenas",
+          "description": "Expresar pertenencia mediante creación en redes.",
+          "aliases": [
+            "Identidad indígena digital"
+          ],
+          "searchKeywords": [
+            "Identidad indígena digital"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010600000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Painting — All topics > Arts and Humanities > Art > Painting",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Painting",
+          "description": "Try materials and share results.",
+          "aliases": [
+            "Experimental painting"
+          ],
+          "searchKeywords": [
+            "Experimental painting"
+          ]
+        },
+        "es": {
+          "name": "Pintura",
+          "description": "Probar materiales y compartir resultados.",
+          "aliases": [
+            "Pintura experimental"
+          ],
+          "searchKeywords": [
+            "Pintura experimental"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40060601000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Animation — All topics > Media and Entertainment > Movies > Industry > Animation",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060601000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Animation",
+          "description": "Bring original stories into motion.",
+          "aliases": [
+            "Animation creation"
+          ],
+          "searchKeywords": [
+            "Animation creation"
+          ]
+        },
+        "es": {
+          "name": "Animación",
+          "description": "Dar movimiento a historias propias.",
+          "aliases": [],
+          "searchKeywords": [
+            "Animación"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080105000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Juggling — All topics > Arts and Humanities > Performing Arts > Circus Arts > Juggling",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080105000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting",
+        "expressing",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Juggling",
+          "description": "Learn sequences and practice together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Juggling"
+          ]
+        },
+        "es": {
+          "name": "Malabarismo",
+          "description": "Aprender secuencias y practicar en grupo.",
+          "aliases": [
+            "Malabares"
+          ],
+          "searchKeywords": [
+            "Malabares"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080800000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Theater — All topics > Arts and Humanities > Performing Arts > Theater",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "connecting",
+        "learning",
+        "opinions",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Theater",
+          "description": "Create scenes through play and characters.",
+          "aliases": [
+            "Commedia dell'arte"
+          ],
+          "searchKeywords": [
+            "Commedia dell'arte"
+          ]
+        },
+        "es": {
+          "name": "Teatro",
+          "description": "Crear escenas con juego y personajes.",
+          "aliases": [
+            "Comedia del arte"
+          ],
+          "searchKeywords": [
+            "Comedia del arte"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080202006000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Swing — All topics > Arts and Humanities > Performing Arts > Dance > Ballroom > Swing",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202006000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "connecting",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Swing",
+          "description": "Share rhythm and partner dancing.",
+          "aliases": [
+            "Swing dancing"
+          ],
+          "searchKeywords": [
+            "Swing dancing"
+          ]
+        },
+        "es": {
+          "name": "Swing",
+          "description": "Compartir ritmo y baile en pareja.",
+          "aliases": [],
+          "searchKeywords": [
+            "Swing"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080204000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Folk Dance — All topics > Arts and Humanities > Performing Arts > Dance > Folk Dance",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "expertise",
+        "experiences",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Folk Dance",
+          "description": "Explore movement and rhythm together.",
+          "aliases": [
+            "African dance participation"
+          ],
+          "searchKeywords": [
+            "African dance participation"
+          ]
+        },
+        "es": {
+          "name": "Baile popular",
+          "description": "Explorar movimiento y ritmo en comunidad.",
+          "aliases": [
+            "Danza africana"
+          ],
+          "searchKeywords": [
+            "Danza africana"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080101000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Acrobatics — All topics > Arts and Humanities > Performing Arts > Circus Arts > Acrobatics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080101000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "collaborating",
+        "companionship",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Acrobatics",
+          "description": "Combine dance, balance and acrobatics.",
+          "aliases": [
+            "Acro dance"
+          ],
+          "searchKeywords": [
+            "Acro dance"
+          ]
+        },
+        "es": {
+          "name": "Acrobacia",
+          "description": "Combinar danza, equilibrio y acrobacia.",
+          "aliases": [
+            "Acrodanza"
+          ],
+          "searchKeywords": [
+            "Acrodanza"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011002000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Ceramics — All topics > Arts and Humanities > Art > Visual Arts > Ceramics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011002000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PUEBLA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ceramics",
+          "description": "Shape clay and explore finishes.",
+          "aliases": [
+            "Glazed pottery"
+          ],
+          "searchKeywords": [
+            "Glazed pottery"
+          ]
+        },
+        "es": {
+          "name": "Cerámica",
+          "description": "Modelar barro y explorar acabados.",
+          "aliases": [
+            "Alfarería vidriada"
+          ],
+          "searchKeywords": [
+            "Alfarería vidriada"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Cycling — All topics > Sports > Other Sports > Cycling",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090300000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RODADAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cycling",
+          "description": "Ride with mutual support and autonomy.",
+          "aliases": [
+            "Feminist cycling groups",
+            "Beginner cycling together"
+          ],
+          "searchKeywords": [
+            "Feminist cycling groups",
+            "Beginner cycling together"
+          ]
+        },
+        "es": {
+          "name": "Ciclismo",
+          "description": "Recorrer la ciudad con acompañamiento y autonomía.",
+          "aliases": [
+            "Rodadas feministas",
+            "Aprender a rodar"
+          ],
+          "searchKeywords": [
+            "Rodadas feministas",
+            "Aprender a rodar"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:go-on-a-picnic",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Go on a Picnic — Food & Drink → Dining & Drinks → Go on a Picnic",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:go-on-a-picnic"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "organizing",
+        "offering",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RODADAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Go on a Picnic",
+          "description": "Share food and outdoor conversation.",
+          "aliases": [
+            "Community picnics"
+          ],
+          "searchKeywords": [
+            "Community picnics"
+          ]
+        },
+        "es": {
+          "name": "Ir de picnic",
+          "description": "Compartir comida y conversación al aire libre.",
+          "aliases": [
+            "Picnic colectivo"
+          ],
+          "searchKeywords": [
+            "Picnic colectivo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:solve-a-neighborhood-problem",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Solve a Neighborhood Problem — Community & Causes → Causes & Public Life → Solve a Neighborhood Problem",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:solve-a-neighborhood-problem"
+      ],
+      "mappingReason": "Local shared initiatives are related to practical neighbourhood action, without assuming a permanent club.",
+      "roleHints": [
+        "collaborating",
+        "offer-help",
+        "organizing",
+        "seek-help",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RODADAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Solve a Neighborhood Problem",
+          "description": "Support each other beyond one activity.",
+          "aliases": [
+            "Neighborhood mutual aid"
+          ],
+          "searchKeywords": [
+            "Neighborhood mutual aid"
+          ]
+        },
+        "es": {
+          "name": "Resolver un problema del barrio",
+          "description": "Acompañarse más allá de una actividad puntual.",
+          "aliases": [
+            "Redes de apoyo vecinal"
+          ],
+          "searchKeywords": [
+            "Redes de apoyo vecinal"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:travel-by-bike",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Travel by Bike — Travel & Places → Ways to Travel → Travel by Bike",
+      "categoryId": "oz:l1:mainstream:travel-places",
+      "categoryIndex": 6,
+      "group": "Ways to Travel",
+      "groupId": "l2:travel-places:ways-to-travel",
+      "existingIdsReviewed": [
+        "oz:activity:travel-by-bike"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "expertise",
+        "experiences",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RODADAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Travel by Bike",
+          "description": "Prepare longer rides with shared goals.",
+          "aliases": [
+            "Bicycle touring together"
+          ],
+          "searchKeywords": [
+            "Bicycle touring together"
+          ]
+        },
+        "es": {
+          "name": "Viajar en bicicleta",
+          "description": "Preparar recorridos largos con metas compartidas.",
+          "aliases": [
+            "Cicloviajes"
+          ],
+          "searchKeywords": [
+            "Cicloviajes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:volunteer-for-a-cause",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Volunteer for a Cause — Community & Causes → Causes & Public Life → Volunteer for a Cause",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:volunteer-for-a-cause"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "offer-help",
+        "looking-for",
+        "connecting",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-RODADAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Volunteer for a Cause",
+          "description": "Help bicycles reach people needing them.",
+          "aliases": [
+            "Bicycle donation projects"
+          ],
+          "searchKeywords": [
+            "Bicycle donation projects"
+          ]
+        },
+        "es": {
+          "name": "Hacer voluntariado por una causa",
+          "description": "Acercar bicicletas a quienes las necesitan.",
+          "aliases": [
+            "Donación de bicicletas"
+          ],
+          "searchKeywords": [
+            "Donación de bicicletas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:sonidero-dance-culture",
+      "type": "I",
+      "englishName": "Sonidero culture",
+      "canonicalDefinition": "Dancing and social connection around sonidero music selection, spoken greetings and neighbourhood culture.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SONIDERO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Sonidero culture",
+          "description": "Dance with mixes, greetings and neighborhood community.",
+          "aliases": [
+            "Sonidero dance culture"
+          ],
+          "searchKeywords": [
+            "Sonidero dance culture"
+          ]
+        },
+        "es": {
+          "name": "Baile sonidero",
+          "description": "Bailar con mezclas, saludos y comunidad barrial.",
+          "aliases": [],
+          "searchKeywords": [
+            "Baile sonidero"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:cumbia-dancing",
+      "type": "I",
+      "englishName": "Cumbia dancing",
+      "canonicalDefinition": "Share steps to cumbia rhythms. Named dance practice: Cumbia dancing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SONIDERO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Cumbia dancing",
+          "description": "Share steps to cumbia rhythms.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cumbia dancing"
+          ]
+        },
+        "es": {
+          "name": "Cumbia para bailar",
+          "description": "Compartir pasos al ritmo de cumbia.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cumbia para bailar"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080202004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Salsa — All topics > Arts and Humanities > Performing Arts > Dance > Ballroom > Salsa",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202004000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "connecting",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SONIDERO25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Salsa",
+          "description": "Dance salsa and share the floor.",
+          "aliases": [
+            "Salsa dancing"
+          ],
+          "searchKeywords": [
+            "Salsa dancing"
+          ]
+        },
+        "es": {
+          "name": "Salsa",
+          "description": "Bailar salsa y compartir la pista.",
+          "aliases": [
+            "Salsa social"
+          ],
+          "searchKeywords": [
+            "Salsa social"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:guaracha-music",
+      "type": "I",
+      "englishName": "Guaracha music",
+      "canonicalDefinition": "Shared interest in the guaracha music and dance scene described by the current local source.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SONIDERO25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Guaracha music",
+          "description": "Share guaracha music and dance.",
+          "aliases": [],
+          "searchKeywords": [
+            "Guaracha music"
+          ]
+        },
+        "es": {
+          "name": "Guaracha",
+          "description": "Compartir música y baile alrededor de la guaracha.",
+          "aliases": [],
+          "searchKeywords": [
+            "Guaracha"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070401000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "DJs — All topics > Media and Entertainment > Music > Industry > DJs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070401000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "creating",
+        "collaborating",
+        "networking"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SONIDERO25"
+      ],
+      "localized": {
+        "en": {
+          "name": "DJs",
+          "description": "Connect with women selecting and mixing music.",
+          "aliases": [
+            "Women DJ communities"
+          ],
+          "searchKeywords": [
+            "Women DJ communities"
+          ]
+        },
+        "es": {
+          "name": "DJs",
+          "description": "Conectar con mujeres que seleccionan y mezclan música.",
+          "aliases": [
+            "Sonideras"
+          ],
+          "searchKeywords": [
+            "Sonideras"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:secondhand-fashion",
+      "type": "I",
+      "englishName": "Secondhand fashion",
+      "canonicalDefinition": "Finding, choosing and wearing previously owned clothing; vintage age is not required and exchange is not the only acquisition method.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed thrifting describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PACA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Secondhand fashion",
+          "description": "Find secondhand clothes and personal style.",
+          "aliases": [
+            "Thrift shopping"
+          ],
+          "searchKeywords": [
+            "Thrift shopping"
+          ]
+        },
+        "es": {
+          "name": "Ropa de paca",
+          "description": "Buscar prendas usadas y estilo propio.",
+          "aliases": [
+            "ropa de segunda mano"
+          ],
+          "searchKeywords": [
+            "Ropa de paca",
+            "ropa de segunda mano"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:perreo-dancing",
+      "type": "I",
+      "englishName": "Perreo",
+      "canonicalDefinition": "Dance reggaeton and share group energy. Named dance practice: Perreo.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PERREO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Perreo",
+          "description": "Dance reggaeton and share group energy.",
+          "aliases": [
+            "Perreo dancing"
+          ],
+          "searchKeywords": [
+            "Perreo dancing"
+          ]
+        },
+        "es": {
+          "name": "Perreo",
+          "description": "Bailar reguetón y compartir energía en grupo.",
+          "aliases": [],
+          "searchKeywords": [
+            "Perreo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mexican-reggaeton-scene",
+      "type": "I",
+      "englishName": "Mexican reggaeton",
+      "canonicalDefinition": "Interest in contemporary reggaeton music and its locally rooted Mexican scene.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-PERREO26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Mexican reggaeton",
+          "description": "Share music from Mexico's reggaeton scene.",
+          "aliases": [
+            "Mexican reggaeton scene"
+          ],
+          "searchKeywords": [
+            "Mexican reggaeton scene"
+          ]
+        },
+        "es": {
+          "name": "Reguetón mexicano",
+          "description": "Compartir música de la escena mexicana.",
+          "aliases": [],
+          "searchKeywords": [
+            "Reguetón mexicano"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-table",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Table — Food & Drink → Dining & Drinks → Share a Table",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table"
+      ],
+      "mappingReason": "Public community evidence explicitly centers sharing a dining table and conversation with other people.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "offering",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-MESA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Table",
+          "description": "Meet people through conversation over food.",
+          "aliases": [
+            "Shared-table social meals",
+            "Korean-food social meals"
+          ],
+          "searchKeywords": [
+            "Shared-table social meals",
+            "Korean-food social meals"
+          ]
+        },
+        "es": {
+          "name": "Compartir una mesa",
+          "description": "Conocer personas conversando alrededor de la comida.",
+          "aliases": [
+            "Mesa compartida",
+            "Comida coreana en compañía"
+          ],
+          "searchKeywords": [
+            "Mesa compartida",
+            "Comida coreana en compañía"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:after-meal-conversation",
+      "type": "I",
+      "englishName": "After-meal conversation",
+      "canonicalDefinition": "Staying together to talk after a shared meal, with conversation itself as the social purpose.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:host-a-dinner-at-home"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-MESA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "After-meal conversation",
+          "description": "Stay talking after sharing a meal.",
+          "aliases": [],
+          "searchKeywords": [
+            "After-meal conversation"
+          ]
+        },
+        "es": {
+          "name": "Sobremesa",
+          "description": "Quedarse conversando después de compartir la comida.",
+          "aliases": [],
+          "searchKeywords": [
+            "Sobremesa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90070300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Hiking — All topics > Recreation and Travel > Outdoors > Hiking",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Outdoor Activities",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:od:90070300000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Recreation and Travel > Outdoors > Hiking. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "exploring",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SENDEREADA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Hiking",
+          "description": "Walk to talk and learn about surroundings.",
+          "aliases": [
+            "Social nature hiking"
+          ],
+          "searchKeywords": [
+            "Social nature hiking"
+          ]
+        },
+        "es": {
+          "name": "Excursionismo",
+          "description": "Caminar para conversar y conocer el entorno.",
+          "aliases": [
+            "Sendereada",
+            "senderismo colectivo"
+          ],
+          "searchKeywords": [
+            "Sendereada",
+            "senderismo colectivo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75020801000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Environmental Studies — All topics > Society and Culture > Environment > Resources, Education and News > Environmental Studies",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Nature & Wildlife",
+      "groupId": "l2:nature-outdoors:nature-wildlife",
+      "existingIdsReviewed": [
+        "oz:od:75020801000000000"
+      ],
+      "mappingReason": "Participants discuss plants, animals and territory during collective outings; Environmental Studies provides the existing learning scope.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SENDEREADA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Environmental Studies",
+          "description": "Share curiosity about plants, animals and place.",
+          "aliases": [
+            "Nature-learning conversations"
+          ],
+          "searchKeywords": [
+            "Nature-learning conversations"
+          ]
+        },
+        "es": {
+          "name": "Estudios ambientales",
+          "description": "Compartir curiosidad por plantas, animales y territorio.",
+          "aliases": [
+            "Conversaciones naturalistas"
+          ],
+          "searchKeywords": [
+            "Conversaciones naturalistas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75020300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Conservation — All topics > Society and Culture > Environment > Conservation",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Nature & Wildlife",
+      "groupId": "l2:nature-outdoors:nature-wildlife",
+      "existingIdsReviewed": [
+        "oz:od:75020300000000000"
+      ],
+      "mappingReason": "The source explicitly concerns care and conservation of nearby ecosystems; Conservation is more precise than broad Sustainability.",
+      "roleHints": [
+        "organizing",
+        "offer-help",
+        "expertise",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-SENDEREADA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Conservation",
+          "description": "Collaborate in caring for nearby environments.",
+          "aliases": [
+            "Local conservation participation"
+          ],
+          "searchKeywords": [
+            "Local conservation participation"
+          ]
+        },
+        "es": {
+          "name": "Conservación",
+          "description": "Colaborar en el cuidado del entorno cercano.",
+          "aliases": [
+            "Cuidado del territorio"
+          ],
+          "searchKeywords": [
+            "Cuidado del territorio"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-zine",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a Zine — Arts & Culture → Visual Arts & Making → Make a Zine",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-zine"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: Arts & Culture → Visual Arts & Making → Make a Zine. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expressing",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FANZINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a Zine",
+          "description": "Publish personal ideas with accessible materials.",
+          "aliases": [
+            "Homemade zines",
+            "Recipe zines"
+          ],
+          "searchKeywords": [
+            "Homemade zines",
+            "Recipe zines"
+          ]
+        },
+        "es": {
+          "name": "Crear un fanzine",
+          "description": "Publicar ideas propias con recursos accesibles.",
+          "aliases": [
+            "Fanzines hechos en casa",
+            "fanzine",
+            "Fanzines de recetas"
+          ],
+          "searchKeywords": [
+            "Fanzines hechos en casa",
+            "Fanzines de recetas",
+            "fanzine"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:risograph-printing",
+      "type": "I",
+      "englishName": "Risograph printing",
+      "canonicalDefinition": "Risograph printing: Experiment with color and printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed risograph printing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FANZINE25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Risograph printing",
+          "description": "Explore inks and small print editions.",
+          "aliases": [],
+          "searchKeywords": [
+            "Risograph printing"
+          ]
+        },
+        "es": {
+          "name": "Risografía",
+          "description": "Experimentar tintas y ediciones de pequeña escala.",
+          "aliases": [],
+          "searchKeywords": [
+            "Risografía"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50050200000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Archives and Museums — All topics > Arts and Humanities > History > Archives and Museums",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50050200000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Arts and Humanities > History > Archives and Museums. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "exploring",
+        "expertise",
+        "learning",
+        "answers",
+        "networking"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FANZINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Archives and Museums",
+          "description": "Share publications and discuss their memories.",
+          "aliases": [
+            "Community zine archives"
+          ],
+          "searchKeywords": [
+            "Community zine archives"
+          ]
+        },
+        "es": {
+          "name": "Archivos y museos",
+          "description": "Compartir publicaciones y conversar sobre sus memorias.",
+          "aliases": [
+            "Archivo de fanzines"
+          ],
+          "searchKeywords": [
+            "Archivo de fanzines"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Poetry — All topics > Arts and Humanities > Literature > Poetry",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Arts and Humanities > Literature > Poetry. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "connecting",
+        "opinions",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FANZINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Poetry",
+          "description": "Share poems beyond conventional publishing circuits.",
+          "aliases": [
+            "Independent poetry"
+          ],
+          "searchKeywords": [
+            "Independent poetry"
+          ]
+        },
+        "es": {
+          "name": "Poesía",
+          "description": "Compartir versos fuera de los circuitos habituales.",
+          "aliases": [
+            "Poesía independiente"
+          ],
+          "searchKeywords": [
+            "Poesía independiente"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:10061000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Printing and Publishing — All topics > Business > Manufacturing > Printing and Publishing",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Business & Enterprise",
+      "groupId": "l2:work-money:business-enterprise",
+      "existingIdsReviewed": [
+        "oz:od:10061000000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Business > Manufacturing > Printing and Publishing. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "looking-for",
+        "offering",
+        "collaborating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FANZINE25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Printing and Publishing",
+          "description": "Make publications through photocopying and graphic experiments.",
+          "aliases": [
+            "Photocopied publishing"
+          ],
+          "searchKeywords": [
+            "Photocopied publishing"
+          ]
+        },
+        "es": {
+          "name": "Imprenta y editorial",
+          "description": "Crear publicaciones con copias y experimentación gráfica.",
+          "aliases": [
+            "Edición por fotocopia"
+          ],
+          "searchKeywords": [
+            "Edición por fotocopia"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  ]
+}

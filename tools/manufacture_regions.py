@@ -62,7 +62,13 @@ def manufacture_regions(repo, output, config, master_editions, include_candidate
                 require(item["canonicalStatus"] == "NEW_REGIONAL_CANONICAL" and item["id"] in governed,
                         "New canonical concept lacks shared governance")
                 for key, value in governed[item["id"]].items():
-                    require(item.get(key) == value, f"Governance mismatch: {item['id']} {key}")
+                    if key == "sourceIds":
+                        # Shared identity can have country-specific evidence.
+                        # The central ledger keeps the union; each country cites
+                        # the evidence actually used for its own presentation.
+                        require(set(item[key]) <= set(value), f"Governance provenance mismatch: {item['id']}")
+                    else:
+                        require(item.get(key) == value, f"Governance mismatch: {item['id']} {key}")
                 require(set(item["existingIdsReviewed"]) <= master.keys(), "Semantic comparison references an unknown ID")
             for localized in item["localized"].values():
                 require(bool(localized["name"].strip()) and bool(localized["description"].strip()), "Missing regional copy")
@@ -84,7 +90,9 @@ def manufacture_regions(repo, output, config, master_editions, include_candidate
                 else:
                     row = {"id": key, "t": record["type"], "o": "EDITORIAL", "l": record["categoryIndex"],
                            "fac": {}, "tiers": [], "adult": False, "hasSource": False, "promoted": True,
-                           "retiredEditorial": False, "treat": "ACTIVITY_CANDIDATE", "relatedSourceIds": [],
+                           "retiredEditorial": False,
+                           "treat": "ACTIVITY_CANDIDATE" if record["type"] == "A" else "REGIONAL_CANDIDATE",
+                           "relatedSourceIds": [],
                            "n": localized["name"], "d": localized["description"], "g": record["group"],
                            "p": record["group"] + " → " + localized["name"],
                            "roleHints": record["roleHints"], "canonicalDefinition": record["canonicalDefinition"]}
@@ -120,17 +128,25 @@ def manufacture_regions(repo, output, config, master_editions, include_candidate
                 if position not in group["leaves"]:
                     group["leaves"].append(position)
             editions[locale] = project(review, selected)
-        source = {"revision": config["release"] + "-" + country,
+        regional_config = {**config,
+                           "release": data.get("release", config["release"]),
+                           "publishedAt": data.get("publishedAt", config["publishedAt"])}
+        source = {"revision": regional_config["release"] + "-" + country,
                   "sha256": digest(raw_source), "taxonomyRevision": config["sourceRevision"],
                   "provenance": "https://github.com/0pzhq/oz-taxonomy/blob/main/" + source_path.relative_to(repo).as_posix()}
-        localized = {"en": {"name": data["name"]["en"], "description": "A first catalog of Korean cultural and everyday activities."}}
-        if country == "KR":
+        descriptions = data.get("description", {})
+        localized = {lang: {"name": data["name"][lang], "description": descriptions[lang]}
+                     for lang in languages if lang in descriptions}
+        if not localized:
+            require(country == "KR", "Country registry descriptions must be localized in the source")
+            localized["en"] = {"name": data["name"]["en"], "description": "A first catalog of Korean cultural and everyday activities."}
             localized["ko"] = {"name": data["name"]["ko"], "description": "한국의 문화와 일상에서 함께할 수 있는 활동을 담은 첫 카탈로그입니다."}
-        entry, manifest = publish_catalog(output, config, catalog_id=data["catalogId"], name=data["name"]["en"],
+        require(set(localized) == set(languages), "Missing localized country registry description")
+        entry, manifest = publish_catalog(output, regional_config, catalog_id=data["catalogId"], name=data["name"]["en"],
                                           kind="regional", path="countries/" + country.lower(), editions=editions,
                                           source=source, description=localized["en"]["description"], country=country,
                                           localized=localized)
-        report = {"id": entry["id"], "recordCount": len(editions["en"]["items"]),
+        report = {"id": entry["id"], "release": entry["release"], "recordCount": len(editions["en"]["items"]),
                   "releaseStatus": release_status,
                   "selectableCount": len(selected), "localeCount": len(editions), "languages": languages,
                   "reusedMasterIdentities": len(selected & master.keys()), "newGovernedIdentities": len(selected & governed.keys()),

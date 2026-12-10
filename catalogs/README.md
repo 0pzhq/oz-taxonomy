@@ -1,14 +1,13 @@
 # Independent catalog manufacture
 
-The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and Persona activation. The default production release manufactures two global catalogs in 18 languages. An explicit review build also contains the initial KOREA candidate in English and Korean.
+The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and Persona activation. The default production release manufactures two global catalogs in 18 languages. An explicit review build now contains twelve country candidates in English and each country’s initial native publication language. The current program is [OZ-CATALOG-003](programs/OZ-CATALOG-003/README.md).
 
 | Catalog | Selectable Topics | Retained records | Languages |
 | --- | ---: | ---: | ---: |
 | MAINSTREAM | 4,578 | 7,625 | 18 |
 | ANYTHING | 515 | 638 | 18 |
-| KOREA (review candidate) | 24 | 39 | 2 |
 
-The global pair partitions the 5,093 selectable Topics in the pinned MASTER source. Record counts include retained structure and supporting references. KOREA reuses 12 exact MASTER identities and adds 12 reviewed canonical concepts through `governance/canonical-additions.json`. Those 12 additions form a governed regional extension to this source revision; they do not silently modify the pinned global pair.
+The global pair partitions the 5,093 selectable Topics in the pinned MASTER source. Record counts include retained structure and supporting references. The original KOREA candidate’s 24 Topics, including its 12 governed regional identities, are preserved. OZ-CATALOG-003 expands regional evidence and shared governance without changing either global catalog. Exact country counts, reuse, new identities and unresolved review items are recorded in [the program dashboard](programs/OZ-CATALOG-003/reports/dashboard.json).
 
 ## Reproduce and qualify
 
@@ -24,23 +23,25 @@ The compiler resolves the current committed `master-index.json` and `index.json`
 
 `dist/catalog-release/public/catalogs/` is the deployable catalog subtree. `PUBLICATION.json` is its exact file inventory and digest receipt. `full/` holds the uncompressed inspection editions, while `reports/` holds partition, manufacturing and qualification evidence. Neither `full/` nor private manufacturing inputs belong in a website static overlay. Existing MASTER/MAINSTREAM endpoints remain untouched.
 
-The production receipt declares `publicationKind: production`. It contains 36 payloads and omits KOREA until its release review is complete. `reports/manufacturing.json` records the hold and outstanding items. The separate review bundle declares `publicationKind: review-candidate`, contains all 38 payloads, and is suitable for the authorized staged KOREA integration and browser qualification. Its validator requires `--allow-candidates`; an engineering PASS does not claim native review or production approval. Always use separate output directories. WWW staging must explicitly accept candidate publications when preparing that staged overlay.
+The production receipt declares `publicationKind: production`. It contains 36 payloads and omits the twelve regional candidates until their release review is complete. `reports/manufacturing.json` records the hold and outstanding items. The separate review bundle declares `publicationKind: review-candidate`, contains 60 current payloads (36 global and 24 country locale editions), and is suitable for the authorized staged country integration and browser qualification. Previous immutable payloads retained in a seeded output are additional inventory files, not additional current locale editions. Its validator requires `--allow-candidates`; an engineering PASS does not claim native review or production approval. Always use separate output directories. WWW staging must explicitly accept candidate publications when preparing that staged overlay.
 
 ## A future country release
 
 1. Research native use and record source URLs, factual support, rights and actual review status. Author original copy. Record each mapping to an existing canonical ID; register genuinely distinct concepts in the shared governance ledger.
 2. Add a source under `catalogs/sources/` with its country, real supported locales, canonical definitions, metadata, source references, exact existing mappings and reviewed new IDs. Copy the KOREA schema as an example; do not copy its content or claim its review for another culture.
-3. Complete the source's actual native review, record the reviewer/date/findings, and set `review.nativeHumanReview` to `COMPLETED` and `releaseStatus` to `RELEASE_QUALIFIED` only when that review is accepted. Advance `catalogs/release.json` with a new release and strictly higher registry generation. Keep the exact reviewed source revision. The compiler resolves every source in that directory and creates resources and registry entries for qualified countries; `--include-candidates` includes source-qualified candidates only in a review bundle.
+3. Complete the source's actual native review, record the reviewer/date/findings, and set `review.nativeHumanReview` to `COMPLETED` and `releaseStatus` to `RELEASE_QUALIFIED` only when that review is accepted. Advance the country source’s own `release` and `publishedAt`, and advance `catalogs/release.json` with a strictly higher registry generation. The global pair’s `globalRelease` and `globalPublishedAt` stay pinned when global content has not changed. Keep the exact reviewed source revision. The compiler resolves every source in that directory and creates resources and registry entries for qualified countries; `--include-candidates` includes source-qualified candidates only in a review bundle.
 4. Run manufacturing and independent qualification. Add channel eligibility only when that distribution is qualified. Optional regional catalogs currently target the public website, web/PWA, standalone and public-data channels; store/extension and Agent releases remain MAINSTREAM-only.
 5. Stage only verified `public/catalogs/` files using WWW's catalog intake. An atomic full-directory Pages upload publishes resources and registry together. Founder-controlled deployment is separate from manufacture. Compatible clients discover the new entry without a rebuild; only enabled or explicitly requested packages are downloaded.
 
 Update the current MASTER and MAINSTREAM repository indexes together to adopt a newer approved source. The workflow automatically regenerates both global outputs. A changed source revision requires regional mapping reconciliation before publication, and the compiler rejects a stale regional baseline. Keep retained legacy objects until their consuming clients no longer need the old hashes.
 
-## KOREA qualification boundary
+## Regional qualification boundary
 
-The [native review worksheet](review/korea-native-review.md) contains all 24 Korean labels, English glosses, proposed queries, source links and the reviewer/date/context fields that remain pending.
+All twelve OZ-CATALOG-003 country editions remain source-qualified review candidates. AI-assisted semantic review is recorded separately from native human review; the latter has not been performed. Final rights and editorial publication review remain outstanding. No article text or publisher media is distributed.
 
-The 24-item initial candidate is source-qualified and has two engineering semantic reviews. Its original Korean and English descriptions are backed by 20 source records. No source photographs, article descriptions, choreography, lyrics or logos are copied. The Korean copy has not received a native human review. The exact outstanding review items are stored in `sources/korea.v1.json`: all 24 labels and descriptions need a tone/idiom pass, five colloquial search expressions need local discoverability review, and the cultural descriptions need external subject-matter review before claiming those qualifications. The staged candidate exercises KR GeoIP, manual activation and English/Korean language behavior. The default production registry omits KOREA, and the candidate does not claim a completed campaign launch or native-reviewed status. Promotion follows the same source-review and new-generation steps above; do not relabel a review receipt or publish its registry as a production release.
+The [program guide](programs/OZ-CATALOG-003/README.md) explains the pinned inputs, central decisions, independent country versions, exact research coverage and report generation. The complete offline package includes one native review worksheet per country, source registers, accepted/related/deferred/rejected inventories, cross-country reconciliation and separate technical qualification. The [initial Korea worksheet](review/korea-native-review.md) remains historical evidence for the preserved 24-item baseline; use the generated current worksheet for the expanded candidate.
+
+The production registry does not silently advertise these candidates. WWW staging requires explicit candidate acceptance, and production deployment remains founder-owned. A technical pass does not authorize relabelling a review receipt as a production release.
 
 ## Trust and distribution
 

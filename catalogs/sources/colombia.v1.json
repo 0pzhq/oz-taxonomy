@@ -1,0 +1,4929 @@
+{
+  "schema": "oz-regional-source-1",
+  "catalogId": "oz.catalog.region.co",
+  "name": {
+    "en": "COLOMBIA",
+    "es": "Colombia"
+  },
+  "description": {
+    "en": "Contemporary interests, relationships and shared experiences in Colombia.",
+    "es": "Intereses, vínculos y experiencias para compartir en la Colombia de hoy."
+  },
+  "countryCodes": [
+    "CO"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "release": "OZ-CATALOG-003-CO-v1",
+  "publishedAt": "2026-12-10T18:00:00Z",
+  "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
+  "masterBaseline": {
+    "repository": "0pzhq/oz-taxonomy",
+    "commit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "release": "OZ-ROLE-HINTS-001",
+    "masterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb"
+  },
+  "review": {
+    "sourceResearch": "COMPLETED_FOR_RECORDED_COVERAGE",
+    "canonicalCollisionCheck": "COMPLETED",
+    "editorialSemanticReview": "COMPLETED_BY_AGENT",
+    "nativeHumanReview": "NOT_PERFORMED",
+    "outstandingItems": [
+      "Native human tone, usage, ambiguity and regional applicability review remains outstanding.",
+      "Final rights/publication review remains outstanding; only factual labels and original prose are included.",
+      "Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage."
+    ]
+  },
+  "rights": {
+    "contentOrigin": "Original functional descriptions authored for OZ; names are cultural terms or preserved MASTER labels.",
+    "sourceReuse": "Facts and bibliography only; no copied source descriptions, source images, lyrics, music, choreography, program posters or logos.",
+    "sourceLicenses": "Per-source assessments record observed licenses or absence of an established reuse grant. No permissive license is inferred merely because a publisher is public."
+  },
+  "sources": [
+    {
+      "id": "CO-CREA25",
+      "country": "CO",
+      "name": "[Experiencia Artística] Idartes abre inscripciones para sus experiencias artísticas | Idartes",
+      "url": "https://www.idartes.gov.co/es/agenda/experiencia-artistica/idartes-abre-inscripciones-para-sus-experiencias-artisticas",
+      "publisher": "Instituto Distrital de las Artes, Bogotá",
+      "languages": [
+        "es"
+      ],
+      "date": "2025-06",
+      "accessed": "2026-12-10",
+      "available_inventory": "More than 100 workshops based on 24 interdisciplinary experiences",
+      "examined": "Public announcement; all listed workshop examples inspected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Twenty Bogotá centers; repeated sessions are not unique concepts",
+      "web_refs": [
+        "turn842508109view3"
+      ],
+      "candidate_count": 12,
+      "dispositions": {
+        "PLACEMENT": 9,
+        "CANDIDATE_TOPIC": 3
+      },
+      "title": "[Experiencia Artística] Idartes abre inscripciones para sus experiencias artísticas | Idartes",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-06",
+      "availableInventory": "More than 100 workshops based on 24 interdisciplinary experiences",
+      "actualCoverage": "Public announcement; all listed workshop examples inspected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn842508109view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 12,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-SLANG26",
+      "country": "CO",
+      "name": "Le tiramos el 'facto' de los códigos de la generación Alfa, para que no lo \"funen\" - El País",
+      "url": "https://www.elpais.com.co/entretenimiento/el-diccionario-definitivo-para-entender-a-la-generacion-alfa-antes-de-que-lo-funen-1239.html",
+      "publisher": "El País, Cali",
+      "languages": [
+        "es"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "One reported glossary of youth/Alpha vocabulary",
+      "examined": "Public glossary section; local Cali examples separately inspected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Mixed global/local vocabulary; no representative prevalence survey",
+      "web_refs": [
+        "turn519098208view1"
+      ],
+      "candidate_count": 11,
+      "dispositions": {
+        "ALIAS_OR_PLACEMENT": 1,
+        "CANDIDATE_TOPIC": 2,
+        "PLACEMENT": 2,
+        "RELATED": 4,
+        "REJECT": 2
+      },
+      "title": "Le tiramos el 'facto' de los códigos de la generación Alfa, para que no lo \"funen\" - El País",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "One reported glossary of youth/Alpha vocabulary",
+      "actualCoverage": "Public glossary section; local Cali examples separately inspected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn519098208view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 11,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-JUNTANZA26",
+      "country": "CO",
+      "name": "Tres parches protagonistas en Pisando Fuerte",
+      "url": "https://www.canalcapital.gov.co/eureka/parches-protagonistas-pisando-fuerte/",
+      "publisher": "Canal Capital / eureka",
+      "languages": [
+        "es"
+      ],
+      "date": "2026",
+      "accessed": "2026-12-10",
+      "available_inventory": "Report featuring three of eight youth collectives",
+      "examined": "Public profile of community work, friendship and mutual support",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Bogotá and Tierra Bomba context; not a national sample",
+      "web_refs": [
+        "turn536968001view5"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 4,
+        "PLACEMENT": 1
+      },
+      "title": "Tres parches protagonistas en Pisando Fuerte",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": "Report featuring three of eight youth collectives",
+      "actualCoverage": "Public profile of community work, friendship and mutual support",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn536968001view5"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-ESCRITURAS26",
+      "country": "CO",
+      "name": "Talleres gratis exploración de escritura gratis en Bogotá agosto 2026 | Bogota.gov.co",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/talleres-gratis-exploracion-de-escritura-gratis-en-bogota-agosto-2026",
+      "publisher": "Portal Bogotá / Idartes",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-08-10",
+      "accessed": "2026-12-10",
+      "available_inventory": "21 announced literary workshops",
+      "examined": "Full list inspected; nine distinct practices selected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Age 18+; several workshops are parallel levels, not separate concepts.",
+      "web_refs": [
+        "turn985774039view0"
+      ],
+      "candidate_count": 9,
+      "dispositions": {
+        "PLACEMENT": 8,
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "Talleres gratis exploración de escritura gratis en Bogotá agosto 2026 | Bogota.gov.co",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-08-10",
+      "availableInventory": "21 announced literary workshops",
+      "actualCoverage": "Full list inspected; nine distinct practices selected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn985774039view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 9,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-DANZA26",
+      "country": "CO",
+      "name": "[Artículos] Del folclor a la salsa: Idartes abre talleres gratuitos de danza en Bogotá | Idartes",
+      "url": "https://www.idartes.gov.co/es/articulos/del-folclor-la-salsa-idartes-abre-talleres-gratuitos-de-danza-en-bogota",
+      "publisher": "Idartes",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-05-06",
+      "accessed": "2026-12-10",
+      "available_inventory": "Six described local dance offers; five dance forms explicitly named",
+      "examined": "Public program and age-specific contexts",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Colombian folk dance retained as participation, not a heritage inventory.",
+      "web_refs": [
+        "turn985774039view1"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "PLACEMENT": 4,
+        "REUSE": 1
+      },
+      "title": "[Artículos] Del folclor a la salsa: Idartes abre talleres gratuitos de danza en Bogotá | Idartes",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05-06",
+      "availableInventory": "Six described local dance offers; five dance forms explicitly named",
+      "actualCoverage": "Public program and age-specific contexts",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn985774039view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-MUSICA26",
+      "country": "CO",
+      "name": "[Noticias] Talleres gratuitos en Bogotá para jóvenes que quieren aprender música | Idartes",
+      "url": "https://www.idartes.gov.co/es/noticias/talleres-gratuitos-en-bogota-para-jovenes-que-quieren-aprender-musica",
+      "publisher": "Idartes",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-05-15",
+      "accessed": "2026-12-10",
+      "available_inventory": "Five described music workshop cohorts",
+      "examined": "Public rock, percussion, ensemble and DJ sections",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Multiple instruments are components of shared ensemble practice; no inferred audience size.",
+      "web_refs": [
+        "turn985774039view2"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "PLACEMENT": 5,
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "[Noticias] Talleres gratuitos en Bogotá para jóvenes que quieren aprender música | Idartes",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05-15",
+      "availableInventory": "Five described music workshop cohorts",
+      "actualCoverage": "Public rock, percussion, ensemble and DJ sections",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn985774039view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-CIRCO26",
+      "country": "CO",
+      "name": "talleres gratuitos de teatro, circo y creación literaria - CreaCrea",
+      "url": "https://www.crea.gov.co/talleres-gratuitos-de-teatro-circo-y-creacion-literaria/",
+      "publisher": "Programa Crea / Idartes",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-07-06",
+      "accessed": "2026-12-10",
+      "available_inventory": "Three described theatre/circus/writing cohorts",
+      "examined": "Youth 15–25 circus section examined; younger-child writing cohorts excluded from this sample",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Community learning opportunity, not prevalence evidence.",
+      "web_refs": [
+        "turn985774039view3"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 1,
+        "REUSE": 2
+      },
+      "title": "talleres gratuitos de teatro, circo y creación literaria - CreaCrea",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-06",
+      "availableInventory": "Three described theatre/circus/writing cohorts",
+      "actualCoverage": "Youth 15–25 circus section examined; younger-child writing cohorts excluded from this sample",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn985774039view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-SOFA26",
+      "country": "CO",
+      "name": "SOFA 2026",
+      "url": "https://www.enelsofa.com/sofa2026/index.php?page=agenda",
+      "publisher": "SOFA / Corferias and Click On Design",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10-08",
+      "accessed": "2026-12-10",
+      "available_inventory": "293 agenda listings;40 displayed on inspected page",
+      "examined": "First40 public listings and thematic navigation; eight generic practices selected",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Listings are not unique concepts. Countdown conflicts with event dates and is not relied on. No organizer directory or titles reproduced.",
+      "web_refs": [
+        "turn601487401view0"
+      ],
+      "candidate_count": 8,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 5,
+        "PLACEMENT": 3
+      },
+      "title": "SOFA 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10-08",
+      "availableInventory": "293 agenda listings;40 displayed on inspected page",
+      "actualCoverage": "First40 public listings and thematic navigation; eight generic practices selected",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn601487401view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-SOFA-HOBBY26",
+      "country": "CO",
+      "name": "SOFA 2026",
+      "url": "https://www.enelsofa.com/sofa2026/index.php?loc=pab_11&page=agenda",
+      "publisher": "SOFA / Corferias and Click On Design",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10-08",
+      "accessed": "2026-12-10",
+      "available_inventory": "53 hobby-center listings;40 displayed",
+      "examined": "First40 public listings and four linked details inspected separately",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Listing counts overlap the293 overall agenda. Narrative RPG genres remain placements under existing tabletop play.",
+      "web_refs": [
+        "turn601487401view1"
+      ],
+      "candidate_count": 7,
+      "dispositions": {
+        "PLACEMENT": 5,
+        "REUSE": 2
+      },
+      "title": "SOFA 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10-08",
+      "availableInventory": "53 hobby-center listings;40 displayed",
+      "actualCoverage": "First40 public listings and four linked details inspected separately",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn601487401view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 7,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-HAMABEADS26",
+      "country": "CO",
+      "name": "SOFA 2026",
+      "url": "https://www.enelsofa.com/sofa2026/index.php?id=card-ges-11-02-02&loc=pab_11&page=agenda-item&seed=1080812452&sort=random",
+      "publisher": "SOFA / workshop organizer",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10-09",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public craft activity detail",
+      "examined": "Full public activity description",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Brand used only as a colloquial search alias; no product promotion.",
+      "web_refs": [
+        "turn774539483view2"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "PLACEMENT": 1
+      },
+      "title": "SOFA 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10-09",
+      "availableInventory": "One public craft activity detail",
+      "actualCoverage": "Full public activity description",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn774539483view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-VOCALOID26",
+      "country": "CO",
+      "name": "SOFA 2026",
+      "url": "https://www.enelsofa.com/sofa2026/index.php?id=pasarela_7&page=agenda-item&seed=417094095&sort=random",
+      "publisher": "SOFA / Danceloid and Supamame",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10-10",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public collaborative cosplay performance",
+      "examined": "Full public activity description",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "No performer data collected.",
+      "web_refs": [
+        "turn774539483view1"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 1
+      },
+      "title": "SOFA 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10-10",
+      "availableInventory": "One public collaborative cosplay performance",
+      "actualCoverage": "Full public activity description",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn774539483view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-PLAYTEST26",
+      "country": "CO",
+      "name": "SOFA 2026",
+      "url": "https://www.enelsofa.com/sofa2026/index.php?id=card-ges-11-09-02&loc=pab_11&page=agenda-item&seed=1080812452&sort=random",
+      "publisher": "SOFA / participating Colombian publishers",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10",
+      "accessed": "2026-12-10",
+      "available_inventory": "One public local-game demonstration",
+      "examined": "Full public description of guided prototype/launch play",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Commercial game titles excluded from catalog labels.",
+      "web_refs": [
+        "turn774539483view3"
+      ],
+      "candidate_count": 1,
+      "dispositions": {
+        "PLACEMENT": 1
+      },
+      "title": "SOFA 2026",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10",
+      "availableInventory": "One public local-game demonstration",
+      "actualCoverage": "Full public description of guided prototype/launch play",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn774539483view3"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-CLIMA26",
+      "country": "CO",
+      "name": "Iniciativas juveniles reciben apoyo para cuidar el ambiente en Bogotá | Bogota.gov.co",
+      "url": "https://bogota.gov.co/mi-ciudad/ambiente/2026-11/iniciativas-juveniles-reciben-apoyo-para-cuidar-el-ambiente-en-bogota",
+      "publisher": "Alcaldía de Bogotá",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-11-24",
+      "accessed": "2026-12-10",
+      "available_inventory": "12 selected youth environmental initiatives from66 applications",
+      "examined": "Public overview and concrete examples; six shared practices extracted",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Projects awarded support; implementation outcomes not yet established.",
+      "web_refs": [
+        "turn282989814view1"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "PLACEMENT": 5,
+        "REUSE": 1
+      },
+      "title": "Iniciativas juveniles reciben apoyo para cuidar el ambiente en Bogotá | Bogota.gov.co",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-24",
+      "availableInventory": "12 selected youth environmental initiatives from66 applications",
+      "actualCoverage": "Public overview and concrete examples; six shared practices extracted",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn282989814view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-ECONOMIA24",
+      "country": "CO",
+      "name": "Caracterización y diagnóstico de la economía popular en el sector de las culturas, las artes y los saberes tradicionales",
+      "url": "https://mincultura.gov.co/direcciones/estrategia-desarrollo-y-emprendimiento/Documents/publicaciones/Investigaciones/DEDE/Diagnostico_Economia_Popular_2023_IPSOS.pdf#page=74",
+      "publisher": "Ministerio de las Culturas / Ipsos",
+      "languages": [
+        "es"
+      ],
+      "date": "2024-03-04",
+      "accessed": "2026-12-10",
+      "available_inventory": "160-page report of participatory cultural-economy fieldwork",
+      "examined": "Pages 73–75: networks, organizational forms and nonmonetary exchange",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "2023 fieldwork; report covers diverse ages, not exclusively Gen Z",
+      "web_refs": [
+        "turn708266882view0"
+      ],
+      "candidate_count": 6,
+      "dispositions": {
+        "CANDIDATE_TOPIC": 4,
+        "PLACEMENT": 2
+      },
+      "title": "Caracterización y diagnóstico de la economía popular en el sector de las culturas, las artes y los saberes tradicionales",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024-03-04",
+      "availableInventory": "160-page report of participatory cultural-economy fieldwork",
+      "actualCoverage": "Pages 73–75: networks, organizational forms and nonmonetary exchange",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn708266882view0"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-TINTAZ25",
+      "country": "CO",
+      "name": "SEMILLAS DE TIN-TAZ: ARTE Y MEMORIA JUVENIL EN NORTE DE SANTANDER",
+      "url": "https://www.unicef.org/colombia/media/16071/file/Sistematizaci%C3%B3n%20impulso%20juvenil.pdf#page=56",
+      "publisher": "UNICEF Colombia / Fundación Cultural y Social 5ta con 5ta CREW",
+      "languages": [
+        "es"
+      ],
+      "date": "2025",
+      "accessed": "2026-12-10",
+      "available_inventory": "Systematization report, 1,093 extracted lines",
+      "examined": "Front matter and Semillas de Tin-Taz case, pages 54–55",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "Publication invites dissemination with author attribution; originals and factual concepts only. UNICEF and 5ta con 5ta CREW credited; no source text or photographs redistributed.",
+      "limitations": "Selected case only; project contacts and personal profiles excluded",
+      "web_refs": [
+        "turn708266882view1"
+      ],
+      "candidate_count": 4,
+      "dispositions": {
+        "PLACEMENT": 1,
+        "CANDIDATE_TOPIC": 3
+      },
+      "title": "SEMILLAS DE TIN-TAZ: ARTE Y MEMORIA JUVENIL EN NORTE DE SANTANDER",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025",
+      "availableInventory": "Systematization report, 1,093 extracted lines",
+      "actualCoverage": "Front matter and Semillas de Tin-Taz case, pages 54–55",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Publication invites dissemination with author attribution; originals and factual concepts only. UNICEF and 5ta con 5ta CREW credited; no source text or photographs redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn708266882view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-COMUNIDAD24",
+      "country": "CO",
+      "name": "Laboratorio Comunid",
+      "url": "https://galeriasantafe.gov.co/wp-content/uploads/2024/03/Mapeando-el-arte-comunitario.pdf#page=100",
+      "publisher": "Idartes / Galería Santa Fe",
+      "languages": [
+        "es"
+      ],
+      "date": "2024",
+      "accessed": "2026-12-10",
+      "available_inventory": "Community-art research publication; 2,999 extracted lines",
+      "examined": "Alto Fucha discussion around pages 99–100",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Contemporary community processes supported; not every historical example harvested",
+      "web_refs": [
+        "turn708266882view2"
+      ],
+      "candidate_count": 5,
+      "dispositions": {
+        "PLACEMENT": 3,
+        "CANDIDATE_TOPIC": 2
+      },
+      "title": "Laboratorio Comunid",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024",
+      "availableInventory": "Community-art research publication; 2,999 extracted lines",
+      "actualCoverage": "Alto Fucha discussion around pages 99–100",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn708266882view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 5,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-ALTAVOZ26",
+      "country": "CO",
+      "name": "Festival Altavoz - Alcaldía de Medellín",
+      "url": "https://www.medellin.gov.co/es/eventos/festival-altavoz",
+      "publisher": "Alcaldía de Medellín",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10",
+      "accessed": "2026-12-10",
+      "available_inventory": "Festival with 59 groups in nine broad genre areas",
+      "examined": "Official contemporary program and active local-scene description",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "Genre evidence, not artists-as-topics; page contains an unrelated empty template section",
+      "web_refs": [
+        "turn102741557view1"
+      ],
+      "candidate_count": 8,
+      "dispositions": {
+        "PLACEMENT": 7,
+        "DEFER": 1
+      },
+      "title": "Festival Altavoz - Alcaldía de Medellín",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10",
+      "availableInventory": "Festival with 59 groups in nine broad genre areas",
+      "actualCoverage": "Official contemporary program and active local-scene description",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn102741557view1"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-CERAMICA26",
+      "country": "CO",
+      "name": "Talleres de cerámica en Bogotá: 6 lugares para conocer",
+      "url": "https://bacanika.com/donde-hacer-ceramica-bogota",
+      "publisher": "Bacánika",
+      "languages": [
+        "es"
+      ],
+      "date": "2026-10-27",
+      "accessed": "2026-12-10",
+      "available_inventory": "Six studio examples and current participatory formats",
+      "examined": "Technique descriptions and social learning formats",
+      "method": "Authorized public web retrieval; bounded factual concept extraction",
+      "rights": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "limitations": "No business recommendations or full directory reproduced",
+      "web_refs": [
+        "turn102741557view2"
+      ],
+      "candidate_count": 3,
+      "dispositions": {
+        "PLACEMENT": 3
+      },
+      "title": "Talleres de cerámica en Bogotá: 6 lugares para conocer",
+      "language": [
+        "es"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-10-27",
+      "availableInventory": "Six studio examples and current participatory formats",
+      "actualCoverage": "Technique descriptions and social learning formats",
+      "accessMethod": "Authorized public web retrieval; bounded factual concept extraction",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No open reuse license verified. Source text and images are not redistributed. Factual labels and independently written editorial content only; native/editorial rights confirmation pending.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "Original editorial; final rights/publication review pending",
+      "retrievalRefs": [
+        "turn102741557view2"
+      ],
+      "accessStatus": "PUBLIC_RETRIEVAL",
+      "examinedUnits": null,
+      "examinedUnitType": null,
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "oz:od:40070501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drums and Percussion — All topics > Media and Entertainment > Music > Instruments > Drums and Percussion",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25",
+        "CO-MUSICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drums and Percussion",
+          "description": "Create body rhythms together.",
+          "aliases": [
+            "Body percussion",
+            "Brazilian percussion"
+          ],
+          "searchKeywords": [
+            "Body percussion",
+            "Brazilian percussion"
+          ]
+        },
+        "es": {
+          "name": "Baterías y percusión",
+          "description": "Crear ritmos corporales en grupo.",
+          "aliases": [
+            "Percusión corporal",
+            "Batucada"
+          ],
+          "searchKeywords": [
+            "Percusión corporal",
+            "Batucada"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070709000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Composition — All topics > Media and Entertainment > Music > Reference and Resources > Composition",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070709000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Composition",
+          "description": "Exchange ideas for writing songs.",
+          "aliases": [
+            "Songwriting circle"
+          ],
+          "searchKeywords": [
+            "Songwriting circle"
+          ]
+        },
+        "es": {
+          "name": "Composición",
+          "description": "Compartir ideas para escribir canciones.",
+          "aliases": [
+            "Composición de canciones"
+          ],
+          "searchKeywords": [
+            "Composición de canciones"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:podcast-creation",
+      "type": "I",
+      "englishName": "Podcast creation",
+      "canonicalDefinition": "Podcast creation: Record conversations and stories with a distinctive voice.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed podcast creation describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Podcast creation",
+          "description": "Record stories and conversations together.",
+          "aliases": [
+            "Creative podcasting"
+          ],
+          "searchKeywords": [
+            "Creative podcasting"
+          ]
+        },
+        "es": {
+          "name": "Podcast creativo",
+          "description": "Grabar relatos y conversaciones con otras personas.",
+          "aliases": [
+            "DigiPodcast"
+          ],
+          "searchKeywords": [
+            "Podcast creativo",
+            "DigiPodcast"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011010006000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Video Art — All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Video Art",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010006000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Video Art",
+          "description": "Combine choreography and camera work.",
+          "aliases": [
+            "Screendance"
+          ],
+          "searchKeywords": [
+            "Screendance"
+          ]
+        },
+        "es": {
+          "name": "Videoarte",
+          "description": "Combinar coreografía y cámara en una creación.",
+          "aliases": [
+            "Videodanza"
+          ],
+          "searchKeywords": [
+            "Videodanza"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-zine",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a Zine — Arts & Culture → Visual Arts & Making → Make a Zine",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-zine"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expressing",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a Zine",
+          "description": "Make small publications to share.",
+          "aliases": [
+            "Homemade zines"
+          ],
+          "searchKeywords": [
+            "Homemade zines"
+          ]
+        },
+        "es": {
+          "name": "Crear un fanzine",
+          "description": "Hacer publicaciones propias para compartir.",
+          "aliases": [
+            "Fanzine casero",
+            "publicaciones hechas en casa"
+          ],
+          "searchKeywords": [
+            "Fanzine casero",
+            "publicaciones hechas en casa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comics — All topics > Media and Entertainment > Comics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comics",
+          "description": "Share stories through sequential images.",
+          "aliases": [
+            "Graphic novels"
+          ],
+          "searchKeywords": [
+            "Graphic novels"
+          ]
+        },
+        "es": {
+          "name": "Cómics",
+          "description": "Compartir relatos hechos de imágenes secuenciales.",
+          "aliases": [
+            "Novela gráfica"
+          ],
+          "searchKeywords": [
+            "Novela gráfica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Photography — All topics > Arts and Humanities > Art > Photography",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photography",
+          "description": "Tell stories through photographs and text.",
+          "aliases": [
+            "Photo stories"
+          ],
+          "searchKeywords": [
+            "Photo stories"
+          ]
+        },
+        "es": {
+          "name": "Fotografía",
+          "description": "Narrar historias mediante fotografías y texto.",
+          "aliases": [
+            "Fotonovela"
+          ],
+          "searchKeywords": [
+            "Fotonovela"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011010004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Mixed Media — All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Mixed Media",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010004000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Mixed Media",
+          "description": "Create pieces from recovered objects.",
+          "aliases": [
+            "Recycled-material art"
+          ],
+          "searchKeywords": [
+            "Recycled-material art"
+          ]
+        },
+        "es": {
+          "name": "Medios mixtos",
+          "description": "Inventar piezas a partir de objetos recuperados.",
+          "aliases": [
+            "Arte con reciclaje"
+          ],
+          "searchKeywords": [
+            "Arte con reciclaje"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070302000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Creative Writing — All topics > Arts and Humanities > Literature > Education and Studies > Creative Writing",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "collaborating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25",
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Creative Writing",
+          "description": "Design imagined voices, bodies and stories.",
+          "aliases": [
+            "Character creation",
+            "Archive-based writing",
+            "Hybrid writing",
+            "Afro-centered writing"
+          ],
+          "searchKeywords": [
+            "Character creation",
+            "Archive-based writing",
+            "Hybrid writing",
+            "Afro-centered writing"
+          ]
+        },
+        "es": {
+          "name": "Escritura creativa",
+          "description": "Diseñar voces, cuerpos e historias imaginadas.",
+          "aliases": [
+            "Creación de personajes",
+            "Escritura desde archivos",
+            "Escrituras híbridas",
+            "Escrituras afrocentradas"
+          ],
+          "searchKeywords": [
+            "Creación de personajes",
+            "Escritura desde archivos",
+            "Escrituras híbridas",
+            "Escrituras afrocentradas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:sound-art",
+      "type": "I",
+      "englishName": "Sound art",
+      "canonicalDefinition": "Sound art: Explore sound and shared listening.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed sound art describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Sound art",
+          "description": "Explore sound and shared listening.",
+          "aliases": [],
+          "searchKeywords": [
+            "Sound art"
+          ]
+        },
+        "es": {
+          "name": "Arte sonoro",
+          "description": "Explorar sonidos y escucha compartida.",
+          "aliases": [],
+          "searchKeywords": [
+            "Arte sonoro"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011009000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Installations — All topics > Arts and Humanities > Art > Visual Arts > Installations",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011009000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Installations",
+          "description": "Explore bodies, space and objects.",
+          "aliases": [
+            "Performance installation"
+          ],
+          "searchKeywords": [
+            "Performance installation"
+          ]
+        },
+        "es": {
+          "name": "Instalaciones",
+          "description": "Explorar relaciones entre cuerpo, espacio y objetos.",
+          "aliases": [
+            "Instalación performática"
+          ],
+          "searchKeywords": [
+            "Instalación performática"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:build-a-model",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Build a Model — Games & Hobbies → Hobbies & Collecting → Build a Model",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:build-a-model"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CREA25"
+      ],
+      "localized": {
+        "en": {
+          "name": "Build a Model",
+          "description": "Imagine machines through shared creation.",
+          "aliases": [
+            "Imaginary robot making"
+          ],
+          "searchKeywords": [
+            "Imaginary robot making"
+          ]
+        },
+        "es": {
+          "name": "Construir una maqueta",
+          "description": "Imaginar máquinas en una creación compartida.",
+          "aliases": [
+            "Robots imaginarios"
+          ],
+          "searchKeywords": [
+            "Robots imaginarios"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:informal-hangouts",
+      "type": "I",
+      "englishName": "Informal hangouts",
+      "canonicalDefinition": "Spending informal social time with existing or new companions, at home or out; making a new friend is optional.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Shared governed meaning applies to the documented regional format. Outdoor location is context within informal social hangouts.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SLANG26",
+        "CO-COMUNIDAD24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Informal hangouts",
+          "description": "Go out and spend time together.",
+          "aliases": [
+            "Hanging out",
+            "Neighborhood conversation circles"
+          ],
+          "searchKeywords": [
+            "Hanging out",
+            "Neighborhood conversation circles"
+          ]
+        },
+        "es": {
+          "name": "Janguear",
+          "description": "Salir a pasar un rato con otras personas.",
+          "aliases": [
+            "Mesa del chisme"
+          ],
+          "searchKeywords": [
+            "Janguear",
+            "Mesa del chisme"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:parche",
+      "type": "I",
+      "englishName": "Parche",
+      "canonicalDefinition": "Colombian social usage for a friend group, a shared hangout or the plan around which people gather. These senses are retained as context, not treated as three unrelated identities.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Source-backed parche describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SLANG26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Parche",
+          "description": "A friend group, plan or shared hangout.",
+          "aliases": [],
+          "searchKeywords": [
+            "Parche"
+          ]
+        },
+        "es": {
+          "name": "Parche",
+          "description": "Grupo, plan o encuentro para compartir tiempo.",
+          "aliases": [
+            "parchar"
+          ],
+          "searchKeywords": [
+            "Parche",
+            "parchar"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:creepypasta",
+      "type": "I",
+      "englishName": "Creepypasta",
+      "canonicalDefinition": "Creepypasta: Share unsettling internet-born fiction.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Source-backed creepypasta describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SLANG26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Creepypasta",
+          "description": "Share unsettling internet-born fiction.",
+          "aliases": [],
+          "searchKeywords": [
+            "Creepypasta"
+          ]
+        },
+        "es": {
+          "name": "Creepypasta",
+          "description": "Compartir ficción inquietante nacida en internet.",
+          "aliases": [],
+          "searchKeywords": [
+            "Creepypasta"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:shipping",
+      "type": "I",
+      "englishName": "Shipping",
+      "canonicalDefinition": "Shipping: Imagine pairings in stories and fandoms.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed shipping describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SLANG26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Shipping",
+          "description": "Imagine pairings in stories and fandoms.",
+          "aliases": [],
+          "searchKeywords": [
+            "Shipping"
+          ]
+        },
+        "es": {
+          "name": "Shippear",
+          "description": "Imaginar parejas en historias y fandoms.",
+          "aliases": [
+            "shipear"
+          ],
+          "searchKeywords": [
+            "Shippear",
+            "shipear"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:gaming-clip-creation",
+      "type": "I",
+      "englishName": "Gaming clip creation",
+      "canonicalDefinition": "Gaming clip creation: Save and share gameplay moments.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed gaming clip creation describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SLANG26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Gaming clip creation",
+          "description": "Save and share gameplay moments.",
+          "aliases": [],
+          "searchKeywords": [
+            "Gaming clip creation"
+          ]
+        },
+        "es": {
+          "name": "Clippear",
+          "description": "Guardar y compartir momentos de juego.",
+          "aliases": [],
+          "searchKeywords": [
+            "Clippear"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:juntanza",
+      "type": "I",
+      "englishName": "Juntanza",
+      "canonicalDefinition": "A collective gathering centered on accompaniment, mutual support, listening or shared community work; distinct from an ordinary social outing.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club"
+      ],
+      "mappingReason": "Source-backed juntanza describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "collaborating",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-JUNTANZA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Juntanza",
+          "description": "Gather for mutual support and collective work.",
+          "aliases": [],
+          "searchKeywords": [
+            "Juntanza"
+          ]
+        },
+        "es": {
+          "name": "Juntanza",
+          "description": "Encontrarse para acompañarse y construir algo en común.",
+          "aliases": [],
+          "searchKeywords": [
+            "Juntanza"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:women-s-mutual-support",
+      "type": "I",
+      "englishName": "Women's mutual support",
+      "canonicalDefinition": "Women's mutual support: Exchange experiences and support among women.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club"
+      ],
+      "mappingReason": "Source-backed women's mutual support describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "collaborating",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-JUNTANZA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Women's mutual support",
+          "description": "Exchange experiences and support among women.",
+          "aliases": [],
+          "searchKeywords": [
+            "Women's mutual support"
+          ]
+        },
+        "es": {
+          "name": "Sororidad",
+          "description": "Compartir experiencias y apoyo entre mujeres.",
+          "aliases": [],
+          "searchKeywords": [
+            "Sororidad"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:volunteer-for-a-cause",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Volunteer for a Cause — Community & Causes → Causes & Public Life → Volunteer for a Cause",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:volunteer-for-a-cause"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "offer-help",
+        "looking-for",
+        "connecting",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-JUNTANZA26",
+        "CO-CLIMA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Volunteer for a Cause",
+          "description": "Contribute time and skills to an initiative.",
+          "aliases": [
+            "Youth volunteering",
+            "Ecosystem restoration volunteering"
+          ],
+          "searchKeywords": [
+            "Youth volunteering",
+            "Ecosystem restoration volunteering"
+          ]
+        },
+        "es": {
+          "name": "Hacer voluntariado por una causa",
+          "description": "Aportar tiempo y habilidades a una iniciativa.",
+          "aliases": [
+            "Voluntariado juvenil",
+            "Restauración ecológica"
+          ],
+          "searchKeywords": [
+            "Voluntariado juvenil",
+            "Restauración ecológica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:30050500000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Women's Health — All topics > Health > Family Health > Women's Health",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "categoryIndex": 15,
+      "group": "Physical Health",
+      "groupId": "l2:health-wellbeing:physical-health",
+      "existingIdsReviewed": [
+        "oz:od:30050500000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "experiences",
+        "answers",
+        "seek-help",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-JUNTANZA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Women's Health",
+          "description": "Share information and reduce access barriers.",
+          "aliases": [
+            "Community menstrual education"
+          ],
+          "searchKeywords": [
+            "Community menstrual education"
+          ]
+        },
+        "es": {
+          "name": "Salud femenina",
+          "description": "Compartir información y reducir barreras de acceso.",
+          "aliases": [
+            "Educación menstrual comunitaria"
+          ],
+          "searchKeywords": [
+            "Educación menstrual comunitaria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:youth-collectives",
+      "type": "I",
+      "englishName": "Youth collectives",
+      "canonicalDefinition": "Participation in youth collectives and shared community projects, without requiring the participant to found a club.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-JUNTANZA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Youth collectives",
+          "description": "Organize projects with other young people.",
+          "aliases": [
+            "Youth collective"
+          ],
+          "searchKeywords": [
+            "Youth collective"
+          ]
+        },
+        "es": {
+          "name": "Colectivo juvenil",
+          "description": "Organizar proyectos con otras personas jóvenes.",
+          "aliases": [],
+          "searchKeywords": [
+            "Colectivo juvenil"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070508004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Nonfiction — All topics > Arts and Humanities > Literature > Genres > Other Genres > Nonfiction",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070508004000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "opinions",
+        "answers",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Nonfiction",
+          "description": "Explore ideas through writing.",
+          "aliases": [
+            "Literary essays"
+          ],
+          "searchKeywords": [
+            "Literary essays"
+          ]
+        },
+        "es": {
+          "name": "No ficción",
+          "description": "Explorar ideas mediante la escritura.",
+          "aliases": [
+            "Ensayo literario"
+          ],
+          "searchKeywords": [
+            "Ensayo literario"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-street-art",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make Street Art — Arts & Culture → Visual Arts & Making → Make Street Art",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-street-art"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26",
+        "CO-COMUNIDAD24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make Street Art",
+          "description": "Bring words and images into public space.",
+          "aliases": [
+            "Street poster art",
+            "Collective mural painting",
+            "Neighborhood street decorating"
+          ],
+          "searchKeywords": [
+            "Street poster art",
+            "Collective mural painting",
+            "Neighborhood street decorating"
+          ]
+        },
+        "es": {
+          "name": "Crear arte urbano",
+          "description": "Llevar palabras e imágenes al espacio público.",
+          "aliases": [
+            "Cartelismo",
+            "Murales colectivos",
+            "Decorar la cuadra"
+          ],
+          "searchKeywords": [
+            "Cartelismo",
+            "Murales colectivos",
+            "Decorar la cuadra"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:10061000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Printing and Publishing — All topics > Business > Manufacturing > Printing and Publishing",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Business & Enterprise",
+      "groupId": "l2:work-money:business-enterprise",
+      "existingIdsReviewed": [
+        "oz:od:10061000000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "looking-for",
+        "offering",
+        "collaborating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Printing and Publishing",
+          "description": "Shape publications with others.",
+          "aliases": [
+            "Independent publishing"
+          ],
+          "searchKeywords": [
+            "Independent publishing"
+          ]
+        },
+        "es": {
+          "name": "Imprenta y editorial",
+          "description": "Dar forma colectiva a publicaciones.",
+          "aliases": [
+            "Edición independiente"
+          ],
+          "searchKeywords": [
+            "Edición independiente"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011008000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Illustration — All topics > Arts and Humanities > Art > Visual Arts > Illustration",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011008000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Illustration",
+          "description": "Connect drawings with written stories.",
+          "aliases": [
+            "Literary illustration"
+          ],
+          "searchKeywords": [
+            "Literary illustration"
+          ]
+        },
+        "es": {
+          "name": "Ilustración",
+          "description": "Conversar entre dibujos y textos.",
+          "aliases": [
+            "Ilustración literaria"
+          ],
+          "searchKeywords": [
+            "Ilustración literaria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50060709000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Translation — All topics > Arts and Humanities > Language and Linguistics > Linguistic Studies > Translation",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50060709000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "seek-help",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Translation",
+          "description": "Share reading across languages and contexts.",
+          "aliases": [
+            "Literary translation"
+          ],
+          "searchKeywords": [
+            "Literary translation"
+          ]
+        },
+        "es": {
+          "name": "Traducción",
+          "description": "Compartir lecturas entre lenguas y contextos.",
+          "aliases": [
+            "Traducción literaria"
+          ],
+          "searchKeywords": [
+            "Traducción literaria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010301003000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Literature — All topics > Society and Culture > Cultures and Groups > Gay, Lesbian and Bisexual People > Art > Literature",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75010301003000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ESCRITURAS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Literature",
+          "description": "Explore voices beyond established norms.",
+          "aliases": [
+            "Queer writing"
+          ],
+          "searchKeywords": [
+            "Queer writing"
+          ]
+        },
+        "es": {
+          "name": "Literatura",
+          "description": "Explorar voces y cuerpos fuera de normas.",
+          "aliases": [
+            "Escrituras disidentes"
+          ],
+          "searchKeywords": [
+            "Escrituras disidentes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080207000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Modern and Jazz — All topics > Arts and Humanities > Performing Arts > Dance > Modern and Jazz",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080207000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-DANZA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Modern and Jazz",
+          "description": "Create movement and listen to others.",
+          "aliases": [
+            "Contemporary dance"
+          ],
+          "searchKeywords": [
+            "Contemporary dance"
+          ]
+        },
+        "es": {
+          "name": "Moderno y jazz",
+          "description": "Crear movimiento y escuchar otros cuerpos.",
+          "aliases": [
+            "Danza contemporánea"
+          ],
+          "searchKeywords": [
+            "Danza contemporánea"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080202004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Salsa — All topics > Arts and Humanities > Performing Arts > Dance > Ballroom > Salsa",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202004000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "connecting",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-DANZA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Salsa",
+          "description": "Learn steps and dance with others.",
+          "aliases": [
+            "Salsa dancing"
+          ],
+          "searchKeywords": [
+            "Salsa dancing"
+          ]
+        },
+        "es": {
+          "name": "Salsa",
+          "description": "Aprender pasos y bailar con otras personas.",
+          "aliases": [
+            "Salsa en parche",
+            "salsa"
+          ],
+          "searchKeywords": [
+            "Salsa en parche",
+            "salsa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:bachata-dancing",
+      "type": "I",
+      "englishName": "Bachata",
+      "canonicalDefinition": "Share rhythm and dance practice. Named dance practice: Bachata.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-DANZA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Bachata",
+          "description": "Share rhythm and dance practice.",
+          "aliases": [
+            "Bachata dancing"
+          ],
+          "searchKeywords": [
+            "Bachata dancing"
+          ]
+        },
+        "es": {
+          "name": "Bachata",
+          "description": "Compartir ritmo y práctica de baile.",
+          "aliases": [],
+          "searchKeywords": [
+            "Bachata"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:merengue-dancing",
+      "type": "I",
+      "englishName": "Merengue",
+      "canonicalDefinition": "Dance and practice coordination together. Named dance practice: Merengue.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source documents an active named dance practice with its own community and movement context. Broad Dance is related, not an exact style identity.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-DANZA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Merengue",
+          "description": "Dance and practice coordination together.",
+          "aliases": [
+            "Merengue dancing"
+          ],
+          "searchKeywords": [
+            "Merengue dancing"
+          ]
+        },
+        "es": {
+          "name": "Merengue",
+          "description": "Bailar y practicar coordinación en compañía.",
+          "aliases": [],
+          "searchKeywords": [
+            "Merengue"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080204000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Folk Dance — All topics > Arts and Humanities > Performing Arts > Dance > Folk Dance",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "expertise",
+        "experiences",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-DANZA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Folk Dance",
+          "description": "Practice dances in current community workshops.",
+          "aliases": [
+            "Colombian folk-dance participation"
+          ],
+          "searchKeywords": [
+            "Colombian folk-dance participation"
+          ]
+        },
+        "es": {
+          "name": "Baile popular",
+          "description": "Practicar bailes vigentes en talleres comunitarios.",
+          "aliases": [
+            "Danzas colombianas"
+          ],
+          "searchKeywords": [
+            "Danzas colombianas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:start-a-band",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Start a Band — Arts & Culture → Music & Performance → Start a Band",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-band"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-MUSICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Start a Band",
+          "description": "Rehearse and develop a sound together.",
+          "aliases": [
+            "Starting a rock band"
+          ],
+          "searchKeywords": [
+            "Starting a rock band"
+          ]
+        },
+        "es": {
+          "name": "Formar una banda",
+          "description": "Ensayar y construir un sonido juntos.",
+          "aliases": [
+            "Armar una banda de rock"
+          ],
+          "searchKeywords": [
+            "Armar una banda de rock"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070806011002000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Choirs — All topics > Media and Entertainment > Music > Music Styles > Other Styles > Vocal > Choirs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806011002000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "collaborating",
+        "organizing",
+        "looking-for",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-MUSICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Choirs",
+          "description": "Listen and combine voices together.",
+          "aliases": [
+            "Vocal ensemble"
+          ],
+          "searchKeywords": [
+            "Vocal ensemble"
+          ]
+        },
+        "es": {
+          "name": "Coros",
+          "description": "Escuchar y combinar voces en grupo.",
+          "aliases": [
+            "Ensamble vocal"
+          ],
+          "searchKeywords": [
+            "Ensamble vocal"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:jam-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Jam Together — Arts & Culture → Music & Performance → Jam Together",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "companionship",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-MUSICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jam Together",
+          "description": "Combine genres to create music together.",
+          "aliases": [
+            "Musical fusion"
+          ],
+          "searchKeywords": [
+            "Musical fusion"
+          ]
+        },
+        "es": {
+          "name": "Improvisar música juntos",
+          "description": "Cruzar géneros para crear música compartida.",
+          "aliases": [
+            "Fusión musical"
+          ],
+          "searchKeywords": [
+            "Fusión musical"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070401000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "DJs — All topics > Media and Entertainment > Music > Industry > DJs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070401000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "creating",
+        "collaborating",
+        "networking"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-MUSICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "DJs",
+          "description": "Experiment with mixes and music selection.",
+          "aliases": [
+            "DJ mixing",
+            "Turntablism"
+          ],
+          "searchKeywords": [
+            "DJ mixing",
+            "Turntablism"
+          ]
+        },
+        "es": {
+          "name": "DJs",
+          "description": "Experimentar con mezclas y selección musical.",
+          "aliases": [
+            "Mezcla DJ",
+            "DJ",
+            "Tornamesismo"
+          ],
+          "searchKeywords": [
+            "Mezcla DJ",
+            "Tornamesismo",
+            "DJ"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080103000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Clowns — All topics > Arts and Humanities > Performing Arts > Circus Arts > Clowns",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080103000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "expertise",
+        "looking-for",
+        "offering",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CIRCO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Clowns",
+          "description": "Play with humor and stage presence.",
+          "aliases": [
+            "Clown practice"
+          ],
+          "searchKeywords": [
+            "Clown practice"
+          ]
+        },
+        "es": {
+          "name": "Payasos",
+          "description": "Jugar con humor y presencia escénica.",
+          "aliases": [
+            "Clown"
+          ],
+          "searchKeywords": [
+            "Clown"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080105000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Juggling — All topics > Arts and Humanities > Performing Arts > Circus Arts > Juggling",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080105000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting",
+        "expressing",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CIRCO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Juggling",
+          "description": "Learn sequences and practice together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Juggling"
+          ]
+        },
+        "es": {
+          "name": "Malabarismo",
+          "description": "Aprender secuencias y practicar en compañía.",
+          "aliases": [
+            "Malabares"
+          ],
+          "searchKeywords": [
+            "Malabares"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080101000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Acrobatics — All topics > Arts and Humanities > Performing Arts > Circus Arts > Acrobatics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080101000000000"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "collaborating",
+        "companionship",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CIRCO26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Acrobatics",
+          "description": "Explore balance and movement together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Acrobatics"
+          ]
+        },
+        "es": {
+          "name": "Acrobacia",
+          "description": "Explorar equilibrio y movimiento en grupo.",
+          "aliases": [
+            "Acrobacias"
+          ],
+          "searchKeywords": [
+            "Acrobacias"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:retro-gaming",
+      "type": "I",
+      "englishName": "Retro gaming",
+      "canonicalDefinition": "Playing and discussing older video games and consoles as a current hobby.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040900000000000",
+        "oz:activity:join-a-gaming-party"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Retro gaming",
+          "description": "Revisit older games and consoles.",
+          "aliases": [],
+          "searchKeywords": [
+            "Retro gaming"
+          ]
+        },
+        "es": {
+          "name": "Retrogaming",
+          "description": "Volver a juegos y consolas anteriores.",
+          "aliases": [],
+          "searchKeywords": [
+            "Retrogaming"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:arcade-gaming",
+      "type": "I",
+      "englishName": "Arcade gaming",
+      "canonicalDefinition": "Playing arcade-format games and sharing challenges in physical or equivalent arcade settings.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040900000000000",
+        "oz:activity:join-a-gaming-party"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Arcade gaming",
+          "description": "Play and share arcade challenges.",
+          "aliases": [],
+          "searchKeywords": [
+            "Arcade gaming"
+          ]
+        },
+        "es": {
+          "name": "Arcades",
+          "description": "Jugar y compartir retos de arcade.",
+          "aliases": [],
+          "searchKeywords": [
+            "Arcades"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90060803000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Radio Control — All topics > Recreation and Travel > Other Hobbies > Scale Models > Radio Control",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:90060803000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "answers",
+        "expertise",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Radio Control",
+          "description": "Prepare model cars and practice courses.",
+          "aliases": [
+            "RC drifting"
+          ],
+          "searchKeywords": [
+            "RC drifting"
+          ]
+        },
+        "es": {
+          "name": "Radio control",
+          "description": "Preparar carros y practicar recorridos.",
+          "aliases": [
+            "Drift a control remoto",
+            "RC drift"
+          ],
+          "searchKeywords": [
+            "Drift a control remoto",
+            "RC drift"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:cosplay",
+      "type": "I",
+      "englishName": "Cosplay",
+      "canonicalDefinition": "Cosplay: Express a favorite character.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed cosplay describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Cosplay",
+          "description": "Share characters with body diversity.",
+          "aliases": [
+            "Body-positive cosplay"
+          ],
+          "searchKeywords": [
+            "Body-positive cosplay"
+          ]
+        },
+        "es": {
+          "name": "Cosplay positivo",
+          "description": "Compartir personajes con diversidad corporal.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cosplay positivo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:five-nights-at-freddys-fandom",
+      "type": "I",
+      "englishName": "Five Nights at Freddy’s fandom",
+      "canonicalDefinition": "Community enthusiasm and creative conversation around the Five Nights at Freddy’s fictional universe.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Five Nights at Freddy’s fandom",
+          "description": "Discuss and create around this universe.",
+          "aliases": [
+            "Five Nights at Freddy's fandom"
+          ],
+          "searchKeywords": [
+            "Five Nights at Freddy's fandom"
+          ]
+        },
+        "es": {
+          "name": "Fandom FNAF",
+          "description": "Conversar y crear desde este universo.",
+          "aliases": [
+            "FNAF"
+          ],
+          "searchKeywords": [
+            "Fandom FNAF",
+            "FNAF"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040803000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Game Design — All topics > Media and Entertainment > Games and Humor > Game Resources and Design > Game Design",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040803000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26",
+        "CO-SOFA-HOBBY26",
+        "CO-PLAYTEST26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Game Design",
+          "description": "Share ideas for building games.",
+          "aliases": [
+            "Game development communities",
+            "Game testing",
+            "Board-game design",
+            "Board-game playtesting"
+          ],
+          "searchKeywords": [
+            "Game development communities",
+            "Game testing",
+            "Board-game design",
+            "Board-game playtesting"
+          ]
+        },
+        "es": {
+          "name": "Diseño de juegos",
+          "description": "Compartir ideas para construir videojuegos.",
+          "aliases": [
+            "Desarrollo de videojuegos",
+            "Testing de videojuegos",
+            "gametesting",
+            "Diseñar juegos de mesa",
+            "Probar juegos colombianos",
+            "playtesting"
+          ],
+          "searchKeywords": [
+            "Desarrollo de videojuegos",
+            "Testing de videojuegos",
+            "Diseñar juegos de mesa",
+            "Probar juegos colombianos",
+            "gametesting",
+            "playtesting"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090703013000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Wrestling — All topics > Sports > Other Sports > Miscellaneous > S–Z > Wrestling",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703013000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "looking-for",
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Wrestling",
+          "description": "Share fandom and explore performance.",
+          "aliases": [
+            "Professional wrestling fandom"
+          ],
+          "searchKeywords": [
+            "Professional wrestling fandom"
+          ]
+        },
+        "es": {
+          "name": "Lucha libre",
+          "description": "Compartir afición y conocer expresión escénica.",
+          "aliases": [],
+          "searchKeywords": [
+            "Lucha libre"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:tabletop-roleplaying",
+      "type": "I",
+      "englishName": "Tabletop role-playing",
+      "canonicalDefinition": "Role-playing with people using tabletop game systems, including single-session adventures and continuing campaigns.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:activity:join-a-tabletop-campaign"
+      ],
+      "mappingReason": "Joining a continuing campaign is narrower than the source-backed tabletop RPG community; computer RPG records are not equivalent.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA-HOBBY26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Tabletop role-playing",
+          "description": "Build stories and decide together.",
+          "aliases": [
+            "Superhero tabletop role-playing",
+            "Fantasy tabletop role-playing",
+            "Survival tabletop role-playing"
+          ],
+          "searchKeywords": [
+            "Tabletop role-playing",
+            "Superhero tabletop role-playing",
+            "Fantasy tabletop role-playing",
+            "Survival tabletop role-playing"
+          ]
+        },
+        "es": {
+          "name": "Rol de mesa",
+          "description": "Construir historias y decidir en grupo.",
+          "aliases": [
+            "rol",
+            "Rol de superhéroes",
+            "Rol de fantasía",
+            "Rol de supervivencia"
+          ],
+          "searchKeywords": [
+            "Rol de mesa",
+            "Rol de superhéroes",
+            "Rol de fantasía",
+            "Rol de supervivencia",
+            "rol"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Board Games — All topics > Media and Entertainment > Games and Humor > Board Games",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040100000000000"
+      ],
+      "mappingReason": "Club participation is a broader board-game interest; it does not require organising a game night.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "organizing",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA-HOBBY26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Board Games",
+          "description": "Meet for games and conversation.",
+          "aliases": [
+            "Board-game clubs"
+          ],
+          "searchKeywords": [
+            "Board-game clubs"
+          ]
+        },
+        "es": {
+          "name": "Juegos de mesa",
+          "description": "Encontrarse para jugar y conversar.",
+          "aliases": [
+            "Club de juegos de mesa"
+          ],
+          "searchKeywords": [
+            "Club de juegos de mesa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040203000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Collectible Card Games — All topics > Media and Entertainment > Games and Humor > Card Games > Collectible Card Games",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040203000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "offering",
+        "learning",
+        "creating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-SOFA-HOBBY26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Collectible Card Games",
+          "description": "Share games, strategies and collections.",
+          "aliases": [
+            "Trading card games"
+          ],
+          "searchKeywords": [
+            "Trading card games"
+          ]
+        },
+        "es": {
+          "name": "Juegos de cartas coleccionables",
+          "description": "Compartir partidas, estrategias y colecciones.",
+          "aliases": [
+            "Cartas coleccionables",
+            "TCG"
+          ],
+          "searchKeywords": [
+            "Cartas coleccionables",
+            "TCG"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030803001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Beads — All topics > Recreation and Travel > Crafts > Other Crafts > Other Crafts > Beads",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030803001000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-HAMABEADS26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Beads",
+          "description": "Build images from colored beads.",
+          "aliases": [
+            "Fuse-bead art"
+          ],
+          "searchKeywords": [
+            "Fuse-bead art"
+          ]
+        },
+        "es": {
+          "name": "Buentas",
+          "description": "Armar imágenes con cuentas de colores.",
+          "aliases": [
+            "Figuras con cuentas fusibles",
+            "hama beads"
+          ],
+          "searchKeywords": [
+            "Figuras con cuentas fusibles",
+            "hama beads"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:vocaloid-fandom",
+      "type": "I",
+      "englishName": "Vocaloid fandom",
+      "canonicalDefinition": "Shared enthusiasm for Vocaloid music, characters and fan creation.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-VOCALOID26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Vocaloid fandom",
+          "description": "Share music, characters and fan creation.",
+          "aliases": [],
+          "searchKeywords": [
+            "Vocaloid fandom"
+          ]
+        },
+        "es": {
+          "name": "Fandom Vocaloid",
+          "description": "Compartir música, personajes y creación fan.",
+          "aliases": [
+            "Vocaloid"
+          ],
+          "searchKeywords": [
+            "Fandom Vocaloid",
+            "Vocaloid"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70050000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Gardening — All topics > Shopping and Lifestyle > Gardening",
+      "categoryId": "oz:l1:mainstream:home-living",
+      "categoryIndex": 3,
+      "group": "Garden & Daily Living",
+      "groupId": "l2:home-living:garden-daily-living",
+      "existingIdsReviewed": [
+        "oz:od:70050000000000000"
+      ],
+      "mappingReason": "Ongoing tending and shared gardening are supported; establishing a new garden is not required.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "looking-for",
+        "offering",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CLIMA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gardening",
+          "description": "Grow and care for food together.",
+          "aliases": [
+            "Community gardens"
+          ],
+          "searchKeywords": [
+            "Community gardens"
+          ]
+        },
+        "es": {
+          "name": "Jardín",
+          "description": "Cultivar y cuidar alimentos en colectivo.",
+          "aliases": [
+            "Huertas comunitarias"
+          ],
+          "searchKeywords": [
+            "Huertas comunitarias"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:compost-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Compost Together — Home & Living → Garden & Daily Living → Compost Together",
+      "categoryId": "oz:l1:mainstream:home-living",
+      "categoryIndex": 3,
+      "group": "Garden & Daily Living",
+      "groupId": "l2:home-living:garden-daily-living",
+      "existingIdsReviewed": [
+        "oz:activity:compost-together"
+      ],
+      "mappingReason": "Equivalent meaning in pinned MASTER. Preserve authoritative names; native wording remains a regional alias or placement.",
+      "roleHints": [
+        "companionship",
+        "collaborating",
+        "offer-help",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CLIMA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Compost Together",
+          "description": "Transform organic waste with others.",
+          "aliases": [
+            "Composting together"
+          ],
+          "searchKeywords": [
+            "Composting together"
+          ]
+        },
+        "es": {
+          "name": "Hacer compost juntos",
+          "description": "Transformar residuos orgánicos con otras personas.",
+          "aliases": [
+            "Compostaje"
+          ],
+          "searchKeywords": [
+            "Compostaje"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:citizen-science",
+      "type": "I",
+      "englishName": "Citizen science",
+      "canonicalDefinition": "Public participation in observing, documenting or contributing data to scientific inquiry.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:science-research",
+      "existingIdsReviewed": [
+        "oz:od:60020000000000000",
+        "oz:activity:volunteer-for-a-cause"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "learning",
+        "exploring",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CLIMA26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Science & Research",
+      "localized": {
+        "en": {
+          "name": "Citizen science",
+          "description": "Observe surroundings and share records.",
+          "aliases": [],
+          "searchKeywords": [
+            "Citizen science"
+          ]
+        },
+        "es": {
+          "name": "Ciencia ciudadana",
+          "description": "Observar el entorno y compartir registros.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ciencia ciudadana"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90080601000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Animal Welfare — All topics > Recreation and Travel > Pets > Health and Care > Animal Welfare",
+      "categoryId": "oz:l1:mainstream:family-care",
+      "categoryIndex": 2,
+      "group": "Family Life & Pets",
+      "groupId": "l2:family-care:family-life-pets",
+      "existingIdsReviewed": [
+        "oz:od:90080601000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "offer-help",
+        "organizing",
+        "experiences",
+        "seek-help",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CLIMA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Animal Welfare",
+          "description": "Help care for vulnerable animals.",
+          "aliases": [
+            "Community animal protection"
+          ],
+          "searchKeywords": [
+            "Community animal protection"
+          ]
+        },
+        "es": {
+          "name": "Bienestar animal",
+          "description": "Colaborar en el cuidado de animales vulnerables.",
+          "aliases": [
+            "Protección animal comunitaria"
+          ],
+          "searchKeywords": [
+            "Protección animal comunitaria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75020900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Sustainability — All topics > Society and Culture > Environment > Sustainability",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Nature & Wildlife",
+      "groupId": "l2:nature-outdoors:nature-wildlife",
+      "existingIdsReviewed": [
+        "oz:od:75020900000000000"
+      ],
+      "mappingReason": "Regional practice placed under an existing broader canonical interest. Native expression remains a contextual placement, not an assertion of exact synonymy; no new canonical identity requested.",
+      "roleHints": [
+        "expertise",
+        "learning",
+        "collaborating",
+        "organizing",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CLIMA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sustainability",
+          "description": "Create to discuss local environments.",
+          "aliases": [
+            "Environmental art"
+          ],
+          "searchKeywords": [
+            "Environmental art"
+          ]
+        },
+        "es": {
+          "name": "Sostenibilidad",
+          "description": "Crear para conversar sobre el territorio.",
+          "aliases": [
+            "Arte ambiental"
+          ],
+          "searchKeywords": [
+            "Arte ambiental"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:barter-exchange",
+      "type": "I",
+      "englishName": "Barter exchange",
+      "canonicalDefinition": "Exchanging goods, materials or services through nonmonetary reciprocity, including cultural and creative work.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:find-exchange-things",
+      "existingIdsReviewed": [
+        "oz:activity:trade-professional-skills",
+        "oz:activity:run-a-swap-night"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ECONOMIA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Find & Exchange Things",
+      "localized": {
+        "en": {
+          "name": "Barter exchange",
+          "description": "Exchange work, materials or skills without money.",
+          "aliases": [
+            "Creative barter"
+          ],
+          "searchKeywords": [
+            "Creative barter"
+          ]
+        },
+        "es": {
+          "name": "Trueque creativo",
+          "description": "Intercambiar trabajo, materiales o saberes sin dinero.",
+          "aliases": [
+            "cambalache"
+          ],
+          "searchKeywords": [
+            "Trueque creativo",
+            "cambalache"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:peer-skill-sharing",
+      "type": "I",
+      "englishName": "Peer skill sharing",
+      "canonicalDefinition": "People exchange practical knowledge and skills reciprocally; the practice need not be career training, equipment sharing or a timed lesson.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:activity:teach-me-something-in-ten-minutes"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ECONOMIA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Peer skill sharing",
+          "description": "Learn from other people's practical knowledge.",
+          "aliases": [
+            "Skill-sharing circles"
+          ],
+          "searchKeywords": [
+            "Skill-sharing circles"
+          ]
+        },
+        "es": {
+          "name": "Intercambio de saberes",
+          "description": "Aprender de lo que otras personas saben.",
+          "aliases": [],
+          "searchKeywords": [
+            "Intercambio de saberes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:minga-community-work",
+      "type": "I",
+      "englishName": "Minga community work",
+      "canonicalDefinition": "Contributing reciprocal collective labor to a shared community or cultural purpose; preserve minga as the documented Colombian expression.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:solve-a-neighborhood-problem",
+        "oz:activity:volunteer-for-a-cause"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ECONOMIA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Minga community work",
+          "description": "Contribute shared work toward a community purpose.",
+          "aliases": [
+            "Collective cultural work"
+          ],
+          "searchKeywords": [
+            "Collective cultural work"
+          ]
+        },
+        "es": {
+          "name": "Minga cultural",
+          "description": "Aportar trabajo compartido a un propósito comunitario.",
+          "aliases": [],
+          "searchKeywords": [
+            "Minga cultural"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:local-art-community",
+      "type": "I",
+      "englishName": "Local art community",
+      "canonicalDefinition": "Connection among local artists and people interested in their work, including creating, showing and discussing art in varied settings.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-gallery",
+        "oz:od:50011100000000000"
+      ],
+      "mappingReason": "A local creator community is not equivalent to visiting a gallery. Venue and actor scope are preserved.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ECONOMIA24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Local art community",
+          "description": "Connect projects through mutual help and creation.",
+          "aliases": [
+            "Creative collective cooperation"
+          ],
+          "searchKeywords": [
+            "Creative collective cooperation"
+          ]
+        },
+        "es": {
+          "name": "Cooperación entre colectivos",
+          "description": "Conectar proyectos para ayudarse y crear juntos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cooperación entre colectivos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:screen-printing",
+      "type": "I",
+      "englishName": "Screen printing",
+      "canonicalDefinition": "Creating printed images through a prepared screen, including personal projects, collective art and community expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed screen printing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-TINTAZ25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Screen printing",
+          "description": "Print while discussing memory and rights.",
+          "aliases": [
+            "Screenprinting for collective memory"
+          ],
+          "searchKeywords": [
+            "Screenprinting for collective memory"
+          ]
+        },
+        "es": {
+          "name": "Serigrafía y memoria",
+          "description": "Estampar mientras se conversa sobre memoria y derechos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Serigrafía y memoria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-memory-projects",
+      "type": "I",
+      "englishName": "Community memory projects",
+      "canonicalDefinition": "Creating and sharing accounts of lived community experience through collective art, stories and reflection.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50050000000000000"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-TINTAZ25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Community memory projects",
+          "description": "Create shared accounts of lived places.",
+          "aliases": [
+            "Youth memory projects"
+          ],
+          "searchKeywords": [
+            "Youth memory projects"
+          ]
+        },
+        "es": {
+          "name": "Memoria juvenil",
+          "description": "Crear relatos compartidos sobre el territorio vivido.",
+          "aliases": [],
+          "searchKeywords": [
+            "Memoria juvenil"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-neighborhood-meal",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Neighborhood Meal — Community & Causes → Community & Belonging → Share a Neighborhood Meal",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-neighborhood-meal"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: Community & Causes → Community & Belonging → Share a Neighborhood Meal. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "offering",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-COMUNIDAD24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Neighborhood Meal",
+          "description": "Cook and share to support neighbors.",
+          "aliases": [
+            "Community cooking mutual aid"
+          ],
+          "searchKeywords": [
+            "Community cooking mutual aid"
+          ]
+        },
+        "es": {
+          "name": "Compartir una comida vecinal",
+          "description": "Cocinar y compartir para sostener al barrio.",
+          "aliases": [
+            "Olla comunitaria"
+          ],
+          "searchKeywords": [
+            "Olla comunitaria"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80110000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Soccer — All topics > Sports > Soccer",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80110000000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Sports > Soccer. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-COMUNIDAD24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Soccer",
+          "description": "Play neighborhood football with small goals.",
+          "aliases": [
+            "Small-goal street football"
+          ],
+          "searchKeywords": [
+            "Small-goal street football"
+          ]
+        },
+        "es": {
+          "name": "Fútbol",
+          "description": "Jugar fútbol barrial con arcos pequeños.",
+          "aliases": [
+            "Banquitas"
+          ],
+          "searchKeywords": [
+            "Banquitas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070806009000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Punk — All topics > Media and Entertainment > Music > Music Styles > Other Styles > Punk",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806009000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Other Styles > Punk. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "expressing",
+        "connecting",
+        "creating",
+        "collaborating",
+        "debating",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Punk",
+          "description": "Share music and punk-scene gatherings.",
+          "aliases": [
+            "Punk music communities"
+          ],
+          "searchKeywords": [
+            "Punk music communities"
+          ]
+        },
+        "es": {
+          "name": "Punk",
+          "description": "Compartir música y encuentros de la escena punk.",
+          "aliases": [],
+          "searchKeywords": [
+            "Punk"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070809000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Reggae — All topics > Media and Entertainment > Music > Music Styles > Reggae",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070809000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Reggae. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "creating",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Reggae",
+          "description": "Share listening and live music.",
+          "aliases": [
+            "Reggae music"
+          ],
+          "searchKeywords": [
+            "Reggae music"
+          ]
+        },
+        "es": {
+          "name": "Reggae",
+          "description": "Compartir escuchas y música en vivo.",
+          "aliases": [],
+          "searchKeywords": [
+            "Reggae"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070806007004000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Ska — All topics > Media and Entertainment > Music > Music Styles > Other Styles > More Styles > Ska",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007004000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Other Styles > More Styles > Ska. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "collaborating",
+        "creating",
+        "learning",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ska",
+          "description": "Connect through ska and its rhythms.",
+          "aliases": [
+            "Ska music"
+          ],
+          "searchKeywords": [
+            "Ska music"
+          ]
+        },
+        "es": {
+          "name": "Ska",
+          "description": "Encontrarse alrededor del ska y sus ritmos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ska"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070808000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Rap — All topics > Media and Entertainment > Music > Music Styles > Rap",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070808000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Rap. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "debating",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rap",
+          "description": "Discover music and conversations from local scenes.",
+          "aliases": [
+            "Local rap scenes"
+          ],
+          "searchKeywords": [
+            "Local rap scenes"
+          ]
+        },
+        "es": {
+          "name": "Rap",
+          "description": "Descubrir música y conversaciones de la escena local.",
+          "aliases": [
+            "Rap local"
+          ],
+          "searchKeywords": [
+            "Rap local"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070810005000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Metal — All topics > Media and Entertainment > Music > Music Styles > Rock > Metal",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070810005000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Rock > Metal. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "expressing",
+        "connecting",
+        "opinions",
+        "companionship",
+        "creating",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Metal",
+          "description": "Share metal discoveries and concerts.",
+          "aliases": [
+            "Metal music communities"
+          ],
+          "searchKeywords": [
+            "Metal music communities"
+          ]
+        },
+        "es": {
+          "name": "Metal",
+          "description": "Compartir descubrimientos y conciertos de metal.",
+          "aliases": [],
+          "searchKeywords": [
+            "Metal"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070803000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Electronics — All topics > Media and Entertainment > Music > Music Styles > Electronics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070803000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Electronics. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "connecting",
+        "learning",
+        "expertise",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Electronics",
+          "description": "Connect through electronic sounds and gatherings.",
+          "aliases": [
+            "Electronic music communities"
+          ],
+          "searchKeywords": [
+            "Electronic music communities"
+          ]
+        },
+        "es": {
+          "name": "Electrónica",
+          "description": "Conectar por sonidos y encuentros electrónicos.",
+          "aliases": [
+            "Música electrónica"
+          ],
+          "searchKeywords": [
+            "Música electrónica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070810001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Alternative — All topics > Media and Entertainment > Music > Music Styles > Rock > Alternative",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070810001000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Media and Entertainment > Music > Music Styles > Rock > Alternative. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "expressing",
+        "connecting",
+        "opinions",
+        "companionship",
+        "creating",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ALTAVOZ26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Alternative",
+          "description": "Explore music beyond dominant circuits.",
+          "aliases": [
+            "Alternative music communities"
+          ],
+          "searchKeywords": [
+            "Alternative music communities"
+          ]
+        },
+        "es": {
+          "name": "Alternativo",
+          "description": "Explorar propuestas fuera de los circuitos dominantes.",
+          "aliases": [
+            "Música alternativa"
+          ],
+          "searchKeywords": [
+            "Música alternativa"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011002000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Ceramics — All topics > Arts and Humanities > Art > Visual Arts > Ceramics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011002000000000"
+      ],
+      "mappingReason": "Documented local participation or genre placed under the existing canonical scope: All topics > Arts and Humanities > Art > Visual Arts > Ceramics. This is contextual placement, not a claim of exact lexical equivalence or event-organiser intent.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CERAMICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ceramics",
+          "description": "Create pottery while learning and talking.",
+          "aliases": [
+            "Social pottery making",
+            "Kintsugi repair"
+          ],
+          "searchKeywords": [
+            "Social pottery making",
+            "Kintsugi repair"
+          ]
+        },
+        "es": {
+          "name": "Cerámica",
+          "description": "Crear piezas mientras se aprende y conversa.",
+          "aliases": [
+            "Cerámica en compañía",
+            "Kintsugi"
+          ],
+          "searchKeywords": [
+            "Cerámica en compañía",
+            "Kintsugi"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030803002000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Candles — All topics > Recreation and Travel > Crafts > Other Crafts > Other Crafts > Candles",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030803002000000"
+      ],
+      "mappingReason": "The source supports making candles in ceramic containers. The existing Candles craft topic is more precise for the finished activity than ceramics alone.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-CERAMICA26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Candles",
+          "description": "Craft containers and candles by hand.",
+          "aliases": [
+            "Ceramic-container candle making"
+          ],
+          "searchKeywords": [
+            "Ceramic-container candle making"
+          ]
+        },
+        "es": {
+          "name": "Velas",
+          "description": "Crear recipientes y velas de forma artesanal.",
+          "aliases": [
+            "Velas en cerámica"
+          ],
+          "searchKeywords": [
+            "Velas en cerámica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  ]
+}

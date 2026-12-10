@@ -1,0 +1,374 @@
+{
+  "program": "OZ-CATALOG-003",
+  "status": "PASS",
+  "countries": {
+    "KR": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "IL": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "JP": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "IN": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "DE": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "FR": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "BR": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "AR": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "MX": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "IT": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "CO": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    "PE": {
+      "status": "PASS",
+      "checks": [
+        "serialized schema and integrity",
+        "actual Client engine, graph, locale and aliases",
+        "GeoIP country selection and manual acquisition",
+        "catalog deactivation and persisted preferences",
+        "WWW candidate admission and catalog-only staging",
+        "independent country update isolation",
+        "country wrapper matches combined release",
+        "native Chromium fetch, integrity, IndexedDB restart and offline reactivation"
+      ],
+      "evidence": [
+        "serialized-validation.json",
+        "client-acceptance.json",
+        "www-publication.json",
+        "independent-country-update.json",
+        "country-reproduction.json",
+        "ci-browser-acceptance.json",
+        "ci-publication.json"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  },
+  "sourcePins": {
+    "taxonomyBaseline": "74f42ce2ff915eeffe782070abf348aedc0a596c",
+    "masterSource": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "client": "ab26e9db9a3cdcc16591e5715adbd573418967ee",
+    "wwwBaseline": "73b9237a244fd0b5c1baffe39e4ac2301fb97046",
+    "testedTaxonomyCommit": "c6e42264302870476aa2acfbd8a5981bb747cebb",
+    "testedPublicationCommit": "6e430630ebdcafdb77441ee70cb03d0a41444301"
+  },
+  "totals": {
+    "researchContributions": 1220,
+    "countrySelectableTotal": 933,
+    "uniqueSelectableIdentities": 551,
+    "uniqueExistingMasterIdentities": 257,
+    "newRegionalIdentities": 282,
+    "preservedRegionalIdentities": 12,
+    "localizedRecords": 1866,
+    "newSourceRecords": 300,
+    "newSourceRecordsExamined": 298,
+    "preservedBaselineSources": 20,
+    "sourceRecordsIncludingBaseline": 320,
+    "sourceRecordsExaminedIncludingBaseline": 318,
+    "dispositions": {
+      "RELATED": 148,
+      "PLACEMENT": 482,
+      "NEW": 417,
+      "DEFER": 36,
+      "REUSE": 117,
+      "ALIAS": 5,
+      "REJECT": 15
+    }
+  },
+  "boundaries": {
+    "nativeHumanReview": "NOT_PERFORMED",
+    "rightsPublicationReview": "PENDING",
+    "productionDeploymentPerformed": false,
+    "additionalClientOverlayRequired": false,
+    "liveBrokerParticipationTestPerformed": false,
+    "browserLocal": "BLOCKED_ENVIRONMENT",
+    "browserCI": "PASS"
+  },
+  "tests": {
+    "factoryAcceptance": {
+      "status": "PASS",
+      "tests": 15
+    },
+    "existingClientTests": {
+      "status": "PASS",
+      "tests": 25
+    },
+    "independentCountryUpdates": {
+      "status": "PASS",
+      "countries": 12,
+      "unchangedCountryComparisons": 132,
+      "immutablePreservationComparisons": 918
+    },
+    "countryReproduction": {
+      "status": "PASS",
+      "evidence": "country-reproduction.json"
+    },
+    "nativeBrowser": {
+      "status": "PASS",
+      "countries": 12,
+      "browser": "151.0.7922.34",
+      "runId": 48631138626,
+      "evidence": "ci-browser-acceptance.json"
+    },
+    "exactCIPublication": {
+      "status": "PASS",
+      "publicFiles": 94,
+      "publicationReceiptSha256": "baf6bcac19a411ed5d19a0a3770e682a6e013ce7ab914a31af3935db135c9c2b",
+      "evidence": "ci-publication-byte-comparison.json"
+    }
+  },
+  "ci": {
+    "taxonomy": {
+      "status": "PASS",
+      "runId": 48631080097,
+      "evidence": "ci-taxonomy.json"
+    },
+    "publication": {
+      "status": "PASS",
+      "runId": 48631138626,
+      "evidence": "ci-publication.json"
+    },
+    "reportRecovery": {
+      "status": "PASS",
+      "reports": 7,
+      "method": "All seven reconstructed report files match their original CI SHA-256 values.",
+      "evidence": "ci-report-recovery.json"
+    },
+    "artifactRetention": "GitHub artifact quota unavailable; exact reports retained in this program and the offline archive."
+  }
+}

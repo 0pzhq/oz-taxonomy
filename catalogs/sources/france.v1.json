@@ -1,0 +1,5016 @@
+{
+  "schema": "oz-regional-source-1",
+  "catalogId": "oz.catalog.region.fr",
+  "name": {
+    "en": "FRANCE",
+    "fr": "France"
+  },
+  "description": {
+    "en": "Contemporary interests, relationships and shared experiences in France.",
+    "fr": "Des centres d’intérêt, des liens et des expériences à partager dans la France d’aujourd’hui."
+  },
+  "countryCodes": [
+    "FR"
+  ],
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "release": "OZ-CATALOG-003-FR-v1",
+  "publishedAt": "2026-12-10T18:00:00Z",
+  "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
+  "masterBaseline": {
+    "repository": "0pzhq/oz-taxonomy",
+    "commit": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "release": "OZ-ROLE-HINTS-001",
+    "masterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb"
+  },
+  "review": {
+    "sourceResearch": "COMPLETED_FOR_RECORDED_COVERAGE",
+    "canonicalCollisionCheck": "COMPLETED",
+    "editorialSemanticReview": "COMPLETED_BY_AGENT",
+    "nativeHumanReview": "NOT_PERFORMED",
+    "outstandingItems": [
+      "Native human tone, usage, ambiguity and regional applicability review remains outstanding.",
+      "Final rights/publication review remains outstanding; only factual labels and original prose are included.",
+      "Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage."
+    ]
+  },
+  "rights": {
+    "contentOrigin": "Original functional descriptions authored for OZ; names are cultural terms or preserved MASTER labels.",
+    "sourceReuse": "Facts and bibliography only; no copied source descriptions, source images, lyrics, music, choreography, program posters or logos.",
+    "sourceLicenses": "Per-source assessments record observed licenses or absence of an established reuse grant. No permissive license is inferred merely because a publisher is public."
+  },
+  "sources": [
+    {
+      "id": "FR01",
+      "country": "FR",
+      "title": "Les 13–25 ans et la culture",
+      "url": "https://www.ipsos.com/fr-fr/acces-la-culture-pres-dun-jeune-sur-deux-affirme-ne-pas-pouvoir-acheter-regulierement-des-biens-culturels",
+      "publisher": "Ipsos / Observatoire E.Leclerc",
+      "language": "fr",
+      "retrievalRef": "turn610011658view3",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-04-01",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public survey summary and named cultural practices; full questionnaire not harvested.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR02",
+      "country": "FR",
+      "title": "Knockk catégories publiques",
+      "url": "https://knockk.app/",
+      "publisher": "Knockk",
+      "language": "fr",
+      "retrievalRef": "turn714898452view3",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "displayedCategories": 16
+      },
+      "actualCoverage": "Public home-page interest categories; no profiles or member content collected.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR03",
+      "country": "FR",
+      "title": "Frimake le concept",
+      "url": "https://frimake.com/fr/about",
+      "publisher": "Frimake",
+      "language": "fr",
+      "retrievalRef": "turn725885284search6",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public description naming restaurant, hiking, sport and social outings.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR04",
+      "country": "FR",
+      "title": "Apprends les bails, enquête de terrain",
+      "url": "https://www.cidj.com/bien-vivre/sa-vie-scolaire/julien-barret-linguiste-dans-le-vocabulaire-des-jeunes-on-retrouve-des-mots-anciens",
+      "publisher": "CIDJ / Julien Barret",
+      "language": "fr",
+      "retrievalRef": "turn714898452view2",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-02-11",
+      "availableInventory": {
+        "interview": 1
+      },
+      "actualCoverage": "Full interview; only explicitly described oral-culture and language practices used.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Terms vary across communities; no single national youth dialect claimed. Original university interviews/podcast not fully examined.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 2
+    },
+    {
+      "id": "FR05",
+      "country": "FR",
+      "title": "Atelier de slam 2024–2025",
+      "url": "https://theatredelaconcorde.paris/evenements/atelier-de-slam-avec-lecole-de-lopera-de-la-parole/",
+      "publisher": "Théâtre de la Concorde",
+      "language": "fr",
+      "retrievalRef": "turn541967244search5",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-02-22",
+      "availableInventory": {
+        "programListing": 1
+      },
+      "actualCoverage": "Official dated workshop listing and named expressive disciplines.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR06",
+      "country": "FR",
+      "title": "Bénévolat jeunes 16–18, missions",
+      "url": "https://www.jeveuxaider.gouv.fr/engagement/presentation-offre-benevolat-jeunes-16-18-ans/",
+      "publisher": "Réserve civique / JeVeuxAider.gouv.fr",
+      "language": "fr",
+      "retrievalRef": "turn541967244search2",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public thematic offer; named types of participation only, no volunteer profiles.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 8,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR07",
+      "country": "FR",
+      "title": "Festival des Réparations 2025",
+      "url": "https://mairie11.paris.fr/pages/decouvrez-le-3e-festival-des-reparations-30848",
+      "publisher": "Paris 11e Municipality / UAMEP",
+      "language": "fr",
+      "retrievalRef": "turn541967244search7",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-05-07",
+      "availableInventory": {
+        "workshopsAdvertised": "près de 30",
+        "demonstrationsAdvertised": 15
+      },
+      "actualCoverage": "Public event overview; selected named participatory formats.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Only the displayed overview examined, not all workshops.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 6,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR08",
+      "country": "FR",
+      "title": "Réparer et réutiliser dans le 12e",
+      "url": "https://mairie12.paris.fr/pages/consommer-responsable-dans-le-12e-reparer-reutiliser-recycler-c-est-possible-et-facile-31454",
+      "publisher": "Paris 12e Municipality",
+      "language": "fr",
+      "retrievalRef": "turn541967244search8",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-06-11",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public 2025 repair-program overview.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR09",
+      "country": "FR",
+      "title": "Social run clubs en France",
+      "url": "https://www.lemonde.fr/sport/article/2026/09/03/l-essor-des-social-run-clubs-porte-d-entree-conviviale-a-la-course-a-pied-boire-une-biere-apres-ca-ne-gache-rien_6764809_3242.html",
+      "publisher": "Le Monde",
+      "language": "fr",
+      "retrievalRef": "turn782869048search8",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-03",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Accessible article extract only; no paywall bypass.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR10",
+      "country": "FR",
+      "title": "Coffee raves à Paris",
+      "url": "https://www.timeout.fr/paris/soirees/le-clubbing-est-il-soluble-dans-le-latte",
+      "publisher": "Time Out Paris",
+      "language": "fr",
+      "retrievalRef": "turn537864317search2",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Native local feature extract on daytime alcohol-free dance events.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR11",
+      "country": "FR",
+      "title": "Raves de boulangerie",
+      "url": "https://www.nss-france.com/fr/lifestyle/40755/bakery-raves-soirees-dj-sets-boulangerie-phenomene",
+      "publisher": "nss france",
+      "language": "fr",
+      "retrievalRef": "turn537864317search3",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-04-16",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "One 2025 native report on a local adaptation of daytime parties.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR12",
+      "country": "FR",
+      "title": "Silent Book Club à Bavilliers",
+      "url": "https://bavilliers.fr/event/silent-book-club-bavilliers/",
+      "publisher": "Ville de Bavilliers",
+      "language": "fr",
+      "retrievalRef": "turn537864317search7",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-12-12",
+      "availableInventory": {
+        "eventsExamined": 1
+      },
+      "actualCoverage": "Official municipal library event listing.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR13",
+      "country": "FR",
+      "title": "Le marché du café en mutation",
+      "url": "https://www.sialparis.com/fr-FR/tendances/focus/le-marche-du-cafe-en-pleine-mutuation",
+      "publisher": "SIAL Paris",
+      "language": "fr",
+      "retrievalRef": "turn537864317search6",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Trade-source summary of current café practices.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Trade marketing context; not a representative youth survey.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR14",
+      "country": "FR",
+      "title": "Japan Expo scène Také",
+      "url": "https://www.japan-expo-paris.com/fr/info/scene-take_11441.htm",
+      "publisher": "Japan Expo",
+      "language": "fr",
+      "retrievalRef": "turn274638953search2",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024-10-07",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Official 2024–2025 scene description; gaming/fandom activities.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR15",
+      "country": "FR",
+      "title": "QJ Paris, maison pour la jeunesse",
+      "url": "https://www.paris.fr/pages/qj-une-maison-pour-la-jeunesse-18241",
+      "publisher": "Ville de Paris",
+      "language": "fr",
+      "retrievalRef": "turn387955877search14",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public youth-resource overview; no personal cases or clinical claims.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR16",
+      "country": "FR",
+      "title": "Courts métrages Paris Anim 2025",
+      "url": "https://www.paris.fr/activites/jeunes-cineastes-88873",
+      "publisher": "Ville de Paris",
+      "language": "fr",
+      "retrievalRef": "turn387955877search15",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-07-01",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Official youth film-workshop description.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR17",
+      "country": "FR",
+      "title": "Nouveaux mots Petit Robert édition 2025",
+      "url": "https://dictionnaire.lerobert.com/dis-moi-robert/raconte-moi-robert/top-10-mots-plus-etonnants/top-10-des-mots-nouveaux-du-petit-robert-edition-2025.html",
+      "publisher": "Le Robert",
+      "language": "fr",
+      "retrievalRef": "turn110694159search5",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024-05",
+      "availableInventory": {
+        "selectedPublicEntriesAdvertised": 10,
+        "annualNewEntriesAdvertised": 150
+      },
+      "actualCoverage": "Public publisher summary of selected new entries; no dictionary text copied.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 1
+    },
+    {
+      "id": "FR18",
+      "country": "FR",
+      "title": "Couples, histoires d’un soir, sexfriends: diversité des relations intimes",
+      "url": "https://www.ined.fr/fr/publications/editions/population-et-societes/couples-histoires-soir-sexfriends-diversite-relations",
+      "publisher": "INED / Envie",
+      "language": "fr",
+      "retrievalRef": "turn648830620search7",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2024",
+      "availableInventory": {
+        "surveyYear": 2023,
+        "surveyRespondents": 10021,
+        "ages": "18–29"
+      },
+      "actualCoverage": "Public research summary, definitions and methodology; full underlying responses not accessed.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "France hexagonale sample. Descriptive relationship vocabulary; eligibility and semantic dimension require central review, not automatic conversion to invitations.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 1
+    },
+    {
+      "id": "FR19",
+      "country": "FR",
+      "title": "Observatoire des infidélités 2025: situationship",
+      "url": "https://www.ifopgroup.com/wp-content/uploads/2025/04/121491_observatoire_ifop_gleeden_2025france-paris_2025.04.24-1-1.pdf",
+      "publisher": "IFOP / Gleeden",
+      "language": "fr",
+      "retrievalRef": "turn648830620search10",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-04",
+      "availableInventory": {
+        "questionnaireSectionsExamined": 1
+      },
+      "actualCoverage": "Search-visible questionnaire wording on recurring intimacy without a couple label; no wholesale survey extraction.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR20",
+      "country": "FR",
+      "title": "La GenZ et le sexe",
+      "url": "https://www.ifopgroup.com/?p=94288",
+      "publisher": "IFOP / Nouslib",
+      "language": "fr",
+      "retrievalRef": "turn648830620search0",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-01",
+      "availableInventory": {
+        "surveyRespondents": 1004,
+        "surveyDates": "2026-05-14/2026-05-18",
+        "ages": "15–29"
+      },
+      "actualCoverage": "Public summary and methodology with named relationship forms.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Sample includes minors; editorial concepts concern voluntary adult relationship discussion. Survey does not authorize individual profiling.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR21",
+      "country": "FR",
+      "title": "2 DA Streetz: ateliers et battles",
+      "url": "https://www.helloasso.com/associations/2-da-streetz",
+      "publisher": "2 DA Streetz / HelloAsso",
+      "language": "fr",
+      "retrievalRef": "turn182744477search9",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": {
+        "associationsExamined": 1
+      },
+      "actualCoverage": "Association’s public 2026 activity description and membership programme.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR22",
+      "country": "FR",
+      "title": "Atelier Drag King/Queer",
+      "url": "https://www.centrelgbtqiamarseille.org/agenda/ateliers-drag-king-queer/",
+      "publisher": "Centre LGBTQIA+ Marseille",
+      "language": "fr",
+      "retrievalRef": "turn182744477search12",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-09-14",
+      "availableInventory": {
+        "programmeSeriesExamined": 1
+      },
+      "actualCoverage": "One recurring 2025 community workshop description.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR23",
+      "country": "FR",
+      "title": "Sessions Why Not Skateboard",
+      "url": "https://whynotskateboard.fr/sessions",
+      "publisher": "Why Not Skateboard Marseille",
+      "language": "fr",
+      "retrievalRef": "turn182744477search11",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": {
+        "sessionFormatsExamined": 1
+      },
+      "actualCoverage": "Public recurring 2026 sessions and community framing.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Source gives a weekday/date combination that may be inconsistent; no event-date promise is imported. Participation format is clear.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR24",
+      "country": "FR",
+      "title": "Sport dans les tiers-lieux",
+      "url": "https://observatoire.francetierslieux.fr/et-le-sport-dans-les-tiers-lieux-des-ateliers-a-une-culture-sportive-inclusive-et-partagee/index.html",
+      "publisher": "France Tiers-Lieux",
+      "language": "fr",
+      "retrievalRef": "turn182744477search13",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": {
+        "totalInventory": "not established",
+        "actualExaminedUnit": "public page/selected excerpt described in actualCoverage"
+      },
+      "actualCoverage": "Public observatory analysis; local participation examples and governance distinction.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 4,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR25",
+      "country": "FR",
+      "title": "Les cadres entre épanouissement et difficultés à déconnecter",
+      "url": "https://corporate.apec.fr/home/actus-medias/toutes-nos-actualites/les-cadres-entre-epanouissement-au-travail-et-difficultes-a-deconnecter.html",
+      "publisher": "Apec",
+      "language": "fr",
+      "retrievalRef": "turn817183318search10",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": {
+        "researchSummariesExamined": 1
+      },
+      "actualCoverage": "Public 2026 research summary; life balance and disconnection themes, no unsourced national generalisation.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR26",
+      "country": "FR",
+      "title": "Apec rapport annuel 2025: évolution professionnelle",
+      "url": "https://rapport-annuel-2025.apec.fr/engages-pour-levolution-professionnelle/",
+      "publisher": "Apec",
+      "language": "fr",
+      "retrievalRef": "turn817183318search11",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026",
+      "availableInventory": {
+        "reportYear": 2025,
+        "sectionsExamined": 1
+      },
+      "actualCoverage": "Public annual report description of career support purposes.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No representative national prevalence follows from this source.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 3,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR27",
+      "country": "FR",
+      "title": "Parcours d’entrée dans la vie adulte",
+      "url": "https://www.insee.fr/fr/statistiques/8305564",
+      "publisher": "Insee",
+      "language": "fr",
+      "retrievalRef": "turn493745929search6",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-02-12",
+      "availableInventory": {
+        "cohort": "entered secondary school in 2007",
+        "publicSummariesExamined": 1
+      },
+      "actualCoverage": "Public 2025 study summary and named living transitions.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "France excluding Mayotte; cohort analysis is not a survey of every current student. Descriptive social discussion, not financial advice.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 2,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR28",
+      "country": "FR",
+      "title": "Fresque du Climat: ateliers grand public",
+      "url": "https://fresqueduclimat.org/inscription-atelier/grand-public/",
+      "publisher": "La Fresque du Climat",
+      "language": "fr",
+      "retrievalRef": "turn112998713search8",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": {
+        "workshopFormatsExamined": 1
+      },
+      "actualCoverage": "Public participation description; workshop materials and game cards not extracted.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Branded workshop method has its own licence. Original catalogue description refers to participating, not permission to reproduce or run the method.",
+      "rightsEvidenceUrl": "https://fresqueduclimat.org/fr-fr/faq-rentree-climat/",
+      "rightsEvidence": "Public FAQ distinguishes licensed educational/volunteer use from other contexts; no workshop content reused.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR29",
+      "country": "FR",
+      "title": "La Fresque du Numérique",
+      "url": "https://agirpourlatransition.ademe.fr/acteurs-education/se-former/catalogue/la-fresque-du-numerique",
+      "publisher": "ADEME / La Fresque du Numérique",
+      "language": "fr",
+      "retrievalRef": "turn112998713search9",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-09-25",
+      "availableInventory": {
+        "resourceDescriptionsExamined": 1
+      },
+      "actualCoverage": "Public education resource description and workshop participation forms.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "No copying of protected workshop method, cards or training material; original discovery description only.",
+      "rightsEvidenceUrl": "https://fresquedunumerique.org/inscription-formation.html",
+      "rightsEvidence": "Workshop page explicitly states author copyright; materials excluded from catalogue.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 1,
+      "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "FR30",
+      "country": "FR",
+      "title": "État d’esprit et engagement des jeunes en 2025",
+      "url": "https://injep.fr/wp-content/uploads/2025/09/Rapport-2025-15-Baro-jeunesse-2025_Cahier1.pdf",
+      "publisher": "INJEP / CRÉDOC / DJEPVA",
+      "language": "fr",
+      "retrievalRef": "turn359983286search7",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-09",
+      "availableInventory": {
+        "selectedPagesExamined": [
+          27
+        ],
+        "surveyAgeBand": "15–30"
+      },
+      "actualCoverage": "Selected page 25/physical PDF page 27 lexical-analysis results; full report not harvested.",
+      "accessMethod": "Public web search extract and/or public page read; no login, private profiles, or communications collected.",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "No permissive bulk-reuse license established. Original OZ prose only; factual concepts and bibliographic references, no source descriptions, examples, images or database copied.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; native/rights publication review pending",
+      "limitations": "Ordinary emotional-state words document research dimension 6 but are not automatic selectable Topics. Existing Mood/Intention mechanics remain untouched.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "candidateConceptsDiscovered": 0,
+      "rejectedOrDeferredTerms": 8
+    }
+  ],
+  "items": [
+    {
+      "id": "oz:concept:shared-screen-viewing",
+      "type": "I",
+      "englishName": "Watching films and series together",
+      "canonicalDefinition": "Watching films or television episodes with others in a shared social session, including cinema outings, community screenings and home viewing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060000000000000",
+        "oz:od:40100000000000000",
+        "oz:activity:watch-a-terrible-movie"
+      ],
+      "mappingReason": "Shared viewing has one common identity across regional screening and series-night contexts. Current Movies and Television are broad interests, while Watch a Terrible Movie imposes a specific film judgment; earlier group-screening actions are retired and cannot be reused as selectable Topics.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Watching films and series together",
+          "description": "Share a screening and talk about it afterwards.",
+          "aliases": [
+            "Cinema companions",
+            "cinema companions"
+          ],
+          "searchKeywords": [
+            "Cinema companions",
+            "cinema companions"
+          ]
+        },
+        "fr": {
+          "name": "Soirée ciné",
+          "description": "Partager une séance et en parler après.",
+          "aliases": [
+            "cinéma",
+            "ciné",
+            "sortie ciné"
+          ],
+          "searchKeywords": [
+            "Soirée ciné",
+            "cinéma",
+            "ciné",
+            "sortie ciné"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070808000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Rap — All topics > Media and Entertainment > Music > Music Styles > Rap",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070808000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "debating",
+        "connecting",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rap",
+          "description": "Discuss the sounds and writing of French-language rap.",
+          "aliases": [
+            "French rap fandom",
+            "french rap fandom"
+          ],
+          "searchKeywords": [
+            "French rap fandom",
+            "french rap fandom"
+          ]
+        },
+        "fr": {
+          "name": "Rap",
+          "description": "Échanger autour des sons et écritures du rap francophone.",
+          "aliases": [
+            "Rap français",
+            "rap FR",
+            "rap francophone"
+          ],
+          "searchKeywords": [
+            "Rap français",
+            "rap FR",
+            "rap francophone"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070807000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Pop — All topics > Media and Entertainment > Music > Music Styles > Pop",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070807000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "creating",
+        "companionship",
+        "exploring"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "localized": {
+        "en": {
+          "name": "Pop",
+          "description": "Share songs and discoveries from French popular music.",
+          "aliases": [
+            "French popular-song fandom",
+            "french popular-song fandom"
+          ],
+          "searchKeywords": [
+            "French popular-song fandom",
+            "french popular-song fandom"
+          ]
+        },
+        "fr": {
+          "name": "Pop",
+          "description": "Partager chansons et découvertes de la variété française.",
+          "aliases": [
+            "Variété française",
+            "chanson française",
+            "variété"
+          ],
+          "searchKeywords": [
+            "Variété française",
+            "chanson française",
+            "variété"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-virtual-reality-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Try Virtual Reality Together — Technology → Devices & Emerging Tech → Try Virtual Reality Together",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Devices & Emerging Tech",
+      "groupId": "l2:technology:devices-emerging-tech",
+      "existingIdsReviewed": [
+        "oz:activity:try-virtual-reality-together"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "exploring",
+        "companionship",
+        "connecting",
+        "looking-for",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "localized": {
+        "en": {
+          "name": "Try Virtual Reality Together",
+          "description": "Explore immersive gaming experiences together.",
+          "aliases": [
+            "Virtual-reality gaming",
+            "virtual-reality gaming"
+          ],
+          "searchKeywords": [
+            "Virtual-reality gaming",
+            "virtual-reality gaming"
+          ]
+        },
+        "fr": {
+          "name": "Essayer la réalité virtuelle ensemble",
+          "description": "Explorer ensemble des expériences de jeu immersives.",
+          "aliases": [
+            "Jeux en réalité virtuelle",
+            "VR",
+            "jeux VR",
+            "réalité virtuelle"
+          ],
+          "searchKeywords": [
+            "Jeux en réalité virtuelle",
+            "VR",
+            "jeux VR",
+            "réalité virtuelle"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Literature — All topics > Arts and Humanities > Literature",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "opinions",
+        "exploring",
+        "learning",
+        "connecting",
+        "creating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "localized": {
+        "en": {
+          "name": "Literature",
+          "description": "Share books, ideas and discoveries.",
+          "aliases": [
+            "Reading community",
+            "reading community"
+          ],
+          "searchKeywords": [
+            "Reading community",
+            "reading community"
+          ]
+        },
+        "fr": {
+          "name": "Littérature",
+          "description": "Partager des livres, des idées et des découvertes.",
+          "aliases": [
+            "Lecture",
+            "bouquins",
+            "lecteurs",
+            "lecture plaisir"
+          ],
+          "searchKeywords": [
+            "Lecture",
+            "bouquins",
+            "lecteurs",
+            "lecture plaisir"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:live-music-attendance",
+      "type": "I",
+      "englishName": "Live music",
+      "canonicalDefinition": "Attending live musical performances and sharing the listening experience with others.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Source-backed attending live shows describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Live music",
+          "description": "Experience live music with fellow fans.",
+          "aliases": [
+            "Concert companions",
+            "concert companions"
+          ],
+          "searchKeywords": [
+            "Concert companions",
+            "concert companions"
+          ]
+        },
+        "fr": {
+          "name": "Concerts",
+          "description": "Vivre la musique sur scène avec d'autres fans.",
+          "aliases": [
+            "concert",
+            "live",
+            "concert entre potes"
+          ],
+          "searchKeywords": [
+            "Concerts",
+            "concert",
+            "live",
+            "concert entre potes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Museums and Galleries — All topics > Arts and Humanities > Art > Museums and Galleries",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011100000000000"
+      ],
+      "mappingReason": "Source context supports this broader existing canonical scope. Do not create another identity or narrow the meaning to an unsupported venue, genre, nationality or method.",
+      "roleHints": [
+        "exploring",
+        "companionship",
+        "opinions",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR01"
+      ],
+      "localized": {
+        "en": {
+          "name": "Museums and Galleries",
+          "description": "Explore collections and compare impressions.",
+          "aliases": [
+            "Museum companions",
+            "museum companions"
+          ],
+          "searchKeywords": [
+            "Museum companions",
+            "museum companions"
+          ]
+        },
+        "fr": {
+          "name": "Musées et galeries",
+          "description": "Découvrir des collections et confronter ses regards.",
+          "aliases": [
+            "Musées",
+            "sortie musée",
+            "expo"
+          ],
+          "searchKeywords": [
+            "Musées",
+            "sortie musée",
+            "expo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:apero-social",
+      "type": "I",
+      "englishName": "Apéro social",
+      "canonicalDefinition": "Apéro social: Gather before a meal for conversation and small bites.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Pre-dinner sociability is related across France and Italy, but native event conventions and usage are not proven equivalent. Preserve these culturally specific formats as related identities pending native comparative review.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Apéro social",
+          "description": "Gather before a meal for conversation and small bites.",
+          "aliases": [
+            "apéro social"
+          ],
+          "searchKeywords": [
+            "Apéro social",
+            "apéro social"
+          ]
+        },
+        "fr": {
+          "name": "Apéro",
+          "description": "Se retrouver avant le repas pour discuter et grignoter.",
+          "aliases": [
+            "apéro entre potes",
+            "apéro chill"
+          ],
+          "searchKeywords": [
+            "Apéro",
+            "apéro entre potes",
+            "apéro chill"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70050000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Gardening — All topics > Shopping and Lifestyle > Gardening",
+      "categoryId": "oz:l1:mainstream:home-living",
+      "categoryIndex": 3,
+      "group": "Garden & Daily Living",
+      "groupId": "l2:home-living:garden-daily-living",
+      "existingIdsReviewed": [
+        "oz:od:70050000000000000"
+      ],
+      "mappingReason": "Ongoing tending and shared gardening are supported; establishing a new garden is not required.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "looking-for",
+        "offering",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gardening",
+          "description": "Grow plants with others and share practical knowledge.",
+          "aliases": [
+            "Community gardening",
+            "community gardening"
+          ],
+          "searchKeywords": [
+            "Community gardening",
+            "community gardening"
+          ]
+        },
+        "fr": {
+          "name": "Jardinage",
+          "description": "Cultiver avec d'autres et échanger des savoir-faire.",
+          "aliases": [
+            "Jardinage partagé",
+            "jardin partagé",
+            "jardin collectif"
+          ],
+          "searchKeywords": [
+            "Jardinage partagé",
+            "jardin partagé",
+            "jardin collectif"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:go-dancing",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Go Dancing — Arts & Culture → Music & Performance → Go Dancing",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:go-dancing"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Go Dancing",
+          "description": "Move together and explore dance styles.",
+          "aliases": [
+            "Social dancing",
+            "social dancing"
+          ],
+          "searchKeywords": [
+            "Social dancing",
+            "social dancing"
+          ]
+        },
+        "fr": {
+          "name": "Aller danser",
+          "description": "Bouger ensemble et découvrir des styles de danse.",
+          "aliases": [
+            "Danse",
+            "soirée danse",
+            "danser"
+          ],
+          "searchKeywords": [
+            "Danse",
+            "soirée danse",
+            "danser"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70040700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Cooking and Recipes — All topics > Shopping and Lifestyle > Food and Drink > Cooking and Recipes",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "experiences",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cooking and Recipes",
+          "description": "Prepare a meal by sharing ideas and skills.",
+          "aliases": [
+            "Cooking together",
+            "cooking together"
+          ],
+          "searchKeywords": [
+            "Cooking together",
+            "cooking together"
+          ]
+        },
+        "fr": {
+          "name": "Cuisine et recettes",
+          "description": "Préparer un repas en partageant idées et gestes.",
+          "aliases": [
+            "Cuisine à plusieurs",
+            "atelier cuisine",
+            "cuisiner ensemble"
+          ],
+          "searchKeywords": [
+            "Cuisine à plusieurs",
+            "atelier cuisine",
+            "cuisiner ensemble"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010600000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Painting — All topics > Arts and Humanities > Art > Painting",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Painting",
+          "description": "Paint and exchange ideas about colour and composition.",
+          "aliases": [
+            "Painting community",
+            "painting community"
+          ],
+          "searchKeywords": [
+            "Painting community",
+            "painting community"
+          ]
+        },
+        "fr": {
+          "name": "Peinture",
+          "description": "Peindre et échanger autour des couleurs et compositions.",
+          "aliases": [
+            "atelier peinture",
+            "peindre"
+          ],
+          "searchKeywords": [
+            "Peinture",
+            "atelier peinture",
+            "peindre"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080800000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Theater — All topics > Arts and Humanities > Performing Arts > Theater",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "connecting",
+        "learning",
+        "opinions",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Theater",
+          "description": "Share enjoyment of acting and the stage.",
+          "aliases": [
+            "Theatre community",
+            "theatre community"
+          ],
+          "searchKeywords": [
+            "Theatre community",
+            "theatre community"
+          ]
+        },
+        "fr": {
+          "name": "Théâtre",
+          "description": "Partager le plaisir du jeu et de la scène.",
+          "aliases": [
+            "théâtre amateur",
+            "atelier théâtre"
+          ],
+          "searchKeywords": [
+            "Théâtre",
+            "théâtre amateur",
+            "atelier théâtre"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Crafts — All topics > Recreation and Travel > Crafts",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Crafts",
+          "description": "Make objects and share techniques.",
+          "aliases": [
+            "Crafting together",
+            "crafting together"
+          ],
+          "searchKeywords": [
+            "Crafting together",
+            "crafting together"
+          ]
+        },
+        "fr": {
+          "name": "Artisanat",
+          "description": "Fabriquer des objets et partager des techniques.",
+          "aliases": [
+            "Création manuelle",
+            "loisirs créatifs",
+            "faire ensemble"
+          ],
+          "searchKeywords": [
+            "Création manuelle",
+            "loisirs créatifs",
+            "faire ensemble"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-new-friend",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a New Friend — People & Relationships → Connections & Friendship → Make a New Friend",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR02"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a New Friend",
+          "description": "Go out with new people without an assumed romantic aim.",
+          "aliases": [
+            "Friendship outings",
+            "friendship outings"
+          ],
+          "searchKeywords": [
+            "Friendship outings",
+            "friendship outings"
+          ]
+        },
+        "fr": {
+          "name": "Se faire un nouvel ami",
+          "description": "Sortir avec de nouvelles personnes sans projet amoureux imposé.",
+          "aliases": [
+            "Sorties amicales",
+            "se faire des amis",
+            "rencontres amicales"
+          ],
+          "searchKeywords": [
+            "Sorties amicales",
+            "se faire des amis",
+            "rencontres amicales"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90070300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Hiking — All topics > Recreation and Travel > Outdoors > Hiking",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Outdoor Activities",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:od:90070300000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "exploring",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR03"
+      ],
+      "localized": {
+        "en": {
+          "name": "Hiking",
+          "description": "Walk together and enjoy the route.",
+          "aliases": [
+            "Group hiking",
+            "group hiking"
+          ],
+          "searchKeywords": [
+            "Group hiking",
+            "group hiking"
+          ]
+        },
+        "fr": {
+          "name": "Randonnée",
+          "description": "Marcher ensemble et profiter du chemin.",
+          "aliases": [
+            "Rando entre amis",
+            "randonnée",
+            "rando",
+            "potes de rando"
+          ],
+          "searchKeywords": [
+            "Rando entre amis",
+            "randonnée",
+            "rando",
+            "potes de rando"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-table",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Table — Food & Drink → Dining & Drinks → Share a Table",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "offering",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR03"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Table",
+          "description": "Share a table and explore flavours.",
+          "aliases": [
+            "Restaurant companions",
+            "restaurant companions"
+          ],
+          "searchKeywords": [
+            "Restaurant companions",
+            "restaurant companions"
+          ]
+        },
+        "fr": {
+          "name": "Partager une table",
+          "description": "Partager une table et découvrir des goûts.",
+          "aliases": [
+            "Sortie resto",
+            "resto",
+            "dîner entre potes"
+          ],
+          "searchKeywords": [
+            "Sortie resto",
+            "resto",
+            "dîner entre potes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-event-making",
+      "type": "I",
+      "englishName": "Community event creation",
+      "canonicalDefinition": "Planning, producing, hosting or proposing shared cultural and social events, whether one-off or recurring.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club",
+        "oz:activity:organize-a-block-party"
+      ],
+      "mappingReason": "Making or hosting an event does not require founding a club or using the specific block-party format.",
+      "roleHints": [
+        "organizing",
+        "collaborating",
+        "creating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR03"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Community event creation",
+          "description": "Bring people together around a concrete outing idea.",
+          "aliases": [
+            "Community outing organising",
+            "community outing organising"
+          ],
+          "searchKeywords": [
+            "Community outing organising",
+            "community outing organising"
+          ]
+        },
+        "fr": {
+          "name": "Organiser une sortie",
+          "description": "Réunir des gens autour d'une proposition concrète.",
+          "aliases": [
+            "proposer une activité",
+            "organisation de sorties"
+          ],
+          "searchKeywords": [
+            "Organiser une sortie",
+            "proposer une activité",
+            "organisation de sorties"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:urban-language-communities",
+      "type": "I",
+      "englishName": "Urban language communities",
+      "canonicalDefinition": "Urban language communities: Explore vernacular meanings and their social contexts.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:swap-languages",
+        "oz:od:50060000000000000"
+      ],
+      "mappingReason": "Source-backed urban language communities describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "learning",
+        "expressing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR04"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Urban language communities",
+          "description": "Explore vernacular meanings and their social contexts.",
+          "aliases": [
+            "urban language communities"
+          ],
+          "searchKeywords": [
+            "Urban language communities",
+            "urban language communities"
+          ]
+        },
+        "fr": {
+          "name": "Argots et langues urbaines",
+          "description": "Partager les nuances des parlers et de leurs contextes.",
+          "aliases": [
+            "verlan",
+            "argot",
+            "les bails"
+          ],
+          "searchKeywords": [
+            "Argots et langues urbaines",
+            "verlan",
+            "argot",
+            "les bails"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comedy — All topics > Media and Entertainment > Games and Humor > Humor > Comedy",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40040501000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR04"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comedy",
+          "description": "Write, try out or enjoy spoken comedy.",
+          "aliases": [
+            "Stand-up comedy",
+            "stand-up comedy"
+          ],
+          "searchKeywords": [
+            "Stand-up comedy",
+            "stand-up comedy"
+          ]
+        },
+        "fr": {
+          "name": "Comédie",
+          "description": "Écrire, tester ou écouter de l'humour parlé.",
+          "aliases": [
+            "Stand-up",
+            "stand up",
+            "comedy club"
+          ],
+          "searchKeywords": [
+            "Stand-up",
+            "stand up",
+            "comedy club"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Poetry — All topics > Arts and Humanities > Literature > Poetry",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "connecting",
+        "opinions",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR05"
+      ],
+      "localized": {
+        "en": {
+          "name": "Poetry",
+          "description": "Write a text and give it a voice.",
+          "aliases": [
+            "Spoken-word poetry",
+            "spoken-word poetry"
+          ],
+          "searchKeywords": [
+            "Spoken-word poetry",
+            "spoken-word poetry"
+          ]
+        },
+        "fr": {
+          "name": "Poésie",
+          "description": "Écrire un texte et lui donner une voix.",
+          "aliases": [
+            "Slam",
+            "poésie orale",
+            "scène slam"
+          ],
+          "searchKeywords": [
+            "Slam",
+            "poésie orale",
+            "scène slam"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:public-speaking-practice",
+      "type": "I",
+      "englishName": "Public-speaking practice",
+      "canonicalDefinition": "Public-speaking practice: Practise clear speaking with a supportive audience.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:50090000000000000"
+      ],
+      "mappingReason": "Source-backed public-speaking practice describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "learning",
+        "opinions",
+        "debating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR05"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "localized": {
+        "en": {
+          "name": "Public-speaking practice",
+          "description": "Practise clear speaking with a supportive audience.",
+          "aliases": [
+            "public-speaking practice"
+          ],
+          "searchKeywords": [
+            "Public-speaking practice",
+            "public-speaking practice"
+          ]
+        },
+        "fr": {
+          "name": "Éloquence",
+          "description": "Travailler une parole claire avec un public bienveillant.",
+          "aliases": [
+            "art oratoire",
+            "prise de parole"
+          ],
+          "searchKeywords": [
+            "Éloquence",
+            "art oratoire",
+            "prise de parole"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070302000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Creative Writing — All topics > Arts and Humanities > Literature > Education and Studies > Creative Writing",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "collaborating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR05"
+      ],
+      "localized": {
+        "en": {
+          "name": "Creative Writing",
+          "description": "Create texts and exchange feedback.",
+          "aliases": [
+            "Creative writing",
+            "creative writing"
+          ],
+          "searchKeywords": [
+            "Creative writing",
+            "creative writing"
+          ]
+        },
+        "fr": {
+          "name": "Écriture créative",
+          "description": "Inventer des textes et échanger des retours.",
+          "aliases": [
+            "atelier écriture",
+            "écrire ensemble"
+          ],
+          "searchKeywords": [
+            "Écriture créative",
+            "atelier écriture",
+            "écrire ensemble"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40100800000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Video Production — All topics > Media and Entertainment > Television > Video Production",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40100800000000000"
+      ],
+      "mappingReason": "Source covers filmmaking or creative video, without requiring short-film length.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR05"
+      ],
+      "localized": {
+        "en": {
+          "name": "Video Production",
+          "description": "Conceive and make short creative videos.",
+          "aliases": [
+            "Creative video making",
+            "creative video making"
+          ],
+          "searchKeywords": [
+            "Creative video making",
+            "creative video making"
+          ]
+        },
+        "fr": {
+          "name": "Production vidéo",
+          "description": "Imaginer et réaliser de petites formes vidéo.",
+          "aliases": [
+            "Vidéo créative",
+            "vidéaste",
+            "création vidéo"
+          ],
+          "searchKeywords": [
+            "Vidéo créative",
+            "vidéaste",
+            "création vidéo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:volunteer-for-a-cause",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Volunteer for a Cause — Community & Causes → Causes & Public Life → Volunteer for a Cause",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:volunteer-for-a-cause"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "offer-help",
+        "looking-for",
+        "connecting",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR06"
+      ],
+      "localized": {
+        "en": {
+          "name": "Volunteer for a Cause",
+          "description": "Give some time to causes nearby.",
+          "aliases": [
+            "Local volunteering",
+            "local volunteering",
+            "Food collection volunteering",
+            "food collection volunteering",
+            "Social companionship volunteering",
+            "social companionship volunteering",
+            "Animal-welfare volunteering",
+            "animal-welfare volunteering",
+            "Digital volunteering",
+            "digital volunteering"
+          ],
+          "searchKeywords": [
+            "Local volunteering",
+            "Food collection volunteering",
+            "Social companionship volunteering",
+            "Animal-welfare volunteering",
+            "Digital volunteering",
+            "local volunteering",
+            "food collection volunteering",
+            "social companionship volunteering",
+            "animal-welfare volunteering",
+            "digital volunteering"
+          ]
+        },
+        "fr": {
+          "name": "Faire du bénévolat pour une cause",
+          "description": "Donner un peu de temps près de chez soi.",
+          "aliases": [
+            "Bénévolat de proximité",
+            "coup de main",
+            "bénévolat",
+            "Collecte alimentaire",
+            "banque alimentaire",
+            "collecte de denrées",
+            "Visites contre l'isolement",
+            "lien social",
+            "visites solidaires",
+            "Protection des animaux",
+            "bénévolat animaux",
+            "refuge",
+            "Bénévolat numérique",
+            "communication associative",
+            "bénévolat de compétences"
+          ],
+          "searchKeywords": [
+            "Bénévolat de proximité",
+            "Collecte alimentaire",
+            "Visites contre l'isolement",
+            "Protection des animaux",
+            "Bénévolat numérique",
+            "coup de main",
+            "bénévolat",
+            "banque alimentaire",
+            "collecte de denrées",
+            "lien social",
+            "visites solidaires",
+            "bénévolat animaux",
+            "refuge",
+            "communication associative",
+            "bénévolat de compétences"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:tackle-homework-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Tackle Homework Together — Family & Care → Parenting & Children → Tackle Homework Together",
+      "categoryId": "oz:l1:mainstream:family-care",
+      "categoryIndex": 2,
+      "group": "Parenting & Children",
+      "groupId": "l2:family-care:parenting-children",
+      "existingIdsReviewed": [
+        "oz:activity:tackle-homework-together"
+      ],
+      "mappingReason": "Reviewed against the existing canonical meaning and source path; regional wording adds contemporary participation context while preserving identity.",
+      "roleHints": [
+        "learning",
+        "seek-help",
+        "expertise",
+        "offer-help",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR06"
+      ],
+      "localized": {
+        "en": {
+          "name": "Tackle Homework Together",
+          "description": "Help others understand and learn patiently.",
+          "aliases": [
+            "Peer study support",
+            "peer study support"
+          ],
+          "searchKeywords": [
+            "Peer study support",
+            "peer study support"
+          ]
+        },
+        "fr": {
+          "name": "Faire les devoirs ensemble",
+          "description": "Aider à comprendre et apprendre avec patience.",
+          "aliases": [
+            "Soutien scolaire",
+            "aide aux devoirs",
+            "tutorat"
+          ],
+          "searchKeywords": [
+            "Soutien scolaire",
+            "aide aux devoirs",
+            "tutorat"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mentoring",
+      "type": "I",
+      "englishName": "Mentoring",
+      "canonicalDefinition": "Sharing experience and reflection to support another person’s career or learning path.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR06"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Mentoring",
+          "description": "Share experience to support another person's path.",
+          "aliases": [
+            "mentoring"
+          ],
+          "searchKeywords": [
+            "Mentoring",
+            "mentoring"
+          ]
+        },
+        "fr": {
+          "name": "Mentorat",
+          "description": "Partager son expérience pour aider un parcours.",
+          "aliases": [
+            "mentor",
+            "parrainage"
+          ],
+          "searchKeywords": [
+            "Mentorat",
+            "mentor",
+            "parrainage"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:clean-up-a-shared-space",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Clean Up a Shared Space — Community & Causes → Causes & Public Life → Clean Up a Shared Space",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:clean-up-a-shared-space"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "offer-help",
+        "collaborating",
+        "connecting",
+        "organizing",
+        "seek-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR06"
+      ],
+      "localized": {
+        "en": {
+          "name": "Clean Up a Shared Space",
+          "description": "Clean a shared place with other volunteers.",
+          "aliases": [
+            "Neighbourhood cleanup",
+            "neighbourhood cleanup"
+          ],
+          "searchKeywords": [
+            "Neighbourhood cleanup",
+            "neighbourhood cleanup"
+          ]
+        },
+        "fr": {
+          "name": "Nettoyer un espace partagé",
+          "description": "Nettoyer un espace commun avec d'autres bénévoles.",
+          "aliases": [
+            "Ramassage de déchets",
+            "clean walk",
+            "clean-up"
+          ],
+          "searchKeywords": [
+            "Ramassage de déchets",
+            "clean walk",
+            "clean-up"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:secondhand-fashion",
+      "type": "I",
+      "englishName": "Secondhand fashion",
+      "canonicalDefinition": "Finding, choosing and wearing previously owned clothing; vintage age is not required and exchange is not the only acquisition method.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed thrifting describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR07"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Secondhand fashion",
+          "description": "Discover secondhand clothes and share finds.",
+          "aliases": [
+            "Secondhand fashion browsing",
+            "secondhand fashion browsing"
+          ],
+          "searchKeywords": [
+            "Secondhand fashion browsing",
+            "secondhand fashion browsing"
+          ]
+        },
+        "fr": {
+          "name": "Friperie",
+          "description": "Dénicher des vêtements et partager ses trouvailles.",
+          "aliases": [
+            "chiner",
+            "seconde main",
+            "fripes"
+          ],
+          "searchKeywords": [
+            "Friperie",
+            "chiner",
+            "seconde main",
+            "fripes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:mend-a-favorite-garment",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Mend a Favorite Garment — Making & Repair → Fix & Restore → Mend a Favorite Garment",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:mend-a-favorite-garment"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "learning",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR07"
+      ],
+      "localized": {
+        "en": {
+          "name": "Mend a Favorite Garment",
+          "description": "Extend clothing life through shared repair practice.",
+          "aliases": [
+            "Clothing repair",
+            "clothing repair"
+          ],
+          "searchKeywords": [
+            "Clothing repair",
+            "clothing repair"
+          ]
+        },
+        "fr": {
+          "name": "Raccommoder un vêtement préféré",
+          "description": "Prolonger la vie des vêtements en apprenant ensemble.",
+          "aliases": [
+            "Réparation textile",
+            "repriser",
+            "raccommodage",
+            "repair couture"
+          ],
+          "searchKeywords": [
+            "Réparation textile",
+            "repriser",
+            "raccommodage",
+            "repair couture"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:plus-size-fashion-community",
+      "type": "I",
+      "englishName": "Plus-size fashion community",
+      "canonicalDefinition": "Plus-size fashion community: Exchange style ideas and finds for larger sizes.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Source-backed plus-size fashion community describes a distinct social meaning or cultural expression. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR07"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 5,
+      "group": "Goods & Creative Items",
+      "localized": {
+        "en": {
+          "name": "Plus-size fashion community",
+          "description": "Exchange style ideas and finds for larger sizes.",
+          "aliases": [
+            "plus-size fashion community"
+          ],
+          "searchKeywords": [
+            "Plus-size fashion community",
+            "plus-size fashion community"
+          ]
+        },
+        "fr": {
+          "name": "Mode grande taille",
+          "description": "Échanger styles et trouvailles pour les grandes tailles.",
+          "aliases": [
+            "grande taille",
+            "mode inclusive"
+          ],
+          "searchKeywords": [
+            "Mode grande taille",
+            "grande taille",
+            "mode inclusive"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50090703000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Feminist Philosophy — All topics > Arts and Humanities > Philosophy > Other Philosophies > Feminist Philosophy",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:50090703000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "debating",
+        "opinions",
+        "experiences",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR07"
+      ],
+      "localized": {
+        "en": {
+          "name": "Feminist Philosophy",
+          "description": "Discuss links between ecology and gender relations.",
+          "aliases": [
+            "Ecofeminist discussion",
+            "ecofeminist discussion"
+          ],
+          "searchKeywords": [
+            "Ecofeminist discussion",
+            "ecofeminist discussion"
+          ]
+        },
+        "fr": {
+          "name": "Philosophie féministe",
+          "description": "Discuter des liens entre écologie et rapports de genre.",
+          "aliases": [
+            "Écoféminisme",
+            "ecofeminisme",
+            "écologie féministe"
+          ],
+          "searchKeywords": [
+            "Écoféminisme",
+            "ecofeminisme",
+            "écologie féministe"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030701000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Crochet — All topics > Recreation and Travel > Crafts > Needlework > Crochet",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030701000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR07"
+      ],
+      "localized": {
+        "en": {
+          "name": "Crochet",
+          "description": "Create with yarn and share patterns.",
+          "aliases": [
+            "crochet"
+          ],
+          "searchKeywords": [
+            "Crochet",
+            "crochet"
+          ]
+        },
+        "fr": {
+          "name": "Crochet",
+          "description": "Créer avec du fil et partager des motifs.",
+          "aliases": [
+            "crocheter",
+            "club crochet"
+          ],
+          "searchKeywords": [
+            "Crochet",
+            "crocheter",
+            "club crochet"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:fix-a-bike",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Fix a Bike — Making & Repair → Fix & Restore → Fix a Bike",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:fix-a-bike"
+      ],
+      "mappingReason": "Reviewed against the existing canonical meaning and source path; regional wording adds contemporary participation context while preserving identity.",
+      "roleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR08"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fix a Bike",
+          "description": "Understand and repair a bicycle with mutual help.",
+          "aliases": [
+            "Community bicycle repair",
+            "community bicycle repair"
+          ],
+          "searchKeywords": [
+            "Community bicycle repair",
+            "community bicycle repair"
+          ]
+        },
+        "fr": {
+          "name": "Réparer un vélo",
+          "description": "Comprendre et réparer son vélo avec de l'entraide.",
+          "aliases": [
+            "Atelier vélo participatif",
+            "autoréparation vélo"
+          ],
+          "searchKeywords": [
+            "Atelier vélo participatif",
+            "autoréparation vélo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:repair-cafe-community",
+      "type": "I",
+      "englishName": "Repair cafe",
+      "canonicalDefinition": "Participation in collaborative gatherings that repair everyday objects, including learners, repairers and visitors; organising the whole event is optional.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe",
+        "oz:od:70080800000000000"
+      ],
+      "mappingReason": "Existing Run a Repair Café is an organising action. The sources document a broader community and attendance meaning; preserve the role distinction.",
+      "roleHints": [
+        "offer-help",
+        "seek-help",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR08"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "localized": {
+        "en": {
+          "name": "Repair cafe",
+          "description": "Work together to repair an everyday object.",
+          "aliases": [
+            "repair cafe"
+          ],
+          "searchKeywords": [
+            "Repair cafe",
+            "repair cafe"
+          ]
+        },
+        "fr": {
+          "name": "Repair café",
+          "description": "Chercher ensemble comment réparer un objet du quotidien.",
+          "aliases": [
+            "café réparation",
+            "réparation collaborative"
+          ],
+          "searchKeywords": [
+            "Repair café",
+            "café réparation",
+            "réparation collaborative"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:upcycling",
+      "type": "I",
+      "englishName": "Upcycling",
+      "canonicalDefinition": "Upcycling: Give old materials new uses.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe"
+      ],
+      "mappingReason": "Source-backed upcycling describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR08"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "localized": {
+        "en": {
+          "name": "Upcycling",
+          "description": "Transform existing materials into something useful or creative.",
+          "aliases": [
+            "upcycling"
+          ],
+          "searchKeywords": [
+            "Upcycling",
+            "upcycling"
+          ]
+        },
+        "fr": {
+          "name": "Upcycling",
+          "description": "Transformer l'existant en quelque chose d'utile ou créatif.",
+          "aliases": [
+            "surcyclage",
+            "réemploi créatif"
+          ],
+          "searchKeywords": [
+            "Upcycling",
+            "surcyclage",
+            "réemploi créatif"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Running — All topics > Sports > Other Sports > Running",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090900000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "organizing",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR09"
+      ],
+      "localized": {
+        "en": {
+          "name": "Running",
+          "description": "Run together and keep socialising afterwards.",
+          "aliases": [
+            "Social running club",
+            "social running club"
+          ],
+          "searchKeywords": [
+            "Social running club",
+            "social running club"
+          ]
+        },
+        "fr": {
+          "name": "Course à pied",
+          "description": "Courir ensemble et prolonger les rencontres après la sortie.",
+          "aliases": [
+            "Run club",
+            "social run",
+            "club de running",
+            "course conviviale"
+          ],
+          "searchKeywords": [
+            "Run club",
+            "social run",
+            "club de running",
+            "course conviviale"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:coffee-rave",
+      "type": "I",
+      "englishName": "Coffee raves",
+      "canonicalDefinition": "Coffee raves: Dance at daytime coffee parties.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Source-backed coffee raves describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR10"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Coffee raves",
+          "description": "Dance in daylight around coffee and a DJ.",
+          "aliases": [
+            "Coffee rave",
+            "coffee rave"
+          ],
+          "searchKeywords": [
+            "Coffee rave",
+            "coffee rave"
+          ]
+        },
+        "fr": {
+          "name": "Coffee rave",
+          "description": "Danser en journée autour d'un café et d'un DJ.",
+          "aliases": [
+            "coffee clubbing",
+            "rave café"
+          ],
+          "searchKeywords": [
+            "Coffee rave",
+            "coffee clubbing",
+            "rave café"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:alcohol-free-social-partying",
+      "type": "I",
+      "englishName": "Alcohol-free socializing",
+      "canonicalDefinition": "Enjoying parties, gatherings and other social outings where drinking alcohol is not part of the plan.",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "groupId": "l2:health-wellbeing:emotional-wellbeing",
+      "existingIdsReviewed": [
+        "oz:activity:spend-an-evening-offline"
+      ],
+      "mappingReason": "Source-backed alcohol-free social partying describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "experiences",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR10"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 15,
+      "group": "Emotional Wellbeing",
+      "localized": {
+        "en": {
+          "name": "Alcohol-free socializing",
+          "description": "Enjoy a party in an alcohol-free setting.",
+          "aliases": [
+            "Alcohol-free social partying",
+            "alcohol-free social partying"
+          ],
+          "searchKeywords": [
+            "Alcohol-free social partying",
+            "alcohol-free social partying"
+          ]
+        },
+        "fr": {
+          "name": "Fête sans alcool",
+          "description": "Faire la fête dans un cadre sans alcool.",
+          "aliases": [
+            "sober party",
+            "soirée sobre",
+            "soft clubbing"
+          ],
+          "searchKeywords": [
+            "Fête sans alcool",
+            "sober party",
+            "soirée sobre",
+            "soft clubbing"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:bakery-rave",
+      "type": "I",
+      "englishName": "Bakery rave",
+      "canonicalDefinition": "Bakery rave: Enjoy a DJ set in a bakery social setting.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:activity:meet-for-coffee"
+      ],
+      "mappingReason": "Source-backed bakery rave describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR11"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Bakery rave",
+          "description": "Enjoy a DJ set in a bakery social setting.",
+          "aliases": [
+            "bakery rave"
+          ],
+          "searchKeywords": [
+            "Bakery rave",
+            "bakery rave"
+          ]
+        },
+        "fr": {
+          "name": "Bakery rave",
+          "description": "Partager un DJ set entre viennoiseries et ambiance de boulangerie.",
+          "aliases": [
+            "rave en boulangerie"
+          ],
+          "searchKeywords": [
+            "Bakery rave",
+            "rave en boulangerie"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:silent-reading-club",
+      "type": "I",
+      "englishName": "Silent reading together",
+      "canonicalDefinition": "People gather while each independently reads their own text; social company does not require reading the same book or discussing it.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Source-backed silent reading together describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR12"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Silent reading together",
+          "description": "Each person reads their own book in shared company.",
+          "aliases": [
+            "Silent reading club",
+            "silent reading club"
+          ],
+          "searchKeywords": [
+            "Silent reading club",
+            "silent reading club"
+          ]
+        },
+        "fr": {
+          "name": "Lecture silencieuse ensemble",
+          "description": "Chacun lit son livre, en compagnie des autres.",
+          "aliases": [
+            "silent book club",
+            "club de lecture silencieux"
+          ],
+          "searchKeywords": [
+            "Lecture silencieuse ensemble",
+            "silent book club",
+            "club de lecture silencieux"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70040203000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Coffee — All topics > Shopping and Lifestyle > Food and Drink > Beverages > Coffee",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:od:70040203000000000"
+      ],
+      "mappingReason": "Source context supports this broader existing canonical scope. Do not create another identity or narrow the meaning to an unsupported venue, genre, nationality or method.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "expertise",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR13"
+      ],
+      "localized": {
+        "en": {
+          "name": "Coffee",
+          "description": "Explore coffee origins, brewing and tastes.",
+          "aliases": [
+            "Specialty-coffee community",
+            "specialty-coffee community"
+          ],
+          "searchKeywords": [
+            "Specialty-coffee community",
+            "specialty-coffee community"
+          ]
+        },
+        "fr": {
+          "name": "Café",
+          "description": "Explorer origines, préparations et goûts du café.",
+          "aliases": [
+            "Café de spécialité",
+            "specialty coffee",
+            "coffee lovers"
+          ],
+          "searchKeywords": [
+            "Café de spécialité",
+            "specialty coffee",
+            "coffee lovers"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:latte-art",
+      "type": "I",
+      "englishName": "Latte art",
+      "canonicalDefinition": "Latte art: Draw with steamed milk and share techniques.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000"
+      ],
+      "mappingReason": "Source-backed latte art describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR13"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "localized": {
+        "en": {
+          "name": "Latte art",
+          "description": "Draw with steamed milk and share techniques.",
+          "aliases": [
+            "latte art"
+          ],
+          "searchKeywords": [
+            "Latte art",
+            "latte art"
+          ]
+        },
+        "fr": {
+          "name": "Latte art",
+          "description": "Dessiner avec le lait et échanger des techniques.",
+          "aliases": [
+            "dessin café",
+            "barista créatif"
+          ],
+          "searchKeywords": [
+            "Latte art",
+            "dessin café",
+            "barista créatif"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anime-fandom",
+      "type": "I",
+      "englishName": "Anime fandom",
+      "canonicalDefinition": "Anime screenings: Watch anime together.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed anime screenings describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR14"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Anime fandom",
+          "description": "Share Japanese animated series, films and discoveries.",
+          "aliases": [
+            "anime fandom"
+          ],
+          "searchKeywords": [
+            "Anime fandom",
+            "anime fandom"
+          ]
+        },
+        "fr": {
+          "name": "Fandom anime",
+          "description": "Partager séries, films et découvertes d'animation japonaise.",
+          "aliases": [
+            "anime",
+            "animés"
+          ],
+          "searchKeywords": [
+            "Fandom anime",
+            "anime",
+            "animés"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:manga-readers",
+      "type": "I",
+      "englishName": "Manga",
+      "canonicalDefinition": "Manga readers: Discuss manga and their fictional worlds.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed manga readers describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR14"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Manga",
+          "description": "Discuss manga and their fictional worlds.",
+          "aliases": [
+            "Manga readers",
+            "manga readers"
+          ],
+          "searchKeywords": [
+            "Manga readers",
+            "manga readers"
+          ]
+        },
+        "fr": {
+          "name": "Manga",
+          "description": "Échanger autour des mangas et de leurs univers.",
+          "aliases": [
+            "mangas",
+            "lecteurs manga"
+          ],
+          "searchKeywords": [
+            "Manga",
+            "mangas",
+            "lecteurs manga"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:esports",
+      "type": "I",
+      "englishName": "Esports",
+      "canonicalDefinition": "Community interest in organized competitive video gaming, including watching, discussing and participating in competitions.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040900000000000",
+        "oz:activity:join-a-gaming-party"
+      ],
+      "mappingReason": "Source-backed esports describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR14"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Esports",
+          "description": "Follow competitive video games together.",
+          "aliases": [
+            "Esports spectatorship",
+            "esports spectatorship"
+          ],
+          "searchKeywords": [
+            "Esports spectatorship",
+            "esports spectatorship"
+          ]
+        },
+        "fr": {
+          "name": "E-sport",
+          "description": "Suivre des compétitions de jeux vidéo ensemble.",
+          "aliases": [
+            "esport",
+            "watchparty gaming"
+          ],
+          "searchKeywords": [
+            "E-sport",
+            "esport",
+            "watchparty gaming"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:video-game-tournament",
+      "type": "I",
+      "englishName": "Gaming tournaments",
+      "canonicalDefinition": "Gaming tournaments: Meet to play in a competitive format.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040100000000000",
+        "oz:activity:join-a-tabletop-campaign"
+      ],
+      "mappingReason": "Source-backed gaming tournaments describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR14"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Gaming tournaments",
+          "description": "Meet to play in a competitive format.",
+          "aliases": [
+            "gaming tournaments"
+          ],
+          "searchKeywords": [
+            "Gaming tournaments",
+            "gaming tournaments"
+          ]
+        },
+        "fr": {
+          "name": "Tournois gaming",
+          "description": "Se retrouver pour jouer dans un cadre compétitif.",
+          "aliases": [
+            "tournoi jeux vidéo",
+            "gaming compétitif"
+          ],
+          "searchKeywords": [
+            "Tournois gaming",
+            "tournoi jeux vidéo",
+            "gaming compétitif"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:early-career-peer-support",
+      "type": "I",
+      "englishName": "Early-career peer support",
+      "canonicalDefinition": "Early-career peer support: Exchange experiences about entering working life.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Source-backed early-career peer support describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR15"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Early-career peer support",
+          "description": "Exchange experiences about entering working life.",
+          "aliases": [
+            "early-career peer support"
+          ],
+          "searchKeywords": [
+            "Early-career peer support",
+            "early-career peer support"
+          ]
+        },
+        "fr": {
+          "name": "Départ dans la vie active",
+          "description": "Échanger entre jeunes sur l'entrée dans la vie professionnelle.",
+          "aliases": [
+            "premier emploi",
+            "jeunes actifs"
+          ],
+          "searchKeywords": [
+            "Départ dans la vie active",
+            "premier emploi",
+            "jeunes actifs"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-short-film",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a Short Film — Arts & Culture → Film, Books & Stories → Make a Short Film",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-short-film"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR16"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a Short Film",
+          "description": "Turn an idea into a collaborative short film.",
+          "aliases": [
+            "Short-film making",
+            "short-film making"
+          ],
+          "searchKeywords": [
+            "Short-film making",
+            "short-film making"
+          ]
+        },
+        "fr": {
+          "name": "Réaliser un court-métrage",
+          "description": "Passer d'une idée à un petit film collectif.",
+          "aliases": [
+            "Court métrage",
+            "cinéastes",
+            "réalisation",
+            "court-métrage"
+          ],
+          "searchKeywords": [
+            "Court métrage",
+            "cinéastes",
+            "réalisation",
+            "court-métrage"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40060308000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Screenplays — All topics > Media and Entertainment > Movies > Filmmaking > Screenplays",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060308000000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR16"
+      ],
+      "localized": {
+        "en": {
+          "name": "Screenplays",
+          "description": "Build a story intended for the screen.",
+          "aliases": [
+            "Screenwriting",
+            "screenwriting"
+          ],
+          "searchKeywords": [
+            "Screenwriting",
+            "screenwriting"
+          ]
+        },
+        "fr": {
+          "name": "Scénarios",
+          "description": "Construire une histoire destinée à l'écran.",
+          "aliases": [
+            "Scénario",
+            "écriture scénario",
+            "scénaristes"
+          ],
+          "searchKeywords": [
+            "Scénario",
+            "écriture scénario",
+            "scénaristes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60050303001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Artificial intelligence — All topics > Science and Education > Exact Sciences > Mathematics and Computing > Computer Science > Artificial intelligence",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Science & Research",
+      "groupId": "l2:learning-ideas:science-research",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000"
+      ],
+      "mappingReason": "Source describes general AI use, creation or learning. The existing Artificial intelligence subject covers this context without imposing novelty or a specific build activity.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "debating",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR17"
+      ],
+      "localized": {
+        "en": {
+          "name": "Artificial intelligence",
+          "description": "Experiment with prompts and discuss generated results.",
+          "aliases": [
+            "Creative AI prompting",
+            "creative ai prompting"
+          ],
+          "searchKeywords": [
+            "Creative AI prompting",
+            "creative ai prompting"
+          ]
+        },
+        "fr": {
+          "name": "Intelligence artificielle",
+          "description": "Expérimenter des consignes et discuter des résultats obtenus.",
+          "aliases": [
+            "Prompts créatifs",
+            "prompt",
+            "IA générative"
+          ],
+          "searchKeywords": [
+            "Prompts créatifs",
+            "prompt",
+            "IA générative"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:voice-message-culture",
+      "type": "I",
+      "englishName": "Voice-message culture",
+      "canonicalDefinition": "Voice-message culture: Connect through voice, tone and everyday messages.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Source-backed voice-message culture describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR17"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Voice-message culture",
+          "description": "Discuss the habits and styles of voice messaging.",
+          "aliases": [
+            "Voice-message communication",
+            "voice-message communication"
+          ],
+          "searchKeywords": [
+            "Voice-message communication",
+            "voice-message communication"
+          ]
+        },
+        "fr": {
+          "name": "Culture des vocaux",
+          "description": "Échanger sur les usages et styles des messages vocaux.",
+          "aliases": [
+            "vocal",
+            "vocaux",
+            "notes vocales"
+          ],
+          "searchKeywords": [
+            "Culture des vocaux",
+            "vocal",
+            "vocaux",
+            "notes vocales"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:situationship",
+      "type": "I",
+      "englishName": "Situationship",
+      "canonicalDefinition": "A romantic or emotionally intimate connection with couple-like expectations whose relationship status or commitments have not been jointly defined.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "The source describes an undefined romantic connection. Cross-country native evidence supports a shared canonical meaning, with casi algo retained as Mexican wording and context; ficante fixo remains separately governed because recurring informal involvement need not be undefined.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR19"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Situationship",
+          "description": "Romantic closeness with commitments left undefined.",
+          "aliases": [
+            "situationship"
+          ],
+          "searchKeywords": [
+            "Situationship",
+            "situationship"
+          ]
+        },
+        "fr": {
+          "name": "Situationship",
+          "description": "Une proximité amoureuse dont les engagements restent indéfinis.",
+          "aliases": [
+            "relation floue",
+            "on est quoi",
+            "relation non définie"
+          ],
+          "searchKeywords": [
+            "Situationship",
+            "relation floue",
+            "on est quoi",
+            "relation non définie"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:beatboxing",
+      "type": "I",
+      "englishName": "Beatboxing",
+      "canonicalDefinition": "Beatboxing: Create rhythmic sound patterns with mouth and voice.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Source-backed beatboxing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR21"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Beatboxing",
+          "description": "Create rhythms and sounds with the mouth.",
+          "aliases": [
+            "beatboxing"
+          ],
+          "searchKeywords": [
+            "Beatboxing",
+            "beatboxing"
+          ]
+        },
+        "fr": {
+          "name": "Beatbox",
+          "description": "Créer des rythmes et des sons avec la bouche.",
+          "aliases": [
+            "human beatbox",
+            "beatboxing"
+          ],
+          "searchKeywords": [
+            "Beatbox",
+            "human beatbox",
+            "beatboxing"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:beatbox-battle",
+      "type": "I",
+      "englishName": "Beatbox battle",
+      "canonicalDefinition": "Beatbox battle: Meet around improvised or prepared vocal performances.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Source-backed beatbox battle describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR21"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Beatbox battle",
+          "description": "Meet around improvised or prepared vocal performances.",
+          "aliases": [
+            "beatbox battle"
+          ],
+          "searchKeywords": [
+            "Beatbox battle",
+            "beatbox battle"
+          ]
+        },
+        "fr": {
+          "name": "Battle de beatbox",
+          "description": "Se rencontrer autour de performances vocales improvisées ou préparées.",
+          "aliases": [
+            "battle vocal",
+            "beatbox battle"
+          ],
+          "searchKeywords": [
+            "Battle de beatbox",
+            "battle vocal",
+            "beatbox battle"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:drag-king-performance",
+      "type": "I",
+      "englishName": "Drag king performance",
+      "canonicalDefinition": "Exploring performed masculine characters and expression through drag-king stage practice.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080000000000000",
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR22"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Drag king performance",
+          "description": "Explore stage expression through character and movement.",
+          "aliases": [
+            "drag king performance"
+          ],
+          "searchKeywords": [
+            "Drag king performance",
+            "drag king performance"
+          ]
+        },
+        "fr": {
+          "name": "Drag king et queer",
+          "description": "Explorer une expression scénique par le personnage et le mouvement.",
+          "aliases": [
+            "drag king",
+            "drag queer"
+          ],
+          "searchKeywords": [
+            "Drag king et queer",
+            "drag king",
+            "drag queer"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "type": "I",
+      "englishName": "Expressive makeup",
+      "canonicalDefinition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70020300000000000",
+        "oz:od:50080000000000000"
+      ],
+      "mappingReason": "Creative application and character expression are distinct from the existing cosmetics product category. Stage use is one context, not a condition of participation.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR22"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Expressive makeup",
+          "description": "Express a character idea through makeup.",
+          "aliases": [
+            "Stage makeup",
+            "stage makeup"
+          ],
+          "searchKeywords": [
+            "Stage makeup",
+            "stage makeup"
+          ]
+        },
+        "fr": {
+          "name": "Maquillage de scène",
+          "description": "Transformer une idée de personnage par le maquillage.",
+          "aliases": [
+            "make-up de scène",
+            "maquillage drag"
+          ],
+          "searchKeywords": [
+            "Maquillage de scène",
+            "make-up de scène",
+            "maquillage drag"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090703002000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Skateboarding — All topics > Sports > Other Sports > Miscellaneous > S–Z > Skateboarding",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703002000000"
+      ],
+      "mappingReason": "Contemporary regional participation is a contextual placement under the existing canonical meaning; preserves the MASTER identity, source path, labels and Role Hints. The regional expression is a search aid, not a claim of exact lexical equivalence.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR23"
+      ],
+      "localized": {
+        "en": {
+          "name": "Skateboarding",
+          "description": "Ride together, try tricks and share progress.",
+          "aliases": [
+            "skateboarding"
+          ],
+          "searchKeywords": [
+            "Skateboarding",
+            "skateboarding"
+          ]
+        },
+        "fr": {
+          "name": "Skateboard",
+          "description": "Rouler ensemble, essayer des figures et partager ses progrès.",
+          "aliases": [
+            "skate",
+            "session skate",
+            "skate & chill"
+          ],
+          "searchKeywords": [
+            "Skateboard",
+            "skate",
+            "session skate",
+            "skate & chill"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-third-place",
+      "type": "I",
+      "englishName": "Community third place",
+      "canonicalDefinition": "Community third place: Gather in a shared place to learn and create.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Source-backed community third place describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Community third place",
+          "description": "Gather in a shared place to learn and create.",
+          "aliases": [
+            "community third place"
+          ],
+          "searchKeywords": [
+            "Community third place",
+            "community third place"
+          ]
+        },
+        "fr": {
+          "name": "Tiers-lieu",
+          "description": "Se retrouver dans un lieu partagé pour apprendre et créer.",
+          "aliases": [
+            "tiers lieux",
+            "lieu partagé"
+          ],
+          "searchKeywords": [
+            "Tiers-lieu",
+            "tiers lieux",
+            "lieu partagé"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75120303004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Yoga — All topics > Society and Culture > Religion and Spirituality > Eastern Beliefs > Hinduism > Yoga",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:od:75120303004000000"
+      ],
+      "mappingReason": "Shared yoga practice retains the existing Yoga identity. The country source describes group practice, not a separate religion or new canonical activity.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Yoga",
+          "description": "Practise movement and breathing with others.",
+          "aliases": [
+            "Group yoga",
+            "group yoga"
+          ],
+          "searchKeywords": [
+            "Group yoga",
+            "group yoga"
+          ]
+        },
+        "fr": {
+          "name": "Yoga",
+          "description": "Pratiquer des mouvements et la respiration en compagnie.",
+          "aliases": [
+            "Yoga collectif",
+            "yoga en groupe",
+            "yoga partagé"
+          ],
+          "searchKeywords": [
+            "Yoga collectif",
+            "yoga en groupe",
+            "yoga partagé"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:pilates",
+      "type": "I",
+      "englishName": "Pilates",
+      "canonicalDefinition": "Pilates: Share attentive movement and body-control practice.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:activity:find-a-workout-buddy"
+      ],
+      "mappingReason": "Source-backed pilates describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR24"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "localized": {
+        "en": {
+          "name": "Pilates",
+          "description": "Share attentive movement and body-control practice.",
+          "aliases": [
+            "pilates"
+          ],
+          "searchKeywords": [
+            "Pilates",
+            "pilates"
+          ]
+        },
+        "fr": {
+          "name": "Pilates",
+          "description": "Partager une pratique attentive du mouvement et du contrôle corporel.",
+          "aliases": [
+            "cours de pilates",
+            "pilates collectif"
+          ],
+          "searchKeywords": [
+            "Pilates",
+            "cours de pilates",
+            "pilates collectif"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080100000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Circus Arts — All topics > Arts and Humanities > Performing Arts > Circus Arts",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080100000000000"
+      ],
+      "mappingReason": "The inspected regional practice is placed within this existing canonical scope. Original MASTER identity, flags and Role Hints are retained; regional wording is contextual search/navigation evidence.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating",
+        "creating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR24"
+      ],
+      "localized": {
+        "en": {
+          "name": "Circus Arts",
+          "description": "Explore balance, play and circus skills.",
+          "aliases": [
+            "Circus practice",
+            "circus practice"
+          ],
+          "searchKeywords": [
+            "Circus practice",
+            "circus practice"
+          ]
+        },
+        "fr": {
+          "name": "Arts du cirque",
+          "description": "Découvrir l'équilibre, le jeu et les gestes du cirque.",
+          "aliases": [
+            "Initiation au cirque",
+            "arts du cirque",
+            "cirque amateur"
+          ],
+          "searchKeywords": [
+            "Initiation au cirque",
+            "arts du cirque",
+            "cirque amateur"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:work-life-balance",
+      "type": "I",
+      "englishName": "Work–life balance",
+      "canonicalDefinition": "Exploring the place of work alongside personal life, relationships and time away from work; boundaries and arrangements may differ.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR25"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Work–life balance",
+          "description": "Discuss the place of work among other priorities.",
+          "aliases": [
+            "Work-life balance discussion",
+            "work-life balance discussion",
+            "Switching off from work",
+            "switching off from work"
+          ],
+          "searchKeywords": [
+            "Work-life balance discussion",
+            "Switching off from work",
+            "work-life balance discussion",
+            "switching off from work"
+          ]
+        },
+        "fr": {
+          "name": "Équilibre de vie",
+          "description": "Échanger sur la place du travail parmi ses autres priorités.",
+          "aliases": [
+            "équilibre vie pro vie perso",
+            "work-life balance",
+            "Déconnexion du travail",
+            "décrocher",
+            "déconnexion professionnelle"
+          ],
+          "searchKeywords": [
+            "Équilibre de vie",
+            "Déconnexion du travail",
+            "équilibre vie pro vie perso",
+            "work-life balance",
+            "décrocher",
+            "déconnexion professionnelle"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:explore-a-career-change",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Explore a Career Change — Work & Money → Careers & Work Life → Explore a Career Change",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-career-change"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "exploring",
+        "answers",
+        "experiences",
+        "looking-for",
+        "networking",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Explore a Career Change",
+          "description": "Compare ideas with others changing their career path.",
+          "aliases": [
+            "Career change peers",
+            "career change peers"
+          ],
+          "searchKeywords": [
+            "Career change peers",
+            "career change peers"
+          ]
+        },
+        "fr": {
+          "name": "Explorer une reconversion professionnelle",
+          "description": "Confronter ses idées avec d'autres personnes qui changent de voie.",
+          "aliases": [
+            "Reconversion professionnelle",
+            "se reconvertir",
+            "changer de métier"
+          ],
+          "searchKeywords": [
+            "Reconversion professionnelle",
+            "se reconvertir",
+            "changer de métier"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:10050500000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Job Search — All topics > Business > Jobs and Careers > Job Search",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:od:10050500000000000"
+      ],
+      "mappingReason": "The native source documents a contemporary participation context within this existing canonical scope. Identity, flags and Role Hints remain authoritative; regional wording is a search/navigation contribution.",
+      "roleHints": [
+        "looking-for",
+        "seek-help",
+        "expertise",
+        "offer-help",
+        "networking",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR26"
+      ],
+      "localized": {
+        "en": {
+          "name": "Job Search",
+          "description": "Share methods, feedback and encouragement while job seeking.",
+          "aliases": [
+            "Job-search peer support",
+            "job-search peer support"
+          ],
+          "searchKeywords": [
+            "Job-search peer support",
+            "job-search peer support"
+          ]
+        },
+        "fr": {
+          "name": "Recherche d'emploi",
+          "description": "Partager méthodes, retours et encouragements pendant sa recherche.",
+          "aliases": [
+            "Recherche d'emploi entre pairs",
+            "entraide emploi",
+            "chercheurs d'emploi"
+          ],
+          "searchKeywords": [
+            "Recherche d'emploi entre pairs",
+            "entraide emploi",
+            "chercheurs d'emploi"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:career-skills-learning",
+      "type": "I",
+      "englishName": "Learning skills for work",
+      "canonicalDefinition": "Learning and developing skills for work with peers, without promising employment or income outcomes.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR26"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Learning skills for work",
+          "description": "Choose and learn useful skills alongside others.",
+          "aliases": [
+            "Peer skills development",
+            "peer skills development"
+          ],
+          "searchKeywords": [
+            "Peer skills development",
+            "peer skills development"
+          ]
+        },
+        "fr": {
+          "name": "Développement des compétences",
+          "description": "Choisir et apprendre des compétences utiles avec d'autres.",
+          "aliases": [
+            "montée en compétences",
+            "apprendre ensemble"
+          ],
+          "searchKeywords": [
+            "Développement des compétences",
+            "montée en compétences",
+            "apprendre ensemble"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:shared-flat-life",
+      "type": "I",
+      "englishName": "Life with flatmates",
+      "canonicalDefinition": "Sharing a home with flatmates and navigating household agreements, space and everyday living.",
+      "categoryId": "oz:l1:mainstream:home-living",
+      "groupId": "l2:home-living:home-spaces-design",
+      "existingIdsReviewed": [
+        "oz:activity:hunt-for-a-home"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "experiences",
+        "connecting",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR27"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 3,
+      "group": "Home Spaces & Design",
+      "localized": {
+        "en": {
+          "name": "Life with flatmates",
+          "description": "Share daily life, spaces and agreements with flatmates.",
+          "aliases": [
+            "Shared-flat life",
+            "shared-flat life"
+          ],
+          "searchKeywords": [
+            "Shared-flat life",
+            "shared-flat life"
+          ]
+        },
+        "fr": {
+          "name": "Vie en colocation",
+          "description": "Partager le quotidien, les espaces et les accords entre colocataires.",
+          "aliases": [
+            "coloc",
+            "colocation",
+            "colocs"
+          ],
+          "searchKeywords": [
+            "Vie en colocation",
+            "coloc",
+            "colocation",
+            "colocs"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60020701000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Climate Change — All topics > Science and Education > Earth Sciences > Meteorology > Climate Change",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Science & Research",
+      "groupId": "l2:learning-ideas:science-research",
+      "existingIdsReviewed": [
+        "oz:od:60020701000000000"
+      ],
+      "mappingReason": "Collaborative contemporary climate learning/action placed under Climate Change; no proprietary workshop material reproduced.",
+      "roleHints": [
+        "learning",
+        "debating",
+        "expertise",
+        "opinions",
+        "organizing",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR28"
+      ],
+      "localized": {
+        "en": {
+          "name": "Climate Change",
+          "description": "Explore connections between climate phenomena together.",
+          "aliases": [
+            "Climate Fresk participation",
+            "climate fresk participation"
+          ],
+          "searchKeywords": [
+            "Climate Fresk participation",
+            "climate fresk participation"
+          ]
+        },
+        "fr": {
+          "name": "Changement climatique",
+          "description": "Comprendre ensemble les liens entre phénomènes climatiques.",
+          "aliases": [
+            "Fresque du Climat",
+            "fresque climat",
+            "atelier climat"
+          ],
+          "searchKeywords": [
+            "Fresque du Climat",
+            "fresque climat",
+            "atelier climat"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75020900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Sustainability — All topics > Society and Culture > Environment > Sustainability",
+      "categoryId": "oz:l1:mainstream:nature-outdoors",
+      "categoryIndex": 11,
+      "group": "Nature & Wildlife",
+      "groupId": "l2:nature-outdoors:nature-wildlife",
+      "existingIdsReviewed": [
+        "oz:od:75020900000000000"
+      ],
+      "mappingReason": "Digital sustainability is a contextual expression of the existing sustainability subject.",
+      "roleHints": [
+        "expertise",
+        "learning",
+        "collaborating",
+        "organizing",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR29"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sustainability",
+          "description": "Discuss digital-use impacts and possible changes in habits.",
+          "aliases": [
+            "Digital sustainability community",
+            "digital sustainability community"
+          ],
+          "searchKeywords": [
+            "Digital sustainability community",
+            "digital sustainability community"
+          ]
+        },
+        "fr": {
+          "name": "Durabilité",
+          "description": "Discuter de l'impact des usages numériques et d'autres habitudes possibles.",
+          "aliases": [
+            "Sobriété numérique en groupe",
+            "fresque du numérique",
+            "numérique responsable"
+          ],
+          "searchKeywords": [
+            "Sobriété numérique en groupe",
+            "fresque du numérique",
+            "numérique responsable"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    }
+  ]
+}
