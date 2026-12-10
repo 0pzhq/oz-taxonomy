@@ -1,0 +1,1680 @@
+{
+  "schema": "oz.catalog003.expansion-decisions.v1",
+  "candidates": {
+    "BR-E2-0001": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:90030701000000000",
+      "reason": "Amigurumi is a three-dimensional figure-making expression of the existing Crochet identity; retain local detail without a new identity."
+    },
+    "BR-E2-0002": {
+      "disposition": "RELATED",
+      "reason": "Preserve a culturally meaningful thematic application of amigurumi without minting a separate identity or inferring religious affiliation."
+    },
+    "BR-E2-0003": {
+      "disposition": "NEW",
+      "semanticKey": "urban-frottage",
+      "englishName": "Urban frottage",
+      "definition": "Collect impressions of city surfaces through texture rubbings.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50010904000000000"
+      ],
+      "reason": "Frottage is a specific observational printmaking method, not a synonym for graffiti or urban photography.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0004": {
+      "disposition": "NEW",
+      "semanticKey": "collective-exquisite-corpse",
+      "englishName": "Collective exquisite corpse",
+      "definition": "Build unpredictable images together through a shared surrealist game.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010204002000000",
+        "oz:od:50011004000000000",
+        "oz:activity:tell-a-story-one-line-at-a-time"
+      ],
+      "reason": "The structured collaborative drawing game is distinct from general drawing and source-supported as a method.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0005": {
+      "disposition": "NEW",
+      "semanticKey": "handmade-stamp-printing",
+      "englishName": "Handmade stamp printing",
+      "definition": "Create handmade stamps and use them in visual compositions.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010303000000000",
+        "oz:od:90030000000000000"
+      ],
+      "reason": "A repeatable handmade stamping process differs from the already represented street-poster product.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0006": {
+      "disposition": "NEW",
+      "semanticKey": "chlorophyll-printing",
+      "englishName": "Chlorophyll printing",
+      "definition": "Explore photographic images formed on plant leaves.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "The Brazilian fitotipia practice matches the leaf-image process proposed as chlorophyll-printing in Mexico; central governance should share that identity.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0007": {
+      "disposition": "NEW",
+      "semanticKey": "afrofuturism-dialogue",
+      "englishName": "Afrofuturism dialogue",
+      "definition": "Discuss Black futures through imagination, ancestry and contemporary culture.",
+      "type": "A",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:75010207000000000",
+        "oz:od:60110603000000000"
+      ],
+      "reason": "Afrofuturism is a distinct cultural and intellectual focus, not equivalent to generic sociology or futurism.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0008": {
+      "disposition": "NEW",
+      "semanticKey": "racial-and-gender-equity-learning",
+      "englishName": "Racial and gender equity learning",
+      "definition": "Explore how race and gender shape shared institutional life.",
+      "type": "A",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ],
+      "reason": "A documented intersectional educational practice is more specific than the broad civil-rights or feminism subjects.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0009": {
+      "disposition": "NEW",
+      "semanticKey": "black-media-representation",
+      "englishName": "Black media representation",
+      "definition": "Discuss Black visibility and narrative choices in communication.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:60110401000000000",
+        "oz:od:75070300000000000"
+      ],
+      "reason": "Representation is the substantive cultural question; broader media literacy does not capture its full subject.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:media-literacy-community"
+      ]
+    },
+    "BR-E2-0010": {
+      "disposition": "NEW",
+      "semanticKey": "samba-reggae-practice",
+      "englishName": "Samba-reggae practice",
+      "definition": "Learn samba-reggae rhythms in a shared percussion setting.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202005000000",
+        "oz:od:40070501000000000"
+      ],
+      "reason": "The source concerns Bahia-linked samba-reggae percussion; the MASTER ballroom Samba identity is not equivalent.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0011": {
+      "disposition": "RELATED",
+      "reason": "This is a meaningful documented participation context for samba-reggae; it does not require a gender-specific copy of percussion."
+    },
+    "BR-E2-0012": {
+      "disposition": "NEW",
+      "semanticKey": "escrevivencia-writing",
+      "englishName": "Escrevivência writing",
+      "definition": "Write from lived experience while connecting personal and collective memory.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50070507000000000"
+      ],
+      "reason": "The named culturally grounded writing practice warrants semantic review beyond a literal synonym for creative writing; the source is a Black women’s workshop.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0013": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:shared-screen-viewing",
+      "reason": "Use the existing shared-screen identity while retaining the program’s Black cinema focus as local context."
+    },
+    "BR-E2-0014": {
+      "disposition": "NEW",
+      "semanticKey": "anti-racist-education-dialogue",
+      "englishName": "Anti-racist education dialogue",
+      "definition": "Exchange ideas about anti-racist education and new technologies.",
+      "type": "A",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ],
+      "reason": "This public educational practice addresses racism specifically and is not an alias of all civil-rights participation.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0015": {
+      "disposition": "NEW",
+      "semanticKey": "maracatu-baque-solto",
+      "englishName": "Maracatu de baque solto",
+      "definition": "Share the rhythms, performance and collective life of maracatu rural.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:50080204000000000"
+      ],
+      "reason": "Maracatu de baque solto is a specific Pernambuco tradition; generic percussion cannot preserve its cultural scope.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0016": {
+      "disposition": "NEW",
+      "semanticKey": "maracatu-costume-restoration",
+      "englishName": "Maracatu costume restoration",
+      "definition": "Restore performance garments with local craft knowledge.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030710000000000",
+        "oz:od:70080800000000000"
+      ],
+      "reason": "The documented restoration practice sustains ceremonial performance objects; generic sewing omits the conservation function.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "BR-E2-0017": {
+      "disposition": "RELATED",
+      "reason": "A meaningful musical component of the maracatu identity; retain as related context rather than split every performance technique."
+    },
+    "BR-E2-0018": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:share-a-cultural-tradition",
+      "reason": "The verified cultural-tradition sharing activity covers this documented mentor/apprentice expression."
+    },
+    "BR-E2-0019": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:film-conversation",
+      "reason": "The canonical film-conversation concept covers the club’s discussion purpose; student organization is the local contribution."
+    },
+    "BR-E2-0020": {
+      "disposition": "REUSE",
+      "id": "oz:concept:media-literacy-community",
+      "reason": "Exact canonical reuse for collective critical engagement with media construction and interpretation."
+    },
+    "BR-E2-0021": {
+      "disposition": "REUSE",
+      "id": "oz:activity:make-a-short-film",
+      "reason": "The verified short-film-making activity covers the documented collective youth production without a new national duplicate."
+    },
+    "AR-E2-0001": {
+      "disposition": "NEW",
+      "semanticKey": "relationship-fatigue",
+      "englishName": "Relationship fatigue",
+      "definition": "Feeling worn down by the effort of relating.",
+      "type": "I",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:mc:8edd17a97f462c47c730"
+      ],
+      "reason": "A relational experience of effort and depletion, distinct from physical chronic fatigue or general emotional intensity.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0002": {
+      "disposition": "NEW",
+      "semanticKey": "romantic-provider-pressure",
+      "englishName": "Romantic provider pressure",
+      "definition": "Feeling expected to prove romantic worth through economic stability.",
+      "type": "I",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ],
+      "reason": "A specific gendered relationship expectation in the sampled survey; it is not an endorsement or a universal male trait.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0003": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:75110300000000000",
+      "reason": "Friendship covers the documented quantity-versus-depth reflection; no new identity is required."
+    },
+    "AR-E2-0004": {
+      "disposition": "PLACEMENT",
+      "id": "oz:mc:5ed9ef7976fd59b075d5",
+      "reason": "Gentle vulnerability covers willingness to show oneself; masculinity expectations remain a documented contextual placement."
+    },
+    "AR-E2-0005": {
+      "disposition": "RELATED",
+      "reason": "Keep a documented interpretation surrounding relationship fatigue, not an asserted fact about every relationship."
+    },
+    "AR-E2-0006": {
+      "disposition": "REUSE",
+      "id": "oz:concept:career-skills-learning",
+      "reason": "Verified career-skills identity covers the documented aspiration without promising professional advancement."
+    },
+    "AR-E2-0007": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:60050303001000000",
+      "reason": "Use the existing artificial-intelligence subject with workplace adaptation context; source reports attitudes, not specific software adoption."
+    },
+    "AR-E2-0008": {
+      "disposition": "RELATED",
+      "reason": "A bounded contextual aspiration/tension in the public summary; insufficient specificity for another canonical emotion identity."
+    },
+    "AR-E2-0009": {
+      "disposition": "NEW",
+      "semanticKey": "fear-of-romantic-misinterpretation",
+      "englishName": "Fear of romantic misinterpretation",
+      "definition": "Worry that expressing romantic interest may be misunderstood.",
+      "type": "I",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:438649de5d4d8f515ba5"
+      ],
+      "reason": "Different from fear of authentic self-disclosure: the concern is how another person interprets an approach and their comfort.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0010": {
+      "disposition": "NEW",
+      "semanticKey": "appearance-pressure-in-dating",
+      "englishName": "Appearance pressure in dating",
+      "definition": "Feeling evaluated against appearance expectations when approaching someone.",
+      "type": "I",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ],
+      "reason": "A specific perceived barrier to dating, rather than an aesthetic preference or a clinical body-image claim.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0011": {
+      "disposition": "NEW",
+      "semanticKey": "emotional-availability-for-dating",
+      "englishName": "Emotional availability for dating",
+      "definition": "Reflect on having room for a new romantic connection.",
+      "type": "I",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:2d740f2e4e494c62d125"
+      ],
+      "reason": "Capacity to sustain dating amid other concerns differs from the attitude of open-heartedness; no diagnosis is inferred.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0012": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:75110202000000000",
+      "reason": "The existing Online Relationships subject receives this documented hybrid expression as a contextual placement."
+    },
+    "AR-E2-0013": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:75110200000000000",
+      "reason": "This is a documented route into dating; avoid conflation with the culturally specific Korean group-introduction identity."
+    },
+    "AR-E2-0014": {
+      "disposition": "NEW",
+      "semanticKey": "nonexclusive-relationship-agreements",
+      "englishName": "Nonexclusive relationship agreements",
+      "definition": "Discuss clearly agreed possibilities beyond relationship exclusivity.",
+      "type": "A",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:od:75110908000000000"
+      ],
+      "reason": "Agreement-based nonexclusivity differs from undefined situationships or swinging; no particular sexual activity is asserted.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0015": {
+      "disposition": "NEW",
+      "semanticKey": "copla-music",
+      "englishName": "Copla music",
+      "definition": "Explore copla singing and its everyday poetic expression.",
+      "type": "I",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000",
+        "oz:od:40070806007002000"
+      ],
+      "reason": "A named poetic-musical tradition with distinct form and contemporary performance evidence; not generic poetry alone.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0016": {
+      "disposition": "NEW",
+      "semanticKey": "baguala-music",
+      "englishName": "Baguala music",
+      "definition": "Explore baguala as a sung regional tradition.",
+      "type": "I",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "reason": "A distinct named musical form supported by the concert program, not a national copy of general music.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0017": {
+      "disposition": "NEW",
+      "semanticKey": "vidala-music",
+      "englishName": "Vidala music",
+      "definition": "Explore vidala singing and contemporary interpretations.",
+      "type": "I",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "reason": "Vidala is separately named in the source; related folk styles should not be collapsed merely because they share performers.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0018": {
+      "disposition": "NEW",
+      "semanticKey": "chamame-music",
+      "englishName": "Chamamé music",
+      "definition": "Share interest in chamamé and its current performers.",
+      "type": "I",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "reason": "A specific littoral musical tradition, not equivalent to broad Latin music or a generic concert outing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0019": {
+      "disposition": "NEW",
+      "semanticKey": "murga-argentina",
+      "englishName": "Murga argentina",
+      "definition": "Explore the dance, music and collective expression of murga.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000",
+        "oz:od:40070501000000000"
+      ],
+      "reason": "The documented Argentine murga tradition has its own social/performance scope beyond tango or general carnival.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0020": {
+      "disposition": "RELATED",
+      "reason": "The instrument is discussed as a component of murga; the source does not establish a separate practical drumming course."
+    },
+    "AR-E2-0021": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50080202007000000",
+      "reason": "Verified Tango identity covers the local course; the older-adult cohort is retained in scope."
+    },
+    "AR-E2-0022": {
+      "disposition": "NEW",
+      "semanticKey": "milonga-dancing",
+      "englishName": "Milonga dancing",
+      "definition": "Explore milonga’s rhythm through social dance practice.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202007000000",
+        "oz:od:50080204000000000"
+      ],
+      "reason": "The source explicitly distinguishes milonga’s rhythmic identity from tango and vals; Tango is related rather than exact.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0023": {
+      "disposition": "RELATED",
+      "reason": "A documented social skill within tango/milonga practice, retained without splitting choreography into a separate canonical identity."
+    },
+    "AR-E2-0024": {
+      "disposition": "NEW",
+      "semanticKey": "telar-maria-weaving",
+      "englishName": "Telar María weaving",
+      "definition": "Explore weaving with a telar María loom.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ],
+      "reason": "A specific locally named loom practice; general textiles and knitting do not establish equivalence.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0025": {
+      "disposition": "NEW",
+      "semanticKey": "puna-hand-spinning",
+      "englishName": "Puna hand-spinning",
+      "definition": "Learn hand-spinning through Puna textile knowledge.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ],
+      "reason": "Spinning fiber into thread is distinct from knitting or weaving finished thread; regional knowledge is retained.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0026": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:90030801000000000",
+      "reason": "The verified craft Glass identity covers the named local technique as a placement."
+    },
+    "AR-E2-0027": {
+      "disposition": "NEW",
+      "semanticKey": "paper-quilling",
+      "englishName": "Paper quilling",
+      "definition": "Build raised compositions from shaped paper strips.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010904000000000",
+        "oz:od:90030804000000000"
+      ],
+      "reason": "A specific paper-shaping technique distinct from folding origami or general paper sculpture.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0028": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:try-pottery",
+      "reason": "The existing pottery activity covers this locally documented collaborative firing method."
+    },
+    "AR-E2-0029": {
+      "disposition": "NEW",
+      "semanticKey": "raku-pottery",
+      "englishName": "Raku pottery",
+      "definition": "Explore ceramic finishes through raku practice.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:try-pottery",
+        "oz:od:50011002000000000"
+      ],
+      "reason": "A recognizable named firing practice; source includes prerequisites, without copying technical procedures.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0030": {
+      "disposition": "NEW",
+      "semanticKey": "anthotype-printing",
+      "englishName": "Anthotype printing",
+      "definition": "Create photographic experiments using plant-derived color.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "Same plant-pigment photographic process proposed in Mexico; central governance should share one identity.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0031": {
+      "disposition": "NEW",
+      "semanticKey": "soft-textile-sculpture",
+      "englishName": "Soft textile sculpture",
+      "definition": "Build sculptural volume with flexible textile materials.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000",
+        "oz:od:50010307000000000"
+      ],
+      "reason": "The sculptural use of flexible textile volume differs from sewing garments or functional basketry.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0032": {
+      "disposition": "NEW",
+      "semanticKey": "mail-art-exchange",
+      "englishName": "Mail-art exchange",
+      "definition": "Create and circulate artworks through personal correspondence.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010303000000000",
+        "oz:activity:exchange-books"
+      ],
+      "reason": "Sending and circulating the artwork is intrinsic to the practice, beyond making an artist book or general correspondence.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "AR-E2-0033": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:try-leatherwork",
+      "reason": "Verified leatherwork activity covers this material-specific practice; existing Argentine bookbinding remains related context."
+    },
+    "AR-E2-0034": {
+      "disposition": "RELATED",
+      "reason": "A documented component of leatherwork; avoid separate identities for every surface treatment."
+    },
+    "MX-E2-0001": {
+      "disposition": "NEW",
+      "semanticKey": "botanical-journaling",
+      "englishName": "Botanical journaling",
+      "definition": "Record encounters with plants through observation, drawing and short writing.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:identify-wild-plants",
+        "oz:od:60080300000000000",
+        "oz:od:50011004000000000"
+      ],
+      "reason": "A botanical observation journal combines recording and creative practice; it is narrower than general botany or drawing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0002": {
+      "disposition": "NEW",
+      "semanticKey": "medicinal-plant-gardening",
+      "englishName": "Medicinal-plant gardening",
+      "definition": "Grow plants associated with traditional knowledge and share cultivation experience.",
+      "type": "A",
+      "groupId": "l2:home-living:garden-daily-living",
+      "existingIdsReviewed": [
+        "oz:od:70050000000000000",
+        "oz:od:70050500000000000"
+      ],
+      "reason": "The interest concerns cultivation and knowledge preservation, without endorsing remedies; general gardening lacks that specific focus.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0003": {
+      "disposition": "NEW",
+      "semanticKey": "creative-coding",
+      "englishName": "Creative coding",
+      "definition": "Use code as a medium for images, motion and interaction.",
+      "type": "A",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:od:20060402000000000"
+      ],
+      "reason": "Art-oriented coding has a distinct creative objective beyond general programming; p5.js is an example, not the identity.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0004": {
+      "disposition": "RELATED",
+      "reason": "The source supports collaboration in creative coding; retain as a related social form rather than duplicate the creative-coding identity."
+    },
+    "MX-E2-0005": {
+      "disposition": "REUSE",
+      "id": "oz:od:50080106000000000",
+      "reason": "The verified performing-arts Magic identity covers the documented illusion practice; it is unrelated to spiritual magic."
+    },
+    "MX-E2-0006": {
+      "disposition": "NEW",
+      "semanticKey": "plant-based-art-pigments",
+      "englishName": "Plant-based art pigments",
+      "definition": "Make drawing materials from plant colors and compare their effects.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50010700000000000",
+        "oz:od:90030000000000000"
+      ],
+      "reason": "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0007": {
+      "disposition": "NEW",
+      "semanticKey": "handmade-paper",
+      "englishName": "Handmade paper",
+      "definition": "Create paper supports for personal drawings and visual experiments.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010904000000000",
+        "oz:od:90030000000000000"
+      ],
+      "reason": "Paper making is a manufacturing craft; the MASTER Paper sculpture entry describes a different scope.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0008": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50011004000000000",
+      "reason": "A locally documented observational form fits the existing Drawings subject; botanical focus remains contextual."
+    },
+    "MX-E2-0009": {
+      "disposition": "NEW",
+      "semanticKey": "cyanotype-printing",
+      "englishName": "Cyanotype printing",
+      "definition": "Explore blue photographic prints and exchange handmade image experiments.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "Cyanotype identifies a specific photographic printing process absent from the inspected broader photography subjects.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0010": {
+      "disposition": "NEW",
+      "semanticKey": "anthotype-printing",
+      "englishName": "Anthotype printing",
+      "definition": "Experiment with photographic images made using plant-derived color.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "Anthotype is a plant-pigment photographic process, distinct from cyanotype and general photography.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0011": {
+      "disposition": "NEW",
+      "semanticKey": "chlorophyll-printing",
+      "englishName": "Chlorophyll printing",
+      "definition": "Explore sunlight-produced images on leaves as a photographic practice.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "Printing on living leaf material has a separate process and medium from anthotype or conventional photography.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0012": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:artist-books",
+      "reason": "The existing artist-books definition includes books made as visual art; personal photography supplies the documented medium."
+    },
+    "MX-E2-0013": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:90030100000000000",
+      "reason": "The verified Basketry identity covers this coiling practice; material reuse is retained as its documented local context."
+    },
+    "MX-E2-0014": {
+      "disposition": "RELATED",
+      "reason": "A documented social format within the basket workshop; keep related context without inventing another canonical craft."
+    },
+    "MX-E2-0015": {
+      "disposition": "REUSE",
+      "id": "oz:od:40060308000000000",
+      "reason": "The existing Screenplays identity explicitly carries creating and collaboration roles and covers audiovisual script writing."
+    },
+    "MX-E2-0016": {
+      "disposition": "NEW",
+      "semanticKey": "mexican-cartoneria",
+      "englishName": "Mexican cartonería",
+      "definition": "Shape paper and card into figures rooted in popular imagery.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010904000000000",
+        "oz:od:90030000000000000"
+      ],
+      "reason": "Mexican cartonería is a culturally situated craft tradition; broad Paper sculpture does not retain its full meaning.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0017": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:build-a-tiny-machine",
+      "reason": "The verified Build a Tiny Machine activity covers handmade moving mechanisms; cartonería and storytelling remain the local expression."
+    },
+    "MX-E2-0018": {
+      "disposition": "NEW",
+      "semanticKey": "autobiographical-theatre",
+      "englishName": "Autobiographical theatre",
+      "definition": "Turn selected personal experiences into scenes shared with an audience.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000",
+        "oz:od:50080807000000000"
+      ],
+      "reason": "First-person life material defines a distinct theatrical practice; general theatre is broader.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:playback-theatre"
+      ]
+    },
+    "MX-E2-0019": {
+      "disposition": "NEW",
+      "semanticKey": "documentary-theatre",
+      "englishName": "Documentary theatre",
+      "definition": "Create performances that engage with documented lives and public memory.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000",
+        "oz:od:40080303000000000"
+      ],
+      "reason": "Documentary evidence and memory supply a distinct theatrical method, beyond ordinary fictional performance.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0020": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:40040501000000000",
+      "reason": "The existing Comedy identity covers personal stand-up routines; autobiographical material is the source-supported local approach."
+    },
+    "MX-E2-0021": {
+      "disposition": "NEW",
+      "semanticKey": "walking-based-writing",
+      "englishName": "Walking-based writing",
+      "definition": "Let walks through ordinary places become material for creative writing.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:activity:walk-and-talk",
+        "oz:activity:walk-the-neighborhood-together"
+      ],
+      "reason": "Walking functions as a deliberate creative method; general writing or travel alone omits that relation.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0022": {
+      "disposition": "NEW",
+      "semanticKey": "fictionalized-autobiography",
+      "englishName": "Fictionalized autobiography",
+      "definition": "Reshape lived experience into narratives that deliberately mix memory and invention.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50070507000000000"
+      ],
+      "reason": "The source distinguishes fictionalized autobiography among writing forms; its deliberate memory/fiction relation merits separate review.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0023": {
+      "disposition": "NEW",
+      "semanticKey": "voice-and-movement-improvisation",
+      "englishName": "Voice and movement improvisation",
+      "definition": "Explore improvised sound and bodily movement with a group.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000",
+        "oz:od:40070000000000000"
+      ],
+      "reason": "The combined improvisational practice is not equivalent to singing alone; unverified physiological explanations are excluded.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0024": {
+      "disposition": "RELATED",
+      "reason": "Retain the documented multilingual repertoire as context for group vocal practice, without creating a language-based copy of singing."
+    },
+    "MX-E2-0025": {
+      "disposition": "NEW",
+      "semanticKey": "analogue-darkroom-practice",
+      "englishName": "Analogue darkroom practice",
+      "definition": "Work with film, developing and enlargement in a shared photographic practice.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "reason": "Darkroom work is a concrete analogue process, distinct from general image capture and digital photography.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0026": {
+      "disposition": "RELATED",
+      "reason": "The named discussion event supplies participation context for analogue photography, rather than a separate technique."
+    },
+    "MX-E2-0027": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:making-radio-programs",
+      "reason": "Verified existing radio-program production identity covers internet distribution; the medium is local context."
+    },
+    "MX-E2-0028": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:40080303000000000",
+      "reason": "The existing Journalism identity covers preparing and recording interviews; audio format is retained as local context."
+    },
+    "MX-E2-0029": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:making-radio-programs",
+      "reason": "Radio scripting is a documented component of existing radio-program production; preserve the contribution without another identity."
+    },
+    "MX-E2-0030": {
+      "disposition": "NEW",
+      "semanticKey": "visual-diary-practice",
+      "englishName": "Visual diary practice",
+      "definition": "Use drawings and collage to record everyday thoughts and experiences.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50011010002000000"
+      ],
+      "reason": "An ongoing personal visual record differs from general drawing; therapeutic effects are not claimed.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:emotion-journaling"
+      ]
+    },
+    "MX-E2-0031": {
+      "disposition": "NEW",
+      "semanticKey": "son-jarocho-community",
+      "englishName": "Son jarocho community practice",
+      "definition": "Share the music and participatory traditions of Sotavento son jarocho.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "reason": "Son jarocho is a particular musical tradition and community practice; broad Latin music would erase its scope.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0032": {
+      "disposition": "NEW",
+      "semanticKey": "jarana-jarocha-playing",
+      "englishName": "Jarana jarocha playing",
+      "definition": "Learn and share jarana playing within son jarocho practice.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070506007000000",
+        "oz:od:40070806007002000"
+      ],
+      "reason": "The jarana jarocha is a specific instrument with a documented practice, not a synonym for generic guitar.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "MX-E2-0033": {
+      "disposition": "NEW",
+      "semanticKey": "jarocho-zapateado",
+      "englishName": "Jarocho zapateado",
+      "definition": "Explore rhythmic footwork in the context of son jarocho.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000",
+        "oz:od:40070501000000000"
+      ],
+      "reason": "Jarocho percussive footwork has a culturally specific musical function beyond generic folk dancing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0001": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:60040602000000000",
+      "reason": "Electronic Design supplies the existing canonical subject for exploratory construction; cacharreo retains the local creative register."
+    },
+    "CO-E2-0002": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:hack-a-musical-instrument",
+      "reason": "The existing musical-instrument hacking activity accommodates experimental sound-producing objects; do not mint a second making identity."
+    },
+    "CO-E2-0003": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50080705000000000",
+      "reason": "The verified Set Design identity covers constructing screen sets and props; cardboard is a material choice."
+    },
+    "CO-E2-0004": {
+      "disposition": "REUSE",
+      "id": "oz:od:20060402000000000",
+      "reason": "Verified animation identity covers the named digital practice; the childhood cohort is kept in evidence scope."
+    },
+    "CO-E2-0005": {
+      "disposition": "RELATED",
+      "reason": "A narrative component of existing game-development participation; retain without another near-duplicate game identity."
+    },
+    "CO-E2-0006": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:60040605000000000",
+      "reason": "The verified Electronics > Repair identity covers the material practice; audiovisual sustainability is documented context."
+    },
+    "CO-E2-0007": {
+      "disposition": "NEW",
+      "semanticKey": "living-community-archives",
+      "englishName": "Living community archives",
+      "definition": "Keep shared creative knowledge available for reuse and reinterpretation.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50050200000000000",
+        "oz:od:50070802000000000"
+      ],
+      "reason": "Maintaining a reusable community archive differs from making a single memory artwork or viewing historical archives.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:community-memory-projects"
+      ]
+    },
+    "CO-E2-0008": {
+      "disposition": "NEW",
+      "semanticKey": "low-tech-digital-craft",
+      "englishName": "Low-tech digital craft",
+      "definition": "Combine handcraft, accessible electronics and open digital tools.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000",
+        "oz:od:60040602000000000",
+        "oz:od:20070000000000000"
+      ],
+      "reason": "The hybrid material/digital practice is explicitly named and not reducible to separate generic craft or programming categories.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0009": {
+      "disposition": "RELATED",
+      "reason": "Preserve this locally grounded form of baseline skill-sharing circles, avoiding a second identity for the same reciprocal practice."
+    },
+    "CO-E2-0010": {
+      "disposition": "NEW",
+      "semanticKey": "critical-countermapping",
+      "englishName": "Critical counter-mapping",
+      "definition": "Create maps that express lived relationships with places.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50040000000000000",
+        "oz:od:50010303000000000"
+      ],
+      "reason": "Participatory counter-mapping deliberately questions representational choices; it is more than generic map use or geographic browsing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0011": {
+      "disposition": "NEW",
+      "semanticKey": "geographic-data-sonification",
+      "englishName": "Geographic data sonification",
+      "definition": "Turn place-based measurements into audible compositions.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070506000000000",
+        "oz:od:20060000000000000"
+      ],
+      "reason": "A specific data-to-sound creative method, distinct from recording ambient sound or generic music production.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:sound-art"
+      ]
+    },
+    "CO-E2-0012": {
+      "disposition": "RELATED",
+      "reason": "Retain the documented field method within counter-mapping and baseline citizen science instead of splitting each sensor into a topic."
+    },
+    "CO-E2-0013": {
+      "disposition": "NEW",
+      "semanticKey": "community-data-autonomy",
+      "englishName": "Community data autonomy",
+      "definition": "Discuss how communities collect and represent their own information.",
+      "type": "A",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:20070801000000000",
+        "oz:od:75070300000000000"
+      ],
+      "reason": "Control over local measurement and representation is the explicit participatory question, beyond general digital literacy.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0014": {
+      "disposition": "NEW",
+      "semanticKey": "media-archaeology-dialogue",
+      "englishName": "Media archaeology dialogue",
+      "definition": "Explore the histories and assumptions embedded in media technologies.",
+      "type": "A",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ],
+      "reason": "This critical history-of-media practice is not equivalent to learning to use software or a generic museum visit.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0015": {
+      "disposition": "NEW",
+      "semanticKey": "ancestral-knowledge-and-technology-dialogue",
+      "englishName": "Ancestral knowledge and technology dialogue",
+      "definition": "Discuss technology through different inherited systems of knowledge.",
+      "type": "A",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ],
+      "reason": "The source identifies the relation between knowledge traditions and technology as a substantive inquiry, without endorsing medical claims.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0016": {
+      "disposition": "NEW",
+      "semanticKey": "fulldome-audiovisual-art",
+      "englishName": "Fulldome audiovisual art",
+      "definition": "Explore immersive sound and images in a dome format.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010006000000",
+        "oz:od:20060411000000000"
+      ],
+      "reason": "A spatial production and exhibition format distinct from ordinary video art or a two-dimensional screen.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0017": {
+      "disposition": "NEW",
+      "semanticKey": "mixed-reality-art-making",
+      "englishName": "Mixed-reality art making",
+      "definition": "Experiment artistically with virtual and physical environments together.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:20060411000000000",
+        "oz:od:50011010006000000",
+        "oz:activity:try-virtual-reality-together"
+      ],
+      "reason": "The documented creative use of mixed realities is broader than virtual-reality viewing and distinct from a social VR outing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0018": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:making-radio-programs",
+      "reason": "Exact existing radio-program production identity; online distribution is a contextual expression shared with Mexico."
+    },
+    "CO-E2-0019": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:share-a-workshop",
+      "reason": "The verified Share a Workshop activity covers shared making space and tools; community access is the documented local context."
+    },
+    "CO-E2-0020": {
+      "disposition": "NEW",
+      "semanticKey": "community-art-residencies",
+      "englishName": "Community art residencies",
+      "definition": "Develop art while exchanging knowledge with a host community.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:od:50010000000000000"
+      ],
+      "reason": "A sustained hosted creative exchange differs from an ordinary travel outing or a one-day arts workshop.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0021": {
+      "disposition": "RELATED",
+      "reason": "A documented research-oriented variation of community residency; retain context without duplicating the hosted-exchange identity."
+    },
+    "CO-E2-0022": {
+      "disposition": "NEW",
+      "semanticKey": "food-heritage-dialogue",
+      "englishName": "Food heritage dialogue",
+      "definition": "Discuss the shared histories behind familiar dishes.",
+      "type": "A",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040000000000000",
+        "oz:activity:share-a-cultural-tradition"
+      ],
+      "reason": "Discussion of culinary ownership and transmission is a social practice beyond cooking a recipe.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0023": {
+      "disposition": "NEW",
+      "semanticKey": "food-scrap-seasoning-making",
+      "englishName": "Food-scrap seasoning making",
+      "definition": "Turn suitable kitchen leftovers into creative seasonings.",
+      "type": "A",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000",
+        "oz:activity:try-a-zero-waste-week"
+      ],
+      "reason": "A concrete food-reuse craft documented at a community event; no health or food-safety outcome is inferred.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0024": {
+      "disposition": "NEW",
+      "semanticKey": "fermented-food-tasting",
+      "englishName": "Fermented-food tasting",
+      "definition": "Taste fermented foods and exchange observations.",
+      "type": "A",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:ferment-something",
+        "oz:od:70040000000000000"
+      ],
+      "reason": "Tasting and discussion differ from the verified ferment-something production activity; source health assertions are excluded.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0025": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:barter-exchange",
+      "reason": "Exact barter identity covers the documented reciprocal seed/cutting exchange; farming context remains explicit."
+    },
+    "CO-E2-0026": {
+      "disposition": "NEW",
+      "semanticKey": "plant-based-art-pigments",
+      "englishName": "Plant-based art pigments",
+      "definition": "Explore art materials made with botanical color.",
+      "type": "A",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50010700000000000",
+        "oz:od:90030000000000000"
+      ],
+      "reason": "Same proposed pigment-making semantic identity as Mexico; a separate local contribution supported by the Rionegro workshop.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0027": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50010303000000000",
+      "reason": "The verified Graphic Design identity supports this civic image-making application; neighborhood anti-stigma intent remains source context."
+    },
+    "CO-E2-0028": {
+      "disposition": "NEW",
+      "semanticKey": "rural-youth-solidarity-economies",
+      "englishName": "Rural youth solidarity economies",
+      "definition": "Explore community economic projects across rural territories.",
+      "type": "A",
+      "groupId": "l2:work-money:business-enterprise",
+      "existingIdsReviewed": [
+        "oz:od:60110100000000000",
+        "oz:od:75010601001000000"
+      ],
+      "reason": "The documented Northern Cauca youth exchange concerns collective territorial economies, beyond individual entrepreneurship.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "CO-E2-0029": {
+      "disposition": "RELATED",
+      "reason": "Keep this distinctive community expression of gender dialogue; do not mint an identity for every facilitation material."
+    },
+    "PE-E2-0001": {
+      "disposition": "REUSE",
+      "id": "oz:mc:30570ed50bbd4753311c",
+      "reason": "Verified Assertive definition directly covers clear, confident expression of wants and boundaries; no new identity is necessary."
+    },
+    "PE-E2-0002": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:75090000000000000",
+      "reason": "The verified Politics identity includes debate, opinions and learning, covering the documented public-affairs discussion."
+    },
+    "PE-E2-0003": {
+      "disposition": "RELATED",
+      "reason": "Retain this locally documented historical focus as related theatre-learning context rather than a new national copy of theatre."
+    },
+    "PE-E2-0004": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:make-a-short-film",
+      "reason": "The existing filmmaking activity covers the documented phone-based youth expression; equipment is context."
+    },
+    "PE-E2-0005": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50080800000000000",
+      "reason": "The source supports interpreting dramatic text but not necessarily reading aloud. Place under verified Theater rather than inventing an aloud requirement."
+    },
+    "PE-E2-0006": {
+      "disposition": "RELATED",
+      "reason": "A meaningful actor-training context of contemporary dance, not a separate dance identity."
+    },
+    "PE-E2-0007": {
+      "disposition": "RELATED",
+      "reason": "Historical learning contributes context to rock interest without treating every course title as a new genre."
+    },
+    "PE-E2-0008": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:50080100000000000",
+      "reason": "The verified Circus Arts identity covers this documented student learning practice."
+    },
+    "PE-E2-0009": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:try-pottery",
+      "reason": "The existing pottery activity covers the concrete craft; Supe/Caral inspiration remains explicit evidence context."
+    },
+    "PE-E2-0010": {
+      "disposition": "NEW",
+      "semanticKey": "heritage-inspired-musical-revival",
+      "englishName": "Heritage-inspired musical revival",
+      "definition": "Explore shared music inspired by archaeological knowledge.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50050100000000000",
+        "oz:od:40070806007002000"
+      ],
+      "reason": "A contemporary reconstruction/revival practice differs from simply listening to traditional music; no unchanged ancient lineage is asserted.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0011": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:90030100000000000",
+      "reason": "Basketry covers this coastal plant-fiber craft; distinct junco context is retained rather than conflated with Amazonian chambira."
+    },
+    "PE-E2-0012": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:share-a-cultural-tradition",
+      "reason": "Exact activity reuse for documented transmission with local artisans, shared with the Brazilian apprenticeship contribution."
+    },
+    "PE-E2-0013": {
+      "disposition": "NEW",
+      "semanticKey": "kene-inspired-ceramics",
+      "englishName": "Kené-inspired ceramics",
+      "definition": "Explore kené-inspired designs through contemporary useful ceramics.",
+      "type": "A",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50011002000000000",
+        "oz:activity:try-pottery"
+      ],
+      "reason": "This named design tradition and contemporary co-creation context carry meaning beyond general pottery; affiliation is not inferred.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0014": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:venture-idea-collaboration",
+      "reason": "The existing venture-idea collaboration identity covers this documented artisan-incubator expression; no income outcome promised."
+    },
+    "PE-E2-0015": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:find-a-peer-support-circle",
+      "reason": "The verified peer-support-circle activity covers student accompaniment; transition into university is its local expression."
+    },
+    "PE-E2-0016": {
+      "disposition": "NEW",
+      "semanticKey": "home-place-story-sharing",
+      "englishName": "Home-place story sharing",
+      "definition": "Connect through stories of places people come from.",
+      "type": "A",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:tell-a-family-story",
+        "oz:activity:meet-other-newcomers"
+      ],
+      "reason": "Recognition of origins in a new urban/campus setting is a distinct conversation focus, without assigning migration status.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0017": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:meet-other-newcomers",
+      "reason": "The verified newcomer-meeting activity covers finding social connection in a newly inhabited city."
+    },
+    "PE-E2-0018": {
+      "disposition": "NEW",
+      "semanticKey": "respectful-digital-communication",
+      "englishName": "Respectful digital communication",
+      "definition": "Reflect on boundaries and respectful online interaction.",
+      "type": "A",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75110202000000000",
+        "oz:mc:41492e54849b2bca0f7a"
+      ],
+      "reason": "Respectful digital relationships are a specific interpersonal practice; general online relationships do not express this learning aim.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0019": {
+      "disposition": "PLACEMENT",
+      "id": "oz:od:75070410004000000",
+      "reason": "The verified Sexual harassment subject supports help, experience and expertise roles. Place this documented digital prevention and awareness context under that identity; no new harassment identity or prevalence claim is needed."
+    },
+    "PE-E2-0020": {
+      "disposition": "PLACEMENT",
+      "id": "oz:activity:find-a-peer-support-circle",
+      "reason": "A life-project circle is a supported local form of peer support; its aspirational focus does not require another canonical circle identity."
+    },
+    "PE-E2-0021": {
+      "disposition": "RELATED",
+      "reason": "Retain the reflective component of the life-project circle without splitting each area of life into another topic."
+    },
+    "PE-E2-0022": {
+      "disposition": "NEW",
+      "semanticKey": "masculinities-dialogue",
+      "englishName": "Masculinities dialogue",
+      "definition": "Discuss changing expectations of men and masculinity.",
+      "type": "A",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:60110600000000000",
+        "oz:od:50090703000000000"
+      ],
+      "reason": "Masculinity is the documented subject of inquiry; this does not infer participants’ gender or beliefs.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0023": {
+      "disposition": "PLACEMENT",
+      "id": "oz:mc:5ed9ef7976fd59b075d5",
+      "reason": "Gentle vulnerability provides the existing capacity to show oneself sincerely; masculinity expectations remain a documented discussion context."
+    },
+    "PE-E2-0024": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:media-literacy-community",
+      "reason": "The existing media-literacy identity covers this precise local content-analysis expression."
+    },
+    "PE-E2-0025": {
+      "disposition": "PLACEMENT",
+      "id": "oz:concept:film-conversation",
+      "reason": "Canonical film conversation covers the documented collective interpretation format; no new course-specific identity is needed."
+    },
+    "PE-E2-0026": {
+      "disposition": "NEW",
+      "semanticKey": "caporales-dancing",
+      "englishName": "Caporales dancing",
+      "definition": "Learn caporales and share group dance practice.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000"
+      ],
+      "reason": "A named dance tradition is narrower than generic social or folk dancing; local Peruvian participation does not assert exclusive origin.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0027": {
+      "disposition": "NEW",
+      "semanticKey": "morenada-dancing",
+      "englishName": "Morenada dancing",
+      "definition": "Practice morenada with fellow dancers.",
+      "type": "A",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000"
+      ],
+      "reason": "Morenada is a distinct named dance; preserve its local participation without national-origin claims.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ]
+    },
+    "PE-E2-0028": {
+      "disposition": "REUSE",
+      "id": "oz:concept:podcast-creation",
+      "reason": "Verified podcast-creation reuse for the municipal participatory offering."
+    },
+    "PE-E2-0029": {
+      "disposition": "NEW",
+      "semanticKey": "radio-announcing-practice",
+      "englishName": "Radio announcing practice",
+      "definition": "Develop spoken presentation for audio programs.",
+      "type": "A",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40090000000000000",
+        "oz:od:40090806000000000"
+      ],
+      "reason": "Announcing is a performance skill distinct from producing an entire radio program or informal conversation.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:making-radio-programs"
+      ]
+    }
+  }
+}

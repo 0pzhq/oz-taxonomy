@@ -37,7 +37,7 @@ def main(candidate, baseline, www, report_path):
             if not path.is_file():
                 continue
             relative = path.relative_to(baseline / 'public')
-            if '/objects/' in relative.as_posix() or '/manifests/' in relative.as_posix():
+            if any(part in relative.as_posix() for part in ('/objects/', '/manifests/', '/releases/')):
                 assert (candidate / 'public' / relative).read_bytes() == path.read_bytes(), str(relative)
                 preserved.append(relative.as_posix())
         result['preservedImmutableFiles'] = preserved

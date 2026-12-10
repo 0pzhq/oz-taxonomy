@@ -18,7 +18,9 @@ sys.path.insert(0, str(ROOT/'tools'))
 from manufacture_catalogs import read_sources, selectable
 from import_research import META, save
 
-PUBLISHED = '2026-12-10T18:00:00Z'
+EDITION_PATH = HERE / 'edition.json'
+EDITION = json.loads(EDITION_PATH.read_text()) if EDITION_PATH.exists() else {}
+PUBLISHED = EDITION.get('publishedAt', '2026-12-10T18:00:00Z')
 COUNTRY_COPY = {
  'KR':'한국의 오늘을 살아가는 관심사, 관계와 함께하는 경험을 발견해 보세요.',
  'IL':'תחומי עניין, קשרים וחוויות משותפות בחיי היום־יום בישראל.',
@@ -41,7 +43,7 @@ def main():
     sources, indexes, manifest, manifest_sha = read_sources(ROOT)
     master = {lang:{i['id']:i for i in edition['items']} for lang,edition in sources['MASTER'].items()}
     baseline = json.loads((HERE/'baseline/korea.v1.json').read_text())
-    governance = json.loads((HERE/'baseline/canonical-additions.json').read_text())
+    governance = json.loads((HERE / EDITION.get('governanceBaseline', 'baseline/canonical-additions.json')).read_text())
     governed = {i['id']:copy.deepcopy(i) for i in governance['concepts']}
     old_governed = set(governed)
     decisions = json.loads((HERE/'decisions.json').read_text())
@@ -181,14 +183,16 @@ def main():
                  'name':{'en':name,locale:native_name},
                  'description':{'en':f'Contemporary interests, relationships and shared experiences in {name.title()}.',locale:COUNTRY_COPY[code]},
                  'countryCodes':[code],'languages':['en',locale],
-                 'release':'OZ-CATALOG-003-'+code+'-v'+('2' if code=='KR' else '1'),
+                 'release':EDITION.get('countryReleases', {}).get(code, 'OZ-CATALOG-003-'+code+'-v'+('2' if code=='KR' else '1')),
                  'publishedAt':PUBLISHED,'releaseStatus':'SOURCE_QUALIFIED_CANDIDATE',
                  'masterBaseline':copy.deepcopy(baseline['masterBaseline']),
                  'review':{'sourceResearch':'COMPLETED_FOR_RECORDED_COVERAGE','canonicalCollisionCheck':'COMPLETED',
                            'editorialSemanticReview':'COMPLETED_BY_AGENT','nativeHumanReview':'NOT_PERFORMED',
                            'outstandingItems':['Native human tone, usage, ambiguity and regional applicability review remains outstanding.',
                                                'Final rights/publication review remains outstanding; only factual labels and original prose are included.',
-                                               'Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage.']},
+                                               ('Research coverage remains below the 500–1,000 contribution ambition; see the source register and dimension coverage.'
+                                                if len(data['candidates']) + len(data.get('rejectedDeferred', [])) < 500 else
+                                                'The recorded contribution count meets the lower research ambition; coverage remains bounded by the examined sources and is not nationally representative.')]},
                  'rights':copy.deepcopy(baseline['rights']),
                  'sources':list(source_map.values()),'items':list(records.values())}
         countries[code]=country

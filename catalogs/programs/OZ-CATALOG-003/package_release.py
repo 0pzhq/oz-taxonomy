@@ -24,6 +24,7 @@ import zipfile
 
 sys.dont_write_bytecode = True
 PROGRAM = "OZ-CATALOG-003"
+DELIVERY = PROGRAM
 PROGRAM_PATH = Path("catalogs/programs") / PROGRAM
 ROOT = Path(__file__).resolve().parents[3]
 COUNTRIES = ("KR", "IL", "JP", "IN", "DE", "FR", "BR", "AR", "MX", "IT", "CO", "PE")
@@ -134,7 +135,7 @@ class Package:
     def embed_inventory(self):
         rows = self.inventory()
         self.generated("PACKAGE-INVENTORY.json", pretty({
-            "program": PROGRAM, "artifactKind": self.kind, "country": self.country,
+            "program": PROGRAM, "delivery": DELIVERY, "artifactKind": self.kind, "country": self.country,
             "publicationKind": "review-candidate", "fileCount": len(rows),
             "bytes": sum(row["bytes"] for row in rows),
             "inventoryExcludes": ["PACKAGE-INVENTORY.json", "SHA256SUMS.txt"], "files": rows}))
@@ -227,7 +228,7 @@ def overlay_package(candidate, baseline):
     for entry in old_registry["catalogs"]:
         if entry["type"] in ("mainstream", "anything"):
             require(entries[entry["id"]] == entry, "Existing global registry entry changed")
-    package = Package(PROGRAM + "-catalogs-only-overlay.zip", "catalogs-only-deployment-overlay")
+    package = Package(DELIVERY + "-catalogs-only-overlay.zip", "catalogs-only-deployment-overlay")
     for name, value in old.items():
         package.add(name, value)
     changed_aliases, retained = [], []
@@ -323,7 +324,7 @@ def landing(title, links, notice):
 
 
 def shared_readme(dependency_info, preservation):
-    return f"""# {PROGRAM} · Offline research and manufacturing archive
+    return f"""# {DELIVERY} · Offline research and manufacturing archive
 
 Open `index.html`, then the twelve-country dashboard. Search and editorial review work offline.
 External publisher links require internet access. Source evidence records bounded factual research
@@ -373,7 +374,7 @@ No Client deployment overlay is required by this catalog delivery.
 
 ## Deployment and independent country bundles
 
-The separate `{PROGRAM}-catalogs-only-overlay.zip` contains only `catalogs/**`,
+The separate `{DELIVERY}-catalogs-only-overlay.zip` contains only `catalogs/**`,
 relative to the existing website output root, with no `public/` wrapper.
 It preserves {preservation['baselineImmutableFilesPreserved']} earlier immutable resource files
 and all prior catalog identities. It updates the combined registry and current pointers to the
@@ -396,7 +397,7 @@ and SHA-256 inventories identify every delivered byte. No current clock time is 
 
 
 def country_readme(country, source):
-    return f"""# {PROGRAM} · {country} independent candidate bundle
+    return f"""# {DELIVERY} · {country} independent candidate bundle
 
 Open `index.html` for the searchable native/English report. This bundle contains
 {len(source['items'])} selectable catalog Topics in the recorded locales, the actual independently
@@ -406,7 +407,7 @@ Technical, rights, and native-human-review status are reported separately in `QU
 No approval is implied by this archive.
 
 This small ZIP is not a self-contained manufacturing environment. Reproduction requires the
-matching `{PROGRAM}-offline-research-manufacturing.zip`, which supplies the pinned MASTER and
+matching `{DELIVERY}-offline-research-manufacturing.zip`, which supplies the pinned MASTER and
 MAINSTREAM JSON/gzip inputs, shared governance, factory, schemas and tests. Extract that shared
 archive and run from its `oz-taxonomy` directory into a new, empty output directory:
 
@@ -442,7 +443,7 @@ def assemble(args):
             require(codes[0] not in sources, "More than one compiled source for a country")
             sources[codes[0]] = (path, data)
     require(set(sources) == set(COUNTRIES), "Twelve compiled country sources are required")
-    shared = Package(PROGRAM + "-offline-research-manufacturing.zip", "shared-offline-research-manufacturing")
+    shared = Package(DELIVERY + "-offline-research-manufacturing.zip", "shared-offline-research-manufacturing")
     for name, value in dependencies.items():
         shared.add("oz-taxonomy/" + name, value)
     factory = ["tools/manufacture_catalogs.py", "tools/manufacture_regions.py", "tools/validate_catalogs.py",
@@ -473,7 +474,7 @@ def assemble(args):
     packages = [overlay, shared]
     for country in COUNTRIES:
         path, source = sources[country]
-        package = Package(PROGRAM + "-" + country + "-candidate.zip", "country-artifacts-and-source", country)
+        package = Package(DELIVERY + "-" + country + "-candidate.zip", "country-artifacts-and-source", country)
         add_tree(package, builds[country], "artifacts/")
         add_tree(shared, builds[country], "artifacts/countries/" + country + "/")
         relative = path.relative_to(repo).as_posix()
@@ -485,7 +486,7 @@ def assemble(args):
                  "reports/countries/" + country + "/", suffixes=TEXT_SUFFIXES)
         package.generated("README.md", country_readme(country, source))
         notice = "Candidate status, native review and rights remain as recorded. Reproduction requires the matching shared offline factory archive."
-        package.generated("index.html", landing(PROGRAM + " · " + country,
+        package.generated("index.html", landing(DELIVERY + " · " + country,
             [("Search native and English concepts", "reports/countries/" + country + "/index.html"),
              ("Bundle instructions", "README.md"), ("Artifact inventory", "artifacts/ARTIFACTS.json")], notice))
         package.generated("reports/index.html", landing(country + " country report",
@@ -493,7 +494,7 @@ def assemble(args):
              ("Bundle instructions", "../README.md")], notice))
         package.embed_inventory()
         packages.append(package)
-    packaging = {"program": PROGRAM, "publicationKind": "review-candidate", "zipTimestamp": "2026-12-10T00:00:00Z",
+    packaging = {"program": PROGRAM, "delivery": DELIVERY, "publicationKind": "review-candidate", "zipTimestamp": "2026-12-10T00:00:00Z",
                  "sourceDependencies": source_info, "baselinePreservation": preservation,
                  "reportConsistencyIssues": issues, "researchExclusions": sorted(exclusions, key=lambda x: x["path"]),
                  "approval": "Packaging changes no technical, native, rights or production approval status",
@@ -503,7 +504,7 @@ def assemble(args):
                              "clientReplay": "Separate pinned Client checkout and Node/browser dependencies"}}
     shared.generated("PACKAGING.json", pretty(packaging))
     shared.generated("README.md", shared_readme(source_info, preservation))
-    shared.generated("index.html", landing(PROGRAM + " · Offline release review",
+    shared.generated("index.html", landing(DELIVERY + " · Offline release review",
         [("Browse twelve country catalogs", "oz-taxonomy/" + (PROGRAM_PATH / "reports/index.html").as_posix()),
          ("Offline reproduction and deployment instructions", "README.md"),
          ("Pinned inputs and preservation evidence", "PACKAGING.json")],
@@ -542,7 +543,7 @@ def write_release(packages, output, packaging):
             write_zip(target, package)
             raw = target.read_bytes()
             rows = package.inventory()
-            receipt = {"program": PROGRAM, "artifactKind": package.kind, "country": package.country,
+            receipt = {"program": PROGRAM, "delivery": DELIVERY, "artifactKind": package.kind, "country": package.country,
                        "publicationKind": "review-candidate", "archive": package.name,
                        "archiveBytes": len(raw), "archiveSha256": sha(raw), "fileCount": len(rows),
                        "uncompressedBytes": sum(row["bytes"] for row in rows), "files": rows}
@@ -561,7 +562,7 @@ def write_release(packages, output, packaging):
         (staging / "FILE-INVENTORY.csv").write_text(table.getvalue(), encoding="utf-8", newline="")
         (staging / "PACKAGING.json").write_bytes(pretty(packaging))
         (staging / "README.md").write_text(
-            "# OZ-CATALOG-003 delivery\n\nAll archives are review candidates. Open the shared offline archive's index.html.\n\n"
+            "# " + DELIVERY + " delivery\n\nAll archives are review candidates. Open the shared offline archive's index.html.\n\n"
             "The catalogs-only overlay contains only catalogs/ files, with no public/ wrapper; merge it additively into the existing website output root.\n"
             "Small country bundles require the matching shared offline archive for factory reproduction.\n"
             "Production deployment remains founder-owned. See each archive's README and the recorded qualification reports.\n\n"
@@ -569,7 +570,7 @@ def write_release(packages, output, packaging):
             encoding="utf-8")
         delivered = [{"path": path.name, "bytes": path.stat().st_size, "sha256": sha(path.read_bytes())}
                      for path in sorted(staging.iterdir()) if path.is_file()]
-        (staging / "ARTIFACTS.json").write_bytes(pretty({"program": PROGRAM, "publicationKind": "review-candidate",
+        (staging / "ARTIFACTS.json").write_bytes(pretty({"program": PROGRAM, "delivery": DELIVERY, "publicationKind": "review-candidate",
             "archives": receipts, "files": delivered, "inventoryExcludes": ["ARTIFACTS.json", "SHA256SUMS.txt"]}))
         (staging / "SHA256SUMS.txt").write_text("".join(sha(path.read_bytes()) + "  " + path.name + "\n"
             for path in sorted(staging.iterdir()) if path.is_file()), encoding="utf-8")
@@ -579,6 +580,7 @@ def write_release(packages, output, packaging):
 
 
 def main():
+    global DELIVERY
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-root", type=Path, default=ROOT)
     parser.add_argument("--candidate-build-dir", type=Path, required=True)
@@ -587,11 +589,14 @@ def main():
     parser.add_argument("--baseline-build-dir", type=Path,
                         help="Earlier publication whose immutable files and catalog identities must be preserved")
     parser.add_argument("--research-dir", type=Path, help="Original asia/europe_israel/latin_america workstream data")
+    parser.add_argument("--delivery-label", default=PROGRAM, help="Distinct edition label for archive names")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--plan", action="store_true", help="Inspect archive membership without writing archives")
     mode.add_argument("--frozen", action="store_true", help="Confirm final source/report/artifact freeze and write archives")
     args = parser.parse_args()
     try:
+        require(re.fullmatch(r'OZ-CATALOG-003(?:-[A-Z0-9]+)?', args.delivery_label), "Invalid delivery label")
+        DELIVERY = args.delivery_label
         packages, packaging = assemble(args)
         if args.plan:
             result = {"mode": "plan-only", "archiveCount": len(packages),

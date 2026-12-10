@@ -16,8 +16,8 @@
     "en",
     "es"
   ],
-  "release": "OZ-CATALOG-003-CO-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-CO-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -886,6 +886,171 @@
       "examinedUnitType": null,
       "candidateConceptsDiscovered": 3,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "CO-E2-CREA",
+      "country": "CO",
+      "title": "Crear videojuegos y hacer cine: Bogotá abre talleres gratuitos",
+      "url": "https://www.idartes.gov.co/es/noticias/crear-videojuegos-y-hacer-cine-bogota-abre-talleres-gratuitos",
+      "publisher": "Instituto Distrital de las Artes — Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05-29",
+      "retrievalRefs": [
+        "turn212443649view1",
+        "turn301380084view2"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Bosa San Pablo cohort ages 18–25; La Pepita 12–17; Roma 7–12; La Campiña 10–16. These are offerings, not attendance claims.",
+      "evidenceSummary": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "CO-E2-MEDIALAB",
+      "country": "CO",
+      "title": "Temporada imágenes y sonidos experimentales: saberes, oficios y tecnologías del común",
+      "url": "https://www.idartes.gov.co/es/noticias/la-cinemateca-de-bogota-presenta-la-temporada-imagenes-y-sonidos-experimentales-saberes",
+      "publisher": "Idartes · Cinemateca de Bogotá",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-08-24",
+      "retrievalRefs": [
+        "turn735715976view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "CO-E2-SENSAR",
+      "country": "CO",
+      "title": "SENSAR / TESELAR — Laboratorio de contra-mapeo y visualización, sonificación de datos geográficos",
+      "url": "https://invitaciones.scrd.gov.co/verInvitacion/1168",
+      "publisher": "Secretaría de Cultura, Recreación y Deporte / Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-30",
+      "retrievalRefs": [
+        "turn735715976view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A bounded adult experimental arts laboratory. Technical names do not imply broad uptake or permission to access private systems.",
+      "evidenceSummary": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "CO-E2-ARTSCIENCE",
+      "country": "CO",
+      "title": "Arte, Ciencia y Tecnología",
+      "url": "https://www.idartes.gov.co/es/lineas-estrategicas/arte-ciencia-tecnologia",
+      "publisher": "Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn502451089view2",
+        "turn301380084view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Living institutional overview mixes 2023–2024 history and ongoing programs; no claim every example occurred in 2026.",
+      "evidenceSummary": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "CO-E2-PLATOHEDRO",
+      "country": "CO",
+      "title": "Platohedro — Buen Vivir, Buen Conocer",
+      "url": "https://platohedro.org/",
+      "publisher": "Platohedro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn512178320view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public program and residency descriptions, retrieval lines 44–86 and 109–183; Medellín community organization.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Provider self-description. Projected counters and testimonials are excluded as outcome evidence.",
+      "evidenceSummary": "The organization describes shared creative facilities, arts residencies and community technology learning.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "CO-E2-BAZAR",
+      "country": "CO",
+      "title": "Programación de espacios — Bazar de la Confianza 2026",
+      "url": "https://www.confiar.coop/bazar-de-la-confianza-medellin/programacion/espacios/",
+      "publisher": "Confiar Cooperativa Financiera / Fundación Confiar",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn512178320view0",
+        "turn511943097view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Unverified health claims in the program are excluded; source proves announced activities and their named community contexts only.",
+      "evidenceSummary": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "candidateConceptsDiscovered": 8
     }
   ],
   "items": [
@@ -4035,7 +4200,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "CO-ECONOMIA24"
+        "CO-ECONOMIA24",
+        "CO-E2-BAZAR"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 5,
@@ -4045,20 +4211,24 @@
           "name": "Barter exchange",
           "description": "Exchange work, materials or skills without money.",
           "aliases": [
-            "Creative barter"
+            "Creative barter",
+            "Seed and cutting exchange"
           ],
           "searchKeywords": [
-            "Creative barter"
+            "Creative barter",
+            "Seed and cutting exchange"
           ]
         },
         "es": {
           "name": "Trueque creativo",
           "description": "Intercambiar trabajo, materiales o saberes sin dinero.",
           "aliases": [
-            "cambalache"
+            "cambalache",
+            "Trueque de semillas y esquejes"
           ],
           "searchKeywords": [
             "Trueque creativo",
+            "Trueque de semillas y esquejes",
             "cambalache"
           ]
         }
@@ -4917,6 +5087,1193 @@
           ],
           "searchKeywords": [
             "Velas en cerámica"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60040602000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Design — All topics > Science and Education > Engineering > Electronics > Design",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Devices & Emerging Tech",
+      "groupId": "l2:technology:devices-emerging-tech",
+      "existingIdsReviewed": [
+        "oz:od:60040602000000000"
+      ],
+      "mappingReason": "Electronic Design supplies the existing canonical subject for exploratory construction; cacharreo retains the local creative register.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "answers"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Design",
+          "description": "Explore artistic ideas by experimenting with electronic objects.",
+          "aliases": [
+            "Creative electronic tinkering"
+          ],
+          "searchKeywords": [
+            "Creative electronic tinkering"
+          ]
+        },
+        "es": {
+          "name": "Diseño",
+          "description": "Explorar ideas artísticas experimentando con objetos electrónicos.",
+          "aliases": [
+            "Cacharreo electrónico creativo"
+          ],
+          "searchKeywords": [
+            "Cacharreo electrónico creativo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:hack-a-musical-instrument",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Hack a Musical Instrument — Technology → Devices & Emerging Tech → Hack a Musical Instrument",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Devices & Emerging Tech",
+      "groupId": "l2:technology:devices-emerging-tech",
+      "existingIdsReviewed": [
+        "oz:activity:hack-a-musical-instrument"
+      ],
+      "mappingReason": "The existing musical-instrument hacking activity accommodates experimental sound-producing objects; do not mint a second making identity.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "exploring",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Hack a Musical Instrument",
+          "description": "Build objects whose sounds become creative material.",
+          "aliases": [
+            "Sounding-object making"
+          ],
+          "searchKeywords": [
+            "Sounding-object making"
+          ]
+        },
+        "es": {
+          "name": "Modificar creativamente un instrumento musical",
+          "description": "Construir objetos cuyos sonidos se convierten en material creativo.",
+          "aliases": [
+            "Construcción de objetos sonoros"
+          ],
+          "searchKeywords": [
+            "Construcción de objetos sonoros"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080705000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Set Design — All topics > Arts and Humanities > Performing Arts > Theatrical Arts > Set Design",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080705000000000"
+      ],
+      "mappingReason": "The verified Set Design identity covers constructing screen sets and props; cardboard is a material choice.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Set Design",
+          "description": "Make simple props and sets for screen projects.",
+          "aliases": [
+            "Cardboard screen props"
+          ],
+          "searchKeywords": [
+            "Cardboard screen props"
+          ]
+        },
+        "es": {
+          "name": "Escenografía",
+          "description": "Crear utilería y escenarios sencillos para proyectos audiovisuales.",
+          "aliases": [
+            "Escenarios y utilería de cartón"
+          ],
+          "searchKeywords": [
+            "Escenarios y utilería de cartón"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20060402000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Animation — All topics > Computers and Internet > Multimedia and Design > Graphics and 3D > Animation",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20060402000000000"
+      ],
+      "mappingReason": "Verified animation identity covers the named digital practice; the childhood cohort is kept in evidence scope.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Animation",
+          "description": "Create animated images in a shared digital workshop.",
+          "aliases": [
+            "Digital animation making"
+          ],
+          "searchKeywords": [
+            "Digital animation making"
+          ]
+        },
+        "es": {
+          "name": "Animación",
+          "description": "Crear imágenes animadas en un taller digital compartido.",
+          "aliases": [
+            "Creación de animación digital"
+          ],
+          "searchKeywords": [
+            "Creación de animación digital"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60040605000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Repair — All topics > Science and Education > Engineering > Electronics > Repair",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Devices & Emerging Tech",
+      "groupId": "l2:technology:devices-emerging-tech",
+      "existingIdsReviewed": [
+        "oz:od:60040605000000000"
+      ],
+      "mappingReason": "The verified Electronics > Repair identity covers the material practice; audiovisual sustainability is documented context.",
+      "roleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "answers",
+        "looking-for",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "localized": {
+        "en": {
+          "name": "Repair",
+          "description": "Repair and reuse equipment for creative audiovisual work.",
+          "aliases": [
+            "Audiovisual equipment repair"
+          ],
+          "searchKeywords": [
+            "Audiovisual equipment repair"
+          ]
+        },
+        "es": {
+          "name": "Reparación",
+          "description": "Reparar y reutilizar equipos para la creación audiovisual.",
+          "aliases": [
+            "Reparación de equipos audiovisuales"
+          ],
+          "searchKeywords": [
+            "Reparación de equipos audiovisuales"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:living-community-archives",
+      "type": "A",
+      "englishName": "Living community archives",
+      "canonicalDefinition": "Keep shared creative knowledge available for reuse and reinterpretation.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50050200000000000",
+        "oz:od:50070802000000000"
+      ],
+      "mappingReason": "Maintaining a reusable community archive differs from making a single memory artwork or viewing historical archives.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Living community archives",
+          "description": "Keep shared creative knowledge available for reuse and reinterpretation.",
+          "aliases": [],
+          "searchKeywords": [
+            "Living community archives"
+          ]
+        },
+        "es": {
+          "name": "Archivos comunitarios vivos",
+          "description": "Mantener saberes creativos compartidos disponibles para reutilizar y reinterpretar.",
+          "aliases": [],
+          "searchKeywords": [
+            "Archivos comunitarios vivos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:low-tech-digital-craft",
+      "type": "A",
+      "englishName": "Low-tech digital craft",
+      "canonicalDefinition": "Combine handcraft, accessible electronics and open digital tools.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000",
+        "oz:od:60040602000000000",
+        "oz:od:20070000000000000"
+      ],
+      "mappingReason": "The hybrid material/digital practice is explicitly named and not reducible to separate generic craft or programming categories.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Low-tech digital craft",
+          "description": "Combine handcraft, accessible electronics and open digital tools.",
+          "aliases": [],
+          "searchKeywords": [
+            "Low-tech digital craft"
+          ]
+        },
+        "es": {
+          "name": "Artesanía digital de baja tecnología",
+          "description": "Combinar artesanía, electrónica accesible y herramientas digitales abiertas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Artesanía digital de baja tecnología"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:critical-countermapping",
+      "type": "A",
+      "englishName": "Critical counter-mapping",
+      "canonicalDefinition": "Create maps that express lived relationships with places.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50040000000000000",
+        "oz:od:50010303000000000"
+      ],
+      "mappingReason": "Participatory counter-mapping deliberately questions representational choices; it is more than generic map use or geographic browsing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Critical counter-mapping",
+          "description": "Create maps that express lived relationships with places.",
+          "aliases": [],
+          "searchKeywords": [
+            "Critical counter-mapping"
+          ]
+        },
+        "es": {
+          "name": "Contramapeo crítico",
+          "description": "Crear mapas que expresen relaciones vividas con los lugares.",
+          "aliases": [],
+          "searchKeywords": [
+            "Contramapeo crítico"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:geographic-data-sonification",
+      "type": "A",
+      "englishName": "Geographic data sonification",
+      "canonicalDefinition": "Turn place-based measurements into audible compositions.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070506000000000",
+        "oz:od:20060000000000000"
+      ],
+      "mappingReason": "A specific data-to-sound creative method, distinct from recording ambient sound or generic music production.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Geographic data sonification",
+          "description": "Turn place-based measurements into audible compositions.",
+          "aliases": [],
+          "searchKeywords": [
+            "Geographic data sonification"
+          ]
+        },
+        "es": {
+          "name": "Sonificación de datos geográficos",
+          "description": "Convertir mediciones del territorio en composiciones audibles.",
+          "aliases": [],
+          "searchKeywords": [
+            "Sonificación de datos geográficos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-data-autonomy",
+      "type": "A",
+      "englishName": "Community data autonomy",
+      "canonicalDefinition": "Discuss how communities collect and represent their own information.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:20070801000000000",
+        "oz:od:75070300000000000"
+      ],
+      "mappingReason": "Control over local measurement and representation is the explicit participatory question, beyond general digital literacy.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "localized": {
+        "en": {
+          "name": "Community data autonomy",
+          "description": "Discuss how communities collect and represent their own information.",
+          "aliases": [],
+          "searchKeywords": [
+            "Community data autonomy"
+          ]
+        },
+        "es": {
+          "name": "Autonomía comunitaria sobre los datos",
+          "description": "Conversar sobre cómo las comunidades recopilan y representan sus datos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Autonomía comunitaria sobre los datos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:media-archaeology-dialogue",
+      "type": "A",
+      "englishName": "Media archaeology dialogue",
+      "canonicalDefinition": "Explore the histories and assumptions embedded in media technologies.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ],
+      "mappingReason": "This critical history-of-media practice is not equivalent to learning to use software or a generic museum visit.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "localized": {
+        "en": {
+          "name": "Media archaeology dialogue",
+          "description": "Explore the histories and assumptions embedded in media technologies.",
+          "aliases": [],
+          "searchKeywords": [
+            "Media archaeology dialogue"
+          ]
+        },
+        "es": {
+          "name": "Diálogos de arqueología de los medios",
+          "description": "Explorar historias y supuestos presentes en las tecnologías mediáticas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Diálogos de arqueología de los medios"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:ancestral-knowledge-and-technology-dialogue",
+      "type": "A",
+      "englishName": "Ancestral knowledge and technology dialogue",
+      "canonicalDefinition": "Discuss technology through different inherited systems of knowledge.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ],
+      "mappingReason": "The source identifies the relation between knowledge traditions and technology as a substantive inquiry, without endorsing medical claims.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "localized": {
+        "en": {
+          "name": "Ancestral knowledge and technology dialogue",
+          "description": "Discuss technology through different inherited systems of knowledge.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ancestral knowledge and technology dialogue"
+          ]
+        },
+        "es": {
+          "name": "Diálogos entre ancestralidad y tecnología",
+          "description": "Conversar sobre tecnología desde distintos saberes heredados.",
+          "aliases": [],
+          "searchKeywords": [
+            "Diálogos entre ancestralidad y tecnología"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fulldome-audiovisual-art",
+      "type": "A",
+      "englishName": "Fulldome audiovisual art",
+      "canonicalDefinition": "Explore immersive sound and images in a dome format.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010006000000",
+        "oz:od:20060411000000000"
+      ],
+      "mappingReason": "A spatial production and exhibition format distinct from ordinary video art or a two-dimensional screen.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Fulldome audiovisual art",
+          "description": "Explore immersive sound and images in a dome format.",
+          "aliases": [],
+          "searchKeywords": [
+            "Fulldome audiovisual art"
+          ]
+        },
+        "es": {
+          "name": "Arte audiovisual para domo",
+          "description": "Explorar sonido e imágenes inmersivas en formato de domo.",
+          "aliases": [],
+          "searchKeywords": [
+            "Arte audiovisual para domo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mixed-reality-art-making",
+      "type": "A",
+      "englishName": "Mixed-reality art making",
+      "canonicalDefinition": "Experiment artistically with virtual and physical environments together.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:20060411000000000",
+        "oz:od:50011010006000000",
+        "oz:activity:try-virtual-reality-together"
+      ],
+      "mappingReason": "The documented creative use of mixed realities is broader than virtual-reality viewing and distinct from a social VR outing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Mixed-reality art making",
+          "description": "Experiment artistically with virtual and physical environments together.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mixed-reality art making"
+          ]
+        },
+        "es": {
+          "name": "Creación artística con realidades mixtas",
+          "description": "Experimentar artísticamente con entornos virtuales y físicos combinados.",
+          "aliases": [],
+          "searchKeywords": [
+            "Creación artística con realidades mixtas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:making-radio-programs",
+      "type": "I",
+      "englishName": "Making radio programs",
+      "canonicalDefinition": "Making radio programs: Produce a radio program.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed making radio programs describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Making radio programs",
+          "description": "Produce audio programs for online listening.",
+          "aliases": [
+            "Internet radio making"
+          ],
+          "searchKeywords": [
+            "Internet radio making"
+          ]
+        },
+        "es": {
+          "name": "Creación de radio por internet",
+          "description": "Producir programas sonoros para escuchar en internet.",
+          "aliases": [],
+          "searchKeywords": [
+            "Creación de radio por internet"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-workshop",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Workshop — Making & Repair → Make & Build → Share a Workshop",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop"
+      ],
+      "mappingReason": "The verified Share a Workshop activity covers shared making space and tools; community access is the documented local context.",
+      "roleHints": [
+        "offering",
+        "looking-for",
+        "collaborating",
+        "creating",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-PLATOHEDRO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Workshop",
+          "description": "Share tools and space while developing creative projects.",
+          "aliases": [
+            "Community makerspace participation"
+          ],
+          "searchKeywords": [
+            "Community makerspace participation"
+          ]
+        },
+        "es": {
+          "name": "Compartir un taller",
+          "description": "Compartir herramientas y espacios al desarrollar proyectos creativos.",
+          "aliases": [
+            "Participación en laboratorios creativos comunitarios"
+          ],
+          "searchKeywords": [
+            "Participación en laboratorios creativos comunitarios"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-art-residencies",
+      "type": "A",
+      "englishName": "Community art residencies",
+      "canonicalDefinition": "Develop art while exchanging knowledge with a host community.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:od:50010000000000000"
+      ],
+      "mappingReason": "A sustained hosted creative exchange differs from an ordinary travel outing or a one-day arts workshop.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-PLATOHEDRO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Community art residencies",
+          "description": "Develop art while exchanging knowledge with a host community.",
+          "aliases": [],
+          "searchKeywords": [
+            "Community art residencies"
+          ]
+        },
+        "es": {
+          "name": "Residencias artísticas en comunidad",
+          "description": "Desarrollar arte intercambiando saberes con una comunidad anfitriona.",
+          "aliases": [],
+          "searchKeywords": [
+            "Residencias artísticas en comunidad"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:food-heritage-dialogue",
+      "type": "A",
+      "englishName": "Food heritage dialogue",
+      "canonicalDefinition": "Discuss the shared histories behind familiar dishes.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040000000000000",
+        "oz:activity:share-a-cultural-tradition"
+      ],
+      "mappingReason": "Discussion of culinary ownership and transmission is a social practice beyond cooking a recipe.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "localized": {
+        "en": {
+          "name": "Food heritage dialogue",
+          "description": "Discuss the shared histories behind familiar dishes.",
+          "aliases": [],
+          "searchKeywords": [
+            "Food heritage dialogue"
+          ]
+        },
+        "es": {
+          "name": "Conversaciones sobre patrimonio alimentario",
+          "description": "Conversar sobre las historias compartidas detrás de los platos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Conversaciones sobre patrimonio alimentario"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:food-scrap-seasoning-making",
+      "type": "A",
+      "englishName": "Food-scrap seasoning making",
+      "canonicalDefinition": "Turn suitable kitchen leftovers into creative seasonings.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000",
+        "oz:activity:try-a-zero-waste-week"
+      ],
+      "mappingReason": "A concrete food-reuse craft documented at a community event; no health or food-safety outcome is inferred.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "localized": {
+        "en": {
+          "name": "Food-scrap seasoning making",
+          "description": "Turn suitable kitchen leftovers into creative seasonings.",
+          "aliases": [],
+          "searchKeywords": [
+            "Food-scrap seasoning making"
+          ]
+        },
+        "es": {
+          "name": "Condimentos con aprovechamiento de sobrantes",
+          "description": "Transformar sobrantes adecuados de cocina en condimentos creativos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Condimentos con aprovechamiento de sobrantes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fermented-food-tasting",
+      "type": "A",
+      "englishName": "Fermented-food tasting",
+      "canonicalDefinition": "Taste fermented foods and exchange observations.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:dining-drinks",
+      "existingIdsReviewed": [
+        "oz:activity:ferment-something",
+        "oz:od:70040000000000000"
+      ],
+      "mappingReason": "Tasting and discussion differ from the verified ferment-something production activity; source health assertions are excluded.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Dining & Drinks",
+      "localized": {
+        "en": {
+          "name": "Fermented-food tasting",
+          "description": "Taste fermented foods and exchange observations.",
+          "aliases": [],
+          "searchKeywords": [
+            "Fermented-food tasting"
+          ]
+        },
+        "es": {
+          "name": "Cata de fermentos",
+          "description": "Probar alimentos fermentados e intercambiar impresiones.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cata de fermentos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:plant-based-art-pigments",
+      "type": "A",
+      "englishName": "Plant-based art pigments",
+      "canonicalDefinition": "Preparing and using plant-derived pigments as materials for visual art.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50010700000000000",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Plant-based art pigments",
+          "description": "Explore art materials made with botanical color.",
+          "aliases": [],
+          "searchKeywords": [
+            "Plant-based art pigments"
+          ]
+        },
+        "es": {
+          "name": "Tintas botánicas",
+          "description": "Explorar materiales artísticos realizados con colores botánicos.",
+          "aliases": [],
+          "searchKeywords": [
+            "Tintas botánicas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010303000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Graphic Design — All topics > Arts and Humanities > Art > Design > Graphic Design",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010303000000000"
+      ],
+      "mappingReason": "The verified Graphic Design identity supports this civic image-making application; neighborhood anti-stigma intent remains source context.",
+      "roleHints": [
+        "creating",
+        "expertise",
+        "expressing",
+        "learning",
+        "collaborating",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Graphic Design",
+          "description": "Create images challenging stereotypes about young neighborhoods.",
+          "aliases": [
+            "Anti-stigma sticker art"
+          ],
+          "searchKeywords": [
+            "Anti-stigma sticker art"
+          ]
+        },
+        "es": {
+          "name": "Diseño gráfico",
+          "description": "Crear imágenes que cuestionen estereotipos sobre jóvenes y barrios.",
+          "aliases": [
+            "Stickers contra el estigma barrial"
+          ],
+          "searchKeywords": [
+            "Stickers contra el estigma barrial"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:rural-youth-solidarity-economies",
+      "type": "A",
+      "englishName": "Rural youth solidarity economies",
+      "canonicalDefinition": "Explore community economic projects across rural territories.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:business-enterprise",
+      "existingIdsReviewed": [
+        "oz:od:60110100000000000",
+        "oz:od:75010601001000000"
+      ],
+      "mappingReason": "The documented Northern Cauca youth exchange concerns collective territorial economies, beyond individual entrepreneurship.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Business & Enterprise",
+      "localized": {
+        "en": {
+          "name": "Rural youth solidarity economies",
+          "description": "Explore community economic projects across rural territories.",
+          "aliases": [],
+          "searchKeywords": [
+            "Rural youth solidarity economies"
+          ]
+        },
+        "es": {
+          "name": "Economías solidarias de juventudes rurales",
+          "description": "Explorar proyectos económicos comunitarios entre territorios rurales.",
+          "aliases": [],
+          "searchKeywords": [
+            "Economías solidarias de juventudes rurales"
           ]
         }
       },

@@ -1,0 +1,1394 @@
+{
+  "schema": "oz.catalog003.research-additions.v1",
+  "country": "IT",
+  "nativeLocale": "it",
+  "researchDate": "2026-12-10",
+  "baselineCommit": "1bc217f998c96738829e67a88eded90098b1a333",
+  "sources": [
+    {
+      "id": "IT-E2-S001",
+      "country": "IT",
+      "url": "https://portale.arci.it/attivazioniculturali/30701/",
+      "title": "Workshop argilla e pannello collettivo",
+      "publisher": "ARCI Tambourine APS",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn209610587view5"
+      ],
+      "actualCoverage": "Workshop description, lines 15–28, selected shared tile panel and handmade gift practices.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A forthcoming Seregno workshop on 12 December 2026; evidence of advertised practice, not attendance.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IT-E2-S002",
+      "country": "IT",
+      "url": "https://makerfairerome.eu/en/editions/edition-2026/events/?bb=146",
+      "title": "Build the rocket's brain",
+      "publisher": "Maker Faire Rome",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn588544270view3"
+      ],
+      "actualCoverage": "Archived hands-on microcontroller and sensor workshop addressing model avionics and block programming.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Maker Faire Rome 2026 archived public maker workshop, 23–25 October; no attendance or engineering-safety claim.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S003",
+      "country": "IT",
+      "url": "https://portale.arci.it/attivazioniculturali/31079/",
+      "title": "Passeggiate, persone e immaginari",
+      "publisher": "ARCI / Solo Cose Belle APS",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view4",
+        "turn411672339view1"
+      ],
+      "actualCoverage": "Two walks collect observations, stories and wishes for a future cultural centre design process.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Ivrea participatory urban walks advertised for 12 December 2026 by Solo Cose Belle APS; local planning contribution.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S004",
+      "country": "IT",
+      "url": "https://portale.arci.it/attivazioniculturali/30807/",
+      "title": "Mirari: poesia performativa e musica",
+      "publisher": "ARCI / Associazione La Freccia APS",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view5",
+        "turn411672339view2"
+      ],
+      "actualCoverage": "Performance combining introspective poetry, music and stage presence.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Milan ARCI public performance advertised for 11 December 2026; evidence supports an audience interest, not an attendee workshop.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S005",
+      "country": "IT",
+      "url": "https://makerfairerome.eu/edizioni/edizione-2026/eventi/?bb=241",
+      "title": "Costruisci e programma il tuo robot",
+      "publisher": "Maker Faire Rome",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn294241890view0"
+      ],
+      "actualCoverage": "Participants assemble an educational robot and explore movement and programming.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S006",
+      "country": "IT",
+      "url": "https://makerfairerome.eu/en/editions/edition-2026/events/?bb=168",
+      "title": "When Music, AI and Visuals Play Together",
+      "publisher": "Maker Faire Rome",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn294241890view1"
+      ],
+      "actualCoverage": "Participants build an audio-reactive prototype with Raspberry Pi, audio interface and LEDs.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S007",
+      "country": "IT",
+      "url": "https://makerfairerome.eu/en/editions/edition-2026/events/?bb=253",
+      "title": "Drive an antweight robot",
+      "publisher": "Maker Faire Rome",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn294241890view2"
+      ],
+      "actualCoverage": "Visitors drive small competition robots against one another in a dedicated arena.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S008",
+      "country": "IT",
+      "url": "https://makerfairerome.eu/en/editions/edition-2026/events/?bb=190",
+      "title": "Storymaker AI",
+      "publisher": "Maker Faire Rome",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn294241890view3"
+      ],
+      "actualCoverage": "Workshop combines an existing story, AI-generated media and multimedia ebook creation.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S009",
+      "country": "IT",
+      "url": "https://lucca2026.luccacomicsandgames.com/it/news/quando-il-cosplay-diventa-arte",
+      "title": "Quando il Cosplay diventa arte",
+      "publisher": "Lucca Comics & Games",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn257856848view1"
+      ],
+      "actualCoverage": "Selected explicit communities and participatory forms: Harry Potter, Tolkien, Assassin’s Creed, Fairy Tail, Dragon Ball, One Piece, Final Fantasy, Marvel, Dylan Dog and zombie walks.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "candidateConceptsDiscovered": 10
+    },
+    {
+      "id": "IT-E2-S010",
+      "country": "IT",
+      "url": "https://www.tavolatonda.org/index.php?catid=2&id=168&lang=it&option=com_eventbooking&view=event",
+      "title": "Ballettu dei Peloritani",
+      "publisher": "ARCI Tavola Tonda",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847search3"
+      ],
+      "actualCoverage": "Workshop centres Peloritani partner dance, rhythmic steps and interaction within a dance circle.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S011",
+      "country": "IT",
+      "url": "https://www.tavolatonda.org/index.php?catid=2&id=169&lang=it&option=com_eventbooking&view=event",
+      "title": "Danza di Radice: Pizzica Pizzica",
+      "publisher": "ARCI Tavola Tonda",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847search4"
+      ],
+      "actualCoverage": "Workshop explores pizzica pizzica across domestic, ritual, revival and creative settings.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IT-E2-S012",
+      "country": "IT",
+      "url": "https://www.tavolatonda.org/index.php?catid=2&id=173&lang=it&option=com_eventbooking&view=event",
+      "title": "Frame Drum HERstories",
+      "publisher": "ARCI Tavola Tonda",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847search5"
+      ],
+      "actualCoverage": "Multidisciplinary workshop joins frame drum, bodily rhythm and the Montemarano tarantella, reflecting on changeable community roles.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IT-E2-S013",
+      "country": "IT",
+      "url": "https://portale.arci.it/attivazioniculturali/28883/",
+      "title": "Tango Comunità",
+      "publisher": "ARCI / The Act",
+      "language": "it",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847search6"
+      ],
+      "actualCoverage": "Open social evening welcomes dancers, first-timers and people joining for music, readings or company without a partner requirement.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Rome community tango evening listed for 17 October 2026 by The Act on the ARCI public portal.",
+      "candidateConceptsDiscovered": 1
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "IT-E2-0001",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "collective-ceramic-panel",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Collective ceramic panels",
+          "description": "Join individual ceramic tiles into a shared artwork.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Pannello ceramico collettivo",
+          "description": "Unire mattonelle create individualmente in un’opera comune.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        18,
+        20,
+        24
+      ],
+      "usageContext": "A local ARCI workshop brings individual making into a shared club artwork.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly describes making personal objects and combining participants’ tiles into one panel.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50011002000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "A shared ceramic panel is a collective project context within ceramic craft; separate tile objects are not new identities.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "IT-E2-0002",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "handmade-ceramic-gifts",
+      "conceptType": "A",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Handmade ceramic gifts",
+          "description": "Make personal clay objects to give to someone.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Regali in ceramica fatti a mano",
+          "description": "Creare piccoli oggetti in argilla da regalare.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        18
+      ],
+      "usageContext": "A local ARCI workshop brings individual making into a shared club artwork.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly describes making personal objects and combining participants’ tiles into one panel.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:activity:make-a-gift-by-hand",
+      "expansionEdition": "E2",
+      "mappingRationale": "Ceramic gifts are a material-specific expression of the existing handmade-gift activity.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "IT-E2-0003",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "maker-avionics",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Maker avionics",
+          "description": "Explore onboard sensors and telemetry in an educational electronics workshop.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Avionica per maker",
+          "description": "Esplorare sensori di bordo e telemetria in un laboratorio didattico di elettronica.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "Maker Faire Rome 2026 archived public maker workshop, 23–25 October; no attendance or engineering-safety claim.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The workshop programme explicitly offers assembling and programming a sensor-based avionics demonstration.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:60040100000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Educational avionics prototyping is a hands-on learning context within Aeronautical Engineering; the source does not claim that participants build launch systems.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "IT-E2-0004",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "participatory-neighbourhood-walk",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Participatory neighbourhood walk",
+          "description": "Walk through a neighbourhood and share ideas for its cultural future.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Passeggiata urbana partecipativa",
+          "description": "Attraversare un quartiere e condividere idee per il suo futuro culturale.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        13,
+        20,
+        24
+      ],
+      "usageContext": "Ivrea participatory urban walks advertised for 12 December 2026 by Solo Cose Belle APS; local planning contribution.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The activity explicitly links walking, shared observations and a collective account for cultural-space design.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The process explicitly connects an urban walk with collaborative place planning; ordinary volunteering or memory collection does not fully identify it.",
+      "proposedGroupId": "l2:community-causes:community-belonging"
+    },
+    {
+      "candidateId": "IT-E2-0005",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "poetry-and-music-performance",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Poetry and music performance",
+          "description": "Discover performances that bring spoken poetry and music together.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Poesia e musica dal vivo",
+          "description": "Scoprire spettacoli che uniscono poesia recitata e musica.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        6,
+        9,
+        13,
+        18
+      ],
+      "usageContext": "Milan ARCI public performance advertised for 11 December 2026; evidence supports an audience interest, not an attendee workshop.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme describes a poetry-and-music performance.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070700000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "A live performance combining poetry and music provides a contemporary audience context within Poetry; the source does not offer audience performance instruction.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "IT-E2-0006",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "robot-building",
+      "conceptType": "A",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "IT-E2-S005"
+      ],
+      "localized": {
+        "en": {
+          "name": "Build a robot",
+          "description": "Assemble and programme an educational robot with other makers.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Costruire un robot",
+          "description": "Assemblare e programmare un robot didattico insieme ad altri maker.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme offers beginner robot assembly and coding.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:activity:build-a-robot",
+      "expansionEdition": "E2",
+      "mappingRationale": "The public beginner activity assembles and programs a robot, matching the existing activity.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "IT-E2-0007",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "audio-reactive-visual-making",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S006"
+      ],
+      "localized": {
+        "en": {
+          "name": "Audio-reactive visual making",
+          "description": "Build visual effects that respond to music through code and electronics.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Creare visual reattivi al suono",
+          "description": "Creare effetti visivi che reagiscono alla musica attraverso codice ed elettronica.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The workshop joins hardware assembly, sound capture and reactive visual effects.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Reactive visual creation is distinct from static graphic design and managing live sound; the workshop explicitly joins audio input and programmed light output.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "IT-E2-0008",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "robot-combat-sport",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S007"
+      ],
+      "localized": {
+        "en": {
+          "name": "Robot combat sport",
+          "description": "Try controlled matches between small competition robots.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Combattimento sportivo tra robot",
+          "description": "Provare incontri controllati fra piccoli robot da competizione.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        10,
+        19
+      ],
+      "usageContext": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The activity describes gamepad-controlled antweight robot matches.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Competing with a provided robot is not equivalent to assembling one or studying robotics; the source documents an arena-based play format.",
+      "proposedGroupId": "l2:games-hobbies:games-play"
+    },
+    {
+      "candidateId": "IT-E2-0009",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "ai-assisted-multimedia-storytelling",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S008"
+      ],
+      "localized": {
+        "en": {
+          "name": "AI-assisted multimedia storytelling",
+          "description": "Combine stories, images and music in an AI-assisted multimedia project.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Narrazione multimediale con IA",
+          "description": "Unire storie, immagini e musica in un progetto multimediale assistito dall’IA.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        10,
+        16,
+        18
+      ],
+      "usageContext": "Maker Faire Rome October 2026 archived workshop; evidence concerns the advertised hands-on activity, not outcomes or attendance.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly offers AI-assisted interactive storytelling and ebook creation.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The workshop supports a multimedia authorship format; creative writing or AI as broad subjects do not fully describe the activity.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "IT-E2-0010",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "harry-potter-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Harry Potter fandom",
+          "description": "Meet other fans of the wizarding stories.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Harry Potter",
+          "description": "Incontrare altri appassionati delle storie del mondo magico.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:concept:harry-potter-fandom",
+      "expansionEdition": "E2",
+      "mappingRationale": "Lucca adds an Italian public-parade context to the existing fictional-world fandom.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0011",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "tolkien-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Tolkien fandom",
+          "description": "Share enthusiasm for Tolkien’s fictional worlds.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Tolkien",
+          "description": "Condividere la passione per i mondi narrativi di Tolkien.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070510001019000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The Tolkien literary-fantasy author branch supports shared Middle-earth enthusiasm; the constructed-language Tolkien branch would be too narrow.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0012",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "assassins-creed-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Assassin’s Creed fandom",
+          "description": "Gather with fans of the Assassin’s Creed games.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Assassin’s Creed",
+          "description": "Ritrovarsi fra appassionati dei giochi di Assassin’s Creed.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The official programme names a specific game-franchise community; generic console platforms and all-fandom community do not identify it.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0013",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "fairy-tail-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fairy Tail fandom",
+          "description": "Share Fairy Tail fandom through community gatherings.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Fairy Tail",
+          "description": "Condividere la passione per Fairy Tail nei raduni.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The source names a specific manga/anime community, not a generic comics or anime synonym.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0014",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "dragon-ball-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Dragon Ball fandom",
+          "description": "Meet others through shared Dragon Ball fandom.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Dragon Ball",
+          "description": "Incontrarsi attraverso la passione per Dragon Ball.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:concept:dragon-ball-fandom",
+      "expansionEdition": "E2",
+      "mappingRationale": "The named Italian anniversary gathering matches the existing Dragon Ball community meaning.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0015",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "one-piece-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "One Piece fandom",
+          "description": "Join a community celebrating One Piece.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di One Piece",
+          "description": "Partecipare a una comunità dedicata a One Piece.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:concept:one-piece-fandom",
+      "expansionEdition": "E2",
+      "mappingRationale": "The named public One Piece parade adds an Italian participation context without a translation duplicate.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0016",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "final-fantasy-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Final Fantasy fandom",
+          "description": "Share stories, characters and creativity around Final Fantasy.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Final Fantasy",
+          "description": "Condividere storie, personaggi e creatività intorno a Final Fantasy.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40040910006000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The series-wide existing video-game identity accommodates a fan gathering; one title or the RPG genre branch is not required.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0017",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "marvel-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Marvel fandom",
+          "description": "Meet fans of Marvel characters and stories.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom Marvel",
+          "description": "Incontrare appassionati dei personaggi e delle storie Marvel.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40030106000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The existing Marvel fan-sites branch represents the fandom interest; Lucca supplies a contemporary physical gathering context.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0018",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "dylan-dog-fandom",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Dylan Dog fandom",
+          "description": "Share enthusiasm for Dylan Dog’s horror comics.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Fandom di Dylan Dog",
+          "description": "Condividere la passione per i fumetti horror di Dylan Dog.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The anniversary parade establishes a named comic fandom; Comics and literary Horror are broader, differently scoped subjects.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0019",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "zombie-walk",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "IT-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Zombie walk",
+          "description": "Join a public costume procession themed around zombies.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Zombie walk",
+          "description": "Partecipare a una sfilata pubblica in costume a tema zombie.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        9,
+        13
+      ],
+      "usageContext": "Lucca Comics & Games 2026 official overview names specific Italian fan communities and their public parades; no estimate of fandom size.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The official programme names a public themed gathering or parade for this fan community.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The source documents a participatory procession format, not a general costume interest or a medical/violence activity.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "IT-E2-0020",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "peloritani-ballettu",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Peloritani ballettu",
+          "description": "Explore partner dance and rhythmic interaction in the Peloritani tradition.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Ballettu dei Peloritani",
+          "description": "Esplorare la danza di coppia e l’interazione ritmica nella tradizione dei Peloritani.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The current workshop explicitly teaches this named regional dance practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50080204000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The workshop contributes a precisely attributed Sicilian partner-dance tradition within Folk Dance.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "IT-E2-0021",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "pizzica-dancing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Pizzica dancing",
+          "description": "Share movement and rhythmic exchange through pizzica dancing.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Pizzica pizzica",
+          "description": "Condividere movimento e scambio ritmico attraverso la pizzica pizzica.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme discusses and practises a specific named southern dance form.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50080204000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Pizzica is a named southern Italian dance tradition with current workshop evidence; use the existing Folk Dance identity and retain the term as contextual expression.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "IT-E2-0022",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "montemarano-tarantella",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S012"
+      ],
+      "localized": {
+        "en": {
+          "name": "Montemarano tarantella",
+          "description": "Explore collective movement and rhythm through the Montemarano tarantella.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Tarantella montemaranese",
+          "description": "Esplorare movimento collettivo e ritmo attraverso la tarantella montemaranese.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "This workshop joins a named regional dance with embodied percussion.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50080204000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source contributes a named Montemarano collective-rhythm practice within Folk Dance; ritual role descriptions are context, not new user Roles.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "IT-E2-0023",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "frame-drumming",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S012"
+      ],
+      "localized": {
+        "en": {
+          "name": "Frame drumming",
+          "description": "Explore rhythm and movement with a frame drum.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Tamburo a cornice",
+          "description": "Esplorare ritmo e movimento con il tamburo a cornice.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "ARCI Tavola Tonda public September 2026 workshop programme in Sicily. Regional dance traditions are evidenced through contemporary participation, not national ownership claims.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "This workshop joins a named regional dance with embodied percussion.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40070501000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Frame-drum practice is a named instrument context within Drums and Percussion; it does not duplicate a separate event date.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "IT-E2-0024",
+      "country": "IT",
+      "nativeLocale": "it",
+      "semanticKey": "tango-community-evening",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "IT-E2-S013"
+      ],
+      "localized": {
+        "en": {
+          "name": "Tango community evening",
+          "description": "Meet people through tango, music and shared conversation.",
+          "aliases": []
+        },
+        "it": {
+          "name": "Serata di tango comunitario",
+          "description": "Incontrare persone attraverso tango, musica e conversazione.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        9,
+        13,
+        18
+      ],
+      "usageContext": "Rome community tango evening listed for 17 October 2026 by The Act on the ARCI public portal.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "IT"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The event describes tango as an inclusive social gathering with multiple forms of participation.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50080202007000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source supports a social entry into Tango that also welcomes listeners and beginners; no dance proficiency or partner requirement is inferred.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "newCandidateContributions": 24,
+    "baselineContributions": 104,
+    "combinedContributionsBeforeCentralGovernance": 128,
+    "sourcesIdentified": 13,
+    "sourcesExamined": 13,
+    "dimensionsWithContributions": [
+      1,
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      16,
+      18,
+      19,
+      20,
+      24
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not an ID quota.",
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "New contributions are selected, source-supported cultural and participation contexts. Source inventories, audience sizes and class sessions are not counted as concepts. Existing baseline meanings are excluded from this addition set.",
+    "limits": [
+      "Local programme evidence establishes availability or a documented practice; it does not establish national prevalence or actual attendance.",
+      "Current advertised future programmes are identified as such in source coverage.",
+      "No private profiles, chats, full publisher articles or media are redistributed.",
+      "Central semantic review, native human review and publication review remain separate."
+    ]
+  }
+}

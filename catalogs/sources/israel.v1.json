@@ -16,8 +16,8 @@
     "en",
     "he"
   ],
-  "release": "OZ-CATALOG-003-IL-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-IL-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -856,6 +856,614 @@
       "examined": false,
       "candidateConceptsDiscovered": 0,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "IL-E2-S001",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/12399/סדנת_סומינגאשי_-_ציור_דיו_יפני_על_מים",
+      "title": "סדנת סומינגאשי",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view0"
+      ],
+      "actualCoverage": "Practical paper marbling using ink floated on water; workshop advertised for 18 December 2026.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult workshop, advertised for December 2026; local availability, not attendance or national prevalence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S002",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/12400/סדנת_סומי־אה_(Sumi-E)_%7C_ציור_בדיו_יפני",
+      "title": "סדנת סומי־אה",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view1"
+      ],
+      "actualCoverage": "English-language adult ink-painting workshop advertised for 23 December 2026.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult workshop, advertised for December 2026; local availability, not attendance or national prevalence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S003",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/12469/סדנת_רקמה_על_צילום",
+      "title": "סדנת רקמה על צילום",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view2"
+      ],
+      "actualCoverage": "Participants embroider personal printed photographs; scheduled 15 January 2027.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult workshops advertised for January–February 2027; evidence is programme availability.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S004",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/11672/סדנת_קומיקו_-_בניית_דוגמאות_עץ_בשיטה_יפנית_מסורתית",
+      "title": "סדנת קומיקו",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view3",
+        "turn411672339view0"
+      ],
+      "actualCoverage": "Kumiko wooden pattern workshop advertised for 26 February 2027, using fitted thin wooden pieces.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult workshops advertised for January–February 2027; evidence is programme availability.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S005",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-19.HTM",
+      "title": "מפגש OLUF",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn141388975view7",
+        "turn411672339view4"
+      ],
+      "actualCoverage": "Public meeting explicitly welcomes English-speaking Orthodox women fans, including non-members of its Facebook group.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public fandom meeting; English-speaking Orthodox women community context. No inference of any individual’s religion or identity.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S006",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/11892/סדנת_קוקדמה_וצמחי_האוויר",
+      "title": "סדנת קוקדמה וצמחי האוויר",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn445346324view0"
+      ],
+      "actualCoverage": "A 19 March 2027 workshop offers kokedama with air plants; the stated audience is age 12 and above.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult craft programmes advertised for 2026–2027. These are local cultural opportunities, not nationwide prevalence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S007",
+      "country": "IL",
+      "url": "https://www.tmja.org.il/קורסים/12461/סדנת_אמנות_הבושם",
+      "title": "סדנת אמנות הבושם",
+      "publisher": "Tikotin Museum of Japanese Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn445346324view2"
+      ],
+      "actualCoverage": "29 January 2027 adult workshop explains scent notes and individual perfume blending.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult craft programmes advertised for 2026–2027. These are local cultural opportunities, not nationwide prevalence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S008",
+      "country": "IL",
+      "url": "https://www.hma.org.il/קורסים/12493/סדנת_רישום_בחשיכה_%7C_בהנחיית_שלו_גיל",
+      "title": "סדנת רישום בחשיכה",
+      "publisher": "Haifa Museum of Art",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn445346324view3"
+      ],
+      "actualCoverage": "28 January 2027 after-hours adult drawing session explores museum works through light and shade.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult craft programmes advertised for 2026–2027. These are local cultural opportunities, not nationwide prevalence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S009",
+      "country": "IL",
+      "url": "https://www.shm.org.il/קורסים/9249/הרמן_שטרוק:_בית_לאמנות_ההדפס",
+      "title": "בית לאמנות ההדפס",
+      "publisher": "Hermann Struck Museum",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn323369350view0"
+      ],
+      "actualCoverage": "Adult workshops list etching, linocut, screen printing, ecological binding and Japanese binding, including family or friends sessions.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa museum adult craft programmes advertised for 2026–2027. These are local cultural opportunities, not nationwide prevalence.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "IL-E2-S010",
+      "country": "IL",
+      "url": "https://www.student.co.il/sports",
+      "title": "נבחרות הספורט",
+      "publisher": "Tel Aviv University Student Association",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn880701583view0",
+        "turn445346324view5",
+        "turn323369350view1"
+      ],
+      "actualCoverage": "Selected student teams examined: basketball, chess, table tennis, frisbee, navigation, climbing and footvolley.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Tel Aviv University student association public team programme; admission and participation conditions vary by sport. No general-access or national prevalence claim.",
+      "candidateConceptsDiscovered": 7
+    },
+    {
+      "id": "IL-E2-S011",
+      "country": "IL",
+      "url": "https://www.blt.inz.org.il/page.php?type=hugim",
+      "title": "חוגים 2026–2027",
+      "publisher": "Beit Halochem Tel Aviv",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn445346324view4",
+        "turn323369350view2",
+        "turn294241890view5"
+      ],
+      "actualCoverage": "Selected programme entries examined for adaptive sport and community art: wheelchair tennis/basketball, goalball, para rowing, sea kayaking, bridge, stone and wire sculpture, glass fusing.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Beit Halochem Tel Aviv 2026–2027 member programme. Disability-specific activities reflect published group provision; no individual disability inference or medical-benefit claim.",
+      "candidateConceptsDiscovered": 9
+    },
+    {
+      "id": "IL-E2-S012",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-10.HTM",
+      "title": "אופטימיות היא מרד, תקווה היא פאנק",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view0"
+      ],
+      "actualCoverage": "Public lecture discusses hopepunk as a literary subgenre and its relevance to local readers.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S013",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-44.HTM",
+      "title": "מפגש קהילת הקוסמיר",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view1"
+      ],
+      "actualCoverage": "The programme documents the annual public gathering of Cosmere readers.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S014",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-90.HTM",
+      "title": "מפגש אנימטורים",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view2"
+      ],
+      "actualCoverage": "Public meetup welcomes animation students, industry participants and amateurs to exchange tips.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S015",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDE-117.HTM",
+      "title": "הנחמה שבאימה",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view3"
+      ],
+      "actualCoverage": "Lecture discusses the named cozy-horror subgenre and reader responses; no therapeutic claim.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S016",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDE-168.HTM",
+      "title": "פני עטלף",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view4"
+      ],
+      "actualCoverage": "Public workshop explicitly introduces face painting through a bat-themed example; the example is not a separate concept.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S017",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDE-192.HTM",
+      "title": "מסיבת התה של אליס",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view5"
+      ],
+      "actualCoverage": "Alice-themed tea gathering joins literary discussion, aesthetics and social conversation.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S018",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-36.HTM",
+      "title": "חילופי קוד ורב־לשוניות",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view6"
+      ],
+      "actualCoverage": "Lecture analyses code-switching in speculative literature and compares it with multilingual speech.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S019",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDE-208.HTM",
+      "title": "לימוד Flesh and Blood",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn290775245view7"
+      ],
+      "actualCoverage": "Beginner event offers rules explanation and a first game of the named strategic card game.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S020",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-74.HTM",
+      "title": "פודקאסט לייב ספרותי",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn148410292view1",
+        "turn290775245view8"
+      ],
+      "actualCoverage": "Public event gathers four literary podcasters for a live discussion of fantasy writers and reading.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S021",
+      "country": "IL",
+      "url": "https://iconfestival.org.il/Program/icon2026/INDEX-7.HTM",
+      "title": "תקצירי אייקון: מפגשי קהילה",
+      "publisher": "Icon Festival",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn938731542view4",
+        "turn148410292view7"
+      ],
+      "actualCoverage": "Selected public meetings: Mermaid Melody singalong/screening, StarKid musical fandom and the Israeli furry community.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Icon 2026 public event archive, Tel Aviv. Each record evidences a local cultural discussion or participation format; no fan-population or national-prevalence inference.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "IL-E2-S022",
+      "country": "IL",
+      "url": "https://www.haifahag.com/EventDetalis.aspx?CategoryItemId=7&EventItemId=1632",
+      "title": "רקמה פלסטינית מסורתית",
+      "publisher": "Haifa Holiday of Holidays",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn140373860view2"
+      ],
+      "actualCoverage": "Bilingual tatreez workshop connects embroidery patterns, cultural identity and intergenerational stories.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Haifa Holiday of Holidays programme advertises a Hebrew-Arabic Palestinian embroidery workshop in December 2026; cultural attribution follows the source.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IL-E2-S023",
+      "country": "IL",
+      "url": "https://hamiffal.com/project/קורסים-בסטודיו/",
+      "title": "קורסים בסטודיו",
+      "publisher": "HaMiffal",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn140373860view0"
+      ],
+      "actualCoverage": "Selected advertised workshops cover botanical printing, making lamps from objects, letterpress and upcycling.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "HaMiffal Jerusalem public artist-studio workshops advertised for November 2026–January 2027; repeated dates are one contribution.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "IL-E2-S024",
+      "country": "IL",
+      "url": "https://www.tel-aviv.gov.il/Residents/Environment/Pages/MuniSustainabilityCenter.aspx?IccID=267",
+      "title": "מרכז קיימות עירוני",
+      "publisher": "Tel Aviv-Yafo Municipality",
+      "language": "he",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn140373860view3"
+      ],
+      "actualCoverage": "Selected public descriptions: library of things, older-adult volunteer repair/reuse of games and books, and recycled-material theatre.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Tel Aviv municipal sustainability centre describes specific community sharing and volunteer practices; no participation totals or environmental benefit estimates.",
+      "candidateConceptsDiscovered": 3
     }
   ],
   "items": [
@@ -3194,7 +3802,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "IL07"
+        "IL07",
+        "IL-E2-S002"
       ],
       "localized": {
         "en": {
@@ -3202,10 +3811,12 @@
           "description": "Turn a T-shirt into a surface for personal expression.",
           "aliases": [
             "T-shirt painting",
-            "t-shirt painting"
+            "t-shirt painting",
+            "Sumi-e ink painting"
           ],
           "searchKeywords": [
             "T-shirt painting",
+            "Sumi-e ink painting",
             "t-shirt painting"
           ]
         },
@@ -3215,10 +3826,12 @@
           "aliases": [
             "ציור על חולצות",
             "צביעת חולצות",
-            "חולצה בעיצוב אישי"
+            "חולצה בעיצוב אישי",
+            "ציור סומי־אה"
           ],
           "searchKeywords": [
             "ציור על חולצות",
+            "ציור סומי־אה",
             "צביעת חולצות",
             "חולצה בעיצוב אישי"
           ]
@@ -3671,7 +4284,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "IL10"
+        "IL10",
+        "IL-E2-S023"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 13,
@@ -3682,10 +4296,13 @@
           "description": "Give existing furniture a new use or appearance.",
           "aliases": [
             "Furniture upcycling",
-            "furniture upcycling"
+            "furniture upcycling",
+            "Found-object lighting"
           ],
           "searchKeywords": [
             "Furniture upcycling",
+            "Found-object lighting",
+            "Upcycling",
             "furniture upcycling"
           ]
         },
@@ -3694,10 +4311,14 @@
           "description": "נותנים שימוש ומראה חדש לרהיטים קיימים.",
           "aliases": [
             "DIY לבית",
-            "חידוש רהיטים"
+            "חידוש רהיטים",
+            "גופי תאורה מחפצים",
+            "מחדוש"
           ],
           "searchKeywords": [
             "שדרוג רהיטים",
+            "גופי תאורה מחפצים",
+            "מחדוש",
             "DIY לבית",
             "חידוש רהיטים"
           ]
@@ -5701,7 +6322,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "IL30"
+        "IL30",
+        "IL-E2-S024"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 5,
@@ -5714,11 +6336,13 @@
             "Community swap fair",
             "community swap fair",
             "Community sharing cabinet",
-            "community sharing cabinet"
+            "community sharing cabinet",
+            "Library of things"
           ],
           "searchKeywords": [
             "Community swap fair",
             "Community sharing cabinet",
+            "Library of things",
             "community swap fair",
             "community sharing cabinet"
           ]
@@ -5732,11 +6356,13 @@
             "יריד החלפות",
             "ארון נתינה",
             "ארון קהילתי",
-            "ארון החלפות"
+            "ארון החלפות",
+            "ספריית חפצים"
           ],
           "searchKeywords": [
             "שוק קח־תן",
             "ארון נתינה",
+            "ספריית חפצים",
             "שוק קח תן",
             "קח-תן",
             "יריד החלפות",
@@ -5801,6 +6427,2100 @@
             "החלפת בגדים",
             "סוואפ",
             "מסיבת החלפות"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:printmaking",
+      "type": "I",
+      "englishName": "Printmaking",
+      "canonicalDefinition": "Printmaking: Create images through plates and printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed printmaking describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S001",
+        "IL-E2-S009",
+        "IL-E2-S023"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Printmaking",
+          "description": "Print floating ink patterns onto paper in a Japanese marbling workshop.",
+          "aliases": [
+            "Suminagashi paper marbling",
+            "Etching printmaking",
+            "Linocut printmaking",
+            "Botanical printing",
+            "Letterpress printing"
+          ],
+          "searchKeywords": [
+            "Suminagashi paper marbling",
+            "Etching printmaking",
+            "Linocut printmaking",
+            "Botanical printing",
+            "Letterpress printing"
+          ]
+        },
+        "he": {
+          "name": "סומינגאשי",
+          "description": "יוצרים הדפסי נייר מדיו צף בסדנת מרבלינג יפני.",
+          "aliases": [
+            "יצירת תחריט",
+            "הדפס לינולאום",
+            "הדפס בוטני",
+            "דפוס בלט"
+          ],
+          "searchKeywords": [
+            "סומינגאשי",
+            "יצירת תחריט",
+            "הדפס לינולאום",
+            "הדפס בוטני",
+            "דפוס בלט"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030703000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Embroidery — All topics > Recreation and Travel > Crafts > Needlework > Embroidery",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030703000000000"
+      ],
+      "mappingReason": "Embroidery on photographic paper is a material and memory context of Embroidery.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S003",
+        "IL-E2-S022"
+      ],
+      "localized": {
+        "en": {
+          "name": "Embroidery",
+          "description": "Add stitched colour and texture to a meaningful photograph.",
+          "aliases": [
+            "Photo embroidery",
+            "Palestinian tatreez"
+          ],
+          "searchKeywords": [
+            "Photo embroidery",
+            "Palestinian tatreez"
+          ]
+        },
+        "he": {
+          "name": "רקמה",
+          "description": "מוסיפים צבע ומרקם רקומים לצילום בעל משמעות אישית.",
+          "aliases": [
+            "רקמה על צילום",
+            "רקמה פלסטינית — תטריז"
+          ],
+          "searchKeywords": [
+            "רקמה על צילום",
+            "רקמה פלסטינית — תטריז"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90031000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Woodworking — All topics > Recreation and Travel > Crafts > Woodworking",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90031000000000000"
+      ],
+      "mappingReason": "Fitted wooden lattice patterns provide a Japanese joinery context within Woodworking; no national ownership is implied.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Woodworking",
+          "description": "Assemble delicate wooden patterns using fitted joints.",
+          "aliases": [
+            "Kumiko woodcraft"
+          ],
+          "searchKeywords": [
+            "Kumiko woodcraft"
+          ]
+        },
+        "he": {
+          "name": "עבודות עץ",
+          "description": "מרכיבים דוגמאות עץ עדינות באמצעות חיבורים מדויקים.",
+          "aliases": [
+            "מלאכת עץ בקומיקו"
+          ],
+          "searchKeywords": [
+            "מלאכת עץ בקומיקו"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fandom-community",
+      "type": "I",
+      "englishName": "Fandom communities",
+      "canonicalDefinition": "Social identification and connection through a shared cultural enthusiasm or fictional world, across media and fan practices.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Broad fan pursuits cover more than anime and manga. Reuse the shared fandom-community meaning; retain locally specific otaku communities separately.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S005"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Fandom communities",
+          "description": "Meet other English-speaking Orthodox women through shared fandom.",
+          "aliases": [
+            "Orthodox women fandom community"
+          ],
+          "searchKeywords": [
+            "Orthodox women fandom community"
+          ]
+        },
+        "he": {
+          "name": "קהילת חובבות דתיות דוברות אנגלית",
+          "description": "נפגשות עם נשים דתיות דוברות אנגלית סביב תחומי חובבות משותפים.",
+          "aliases": [],
+          "searchKeywords": [
+            "קהילת חובבות דתיות דוברות אנגלית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:making-kokedama",
+      "type": "I",
+      "englishName": "Making kokedama",
+      "canonicalDefinition": "Making kokedama: Make moss-wrapped plant balls.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed making kokedama describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S006"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Making kokedama",
+          "description": "Create planted moss-ball arrangements in a shared workshop.",
+          "aliases": [
+            "Kokedama making"
+          ],
+          "searchKeywords": [
+            "Kokedama making"
+          ]
+        },
+        "he": {
+          "name": "יצירת קוקדמה",
+          "description": "יוצרים סידורי צמחים בכדורי קוקדמה בסדנה משותפת.",
+          "aliases": [],
+          "searchKeywords": [
+            "יצירת קוקדמה"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:perfume-blending",
+      "type": "A",
+      "englishName": "Perfume blending",
+      "canonicalDefinition": "Composing a personal fragrance by combining aromatic materials and scent notes.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:70020304000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "The source supports a hands-on creative practice; the existing fragrance topic is a shopping and beauty interest.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S007"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Perfume blending",
+          "description": "Compose a personal fragrance by exploring and combining scent notes.",
+          "aliases": [],
+          "searchKeywords": [
+            "Perfume blending"
+          ]
+        },
+        "he": {
+          "name": "רקיחת בושם",
+          "description": "מרכיבים ניחוח אישי באמצעות היכרות ושילוב של תווי ריח.",
+          "aliases": [],
+          "searchKeywords": [
+            "רקיחת בושם"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011004000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drawings — All topics > Arts and Humanities > Art > Visual Arts > Drawings",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "mappingReason": "Drawing after gallery closing offers a specific cultural setting within Drawings; time of day does not create a new art discipline.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S008"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drawings",
+          "description": "Sketch gallery works after hours through changing light and shadow.",
+          "aliases": [
+            "After-hours museum drawing"
+          ],
+          "searchKeywords": [
+            "After-hours museum drawing"
+          ]
+        },
+        "he": {
+          "name": "רישומים",
+          "description": "רושמים יצירות בגלריה בשעות הערב דרך משחקי אור וצל.",
+          "aliases": [
+            "רישום לילי במוזיאון"
+          ],
+          "searchKeywords": [
+            "רישום לילי במוזיאון"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:screen-printing",
+      "type": "I",
+      "englishName": "Screen printing",
+      "canonicalDefinition": "Creating printed images through a prepared screen, including personal projects, collective art and community expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed screen printing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S009"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Screen printing",
+          "description": "Make prints through a screen in a guided workshop.",
+          "aliases": [],
+          "searchKeywords": [
+            "Screen printing"
+          ]
+        },
+        "he": {
+          "name": "הדפס רשת",
+          "description": "יוצרים הדפסים דרך רשת בסדנה מונחית.",
+          "aliases": [],
+          "searchKeywords": [
+            "הדפס רשת"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:experimental-bookbinding",
+      "type": "I",
+      "englishName": "Experimental bookbinding",
+      "canonicalDefinition": "Experimental bookbinding: Invent ways to assemble pages.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed experimental bookbinding describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S009"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Experimental bookbinding",
+          "description": "Explore ecological approaches to binding books.",
+          "aliases": [
+            "Ecological bookbinding"
+          ],
+          "searchKeywords": [
+            "Ecological bookbinding"
+          ]
+        },
+        "he": {
+          "name": "כריכה אקולוגית",
+          "description": "מתנסים בגישות אקולוגיות לכריכת ספרים.",
+          "aliases": [],
+          "searchKeywords": [
+            "כריכה אקולוגית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:japanese-bookbinding",
+      "type": "I",
+      "englishName": "Japanese bookbinding",
+      "canonicalDefinition": "Assembling books using Japanese binding methods.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "The museum names a defined binding tradition; inventing new assembly methods or treating books as artworks is not equivalent.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S009"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Japanese bookbinding",
+          "description": "Explore Japanese binding methods in a museum workshop.",
+          "aliases": [],
+          "searchKeywords": [
+            "Japanese bookbinding"
+          ]
+        },
+        "he": {
+          "name": "כריכה יפנית",
+          "description": "מתנסים בשיטות כריכה יפניות בסדנת מוזיאון.",
+          "aliases": [],
+          "searchKeywords": [
+            "כריכה יפנית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80020000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Basketball — All topics > Sports > Basketball",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80020000000000000"
+      ],
+      "mappingReason": "The student-team evidence supports the existing Basketball sport.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Basketball",
+          "description": "Join shared basketball training and team competition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Basketball"
+          ]
+        },
+        "he": {
+          "name": "כדורסל",
+          "description": "משתתפים באימוני כדורסל משותפים ובתחרות קבוצתית.",
+          "aliases": [],
+          "searchKeywords": [
+            "כדורסל"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040103000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Chess — All topics > Media and Entertainment > Games and Humor > Board Games > Chess",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040103000000000"
+      ],
+      "mappingReason": "A campus chess team is a social and competitive context within board-game Chess, not online computer chess.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Chess",
+          "description": "Meet other chess players through practice and competition.",
+          "aliases": [
+            "Chess club"
+          ],
+          "searchKeywords": [
+            "Chess club"
+          ]
+        },
+        "he": {
+          "name": "שחמט",
+          "description": "פוגשים שחקני שחמט אחרים דרך תרגול ותחרות.",
+          "aliases": [
+            "מועדון שחמט"
+          ],
+          "searchKeywords": [
+            "מועדון שחמט"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090703009000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Table tennis — All topics > Sports > Other Sports > Miscellaneous > S–Z > Table tennis",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703009000000"
+      ],
+      "mappingReason": "The student-team evidence names Table tennis.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Table tennis",
+          "description": "Practise table tennis with a regular group.",
+          "aliases": [],
+          "searchKeywords": [
+            "Table tennis"
+          ]
+        },
+        "he": {
+          "name": "טניס שולחן",
+          "description": "מתרגלים טניס שולחן במסגרת קבוצתית קבועה.",
+          "aliases": [],
+          "searchKeywords": [
+            "טניס שולחן"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090701013000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Frisbee — All topics > Sports > Other Sports > Miscellaneous > A–F > Frisbee",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090701013000000"
+      ],
+      "mappingReason": "The source says a frisbee team without specifying the full ruleset; retain the broader Frisbee identity rather than assuming Ultimate.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "organizing",
+        "learning",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Frisbee",
+          "description": "Train and compete with a student frisbee team.",
+          "aliases": [
+            "Frisbee team play"
+          ],
+          "searchKeywords": [
+            "Frisbee team play"
+          ]
+        },
+        "he": {
+          "name": "פריזבי",
+          "description": "מתאמנים ומתחרים עם נבחרת פריזבי סטודנטיאלית.",
+          "aliases": [
+            "משחק פריזבי קבוצתי"
+          ],
+          "searchKeywords": [
+            "משחק פריזבי קבוצתי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090702008000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Orienteering — All topics > Sports > Other Sports > Miscellaneous > G–R > Orienteering",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090702008000000"
+      ],
+      "mappingReason": "The competitive navigation team matches Orienteering.",
+      "roleHints": [
+        "companionship",
+        "organizing",
+        "looking-for",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Orienteering",
+          "description": "Navigate outdoor courses with a competitive group.",
+          "aliases": [],
+          "searchKeywords": [
+            "Orienteering"
+          ]
+        },
+        "he": {
+          "name": "ניווט ספורטיבי",
+          "description": "מנווטים במסלולי שטח במסגרת קבוצה תחרותית.",
+          "aliases": [],
+          "searchKeywords": [
+            "ניווט ספורטיבי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:climbing",
+      "type": "I",
+      "englishName": "Climbing",
+      "canonicalDefinition": "Climbing: Work on routes and meet climbing partners.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:activity:find-a-workout-buddy"
+      ],
+      "mappingReason": "The Korean source describes indoor gym climbing. Shared climbing covers this practice; outdoor-only climbing would be too narrow.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "localized": {
+        "en": {
+          "name": "Climbing",
+          "description": "Meet experienced climbers through organised team training.",
+          "aliases": [],
+          "searchKeywords": [
+            "Climbing"
+          ]
+        },
+        "he": {
+          "name": "טיפוס",
+          "description": "פוגשים מטפסים מנוסים דרך אימונים קבוצתיים מאורגנים.",
+          "aliases": [],
+          "searchKeywords": [
+            "טיפוס"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:footvolley",
+      "type": "I",
+      "englishName": "Footvolley",
+      "canonicalDefinition": "Playing the net sport footvolley using football-style ball control.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80110000000000000",
+        "oz:od:80090703012000000"
+      ],
+      "mappingReason": "The named university team establishes footvolley as a distinct sport; it is not football or volleyball.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S010"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "localized": {
+        "en": {
+          "name": "Footvolley",
+          "description": "Practise footvolley with other experienced players.",
+          "aliases": [],
+          "searchKeywords": [
+            "Footvolley"
+          ]
+        },
+        "he": {
+          "name": "פוצ׳יוולי",
+          "description": "מתרגלים פוצ׳יוולי עם שחקנים מנוסים נוספים.",
+          "aliases": [],
+          "searchKeywords": [
+            "פוצ׳יוולי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:wheelchair-tennis",
+      "type": "I",
+      "englishName": "Wheelchair tennis",
+      "canonicalDefinition": "Playing tennis using sport wheelchairs and the wheelchair-tennis format.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80120000000000000",
+        "oz:od:75010100000000000"
+      ],
+      "mappingReason": "The source explicitly offers the adaptive sport; general Tennis is broader and a demographic category does not represent the sport.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "localized": {
+        "en": {
+          "name": "Wheelchair tennis",
+          "description": "Play tennis in a wheelchair-sport community.",
+          "aliases": [],
+          "searchKeywords": [
+            "Wheelchair tennis"
+          ]
+        },
+        "he": {
+          "name": "טניס בכיסאות גלגלים",
+          "description": "משחקים טניס במסגרת קהילת ספורט בכיסאות גלגלים.",
+          "aliases": [],
+          "searchKeywords": [
+            "טניס בכיסאות גלגלים"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:wheelchair-basketball",
+      "type": "I",
+      "englishName": "Wheelchair basketball",
+      "canonicalDefinition": "Playing basketball in its sport-wheelchair team format.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80020000000000000",
+        "oz:od:75010100000000000"
+      ],
+      "mappingReason": "The source names a specific adaptive team sport, not simply basketball fans who share a disability.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "localized": {
+        "en": {
+          "name": "Wheelchair basketball",
+          "description": "Train and play basketball with a wheelchair team.",
+          "aliases": [],
+          "searchKeywords": [
+            "Wheelchair basketball"
+          ]
+        },
+        "he": {
+          "name": "כדורסל בכיסאות גלגלים",
+          "description": "מתאמנים ומשחקים כדורסל בנבחרת כיסאות גלגלים.",
+          "aliases": [],
+          "searchKeywords": [
+            "כדורסל בכיסאות גלגלים"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:goalball",
+      "type": "I",
+      "englishName": "Goalball",
+      "canonicalDefinition": "Playing the team sport goalball in an organised recreational or competitive setting.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:75010100000000000",
+        "oz:od:80020000000000000"
+      ],
+      "mappingReason": "Goalball is a named distinct sport; disability categories and other ball sports do not provide an equivalent identity.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "localized": {
+        "en": {
+          "name": "Goalball",
+          "description": "Join a goalball group in an organised sport setting.",
+          "aliases": [],
+          "searchKeywords": [
+            "Goalball"
+          ]
+        },
+        "he": {
+          "name": "כדור שער",
+          "description": "משתתפים בקבוצת כדור שער במסגרת ספורט מאורגנת.",
+          "aliases": [],
+          "searchKeywords": [
+            "כדור שער"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80091104000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Rowing — All topics > Sports > Other Sports > Water Sports > Rowing",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80091104000000000"
+      ],
+      "mappingReason": "The organised para-rowing group is an adaptive competitive expression of Rowing; the access context is preserved without diagnosing participants.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "collaborating",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rowing",
+          "description": "Explore competitive para rowing in a supported club setting.",
+          "aliases": [
+            "Para rowing"
+          ],
+          "searchKeywords": [
+            "Para rowing"
+          ]
+        },
+        "he": {
+          "name": "חתירה",
+          "description": "מתנסים בחתירה פראלימפית תחרותית במסגרת מועדון.",
+          "aliases": [
+            "חתירה פראלימפית"
+          ],
+          "searchKeywords": [
+            "חתירה פראלימפית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:go-kayaking",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Go Kayaking — Nature & Outdoors → Outdoor Activities → Go Kayaking",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:activity:go-kayaking"
+      ],
+      "mappingReason": "The source offers sea-kayak outings; this is a setting-specific expression of the existing kayaking activity.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Go Kayaking",
+          "description": "Paddle sea kayaks with an organised activity group.",
+          "aliases": [
+            "Sea kayaking"
+          ],
+          "searchKeywords": [
+            "Sea kayaking"
+          ]
+        },
+        "he": {
+          "name": "לצאת לשיט קיאקים",
+          "description": "חותרים בקיאקים ימיים בקבוצת פעילות מאורגנת.",
+          "aliases": [
+            "חתירה בקיאק ימי"
+          ],
+          "searchKeywords": [
+            "חתירה בקיאק ימי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040202000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Bridge — All topics > Media and Entertainment > Games and Humor > Card Games > Bridge",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040202000000000"
+      ],
+      "mappingReason": "The club programme names Bridge the card game, not architectural bridges.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Bridge",
+          "description": "Meet other bridge players for regular card play.",
+          "aliases": [],
+          "searchKeywords": [
+            "Bridge"
+          ]
+        },
+        "he": {
+          "name": "ברידג'",
+          "description": "נפגשים עם שחקני ברידג׳ למשחקי קלפים קבועים.",
+          "aliases": [
+            "ברידג׳"
+          ],
+          "searchKeywords": [
+            "ברידג׳"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010907000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Stone — All topics > Arts and Humanities > Art > Sculpture > Stone",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010907000000000"
+      ],
+      "mappingReason": "The source directly matches Stone within the Sculpture branch.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating",
+        "seek-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Stone",
+          "description": "Shape stone in a shared sculpture studio.",
+          "aliases": [
+            "Stone sculpture"
+          ],
+          "searchKeywords": [
+            "Stone sculpture"
+          ]
+        },
+        "he": {
+          "name": "אבן",
+          "description": "מפסלים באבן בסדנת פיסול משותפת.",
+          "aliases": [
+            "פיסול באבן"
+          ],
+          "searchKeywords": [
+            "פיסול באבן"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010902000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Metal — All topics > Arts and Humanities > Art > Sculpture > Metal",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010902000000000"
+      ],
+      "mappingReason": "Wire construction is a technique within Metal sculpture, not industrial metalworking.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating",
+        "seek-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Metal",
+          "description": "Create sculptural forms from metal wire.",
+          "aliases": [
+            "Wire sculpture"
+          ],
+          "searchKeywords": [
+            "Wire sculpture"
+          ]
+        },
+        "he": {
+          "name": "מתכת",
+          "description": "יוצרים צורות פיסוליות מחוטי מתכת.",
+          "aliases": [
+            "פיסול בחוטי מתכת"
+          ],
+          "searchKeywords": [
+            "פיסול בחוטי מתכת"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030801000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Glass — All topics > Recreation and Travel > Crafts > Other Crafts > Glass",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030801000000000"
+      ],
+      "mappingReason": "Fused-glass workshop practice is a concrete expression of the recreational Glass craft identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Glass",
+          "description": "Explore fused-glass art in a guided studio.",
+          "aliases": [
+            "Glass fusing"
+          ],
+          "searchKeywords": [
+            "Glass fusing"
+          ]
+        },
+        "he": {
+          "name": "זכוכית",
+          "description": "מתנסים באמנות זכוכית מותכת בסטודיו מונחה.",
+          "aliases": [
+            "פיוזינג זכוכית"
+          ],
+          "searchKeywords": [
+            "פיוזינג זכוכית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:hopepunk-fiction",
+      "type": "I",
+      "englishName": "Hopepunk fiction",
+      "canonicalDefinition": "Speculative fiction foregrounding hope, kindness and collective resistance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070510000000000"
+      ],
+      "mappingReason": "The public lecture names a recognisable literary subgenre, not a new user mood or a synonym for all fantasy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S012"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Hopepunk fiction",
+          "description": "Discuss speculative stories centred on hope, kindness and collective resistance.",
+          "aliases": [],
+          "searchKeywords": [
+            "Hopepunk fiction"
+          ]
+        },
+        "he": {
+          "name": "ספרות הופ־פאנק",
+          "description": "משוחחים על סיפורים ספקולטיביים שמעמידים תקווה, חסד ופעולה משותפת במרכז.",
+          "aliases": [],
+          "searchKeywords": [
+            "ספרות הופ־פאנק"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:cosmere-fandom",
+      "type": "I",
+      "englishName": "Cosmere fandom",
+      "canonicalDefinition": "Shared enthusiasm and conversation around the connected fictional worlds of the Cosmere.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:50070510000000000"
+      ],
+      "mappingReason": "The annual public reader gathering establishes a specific fan community that broad fantasy fandom does not identify.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S013"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Cosmere fandom",
+          "description": "Meet other readers of the Cosmere’s connected fictional worlds.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cosmere fandom"
+          ]
+        },
+        "he": {
+          "name": "קהילת חובבי הקוסמיר",
+          "description": "פוגשים קוראים נוספים של העולמות הבדיוניים המקושרים בקוסמיר.",
+          "aliases": [],
+          "searchKeywords": [
+            "קהילת חובבי הקוסמיר"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40060601000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Animation — All topics > Media and Entertainment > Movies > Industry > Animation",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060601000000000"
+      ],
+      "mappingReason": "Student, professional and amateur animator exchange supplies a social making context within animation; no employment or skill is inferred for users.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S014"
+      ],
+      "localized": {
+        "en": {
+          "name": "Animation",
+          "description": "Exchange techniques and enthusiasm with animation students, makers and enthusiasts.",
+          "aliases": [
+            "Animation maker community"
+          ],
+          "searchKeywords": [
+            "Animation maker community"
+          ]
+        },
+        "he": {
+          "name": "הנפשה",
+          "description": "מחליפים טיפים והתלהבות עם סטודנטים, יוצרים וחובבי אנימציה.",
+          "aliases": [
+            "קהילת יוצרי אנימציה"
+          ],
+          "searchKeywords": [
+            "קהילת יוצרי אנימציה"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:cozy-horror-fiction",
+      "type": "I",
+      "englishName": "Cozy horror fiction",
+      "canonicalDefinition": "Interest in horror fiction discussed for its coexistence of fear, familiarity or comfort.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070504000000000",
+        "oz:mc:ee04734aa42562e686a6"
+      ],
+      "mappingReason": "The source names a literary subgenre; general Horror is broader and the atmospheric metaphor Velvet darkness is not a genre. No wellbeing effect is promised.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S015"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Cozy horror fiction",
+          "description": "Discuss horror fiction that readers experience alongside feelings of comfort.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cozy horror fiction"
+          ]
+        },
+        "he": {
+          "name": "אימה מנחמת",
+          "description": "משוחחים על ספרות אימה שקוראיה מחברים גם לתחושת נחמה.",
+          "aliases": [],
+          "searchKeywords": [
+            "אימה מנחמת"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "type": "I",
+      "englishName": "Expressive makeup",
+      "canonicalDefinition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70020300000000000",
+        "oz:od:50080000000000000"
+      ],
+      "mappingReason": "Creative application and character expression are distinct from the existing cosmetics product category. Stage use is one context, not a condition of participation.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S016"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Expressive makeup",
+          "description": "Explore decorative face painting in a guided creative workshop.",
+          "aliases": [
+            "Face painting"
+          ],
+          "searchKeywords": [
+            "Face painting"
+          ]
+        },
+        "he": {
+          "name": "ציור פנים",
+          "description": "מתנסים בציור דקורטיבי על הפנים בסדנת יצירה מונחית.",
+          "aliases": [],
+          "searchKeywords": [
+            "ציור פנים"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:literary-tea-party",
+      "type": "A",
+      "englishName": "Literary tea party",
+      "canonicalDefinition": "Sharing tea and conversation in a gathering inspired by literature or a fictional world.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070000000000000",
+        "oz:od:70040000000000000"
+      ],
+      "mappingReason": "A themed social experience around tea does not require a book discussion club or an ongoing café setting.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S017"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Literary tea party",
+          "description": "Share tea and conversation inspired by a fictional world.",
+          "aliases": [],
+          "searchKeywords": [
+            "Literary tea party"
+          ]
+        },
+        "he": {
+          "name": "מסיבת תה ספרותית",
+          "description": "שותים תה ומשוחחים בהשראת עולם ספרותי.",
+          "aliases": [],
+          "searchKeywords": [
+            "מסיבת תה ספרותית"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070301000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comparative Literature — All topics > Arts and Humanities > Literature > Education and Studies > Comparative Literature",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50070301000000000"
+      ],
+      "mappingReason": "Comparing code-switching in fiction and speech is a specific comparative-literature discussion context, not a user language or identity classification.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "opinions",
+        "debating",
+        "exploring"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S018"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comparative Literature",
+          "description": "Explore how stories represent speakers who move between languages.",
+          "aliases": [
+            "Multilingual fiction discussion"
+          ],
+          "searchKeywords": [
+            "Multilingual fiction discussion"
+          ]
+        },
+        "he": {
+          "name": "ספרות השוואתית",
+          "description": "בוחנים כיצד סיפורים מייצגים דוברים שעוברים בין שפות.",
+          "aliases": [
+            "שיח על רב־לשוניות בספרות"
+          ],
+          "searchKeywords": [
+            "שיח על רב־לשוניות בספרות"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:flesh-and-blood-card-game",
+      "type": "I",
+      "englishName": "Flesh and Blood card game",
+      "canonicalDefinition": "Playing and learning the strategic card game Flesh and Blood.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040200000000000"
+      ],
+      "mappingReason": "The source offers a beginner session for a distinct named card game, which the generic Card Games identity does not distinguish.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S019"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Flesh and Blood card game",
+          "description": "Learn and play Flesh and Blood with other card-game enthusiasts.",
+          "aliases": [],
+          "searchKeywords": [
+            "Flesh and Blood card game"
+          ]
+        },
+        "he": {
+          "name": "משחק הקלפים Flesh and Blood",
+          "description": "לומדים ומשחקים ב־Flesh and Blood עם חובבי משחקי קלפים.",
+          "aliases": [],
+          "searchKeywords": [
+            "משחק הקלפים Flesh and Blood"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:podcast-listening",
+      "type": "I",
+      "englishName": "Podcast listening",
+      "canonicalDefinition": "Listening to spoken audio programmes and exchanging shows, interpretations and recommendations; producing a podcast is not required.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S020"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Podcast listening",
+          "description": "Join a live conversation with literary podcasters and readers.",
+          "aliases": [
+            "Live literary podcast"
+          ],
+          "searchKeywords": [
+            "Live literary podcast"
+          ]
+        },
+        "he": {
+          "name": "פודקאסט ספרותי מול קהל",
+          "description": "מצטרפים לשיחה חיה עם מגישי פודקאסטים ספרותיים וקוראים.",
+          "aliases": [],
+          "searchKeywords": [
+            "פודקאסט ספרותי מול קהל"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mermaid-melody-fandom",
+      "type": "I",
+      "englishName": "Mermaid Melody fandom",
+      "canonicalDefinition": "Shared enthusiasm for Mermaid Melody stories, characters and songs.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:40100602000000000"
+      ],
+      "mappingReason": "A named community singalong and screening documents this specific anime fandom.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S021"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Mermaid Melody fandom",
+          "description": "Meet Mermaid Melody fans for songs and shared memories.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mermaid Melody fandom"
+          ]
+        },
+        "he": {
+          "name": "קהילת חובבי פיצ׳י פיצ׳י פיץ׳",
+          "description": "פוגשים חובבי פיצ׳י פיצ׳י פיץ׳ לשירים ולזיכרונות משותפים.",
+          "aliases": [],
+          "searchKeywords": [
+            "קהילת חובבי פיצ׳י פיצ׳י פיץ׳"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:starkid-musical-fandom",
+      "type": "I",
+      "englishName": "StarKid musical fandom",
+      "canonicalDefinition": "Shared enthusiasm for StarKid musicals, songs, characters and fan theories.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "The named public fan gathering is a specific musical-theatre fandom rather than theater participation in general.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S021"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "StarKid musical fandom",
+          "description": "Share songs and theories about StarKid musicals.",
+          "aliases": [],
+          "searchKeywords": [
+            "StarKid musical fandom"
+          ]
+        },
+        "he": {
+          "name": "קהילת חובבי סטארקיד",
+          "description": "משתפים שירים ותאוריות על מחזות הזמר של סטארקיד.",
+          "aliases": [],
+          "searchKeywords": [
+            "קהילת חובבי סטארקיד"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:furry-fandom",
+      "type": "I",
+      "englishName": "Furry fandom",
+      "canonicalDefinition": "Community interest in anthropomorphic animal characters, fictional identities and creative expression; no sexual meaning is assumed.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S021"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Furry fandom",
+          "description": "Share creative interests in anthropomorphic characters with other fans.",
+          "aliases": [],
+          "searchKeywords": [
+            "Furry fandom"
+          ]
+        },
+        "he": {
+          "name": "הפאנדום הפרוותי",
+          "description": "משתפים עניין יצירתי בדמויות חיות אנושיות עם חובבים נוספים.",
+          "aliases": [],
+          "searchKeywords": [
+            "הפאנדום הפרוותי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:repair-cafe-community",
+      "type": "I",
+      "englishName": "Repair cafe",
+      "canonicalDefinition": "Participation in collaborative gatherings that repair everyday objects, including learners, repairers and visitors; organising the whole event is optional.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe",
+        "oz:od:70080800000000000"
+      ],
+      "mappingReason": "Existing Run a Repair Café is an organising action. The sources document a broader community and attendance meaning; preserve the role distinction.",
+      "roleHints": [
+        "offer-help",
+        "seek-help",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S024"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Fix & Restore",
+      "localized": {
+        "en": {
+          "name": "Repair cafe",
+          "description": "Repair and reuse games through intergenerational volunteering.",
+          "aliases": [
+            "Intergenerational toy repair"
+          ],
+          "searchKeywords": [
+            "Intergenerational toy repair"
+          ]
+        },
+        "he": {
+          "name": "תיקון משחקים בין־דורי",
+          "description": "מתקנים ומשתמשים מחדש במשחקים דרך התנדבות בין־דורית.",
+          "aliases": [],
+          "searchKeywords": [
+            "תיקון משחקים בין־דורי"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IL"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080801002000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Community Theater — All topics > Arts and Humanities > Performing Arts > Theater > Forms > Community Theater",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080801002000000"
+      ],
+      "mappingReason": "Making theatre with reused materials is a source-supported participatory expression of Community Theater.",
+      "roleHints": [
+        "collaborating",
+        "organizing",
+        "connecting",
+        "creating",
+        "looking-for",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL-E2-S024"
+      ],
+      "localized": {
+        "en": {
+          "name": "Community Theater",
+          "description": "Create community theatre using repurposed materials.",
+          "aliases": [
+            "Recycled-material theatre"
+          ],
+          "searchKeywords": [
+            "Recycled-material theatre"
+          ]
+        },
+        "he": {
+          "name": "תיאטרון קהילתי",
+          "description": "יוצרים תיאטרון קהילתי באמצעות חומרים בשימוש חוזר.",
+          "aliases": [
+            "תיאטרון מחומרים ממוחזרים"
+          ],
+          "searchKeywords": [
+            "תיאטרון מחומרים ממוחזרים"
           ]
         }
       },

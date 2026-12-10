@@ -1,0 +1,112 @@
+{
+  "schema": "oz.catalog003.latin-america-research-check.v1",
+  "checkedDate": "2026-12-10",
+  "status": "PASS",
+  "scope": "Structural and editorial consistency checks for the bounded Latin America research handoff; not final qualification or human review.",
+  "countries": 5,
+  "examinedSources": 50,
+  "contributions": 146,
+  "dispositions": {
+    "PLACEMENT": 44,
+    "RELATED": 21,
+    "NEW": 73,
+    "REUSE": 8
+  },
+  "uniqueProposedNewSemanticKeys": 70,
+  "crossCountrySemanticKeys": [
+    {
+      "semanticKey": "chlorophyll-printing",
+      "candidateIds": [
+        "BR-E2-0006",
+        "MX-E2-0011"
+      ],
+      "disposition": "NEW",
+      "existingId": null
+    },
+    {
+      "semanticKey": "intergenerational-cultural-apprenticeship",
+      "candidateIds": [
+        "BR-E2-0018",
+        "PE-E2-0012"
+      ],
+      "disposition": "PLACEMENT",
+      "existingId": "oz:activity:share-a-cultural-tradition"
+    },
+    {
+      "semanticKey": "male-emotional-vulnerability",
+      "candidateIds": [
+        "AR-E2-0004",
+        "PE-E2-0023"
+      ],
+      "disposition": "PLACEMENT",
+      "existingId": "oz:mc:5ed9ef7976fd59b075d5"
+    },
+    {
+      "semanticKey": "anthotype-printing",
+      "candidateIds": [
+        "AR-E2-0030",
+        "MX-E2-0010"
+      ],
+      "disposition": "NEW",
+      "existingId": null
+    },
+    {
+      "semanticKey": "plant-based-art-pigments",
+      "candidateIds": [
+        "MX-E2-0006",
+        "CO-E2-0026"
+      ],
+      "disposition": "NEW",
+      "existingId": null
+    },
+    {
+      "semanticKey": "internet-radio-making",
+      "candidateIds": [
+        "MX-E2-0027",
+        "CO-E2-0018"
+      ],
+      "disposition": "PLACEMENT",
+      "existingId": "oz:concept:making-radio-programs"
+    }
+  ],
+  "dimensionContributionCounts": {
+    "1": 14,
+    "2": 9,
+    "3": 17,
+    "4": 11,
+    "6": 8,
+    "7": 4,
+    "8": 9,
+    "9": 6,
+    "10": 18,
+    "11": 3,
+    "12": 3,
+    "13": 4,
+    "16": 64,
+    "17": 7,
+    "18": 85,
+    "19": 6,
+    "20": 12,
+    "21": 3,
+    "22": 2,
+    "23": 6,
+    "24": 37
+  },
+  "checks": [
+    "All 146 candidate IDs unique and decisions exactly cover the ledger.",
+    "All cited source IDs resolve; all 50 sources have examined evidence, retrieval refs and actual scope.",
+    "No added semantic key duplicates its same-country baseline key.",
+    "Every contribution has original English and native-language names and descriptions.",
+    "All dimension numbers are unique per contribution and within the 1–24 dimension map.",
+    "Dimension tags manually reviewed against the documented practice, including corrected arts/food distinctions.",
+    "All reused identities exist in the pinned MASTER lookup or existing shared regional governance.",
+    "All NEW decisions contain MASTER-only existingIdsReviewed; related regional comparisons are separate.",
+    "Shared semantic keys across the five countries have consistent disposition, identity, group and type.",
+    "All NEW proposals omit assigned canonical IDs and remain unapproved.",
+    "All native human review flags remain NOT_PERFORMED; source, cohort and date limits remain explicit.",
+    "Combined contribution and remaining ambition counts reconcile with the current first-edition baseline."
+  ],
+  "humanReview": "NOT_PERFORMED",
+  "manufacturingQualification": "PARENT_AGENT_RESPONSIBILITY",
+  "rightsPublicationReview": "PENDING"
+}

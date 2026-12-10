@@ -1,20 +1,20 @@
-test_candidate_cannot_be_relabelled_as_production (test_catalogs.CatalogReleaseTests.test_candidate_cannot_be_relabelled_as_production) ... ok
-test_candidate_needs_explicit_review_validation (test_catalogs.CatalogReleaseTests.test_candidate_needs_explicit_review_validation) ... ok
-test_changed_manifest_rejected (test_catalogs.CatalogReleaseTests.test_changed_manifest_rejected) ... ok
-test_corrupt_payload_rejected (test_catalogs.CatalogReleaseTests.test_corrupt_payload_rejected) ... ok
-test_duplicate_catalog_rejected (test_catalogs.CatalogReleaseTests.test_duplicate_catalog_rejected) ... ok
-test_duplicate_json_key_rejected (test_catalogs.CatalogReleaseTests.test_duplicate_json_key_rejected) ... ok
-test_foreign_and_traversal_paths_rejected (test_catalogs.CatalogReleaseTests.test_foreign_and_traversal_paths_rejected) ... ok
-test_gzip_has_no_time_or_filename (test_catalogs.CatalogReleaseTests.test_gzip_has_no_time_or_filename) ... ok
-test_independent_country_versions_and_preserved_global_release (test_catalogs.CatalogReleaseTests.test_independent_country_versions_and_preserved_global_release) ... ok
-test_independent_full_acceptance (test_catalogs.CatalogReleaseTests.test_independent_full_acceptance) ... ok
-test_korea_governed_reuse_and_native_review_truth (test_catalogs.CatalogReleaseTests.test_korea_governed_reuse_and_native_review_truth) ... ok
-test_nonselectable_ancestors_and_retirement (test_catalogs.CatalogReleaseTests.test_nonselectable_ancestors_and_retirement) ... ok
-test_production_and_candidate_directories_cannot_be_mixed (test_catalogs.CatalogReleaseTests.test_production_and_candidate_directories_cannot_be_mixed) ... ok
-test_reproducible_publication_and_full_json (test_catalogs.CatalogReleaseTests.test_reproducible_publication_and_full_json) ... ok
-test_restricted_channels_have_only_mainstream (test_catalogs.CatalogReleaseTests.test_restricted_channels_have_only_mainstream) ... ok
+test_candidate_cannot_be_relabelled_as_production (__main__.CatalogReleaseTests.test_candidate_cannot_be_relabelled_as_production) ... ok
+test_candidate_needs_explicit_review_validation (__main__.CatalogReleaseTests.test_candidate_needs_explicit_review_validation) ... ok
+test_changed_manifest_rejected (__main__.CatalogReleaseTests.test_changed_manifest_rejected) ... ok
+test_corrupt_payload_rejected (__main__.CatalogReleaseTests.test_corrupt_payload_rejected) ... ok
+test_duplicate_catalog_rejected (__main__.CatalogReleaseTests.test_duplicate_catalog_rejected) ... ok
+test_duplicate_json_key_rejected (__main__.CatalogReleaseTests.test_duplicate_json_key_rejected) ... ok
+test_foreign_and_traversal_paths_rejected (__main__.CatalogReleaseTests.test_foreign_and_traversal_paths_rejected) ... ok
+test_gzip_has_no_time_or_filename (__main__.CatalogReleaseTests.test_gzip_has_no_time_or_filename) ... ok
+test_independent_country_versions_and_preserved_global_release (__main__.CatalogReleaseTests.test_independent_country_versions_and_preserved_global_release) ... ok
+test_independent_full_acceptance (__main__.CatalogReleaseTests.test_independent_full_acceptance) ... ok
+test_korea_governed_reuse_and_native_review_truth (__main__.CatalogReleaseTests.test_korea_governed_reuse_and_native_review_truth) ... ok
+test_nonselectable_ancestors_and_retirement (__main__.CatalogReleaseTests.test_nonselectable_ancestors_and_retirement) ... ok
+test_production_and_candidate_directories_cannot_be_mixed (__main__.CatalogReleaseTests.test_production_and_candidate_directories_cannot_be_mixed) ... ok
+test_reproducible_publication_and_full_json (__main__.CatalogReleaseTests.test_reproducible_publication_and_full_json) ... ok
+test_restricted_channels_have_only_mainstream (__main__.CatalogReleaseTests.test_restricted_channels_have_only_mainstream) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 97.043s
+Ran 15 tests in 95.035s
 
 OK

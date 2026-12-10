@@ -1,0 +1,726 @@
+{
+  "comparisons": {
+    "friends": [
+      "oz:od:75110300000000000",
+      "oz:od:75110202000000000"
+    ],
+    "feelings": [
+      "oz:od:75110300000000000",
+      "oz:od:75110000000000000"
+    ],
+    "ideas": [
+      "oz:od:60110600000000000",
+      "oz:od:50090703000000000"
+    ],
+    "causes": [
+      "oz:od:75070300000000000",
+      "oz:od:75031003001000000"
+    ],
+    "community": [
+      "oz:od:75010601001000000",
+      "oz:activity:share-a-cultural-tradition"
+    ],
+    "enterprise": [
+      "oz:od:10050000000000000",
+      "oz:od:90030000000000000"
+    ]
+  },
+  "sources": [
+    {
+      "id": "PE-E2-PUCP-SUMMER",
+      "title": "Cursos y talleres CCPUCP — Verano 2026",
+      "url": "https://agenda.pucp.edu.pe/evento/cursos-y-talleres-ccpucp-verano-2026-1/",
+      "publisher": "Pontificia Universidad Católica del Perú",
+      "refs": [
+        "turn502451089view0"
+      ],
+      "coverage": "Selected adult and youth offerings explicitly described in the public 2026 summer announcement, retrieval lines 28–31.",
+      "evidence": "The program names assertive communication, political discussion, Peruvian theatre and youth smartphone cinema.",
+      "limits": "Each age cohort retained; a program announcement does not demonstrate completed participation."
+    },
+    {
+      "id": "PE-E2-FARES",
+      "title": "Cursos de Verano 2026",
+      "url": "https://facultad-artes-escenicas.pucp.edu.pe/noticias/cursos-de-verano-2026/",
+      "publisher": "PUCP · Facultad de Artes Escénicas",
+      "date": "2025-12-17",
+      "refs": [
+        "turn876499346view2"
+      ],
+      "coverage": "Selected course topics, retrieval lines 156–168; January–March 2026 student program.",
+      "evidence": "Students can study dramatic-text interpretation, dance for actors, rock history and circus techniques."
+    },
+    {
+      "id": "PE-E2-CARAL-CLAY",
+      "title": "Tradición cerámica",
+      "url": "https://zonacaral.gob.pe/es/talleres-caral/tradicion-ceramica/",
+      "publisher": "Zona Arqueológica Caral · Ministerio de Cultura",
+      "refs": [
+        "turn301380084view0"
+      ],
+      "coverage": "Public ongoing workshop description, retrieval lines 308–323; Supe Valley and surrounding communities.",
+      "evidence": "A participatory program uses local clay and Caral-inspired imagery in contemporary ceramics.",
+      "limits": "No exact offering date supplied; present institutional program description, not verified attendance or an unbroken ancient ceramic tradition."
+    },
+    {
+      "id": "PE-E2-CARAL-MUSIC",
+      "title": "Revitalización de la Tradición Musical de los Orígenes de la Civilización",
+      "url": "https://zonacaral.gob.pe/es/talleres-caral/tradicion-musical/",
+      "publisher": "Zona Arqueológica Caral · Ministerio de Cultura",
+      "refs": [
+        "turn718151926view0"
+      ],
+      "coverage": "Public ongoing workshop description, retrieval lines 319–321.",
+      "evidence": "Group music practice draws inspiration from archaeological research and cultural memory.",
+      "limits": "No specific ancient instrument is inferred; no claim of unchanged historical continuity."
+    },
+    {
+      "id": "PE-E2-CARAL-JUNCO",
+      "title": "Tejido con Fibra Vegetal (Junco) en el Valle de Supe y su área de influencia",
+      "url": "https://zonacaral.gob.pe/es/talleres-caral/tejido-con-fibra-vegetal/",
+      "publisher": "Zona Arqueológica Caral · Ministerio de Cultura",
+      "refs": [
+        "turn909241316view0"
+      ],
+      "coverage": "Workshop description, retrieval lines 317–320; community museums in Supe and Végueta.",
+      "evidence": "Participants prepare junco and weave useful or decorative objects with local artisans."
+    },
+    {
+      "id": "PE-E2-UCAYALI",
+      "title": "CETPRO de Ucayali impulsa formación técnica y emprendimientos con identidad amazónica",
+      "url": "https://www.fondep.gob.pe/cetpro-de-ucayali-premiado-por-fondep-impulsa-formacion-tecnica-y-emprendimientos-con-identidad-amazonica/",
+      "publisher": "Fondo Nacional de Desarrollo de la Educación Peruana",
+      "date": "2026-05-26",
+      "refs": [
+        "turn574690880view2"
+      ],
+      "coverage": "Reported Yarinacocha/Puerto Callao co-creation and craft-incubator activities, retrieval lines 38–42.",
+      "evidence": "Young people and artisans develop useful ceramics inspired by Shipibo-Konibo kené and explore craft enterprise.",
+      "limits": "Kené inspiration does not establish that every participant is Shipibo-Konibo. Production targets are not treated as achieved."
+    },
+    {
+      "id": "PE-E2-RUTAS",
+      "title": "Rutas migrantes: Un espacio de encuentro para explorar nuestras rutas y vínculos",
+      "url": "https://agenda.pucp.edu.pe/evento/rutas-migrantes-un-espacio-de-encuentro-para-explorar-nuestras-rutas-y-vinculos-31082026164236/",
+      "publisher": "PUCP · Estudios Generales Letras",
+      "refs": [
+        "turn101506358view3"
+      ],
+      "coverage": "8 and 11 September 2026 student sessions, retrieval lines 30–33.",
+      "evidence": "Students exchange experiences of adapting to university, recognizing origins and inhabiting Lima.",
+      "limits": "Open to students without a migration experience; no nationality, immigration status or identity inferred."
+    },
+    {
+      "id": "PE-E2-CHATS",
+      "title": "Taller Chats seguros: vínculos respetuosos en lo digital",
+      "url": "https://agenda.pucp.edu.pe/evento/taller-chats-seguros-vinculos-respetuosos-en-lo-digital/",
+      "publisher": "PUCP · Dirección de Asuntos Estudiantiles",
+      "refs": [
+        "turn101506358view2"
+      ],
+      "coverage": "4 September 2026 student workshop description, retrieval line 26.",
+      "evidence": "The workshop addresses digital sexual harassment and respectful online communication."
+    },
+    {
+      "id": "PE-E2-UKUYMANTA",
+      "title": "Ukuymanta: mi proyecto de vida",
+      "url": "https://agenda.pucp.edu.pe/evento/ukuymanta-mi-proyecto-de-vida-19082026113529/",
+      "publisher": "PUCP · Departamento Académico de Teología / DAES",
+      "refs": [
+        "turn574690880view0"
+      ],
+      "coverage": "August–September 2026 student circle, retrieval lines 30–31.",
+      "evidence": "A peer-support circle links aspirations with practical personal, social and professional plans.",
+      "limits": "Program goals are not measured wellbeing outcomes; spirituality is optional context, not an attributed participant identity."
+    },
+    {
+      "id": "PE-E2-MASCULINITIES",
+      "title": "Miradas sobre las masculinidades: cine, redes sociales y cultura visual contemporánea",
+      "url": "https://estudios-generales-letras.pucp.edu.pe/taller-extracurricular-miradas-sobre-las-masculinidades-cine-redes-sociales-y-cultura-visual-contemporanea/",
+      "publisher": "PUCP · Estudios Generales Letras",
+      "date": "2026-10-05",
+      "refs": [
+        "turn574690880view1"
+      ],
+      "coverage": "Public workshop outline, selected sessions 1–5; student critical-analysis activities.",
+      "evidence": "Participants examine masculinity, emotional vulnerability and fitness-influencer imagery through collective audiovisual analysis."
+    },
+    {
+      "id": "PE-E2-TRUJILLO",
+      "title": "Más de 10,000 alumnos participan de los talleres municipales gratuitos de verano 2026",
+      "url": "https://www.gob.pe/institucion/munitrujillo/noticias/1332180-mas-de-10-000-alumnos-participan-de-los-talleres-municipales-gratuitos-de-verano-2026",
+      "publisher": "Municipalidad Provincial de Trujillo",
+      "refs": [
+        "turn493590067search22",
+        "turn493590067search5"
+      ],
+      "coverage": "Indexed primary report and matching registration announcement; four selected arts activities for the 2026 summer.",
+      "evidence": "The municipal program documents caporales, morenada, podcasting and radio announcing.",
+      "limits": "Direct open failed; examined indexed primary extracts. No inference that all listed activities have the same age range."
+    }
+  ],
+  "rows": [
+    [
+      "assertive-communication-practice",
+      "Assertive communication practice",
+      "Comunicación asertiva",
+      "Practice expressing needs clearly and respectfully.",
+      "Practicar cómo expresar necesidades con claridad y respeto.",
+      "friends",
+      [
+        4,
+        16
+      ],
+      [
+        "PE-E2-PUCP-SUMMER"
+      ],
+      "oz:mc:30570ed50bbd4753311c",
+      "Verified Assertive definition directly covers clear, confident expression of wants and boundaries; no new identity is necessary."
+    ],
+    [
+      "current-affairs-discussion",
+      "Current-affairs discussion",
+      "Conversaciones sobre actualidad política",
+      "Discuss public affairs with other curious participants.",
+      "Conversar sobre asuntos públicos con otras personas interesadas.",
+      "ideas",
+      [
+        16,
+        20
+      ],
+      [
+        "PE-E2-PUCP-SUMMER"
+      ],
+      "oz:od:75090000000000000",
+      "The verified Politics identity includes debate, opinions and learning, covering the documented public-affairs discussion."
+    ],
+    [
+      "peruvian-theatre-history",
+      "Peruvian theatre history",
+      "Historia del teatro peruano",
+      "Explore how Peruvian theatre developed across periods.",
+      "Explorar cómo se desarrolló el teatro peruano en distintas épocas.",
+      "stories",
+      [
+        16,
+        24
+      ],
+      [
+        "PE-E2-PUCP-SUMMER",
+        "PE-E2-FARES"
+      ],
+      "RELATED",
+      "Retain this locally documented historical focus as related theatre-learning context rather than a new national copy of theatre."
+    ],
+    [
+      "smartphone-filmmaking",
+      "Smartphone filmmaking",
+      "Cine con el celular",
+      "Make short screen stories using a phone.",
+      "Crear relatos audiovisuales breves con un celular.",
+      "stories",
+      [
+        10,
+        18
+      ],
+      [
+        "PE-E2-PUCP-SUMMER"
+      ],
+      "oz:activity:make-a-short-film",
+      "The existing filmmaking activity covers the documented phone-based youth expression; equipment is context."
+    ],
+    [
+      "dramatic-text-reading",
+      "Dramatic text reading",
+      "Lectura de textos dramáticos",
+      "Read scripts closely and explore their performance possibilities.",
+      "Leer guiones con atención y explorar sus posibilidades escénicas.",
+      "stories",
+      [
+        16,
+        18
+      ],
+      [
+        "PE-E2-FARES"
+      ],
+      "oz:od:50080800000000000",
+      "The source supports interpreting dramatic text but not necessarily reading aloud. Place under verified Theater rather than inventing an aloud requirement."
+    ],
+    [
+      "movement-for-actors",
+      "Movement for actors",
+      "Danza para actores",
+      "Explore movement as part of preparing a performance.",
+      "Explorar el movimiento como parte de una preparación escénica.",
+      "music",
+      [
+        16,
+        18
+      ],
+      [
+        "PE-E2-FARES"
+      ],
+      "RELATED",
+      "A meaningful actor-training context of contemporary dance, not a separate dance identity."
+    ],
+    [
+      "rock-history-learning",
+      "Rock history learning",
+      "Historia del rock",
+      "Explore rock music through its changing cultural contexts.",
+      "Explorar el rock a través de sus cambiantes contextos culturales.",
+      "music",
+      [
+        9,
+        16
+      ],
+      [
+        "PE-E2-FARES"
+      ],
+      "RELATED",
+      "Historical learning contributes context to rock interest without treating every course title as a new genre."
+    ],
+    [
+      "community-circus",
+      "Community circus practice",
+      "Práctica circense en comunidad",
+      "Learn circus skills with fellow participants.",
+      "Aprender habilidades circenses con otras personas.",
+      "music",
+      [
+        16,
+        18
+      ],
+      [
+        "PE-E2-FARES"
+      ],
+      "oz:od:50080100000000000",
+      "The verified Circus Arts identity covers this documented student learning practice."
+    ],
+    [
+      "supe-valley-ceramic-practice",
+      "Supe Valley ceramic practice",
+      "Cerámica en el valle de Supe",
+      "Make ceramics drawing on local clay and imagery.",
+      "Crear cerámica con arcilla e imágenes del entorno local.",
+      "making",
+      [
+        18,
+        24
+      ],
+      [
+        "PE-E2-CARAL-CLAY"
+      ],
+      "oz:activity:try-pottery",
+      "The existing pottery activity covers the concrete craft; Supe/Caral inspiration remains explicit evidence context."
+    ],
+    [
+      "heritage-inspired-musical-revival",
+      "Heritage-inspired musical revival",
+      "Revitalización musical del patrimonio",
+      "Explore shared music inspired by archaeological knowledge.",
+      "Explorar música compartida inspirada en conocimientos arqueológicos.",
+      "music",
+      [
+        16,
+        24
+      ],
+      [
+        "PE-E2-CARAL-MUSIC"
+      ],
+      "NEW",
+      "A contemporary reconstruction/revival practice differs from simply listening to traditional music; no unchanged ancient lineage is asserted."
+    ],
+    [
+      "junco-fiber-weaving",
+      "Junco-fiber weaving",
+      "Tejido en junco",
+      "Weave prepared junco into useful and expressive objects.",
+      "Tejer junco preparado para crear objetos útiles y expresivos.",
+      "making",
+      [
+        18,
+        24
+      ],
+      [
+        "PE-E2-CARAL-JUNCO"
+      ],
+      "oz:od:90030100000000000",
+      "Basketry covers this coastal plant-fiber craft; distinct junco context is retained rather than conflated with Amazonian chambira."
+    ],
+    [
+      "intergenerational-cultural-apprenticeship",
+      "Intergenerational cultural apprenticeship",
+      "Aprendizaje artesanal entre generaciones",
+      "Exchange cultural craft knowledge across generations.",
+      "Intercambiar saberes artesanales y culturales entre generaciones.",
+      "community",
+      [
+        1,
+        16,
+        24
+      ],
+      [
+        "PE-E2-CARAL-JUNCO"
+      ],
+      "oz:activity:share-a-cultural-tradition",
+      "Exact activity reuse for documented transmission with local artisans, shared with the Brazilian apprenticeship contribution."
+    ],
+    [
+      "kene-inspired-ceramics",
+      "Kené-inspired ceramics",
+      "Cerámica inspirada en el kené",
+      "Explore kené-inspired designs through contemporary useful ceramics.",
+      "Explorar diseños inspirados en el kené mediante cerámica utilitaria contemporánea.",
+      "making",
+      [
+        3,
+        18,
+        24
+      ],
+      [
+        "PE-E2-UCAYALI"
+      ],
+      "NEW",
+      "This named design tradition and contemporary co-creation context carry meaning beyond general pottery; affiliation is not inferred."
+    ],
+    [
+      "craft-enterprise-incubation",
+      "Craft-enterprise incubation",
+      "Incubación de emprendimientos artesanales",
+      "Develop craft projects with practical enterprise support.",
+      "Desarrollar proyectos artesanales con acompañamiento para emprender.",
+      "enterprise",
+      [
+        17,
+        18
+      ],
+      [
+        "PE-E2-UCAYALI"
+      ],
+      "oz:concept:venture-idea-collaboration",
+      "The existing venture-idea collaboration identity covers this documented artisan-incubator expression; no income outcome promised."
+    ],
+    [
+      "student-transition-peer-support",
+      "Student transition peer support",
+      "Acompañamiento entre estudiantes al llegar a la universidad",
+      "Share experiences of finding a place at university.",
+      "Compartir experiencias de adaptación a la vida universitaria.",
+      "friends",
+      [
+        1,
+        16
+      ],
+      [
+        "PE-E2-RUTAS"
+      ],
+      "oz:activity:find-a-peer-support-circle",
+      "The verified peer-support-circle activity covers student accompaniment; transition into university is its local expression."
+    ],
+    [
+      "home-place-story-sharing",
+      "Home-place story sharing",
+      "Compartir historias del lugar de origen",
+      "Connect through stories of places people come from.",
+      "Crear vínculos con historias de los lugares de origen.",
+      "community",
+      [
+        1,
+        3,
+        24
+      ],
+      [
+        "PE-E2-RUTAS"
+      ],
+      "NEW",
+      "Recognition of origins in a new urban/campus setting is a distinct conversation focus, without assigning migration status."
+    ],
+    [
+      "new-city-belonging",
+      "New-city belonging",
+      "Encontrar un lugar en una ciudad nueva",
+      "Explore how to feel connected in a new city.",
+      "Explorar cómo crear vínculos en una ciudad nueva.",
+      "friends",
+      [
+        1,
+        13,
+        22
+      ],
+      [
+        "PE-E2-RUTAS"
+      ],
+      "oz:activity:meet-other-newcomers",
+      "The verified newcomer-meeting activity covers finding social connection in a newly inhabited city."
+    ],
+    [
+      "respectful-digital-communication",
+      "Respectful digital communication",
+      "Vínculos respetuosos en lo digital",
+      "Reflect on boundaries and respectful online interaction.",
+      "Reflexionar sobre límites y trato respetuoso en internet.",
+      "friends",
+      [
+        4,
+        8,
+        16
+      ],
+      [
+        "PE-E2-CHATS"
+      ],
+      "NEW",
+      "Respectful digital relationships are a specific interpersonal practice; general online relationships do not express this learning aim."
+    ],
+    [
+      "digital-harassment-awareness",
+      "Digital harassment awareness",
+      "Reconocer el hostigamiento digital",
+      "Learn to recognize and question digital sexual harassment.",
+      "Aprender a reconocer y cuestionar el hostigamiento sexual digital.",
+      "causes",
+      [
+        8,
+        16,
+        20
+      ],
+      [
+        "PE-E2-CHATS"
+      ],
+      "oz:od:75070410004000000",
+      "The verified Sexual harassment subject supports help, experience and expertise roles. Place this documented digital prevention and awareness context under that identity; no new harassment identity or prevalence claim is needed."
+    ],
+    [
+      "life-project-circles",
+      "Life-project circles",
+      "Círculos para construir un proyecto de vida",
+      "Turn personal aspirations into plans through shared reflection.",
+      "Transformar aspiraciones personales en planes mediante reflexión compartida.",
+      "friends",
+      [
+        7,
+        16,
+        1
+      ],
+      [
+        "PE-E2-UKUYMANTA"
+      ],
+      "oz:activity:find-a-peer-support-circle",
+      "A life-project circle is a supported local form of peer support; its aspirational focus does not require another canonical circle identity."
+    ],
+    [
+      "personal-values-reflection",
+      "Personal values reflection",
+      "Reflexionar sobre el sentido del propio camino",
+      "Explore what gives direction to personal choices.",
+      "Explorar qué da sentido y dirección a las decisiones personales.",
+      "ideas",
+      [
+        7,
+        16
+      ],
+      [
+        "PE-E2-UKUYMANTA"
+      ],
+      "RELATED",
+      "Retain the reflective component of the life-project circle without splitting each area of life into another topic."
+    ],
+    [
+      "masculinities-dialogue",
+      "Masculinities dialogue",
+      "Diálogos sobre masculinidades",
+      "Discuss changing expectations of men and masculinity.",
+      "Conversar sobre expectativas cambiantes de los hombres y las masculinidades.",
+      "ideas",
+      [
+        3,
+        4,
+        16
+      ],
+      [
+        "PE-E2-MASCULINITIES"
+      ],
+      "NEW",
+      "Masculinity is the documented subject of inquiry; this does not infer participants’ gender or beliefs."
+    ],
+    [
+      "male-emotional-vulnerability",
+      "Male emotional vulnerability",
+      "Vulnerabilidad emocional masculina",
+      "Reflect on men expressing emotions and vulnerability.",
+      "Reflexionar sobre la expresión de emociones y vulnerabilidad masculina.",
+      "feelings",
+      [
+        4,
+        6,
+        16
+      ],
+      [
+        "PE-E2-MASCULINITIES"
+      ],
+      "oz:mc:5ed9ef7976fd59b075d5",
+      "Gentle vulnerability provides the existing capacity to show oneself sincerely; masculinity expectations remain a documented discussion context."
+    ],
+    [
+      "fitness-influencer-media-analysis",
+      "Fitness-influencer media analysis",
+      "Lectura crítica de influencers fitness",
+      "Examine body ideals and messages in fitness content.",
+      "Examinar ideales corporales y mensajes en contenidos fitness.",
+      "learning",
+      [
+        8,
+        11,
+        16
+      ],
+      [
+        "PE-E2-MASCULINITIES"
+      ],
+      "oz:concept:media-literacy-community",
+      "The existing media-literacy identity covers this precise local content-analysis expression."
+    ],
+    [
+      "collaborative-audiovisual-critique",
+      "Collaborative audiovisual critique",
+      "Análisis audiovisual compartido",
+      "Present a short media analysis and discuss perspectives.",
+      "Presentar un análisis audiovisual breve y conversar sobre distintas miradas.",
+      "stories",
+      [
+        16,
+        18
+      ],
+      [
+        "PE-E2-MASCULINITIES"
+      ],
+      "oz:concept:film-conversation",
+      "Canonical film conversation covers the documented collective interpretation format; no new course-specific identity is needed."
+    ],
+    [
+      "caporales-dancing",
+      "Caporales dancing",
+      "Bailar caporales",
+      "Learn caporales and share group dance practice.",
+      "Aprender caporales y compartir la práctica en grupo.",
+      "music",
+      [
+        19,
+        24
+      ],
+      [
+        "PE-E2-TRUJILLO"
+      ],
+      "NEW",
+      "A named dance tradition is narrower than generic social or folk dancing; local Peruvian participation does not assert exclusive origin."
+    ],
+    [
+      "morenada-dancing",
+      "Morenada dancing",
+      "Bailar morenada",
+      "Practice morenada with fellow dancers.",
+      "Practicar morenada con otras personas que bailan.",
+      "music",
+      [
+        19,
+        24
+      ],
+      [
+        "PE-E2-TRUJILLO"
+      ],
+      "NEW",
+      "Morenada is a distinct named dance; preserve its local participation without national-origin claims."
+    ],
+    [
+      "community-podcasting",
+      "Community podcasting",
+      "Creación de pódcast en comunidad",
+      "Plan and make audio episodes with other creators.",
+      "Planear y crear episodios sonoros con otras personas.",
+      "stories",
+      [
+        8,
+        18
+      ],
+      [
+        "PE-E2-TRUJILLO"
+      ],
+      "oz:concept:podcast-creation",
+      "Verified podcast-creation reuse for the municipal participatory offering."
+    ],
+    [
+      "radio-announcing-practice",
+      "Radio announcing practice",
+      "Práctica de locución",
+      "Develop spoken presentation for audio programs.",
+      "Desarrollar la presentación oral para programas sonoros.",
+      "stories",
+      [
+        16,
+        18
+      ],
+      [
+        "PE-E2-TRUJILLO"
+      ],
+      "NEW",
+      "Announcing is a performance skill distinct from producing an entire radio program or informal conversation."
+    ]
+  ],
+  "backlog": [
+    "Evidence is strongest in Lima campus communities and selected Supe, Ucayali and Trujillo programs; more region-led relationship, food, leisure and digital microculture research remains."
+  ],
+  "dispositionOverrides": {
+    "assertive-communication-practice": "REUSE",
+    "current-affairs-discussion": "PLACEMENT",
+    "smartphone-filmmaking": "PLACEMENT",
+    "dramatic-text-reading": "PLACEMENT",
+    "community-circus": "PLACEMENT",
+    "supe-valley-ceramic-practice": "PLACEMENT",
+    "junco-fiber-weaving": "PLACEMENT",
+    "intergenerational-cultural-apprenticeship": "PLACEMENT",
+    "craft-enterprise-incubation": "PLACEMENT",
+    "student-transition-peer-support": "PLACEMENT",
+    "new-city-belonging": "PLACEMENT",
+    "life-project-circles": "PLACEMENT",
+    "male-emotional-vulnerability": "PLACEMENT",
+    "fitness-influencer-media-analysis": "PLACEMENT",
+    "collaborative-audiovisual-critique": "PLACEMENT",
+    "digital-harassment-awareness": "PLACEMENT"
+  },
+  "comparisonsByKey": {
+    "kene-inspired-ceramics": [
+      "oz:od:50011002000000000",
+      "oz:activity:try-pottery"
+    ],
+    "home-place-story-sharing": [
+      "oz:activity:tell-a-family-story",
+      "oz:activity:meet-other-newcomers"
+    ],
+    "respectful-digital-communication": [
+      "oz:od:75110202000000000",
+      "oz:mc:41492e54849b2bca0f7a"
+    ],
+    "digital-harassment-awareness": [
+      "oz:od:75070300000000000",
+      "oz:od:75110202000000000"
+    ],
+    "caporales-dancing": [
+      "oz:od:50080204000000000"
+    ],
+    "morenada-dancing": [
+      "oz:od:50080204000000000"
+    ],
+    "radio-announcing-practice": [
+      "oz:od:40090000000000000",
+      "oz:od:40090806000000000"
+    ],
+    "heritage-inspired-musical-revival": [
+      "oz:od:50050100000000000",
+      "oz:od:40070806007002000"
+    ]
+  },
+  "relatedRegionalIdsByKey": {
+    "radio-announcing-practice": [
+      "oz:concept:making-radio-programs"
+    ]
+  }
+}

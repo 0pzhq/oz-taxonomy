@@ -1,0 +1,131 @@
+{
+  "schema": "oz.catalog003.previous-edition-check.v1",
+  "status": "PASS",
+  "baselineCommit": "1bc217f998c96738829e67a88eded90098b1a333",
+  "countries": [
+    {
+      "country": "AR",
+      "previousRelease": "OZ-CATALOG-003-AR-v1",
+      "currentRelease": "OZ-CATALOG-003-AR-v2",
+      "previousTopicsPreserved": 66,
+      "currentTopics": 91,
+      "newCountryPlacements": 25,
+      "previousResearchCandidatesPreserved": 95,
+      "previousResearchSourcesPreserved": 14
+    },
+    {
+      "country": "BR",
+      "previousRelease": "OZ-CATALOG-003-BR-v1",
+      "currentRelease": "OZ-CATALOG-003-BR-v2",
+      "previousTopicsPreserved": 66,
+      "currentTopics": 82,
+      "newCountryPlacements": 16,
+      "previousResearchCandidatesPreserved": 99,
+      "previousResearchSourcesPreserved": 18
+    },
+    {
+      "country": "CO",
+      "previousRelease": "OZ-CATALOG-003-CO-v1",
+      "currentRelease": "OZ-CATALOG-003-CO-v2",
+      "previousTopicsPreserved": 74,
+      "currentTopics": 97,
+      "newCountryPlacements": 23,
+      "previousResearchCandidatesPreserved": 101,
+      "previousResearchSourcesPreserved": 18
+    },
+    {
+      "country": "FR",
+      "previousRelease": "OZ-CATALOG-003-FR-v1",
+      "currentRelease": "OZ-CATALOG-003-FR-v2",
+      "previousTopicsPreserved": 69,
+      "currentTopics": 97,
+      "newCountryPlacements": 28,
+      "previousResearchCandidatesPreserved": 86,
+      "previousResearchSourcesPreserved": 30
+    },
+    {
+      "country": "DE",
+      "previousRelease": "OZ-CATALOG-003-DE-v1",
+      "currentRelease": "OZ-CATALOG-003-DE-v2",
+      "previousTopicsPreserved": 87,
+      "currentTopics": 126,
+      "newCountryPlacements": 39,
+      "previousResearchCandidatesPreserved": 103,
+      "previousResearchSourcesPreserved": 25
+    },
+    {
+      "country": "IN",
+      "previousRelease": "OZ-CATALOG-003-IN-v1",
+      "currentRelease": "OZ-CATALOG-003-IN-v2",
+      "previousTopicsPreserved": 91,
+      "currentTopics": 128,
+      "newCountryPlacements": 37,
+      "previousResearchCandidatesPreserved": 108,
+      "previousResearchSourcesPreserved": 28
+    },
+    {
+      "country": "IL",
+      "previousRelease": "OZ-CATALOG-003-IL-v1",
+      "currentRelease": "OZ-CATALOG-003-IL-v2",
+      "previousTopicsPreserved": 83,
+      "currentTopics": 123,
+      "newCountryPlacements": 40,
+      "previousResearchCandidatesPreserved": 95,
+      "previousResearchSourcesPreserved": 31
+    },
+    {
+      "country": "IT",
+      "previousRelease": "OZ-CATALOG-003-IT-v1",
+      "currentRelease": "OZ-CATALOG-003-IT-v2",
+      "previousTopicsPreserved": 81,
+      "currentTopics": 100,
+      "newCountryPlacements": 19,
+      "previousResearchCandidatesPreserved": 99,
+      "previousResearchSourcesPreserved": 34
+    },
+    {
+      "country": "JP",
+      "previousRelease": "OZ-CATALOG-003-JP-v1",
+      "currentRelease": "OZ-CATALOG-003-JP-v2",
+      "previousTopicsPreserved": 76,
+      "currentTopics": 167,
+      "newCountryPlacements": 91,
+      "previousResearchCandidatesPreserved": 105,
+      "previousResearchSourcesPreserved": 31
+    },
+    {
+      "country": "KR",
+      "previousRelease": "OZ-CATALOG-003-KR-v2",
+      "currentRelease": "OZ-CATALOG-003-KR-v3",
+      "previousTopicsPreserved": 101,
+      "currentTopics": 136,
+      "newCountryPlacements": 35,
+      "previousResearchCandidatesPreserved": 108,
+      "previousResearchSourcesPreserved": 31
+    },
+    {
+      "country": "MX",
+      "previousRelease": "OZ-CATALOG-003-MX-v1",
+      "currentRelease": "OZ-CATALOG-003-MX-v2",
+      "previousTopicsPreserved": 62,
+      "currentTopics": 90,
+      "newCountryPlacements": 28,
+      "previousResearchCandidatesPreserved": 95,
+      "previousResearchSourcesPreserved": 18
+    },
+    {
+      "country": "PE",
+      "previousRelease": "OZ-CATALOG-003-PE-v1",
+      "currentRelease": "OZ-CATALOG-003-PE-v2",
+      "previousTopicsPreserved": 77,
+      "currentTopics": 100,
+      "newCountryPlacements": 23,
+      "previousResearchCandidatesPreserved": 99,
+      "previousResearchSourcesPreserved": 22
+    }
+  ],
+  "previousTopicsPreserved": 933,
+  "previousCanonicalIdsPreserved": 294,
+  "globalInputsUnchanged": 87,
+  "errors": []
+}

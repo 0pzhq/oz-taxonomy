@@ -1,0 +1,853 @@
+{
+  "sources": [
+    {
+      "id": "MX-E2-UVA-BOT",
+      "title": "Bitácora botánica de plantas medicinales y otros bichos",
+      "url": "https://tlatelolcounam.mx/uva/classes/identificacion-floristica-y-farmacia-viviente-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view0"
+      ],
+      "coverage": "Public workshop description, lines 75–92; adult Tlatelolco program for September–October 2026.",
+      "evidence": "The workshop combines a medicinal-plant garden with narrative and artistic observation; no medicinal efficacy is endorsed.",
+      "activityStartDate": "2026-09-07"
+    },
+    {
+      "id": "MX-E2-UVA-CODE",
+      "title": "Creación de videojuegos y mundos interactivos con P5.JS",
+      "url": "https://tlatelolcounam.mx/uva/classes/creaciondevideojuegos/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view1"
+      ],
+      "coverage": "Public workshop description, lines 74–86; 2026 virtual creative-programming course.",
+      "evidence": "Participants create images, animations and interactions with p5.js and explore collective code-based art.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-MAGIC",
+      "title": "Magia de ilusionismo escénico",
+      "url": "https://tlatelolcounam.mx/uva/classes/magia-de-ilusionismo-escenico-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view2"
+      ],
+      "coverage": "Public course description, lines 74–89; beginner illusion workshop and collective performance.",
+      "evidence": "The course teaches stage and close-range illusion, culminating in a group presentation.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-INK",
+      "title": "Colores de la UVA: tintas naturales y dibujo experimental de la biodiversidad",
+      "url": "https://tlatelolcounam.mx/uva/classes/colores-de-la-uva-tintas-naturales-y-dibujo-botanico-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view3"
+      ],
+      "coverage": "Public workshop description, lines 73–85; selected material-making and observational practices.",
+      "evidence": "The workshop names plant-derived inks and watercolors, handmade paper, and drawing based on observing biodiversity.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-PHOTO",
+      "title": "Cazando imágenes: Fotografía alternativa",
+      "url": "https://tlatelolcounam.mx/uva/classes/cazando-imagenes-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view4"
+      ],
+      "coverage": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "evidence": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-BASKET",
+      "title": "Caracoles para la escucha: Taller de cestería",
+      "url": "https://tlatelolcounam.mx/uva/classes/caracoles-para-la-escucha-taller-de-cesteria-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn435995677view5"
+      ],
+      "coverage": "Public description, lines 74–82; recycled-material coiling and communal listening.",
+      "evidence": "Participants make coiled baskets from reused materials in a deliberately social listening and crafting setting.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-SCRIPT",
+      "title": "Taller de guion para medios audiovisuales: Desdoblamientos, criaturas y sombras",
+      "url": "https://tlatelolcounam.mx/uva/classes/taller-de-guion/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn983485617view0"
+      ],
+      "coverage": "Public workshop description, lines 73–81; audiovisual script creation.",
+      "evidence": "The course combines audiovisual story structure with practical script writing.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-CARTON",
+      "title": "Criaturas del umbral: Máscaras, calaveras y seres del más allá",
+      "url": "https://tlatelolcounam.mx/uva/classes/taller-de-diablos-en-cartoneria-nuevo-intensivo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn983485617view1"
+      ],
+      "coverage": "Public description, lines 73–82; contemporary movable objects using Mexican cartonería.",
+      "evidence": "The workshop applies traditional Mexican cartonería to handmade automata inspired by personal stories and popular imagery.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-MEMORY",
+      "title": "Autobiografía escénica para la memoria",
+      "url": "https://tlatelolcounam.mx/uva/classes/autobiografia-escenica-para-la-memoria/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn983485617view2"
+      ],
+      "coverage": "Public description, lines 77–85; autobiographical, documentary and object-based theatrical practices.",
+      "evidence": "Personal memories and objects become performance material, using documentary theatre and interaction with an audience.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-STANDUP",
+      "title": "Standup autobiográfico",
+      "url": "https://tlatelolcounam.mx/uva/classes/standup/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn983485617view3"
+      ],
+      "coverage": "Public description, lines 74–80; adults develop autobiographical comic routines.",
+      "evidence": "The course develops stand-up from participants’ own experiences, opinions, irony and absurdity.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-WALK",
+      "title": "Escritura creativa para paseantes",
+      "url": "https://tlatelolcounam.mx/uva/classes/la-ciudad-al-desnudo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view0"
+      ],
+      "coverage": "Public description, lines 74–84; walking-based mixed-genre writing and visual narrative.",
+      "evidence": "Walks supply material for diaries, fictionalized autobiography and combined written, photographic and video narratives.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-VOICE",
+      "title": "Cuerpos que cantan: Laboratorio de voz y movimiento",
+      "url": "https://tlatelolcounam.mx/uva/classes/cuerpos-que-cantan/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view1"
+      ],
+      "coverage": "Public description, lines 81–94; 2026-1 collective voice/movement practice; physiological claims are excluded.",
+      "evidence": "The workshop combines body-led vocal improvisation with a shared repertoire in different languages.",
+      "activityStartDate": "2026-04-15"
+    },
+    {
+      "id": "MX-E2-UVA-DARKROOM",
+      "title": "Laboratorio de fotografía química",
+      "url": "https://tlatelolcounam.mx/uva/classes/laboratorio-de-fotografia-quimica/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view2"
+      ],
+      "coverage": "Public description, lines 74–87; analogue black-and-white capture, developing, enlargement and discussion.",
+      "evidence": "The laboratory explicitly practices traditional black-and-white photography, developing and enlargement, with public discussion of those processes.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-RADIO",
+      "title": "Central Radio: Taller de Producción Radiofónica",
+      "url": "https://tlatelolcounam.mx/uva/classes/centralradio/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view3"
+      ],
+      "coverage": "Public description, lines 75–83; internet-radio production and named formats.",
+      "evidence": "Participants make radio programs, podcasts, audio capsules, scripts and interviews for internet transmission.",
+      "activityStartDate": "2026-08-31"
+    },
+    {
+      "id": "MX-E2-UVA-JOURNAL",
+      "title": "Sketchbook y el dibujo como experiencia",
+      "url": "https://tlatelolcounam.mx/uva/classes/sketchbook/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view4"
+      ],
+      "coverage": "Public description, lines 80–89; 2026-1 personal drawing practice; no therapeutic outcome asserted.",
+      "evidence": "A sketchbook records ordinary thoughts and sensations using drawing, color and collage.",
+      "activityStartDate": "2026-04-15"
+    },
+    {
+      "id": "MX-E2-UVA-SON",
+      "title": "Sembrando música (Son Jarocho)",
+      "url": "https://tlatelolcounam.mx/uva/classes/sembrando_musica/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "refs": [
+        "turn912244039view5"
+      ],
+      "coverage": "Public description, lines 78–90; community learning of Sotavento son jarocho, selected instruments and dance.",
+      "evidence": "The program teaches son jarocho collectively through jarana, violin, guitarra de son, singing and zapateado.",
+      "activityStartDate": "2026-08-31"
+    }
+  ],
+  "rows": [
+    [
+      "botanical-journaling",
+      "Botanical journaling",
+      "Bitácora botánica",
+      "Record encounters with plants through observation, drawing and short writing.",
+      "Registrar encuentros con plantas mediante observación, dibujo y textos breves.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-BOT"
+      ],
+      "NEW",
+      "A botanical observation journal combines recording and creative practice; it is narrower than general botany or drawing."
+    ],
+    [
+      "medicinal-plant-gardening",
+      "Medicinal-plant gardening",
+      "Huertos de plantas medicinales",
+      "Grow plants associated with traditional knowledge and share cultivation experience.",
+      "Cultivar plantas vinculadas a saberes tradicionales y compartir experiencias de cultivo.",
+      "garden",
+      [
+        16,
+        24
+      ],
+      [
+        "MX-E2-UVA-BOT"
+      ],
+      "NEW",
+      "The interest concerns cultivation and knowledge preservation, without endorsing remedies; general gardening lacks that specific focus."
+    ],
+    [
+      "creative-coding",
+      "Creative coding",
+      "Programación creativa",
+      "Use code as a medium for images, motion and interaction.",
+      "Usar código como medio para crear imágenes, movimiento e interacción.",
+      "software",
+      [
+        10,
+        18
+      ],
+      [
+        "MX-E2-UVA-CODE"
+      ],
+      "NEW",
+      "Art-oriented coding has a distinct creative objective beyond general programming; p5.js is an example, not the identity."
+    ],
+    [
+      "collective-code-art",
+      "Collective code art",
+      "Arte colectivo con código",
+      "Develop and discuss artistic code projects with other makers.",
+      "Desarrollar y comentar proyectos artísticos de código con otras personas.",
+      "software",
+      [
+        10,
+        18
+      ],
+      [
+        "MX-E2-UVA-CODE"
+      ],
+      "RELATED",
+      "The source supports collaboration in creative coding; retain as a related social form rather than duplicate the creative-coding identity."
+    ],
+    [
+      "stage-illusion",
+      "Stage illusion",
+      "Ilusionismo escénico",
+      "Build a magic performance around gesture, storytelling and audience interaction.",
+      "Crear una actuación de magia con gestos, relatos e interacción con el público.",
+      "music",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-MAGIC"
+      ],
+      "oz:od:50080106000000000",
+      "The verified performing-arts Magic identity covers the documented illusion practice; it is unrelated to spiritual magic."
+    ],
+    [
+      "plant-based-art-pigments",
+      "Plant-based art pigments",
+      "Tintas y acuarelas naturales",
+      "Make drawing materials from plant colors and compare their effects.",
+      "Preparar materiales de dibujo con colores vegetales y comparar sus efectos.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-INK"
+      ],
+      "NEW",
+      "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing."
+    ],
+    [
+      "handmade-paper",
+      "Handmade paper",
+      "Papel artesanal",
+      "Create paper supports for personal drawings and visual experiments.",
+      "Crear soportes de papel para dibujos propios y experimentos visuales.",
+      "making",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-INK"
+      ],
+      "NEW",
+      "Paper making is a manufacturing craft; the MASTER Paper sculpture entry describes a different scope."
+    ],
+    [
+      "biodiversity-drawing",
+      "Biodiversity drawing",
+      "Dibujo de la biodiversidad",
+      "Observe nearby living things and explore their forms through drawing.",
+      "Observar seres vivos cercanos y explorar sus formas mediante el dibujo.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-INK"
+      ],
+      "oz:od:50011004000000000",
+      "A locally documented observational form fits the existing Drawings subject; botanical focus remains contextual."
+    ],
+    [
+      "cyanotype-printing",
+      "Cyanotype printing",
+      "Cianotipia",
+      "Explore blue photographic prints and exchange handmade image experiments.",
+      "Explorar copias fotográficas azules y compartir experimentos de imagen artesanal.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "NEW",
+      "Cyanotype identifies a specific photographic printing process absent from the inspected broader photography subjects."
+    ],
+    [
+      "anthotype-printing",
+      "Anthotype printing",
+      "Antotipia",
+      "Experiment with photographic images made using plant-derived color.",
+      "Experimentar con imágenes fotográficas realizadas con color de origen vegetal.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "NEW",
+      "Anthotype is a plant-pigment photographic process, distinct from cyanotype and general photography."
+    ],
+    [
+      "chlorophyll-printing",
+      "Chlorophyll printing",
+      "Clorotipia",
+      "Explore sunlight-produced images on leaves as a photographic practice.",
+      "Explorar imágenes producidas con luz solar sobre hojas vegetales.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "NEW",
+      "Printing on living leaf material has a separate process and medium from anthotype or conventional photography."
+    ],
+    [
+      "photographic-object-books",
+      "Photographic object-books",
+      "Libros-objeto fotográficos",
+      "Arrange personal photographs into a tactile, expressive book object.",
+      "Organizar fotografías propias en un libro-objeto táctil y expresivo.",
+      "visual",
+      [
+        18,
+        3
+      ],
+      [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "oz:concept:artist-books",
+      "The existing artist-books definition includes books made as visual art; personal photography supplies the documented medium."
+    ],
+    [
+      "recycled-coiled-basketry",
+      "Recycled coiled basketry",
+      "Cestería enrollada con materiales recuperados",
+      "Weave discarded materials into useful baskets while sharing techniques.",
+      "Tejer materiales recuperados para crear cestos útiles y compartir técnicas.",
+      "making",
+      [
+        18,
+        23
+      ],
+      [
+        "MX-E2-UVA-BASKET"
+      ],
+      "oz:od:90030100000000000",
+      "The verified Basketry identity covers this coiling practice; material reuse is retained as its documented local context."
+    ],
+    [
+      "craft-and-listening-circles",
+      "Craft-and-listening circles",
+      "Círculos de tejido y escucha",
+      "Make things slowly together while listening to others’ stories.",
+      "Crear despacio en compañía y escuchar las historias de otras personas.",
+      "friends",
+      [
+        1,
+        18
+      ],
+      [
+        "MX-E2-UVA-BASKET"
+      ],
+      "RELATED",
+      "A documented social format within the basket workshop; keep related context without inventing another canonical craft."
+    ],
+    [
+      "audiovisual-screenwriting",
+      "Audiovisual screenwriting",
+      "Escritura de guion audiovisual",
+      "Develop scenes, dialogue and narrative rhythm for screen projects.",
+      "Desarrollar escenas, diálogos y ritmo narrativo para proyectos audiovisuales.",
+      "stories",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-SCRIPT"
+      ],
+      "oz:od:40060308000000000",
+      "The existing Screenplays identity explicitly carries creating and collaboration roles and covers audiovisual script writing."
+    ],
+    [
+      "mexican-cartoneria",
+      "Mexican cartonería",
+      "Cartonería mexicana",
+      "Shape paper and card into figures rooted in popular imagery.",
+      "Dar forma al papel y cartón para crear figuras del imaginario popular.",
+      "making",
+      [
+        18,
+        24
+      ],
+      [
+        "MX-E2-UVA-CARTON"
+      ],
+      "NEW",
+      "Mexican cartonería is a culturally situated craft tradition; broad Paper sculpture does not retain its full meaning."
+    ],
+    [
+      "handmade-automata",
+      "Handmade automata",
+      "Autómatas artesanales",
+      "Build movable craft objects that express characters and small stories.",
+      "Construir objetos artesanales móviles que expresen personajes y pequeñas historias.",
+      "making",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-CARTON"
+      ],
+      "oz:activity:build-a-tiny-machine",
+      "The verified Build a Tiny Machine activity covers handmade moving mechanisms; cartonería and storytelling remain the local expression."
+    ],
+    [
+      "autobiographical-theatre",
+      "Autobiographical theatre",
+      "Teatro autobiográfico",
+      "Turn selected personal experiences into scenes shared with an audience.",
+      "Convertir experiencias personales elegidas en escenas compartidas con un público.",
+      "music",
+      [
+        3,
+        18
+      ],
+      [
+        "MX-E2-UVA-MEMORY"
+      ],
+      "NEW",
+      "First-person life material defines a distinct theatrical practice; general theatre is broader."
+    ],
+    [
+      "documentary-theatre",
+      "Documentary theatre",
+      "Teatro documental",
+      "Create performances that engage with documented lives and public memory.",
+      "Crear actuaciones vinculadas con vidas documentadas y memoria pública.",
+      "music",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-MEMORY"
+      ],
+      "NEW",
+      "Documentary evidence and memory supply a distinct theatrical method, beyond ordinary fictional performance."
+    ],
+    [
+      "autobiographical-stand-up",
+      "Autobiographical stand-up",
+      "Stand-up autobiográfico",
+      "Develop comic routines from personal experiences and individual viewpoints.",
+      "Crear rutinas de comedia desde experiencias personales y miradas propias.",
+      "music",
+      [
+        3,
+        18
+      ],
+      [
+        "MX-E2-UVA-STANDUP"
+      ],
+      "oz:od:40040501000000000",
+      "The existing Comedy identity covers personal stand-up routines; autobiographical material is the source-supported local approach."
+    ],
+    [
+      "walking-based-writing",
+      "Walking-based writing",
+      "Escritura para paseantes",
+      "Let walks through ordinary places become material for creative writing.",
+      "Convertir paseos por lugares cotidianos en material para escribir.",
+      "stories",
+      [
+        18,
+        13
+      ],
+      [
+        "MX-E2-UVA-WALK"
+      ],
+      "NEW",
+      "Walking functions as a deliberate creative method; general writing or travel alone omits that relation."
+    ],
+    [
+      "fictionalized-autobiography",
+      "Fictionalized autobiography",
+      "Autobiografía ficcionalizada",
+      "Reshape lived experience into narratives that deliberately mix memory and invention.",
+      "Transformar vivencias en relatos que mezclan deliberadamente memoria e invención.",
+      "stories",
+      [
+        3,
+        18
+      ],
+      [
+        "MX-E2-UVA-WALK"
+      ],
+      "NEW",
+      "The source distinguishes fictionalized autobiography among writing forms; its deliberate memory/fiction relation merits separate review."
+    ],
+    [
+      "voice-and-movement-improvisation",
+      "Voice and movement improvisation",
+      "Improvisación de voz y movimiento",
+      "Explore improvised sound and bodily movement with a group.",
+      "Explorar sonidos improvisados y movimiento corporal en grupo.",
+      "music",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-VOICE"
+      ],
+      "NEW",
+      "The combined improvisational practice is not equivalent to singing alone; unverified physiological explanations are excluded."
+    ],
+    [
+      "multilingual-song-sharing",
+      "Multilingual song sharing",
+      "Cantos compartidos en varias lenguas",
+      "Learn and sing a shared repertoire across languages.",
+      "Aprender y cantar un repertorio compartido en varias lenguas.",
+      "music",
+      [
+        16,
+        18
+      ],
+      [
+        "MX-E2-UVA-VOICE"
+      ],
+      "RELATED",
+      "Retain the documented multilingual repertoire as context for group vocal practice, without creating a language-based copy of singing."
+    ],
+    [
+      "analogue-darkroom-practice",
+      "Analogue darkroom practice",
+      "Laboratorio de fotografía analógica",
+      "Work with film, developing and enlargement in a shared photographic practice.",
+      "Trabajar con película, revelado y ampliación como práctica fotográfica compartida.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-DARKROOM"
+      ],
+      "NEW",
+      "Darkroom work is a concrete analogue process, distinct from general image capture and digital photography."
+    ],
+    [
+      "photographic-process-discussion",
+      "Photographic process discussion",
+      "Conversatorios sobre procesos fotográficos",
+      "Exchange experiences and perspectives on traditional photographic processes.",
+      "Intercambiar experiencias y perspectivas sobre procesos fotográficos tradicionales.",
+      "visual",
+      [
+        16,
+        18
+      ],
+      [
+        "MX-E2-UVA-DARKROOM"
+      ],
+      "RELATED",
+      "The named discussion event supplies participation context for analogue photography, rather than a separate technique."
+    ],
+    [
+      "internet-radio-making",
+      "Internet radio making",
+      "Creación de radio por internet",
+      "Collaborate on programs and stories intended for online radio.",
+      "Colaborar en programas y relatos destinados a la radio por internet.",
+      "stories",
+      [
+        8,
+        18
+      ],
+      [
+        "MX-E2-UVA-RADIO"
+      ],
+      "oz:concept:making-radio-programs",
+      "Verified existing radio-program production identity covers internet distribution; the medium is local context."
+    ],
+    [
+      "audio-interview-making",
+      "Audio interview making",
+      "Entrevistas radiofónicas",
+      "Prepare and record conversations as part of an audio project.",
+      "Preparar y grabar conversaciones como parte de un proyecto sonoro.",
+      "stories",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-RADIO"
+      ],
+      "oz:od:40080303000000000",
+      "The existing Journalism identity covers preparing and recording interviews; audio format is retained as local context."
+    ],
+    [
+      "radio-script-writing",
+      "Radio script writing",
+      "Guion radiofónico",
+      "Write spoken structure and sound cues for a radio program.",
+      "Escribir estructura oral e indicaciones sonoras para un programa de radio.",
+      "stories",
+      [
+        18,
+        16
+      ],
+      [
+        "MX-E2-UVA-RADIO"
+      ],
+      "oz:concept:making-radio-programs",
+      "Radio scripting is a documented component of existing radio-program production; preserve the contribution without another identity."
+    ],
+    [
+      "visual-diary-practice",
+      "Visual diary practice",
+      "Diario visual",
+      "Use drawings and collage to record everyday thoughts and experiences.",
+      "Usar dibujos y collage para registrar pensamientos y experiencias cotidianas.",
+      "visual",
+      [
+        3,
+        6
+      ],
+      [
+        "MX-E2-UVA-JOURNAL"
+      ],
+      "NEW",
+      "An ongoing personal visual record differs from general drawing; therapeutic effects are not claimed."
+    ],
+    [
+      "son-jarocho-community",
+      "Son jarocho community practice",
+      "Son jarocho en comunidad",
+      "Share the music and participatory traditions of Sotavento son jarocho.",
+      "Compartir la música y las tradiciones participativas del son jarocho del Sotavento.",
+      "music",
+      [
+        24,
+        16
+      ],
+      [
+        "MX-E2-UVA-SON"
+      ],
+      "NEW",
+      "Son jarocho is a particular musical tradition and community practice; broad Latin music would erase its scope."
+    ],
+    [
+      "jarana-jarocha-playing",
+      "Jarana jarocha playing",
+      "Tocar jarana jarocha",
+      "Learn and share jarana playing within son jarocho practice.",
+      "Aprender y compartir la jarana dentro de la práctica del son jarocho.",
+      "music",
+      [
+        24,
+        16
+      ],
+      [
+        "MX-E2-UVA-SON"
+      ],
+      "NEW",
+      "The jarana jarocha is a specific instrument with a documented practice, not a synonym for generic guitar."
+    ],
+    [
+      "jarocho-zapateado",
+      "Jarocho zapateado",
+      "Zapateado jarocho",
+      "Explore rhythmic footwork in the context of son jarocho.",
+      "Explorar el zapateado rítmico dentro del son jarocho.",
+      "music",
+      [
+        24,
+        19
+      ],
+      [
+        "MX-E2-UVA-SON"
+      ],
+      "NEW",
+      "Jarocho percussive footwork has a culturally specific musical function beyond generic folk dancing."
+    ]
+  ],
+  "backlog": [
+    "Further regional and Indigenous-led practice outside Mexico City; relationship and work dimensions require additional primary evidence.",
+    "UNAM workshop pages provide documented local offerings, not nationwide popularity or evidence of completed participation."
+  ],
+  "dispositionOverrides": {
+    "biodiversity-drawing": "PLACEMENT",
+    "photographic-object-books": "PLACEMENT",
+    "recycled-coiled-basketry": "PLACEMENT",
+    "handmade-automata": "PLACEMENT",
+    "autobiographical-stand-up": "PLACEMENT",
+    "internet-radio-making": "PLACEMENT",
+    "audio-interview-making": "PLACEMENT",
+    "radio-script-writing": "PLACEMENT"
+  },
+  "comparisonsByKey": {
+    "botanical-journaling": [
+      "oz:activity:identify-wild-plants",
+      "oz:od:60080300000000000",
+      "oz:od:50011004000000000"
+    ],
+    "medicinal-plant-gardening": [
+      "oz:od:70050000000000000",
+      "oz:od:70050500000000000"
+    ],
+    "creative-coding": [
+      "oz:od:20070000000000000",
+      "oz:od:20060402000000000"
+    ],
+    "handmade-paper": [
+      "oz:od:50010904000000000",
+      "oz:od:90030000000000000"
+    ],
+    "cyanotype-printing": [
+      "oz:od:50010700000000000"
+    ],
+    "anthotype-printing": [
+      "oz:od:50010700000000000"
+    ],
+    "chlorophyll-printing": [
+      "oz:od:50010700000000000"
+    ],
+    "mexican-cartoneria": [
+      "oz:od:50010904000000000",
+      "oz:od:90030000000000000"
+    ],
+    "autobiographical-theatre": [
+      "oz:od:50080800000000000",
+      "oz:od:50080807000000000"
+    ],
+    "documentary-theatre": [
+      "oz:od:50080800000000000",
+      "oz:od:40080303000000000"
+    ],
+    "walking-based-writing": [
+      "oz:od:50070302000000000",
+      "oz:activity:walk-and-talk",
+      "oz:activity:walk-the-neighborhood-together"
+    ],
+    "fictionalized-autobiography": [
+      "oz:od:50070302000000000",
+      "oz:od:50070507000000000"
+    ],
+    "analogue-darkroom-practice": [
+      "oz:od:50010700000000000"
+    ],
+    "jarocho-zapateado": [
+      "oz:od:50080204000000000",
+      "oz:od:40070501000000000"
+    ],
+    "son-jarocho-community": [
+      "oz:od:40070806007002000",
+      "oz:od:40070000000000000"
+    ],
+    "jarana-jarocha-playing": [
+      "oz:od:40070506007000000",
+      "oz:od:40070806007002000"
+    ],
+    "voice-and-movement-improvisation": [
+      "oz:od:50080800000000000",
+      "oz:od:40070000000000000"
+    ],
+    "visual-diary-practice": [
+      "oz:od:50011004000000000",
+      "oz:od:50011010002000000"
+    ]
+  },
+  "relatedRegionalIdsByKey": {
+    "visual-diary-practice": [
+      "oz:concept:emotion-journaling"
+    ],
+    "autobiographical-theatre": [
+      "oz:concept:playback-theatre"
+    ]
+  }
+}

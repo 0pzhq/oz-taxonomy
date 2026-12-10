@@ -1,0 +1,827 @@
+{
+  "comparisons": {
+    "friends": [
+      "oz:od:75110300000000000",
+      "oz:od:75110200000000000"
+    ],
+    "feelings": [
+      "oz:od:60110508000000000",
+      "oz:od:75110000000000000"
+    ],
+    "work": [
+      "oz:od:10050000000000000",
+      "oz:activity:explore-a-career-change"
+    ],
+    "ideas": [
+      "oz:od:60110600000000000",
+      "oz:od:60110508000000000"
+    ]
+  },
+  "typeOverrides": {
+    "relationship-fatigue": "I",
+    "romantic-provider-pressure": "I",
+    "fear-of-romantic-misinterpretation": "I",
+    "appearance-pressure-in-dating": "I",
+    "emotional-availability-for-dating": "I",
+    "economic-opportunity-frustration": "I",
+    "copla-music": "I",
+    "baguala-music": "I",
+    "vidala-music": "I",
+    "chamame-music": "I"
+  },
+  "dispositionOverrides": {
+    "friendship-depth": "PLACEMENT",
+    "adapting-to-ai-at-work": "PLACEMENT",
+    "hybrid-online-offline-dating": "PLACEMENT",
+    "friend-introduced-romance": "PLACEMENT",
+    "tango-dancing": "PLACEMENT",
+    "leather-bookbinding": "PLACEMENT",
+    "male-emotional-vulnerability": "PLACEMENT",
+    "glass-fusion-craft": "PLACEMENT",
+    "shared-wood-fired-pottery": "PLACEMENT"
+  },
+  "sources": [
+    {
+      "id": "AR-E2-ENTER-REL",
+      "title": "Jóvenes: relaciones y masculinidades",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-relaciones-y-masculinidades.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "refs": [
+        "turn101506358view1"
+      ],
+      "coverage": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "evidence": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "limits": "Primary researcher summary; full report is gated and was not accessed. No national-prevalence estimate or representative-sample claim is reproduced."
+    },
+    {
+      "id": "AR-E2-ENTER-WORK",
+      "title": "Jóvenes y trabajo: realidad, expectativas y desafíos en un contexto de incertidumbre",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-y-trabajo.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "refs": [
+        "turn909241316view1"
+      ],
+      "coverage": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "evidence": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "limits": "Sample size is absent from the public summary; no counts, causal effects or national prevalence inferred."
+    },
+    {
+      "id": "AR-E2-UADE-DATING",
+      "title": "Amor en la era digital — Informe CIS: citas y vínculos",
+      "url": "https://www.uade.edu.ar/media/pgqktchu/informe-cis-citas-y-v%C3%ADnculos-vf.pdf",
+      "publisher": "Universidad Argentina de la Empresa · Centro de Investigaciones Sociales",
+      "refs": [
+        "turn124946261view1",
+        "turn556577354view0",
+        "turn556577354view1"
+      ],
+      "coverage": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "evidence": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "limits": "1,531 voluntary online respondents resident in Argentina aged 16+; September 2026 fieldwork. Descriptive perceptions, not proven causal effects or representative national estimates."
+    },
+    {
+      "id": "AR-E2-MICA-FOLK",
+      "title": "MÚSICA — Folklore en acción, MICA 2026",
+      "url": "https://casadelbicentenario.cultura.gob.ar/actividad/musica-folklore-en-accion-1/",
+      "publisher": "Casa Nacional del Bicentenario · Secretaría de Cultura",
+      "refs": [
+        "turn829394678view1"
+      ],
+      "coverage": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "evidence": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "limits": "Documents artists and a public listening opportunity, not audience demographics or universal regional practice."
+    },
+    {
+      "id": "AR-E2-ROSARIO-MURGA",
+      "title": "Aproximación a la Murga (La catarsis del Tango)",
+      "url": "https://www.rosario.gob.ar/inicio/aproximacion-la-murga-la-catarsis-del-tango",
+      "publisher": "Municipalidad de Rosario",
+      "refs": [
+        "turn829394678view0",
+        "turn625451887search7"
+      ],
+      "coverage": "21 November 2026 workshop; retrieval lines 109–111 on murga history, dance and instruments.",
+      "evidence": "A Rosario workshop explores murga argentina and its links to tango and milonga."
+    },
+    {
+      "id": "AR-E2-ROJAS-MILONGA",
+      "title": "Milonga y tango",
+      "url": "https://www.rojas.uba.ar/cursos/milonga-y-tango/2235",
+      "publisher": "Universidad de Buenos Aires · Centro Cultural Rojas",
+      "refs": [
+        "turn829394678view3"
+      ],
+      "coverage": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "evidence": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "limits": "Older-adult program, not a youth sample. Instructor biographies are not treated as offered activities."
+    },
+    {
+      "id": "AR-E2-SALTA",
+      "title": "El Mercado Artesanal de Salta consolida su propuesta formativa con los talleres 2026",
+      "url": "https://culturasalta.gov.ar/inician-los-talleres-2026-en-el-mercado-artesanal-de-salta/",
+      "publisher": "Gobierno de Salta · Ministerio de Educación y Cultura",
+      "date": "2026-04-07",
+      "refs": [
+        "turn947701495view1"
+      ],
+      "coverage": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "evidence": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "limits": "Public offerings for different ages; exact age eligibility is not inferred for individual courses."
+    },
+    {
+      "id": "AR-E2-ROSARIO-MUSTO",
+      "title": "Inscripciones 2026 — Segundo cuatrimestre, Escuela Musto",
+      "url": "https://www.rosario.gob.ar/inicio/node/19983",
+      "publisher": "Municipalidad de Rosario",
+      "refs": [
+        "turn124946261view0"
+      ],
+      "coverage": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "evidence": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "limits": "Methods are researched selectively; no full course catalog or instructional procedure is copied."
+    },
+    {
+      "id": "AR-E2-GODOY-LEATHER",
+      "title": "Nuevo taller gratuito de encuadernación en cuero artesanal",
+      "url": "https://www.godoycruz.gob.ar/nuevo-taller-gratuito-encuadernacion-cuero-artesanal/",
+      "publisher": "Municipalidad de Godoy Cruz",
+      "date": "2026-09-18",
+      "refs": [
+        "turn133733236view1"
+      ],
+      "coverage": "Adult resident workshop description, retrieval lines 15–21; four meetings beginning 28 September.",
+      "evidence": "Participants explore leather surface treatments, embroidery and bookbinding.",
+      "limits": "A local training offer; possible employment uses are not evidence of employment or income outcomes."
+    }
+  ],
+  "rows": [
+    [
+      "relationship-fatigue",
+      "Relationship fatigue",
+      "Cansancio vincular",
+      "Feeling worn down by the effort of relating.",
+      "Sentirse desgastado por el esfuerzo de vincularse.",
+      "feelings",
+      [
+        2,
+        6
+      ],
+      [
+        "AR-E2-ENTER-REL"
+      ],
+      "NEW",
+      "A relational experience of effort and depletion, distinct from physical chronic fatigue or general emotional intensity."
+    ],
+    [
+      "romantic-provider-pressure",
+      "Romantic provider pressure",
+      "Presión de ser proveedor en la pareja",
+      "Feeling expected to prove romantic worth through economic stability.",
+      "Sentir que la estabilidad económica determina el valor como pareja.",
+      "feelings",
+      [
+        2,
+        4,
+        17
+      ],
+      [
+        "AR-E2-ENTER-REL"
+      ],
+      "NEW",
+      "A specific gendered relationship expectation in the sampled survey; it is not an endorsement or a universal male trait."
+    ],
+    [
+      "friendship-depth",
+      "Friendship depth",
+      "Profundidad de las amistades",
+      "Reflect on closeness within a circle of friends.",
+      "Reflexionar sobre la cercanía dentro del grupo de amistades.",
+      "friends",
+      [
+        1,
+        4
+      ],
+      [
+        "AR-E2-ENTER-REL"
+      ],
+      "oz:od:75110300000000000",
+      "Friendship covers the documented quantity-versus-depth reflection; no new identity is required."
+    ],
+    [
+      "male-emotional-vulnerability",
+      "Male emotional vulnerability",
+      "Vulnerabilidad emocional masculina",
+      "Discuss the difficulty of showing vulnerability as a man.",
+      "Conversar sobre la dificultad de mostrar vulnerabilidad siendo hombre.",
+      "feelings",
+      [
+        4,
+        6
+      ],
+      [
+        "AR-E2-ENTER-REL"
+      ],
+      "oz:mc:5ed9ef7976fd59b075d5",
+      "Gentle vulnerability covers willingness to show oneself; masculinity expectations remain a documented contextual placement."
+    ],
+    [
+      "perceived-relationship-disposability",
+      "Perceived relationship disposability",
+      "Sensación de vínculos descartables",
+      "Reflect on the feeling that relationships are easily replaced.",
+      "Reflexionar sobre la sensación de que los vínculos se reemplazan fácilmente.",
+      "feelings",
+      [
+        2,
+        4
+      ],
+      [
+        "AR-E2-ENTER-REL"
+      ],
+      "RELATED",
+      "Keep a documented interpretation surrounding relationship fatigue, not an asserted fact about every relationship."
+    ],
+    [
+      "career-learning",
+      "Learning skills for work",
+      "Aprender para desarrollarse laboralmente",
+      "Explore learning as part of a working life.",
+      "Explorar el aprendizaje como parte de la vida laboral.",
+      "work",
+      [
+        7,
+        17
+      ],
+      [
+        "AR-E2-ENTER-WORK"
+      ],
+      "oz:concept:career-skills-learning",
+      "Verified career-skills identity covers the documented aspiration without promising professional advancement."
+    ],
+    [
+      "adapting-to-ai-at-work",
+      "Adapting to AI at work",
+      "Adaptarse a la IA en el trabajo",
+      "Explore changing work practices as AI becomes relevant.",
+      "Explorar cambios laborales ante la presencia de la IA.",
+      "work",
+      [
+        10,
+        17
+      ],
+      [
+        "AR-E2-ENTER-WORK"
+      ],
+      "oz:od:60050303001000000",
+      "Use the existing artificial-intelligence subject with workplace adaptation context; source reports attitudes, not specific software adoption."
+    ],
+    [
+      "economic-opportunity-frustration",
+      "Economic opportunity frustration",
+      "Frustración frente a las oportunidades económicas",
+      "Feeling that available possibilities are constrained by economic conditions.",
+      "Sentir que las condiciones económicas limitan las posibilidades disponibles.",
+      "feelings",
+      [
+        6,
+        7,
+        17
+      ],
+      [
+        "AR-E2-ENTER-WORK"
+      ],
+      "RELATED",
+      "A bounded contextual aspiration/tension in the public summary; insufficient specificity for another canonical emotion identity."
+    ],
+    [
+      "fear-of-romantic-misinterpretation",
+      "Fear of romantic misinterpretation",
+      "Temor a ser malinterpretado al acercarse",
+      "Worry that expressing romantic interest may be misunderstood.",
+      "Temer que una muestra de interés romántico sea malinterpretada.",
+      "feelings",
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "NEW",
+      "Different from fear of authentic self-disclosure: the concern is how another person interprets an approach and their comfort."
+    ],
+    [
+      "appearance-pressure-in-dating",
+      "Appearance pressure in dating",
+      "Presión estética al conocer a alguien",
+      "Feeling evaluated against appearance expectations when approaching someone.",
+      "Sentirse evaluado por expectativas de apariencia al acercarse a alguien.",
+      "feelings",
+      [
+        2,
+        6,
+        11
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "NEW",
+      "A specific perceived barrier to dating, rather than an aesthetic preference or a clinical body-image claim."
+    ],
+    [
+      "emotional-availability-for-dating",
+      "Emotional availability for dating",
+      "Disponibilidad emocional para vincularse",
+      "Reflect on having room for a new romantic connection.",
+      "Reflexionar sobre tener espacio emocional para un vínculo romántico nuevo.",
+      "feelings",
+      [
+        2,
+        6
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "NEW",
+      "Capacity to sustain dating amid other concerns differs from the attitude of open-heartedness; no diagnosis is inferred."
+    ],
+    [
+      "hybrid-online-offline-dating",
+      "Hybrid online/offline dating",
+      "Vínculos entre lo presencial y lo digital",
+      "Develop romantic connections across digital and in-person interaction.",
+      "Desarrollar vínculos románticos entre encuentros digitales y presenciales.",
+      "friends",
+      [
+        2,
+        8
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "oz:od:75110202000000000",
+      "The existing Online Relationships subject receives this documented hybrid expression as a contextual placement."
+    ],
+    [
+      "friend-introduced-romance",
+      "Friend-introduced romance",
+      "Conocer a una pareja mediante amistades",
+      "Meet potential partners through people already known.",
+      "Conocer posibles parejas a través de personas conocidas.",
+      "friends",
+      [
+        1,
+        2
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "oz:od:75110200000000000",
+      "This is a documented route into dating; avoid conflation with the culturally specific Korean group-introduction identity."
+    ],
+    [
+      "nonexclusive-relationship-agreements",
+      "Nonexclusive relationship agreements",
+      "Acuerdos de pareja no exclusivos",
+      "Discuss clearly agreed possibilities beyond relationship exclusivity.",
+      "Conversar sobre posibilidades acordadas más allá de la exclusividad de pareja.",
+      "friends",
+      [
+        2,
+        4
+      ],
+      [
+        "AR-E2-UADE-DATING"
+      ],
+      "NEW",
+      "Agreement-based nonexclusivity differs from undefined situationships or swinging; no particular sexual activity is asserted."
+    ],
+    [
+      "copla-music",
+      "Copla music",
+      "Copla",
+      "Explore copla singing and its everyday poetic expression.",
+      "Explorar el canto de coplas y su expresión poética cotidiana.",
+      "music",
+      [
+        9,
+        24
+      ],
+      [
+        "AR-E2-MICA-FOLK"
+      ],
+      "NEW",
+      "A named poetic-musical tradition with distinct form and contemporary performance evidence; not generic poetry alone."
+    ],
+    [
+      "baguala-music",
+      "Baguala music",
+      "Baguala",
+      "Explore baguala as a sung regional tradition.",
+      "Explorar la baguala como tradición de canto regional.",
+      "music",
+      [
+        9,
+        24
+      ],
+      [
+        "AR-E2-MICA-FOLK"
+      ],
+      "NEW",
+      "A distinct named musical form supported by the concert program, not a national copy of general music."
+    ],
+    [
+      "vidala-music",
+      "Vidala music",
+      "Vidala",
+      "Explore vidala singing and contemporary interpretations.",
+      "Explorar el canto de vidalas y sus interpretaciones contemporáneas.",
+      "music",
+      [
+        9,
+        24
+      ],
+      [
+        "AR-E2-MICA-FOLK"
+      ],
+      "NEW",
+      "Vidala is separately named in the source; related folk styles should not be collapsed merely because they share performers."
+    ],
+    [
+      "chamame-music",
+      "Chamamé music",
+      "Chamamé",
+      "Share interest in chamamé and its current performers.",
+      "Compartir interés por el chamamé y sus intérpretes actuales.",
+      "music",
+      [
+        9,
+        24
+      ],
+      [
+        "AR-E2-MICA-FOLK"
+      ],
+      "NEW",
+      "A specific littoral musical tradition, not equivalent to broad Latin music or a generic concert outing."
+    ],
+    [
+      "murga-argentina",
+      "Murga argentina",
+      "Murga argentina",
+      "Explore the dance, music and collective expression of murga.",
+      "Explorar el baile, la música y la expresión colectiva de la murga.",
+      "music",
+      [
+        18,
+        24,
+        21
+      ],
+      [
+        "AR-E2-ROSARIO-MURGA"
+      ],
+      "NEW",
+      "The documented Argentine murga tradition has its own social/performance scope beyond tango or general carnival."
+    ],
+    [
+      "murga-drum-learning",
+      "Murga drum learning",
+      "Conocer el bombo de murga",
+      "Explore the drum’s role within murga practice.",
+      "Explorar el papel del bombo en la práctica murguera.",
+      "music",
+      [
+        16,
+        24
+      ],
+      [
+        "AR-E2-ROSARIO-MURGA"
+      ],
+      "RELATED",
+      "The instrument is discussed as a component of murga; the source does not establish a separate practical drumming course."
+    ],
+    [
+      "tango-dancing",
+      "Tango dancing",
+      "Bailar tango",
+      "Practice tango rhythm and connection with a partner.",
+      "Practicar el ritmo del tango y la conexión en pareja.",
+      "music",
+      [
+        19,
+        24
+      ],
+      [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "oz:od:50080202007000000",
+      "Verified Tango identity covers the local course; the older-adult cohort is retained in scope."
+    ],
+    [
+      "milonga-dancing",
+      "Milonga dancing",
+      "Bailar milonga",
+      "Explore milonga’s rhythm through social dance practice.",
+      "Explorar el ritmo de la milonga mediante el baile social.",
+      "music",
+      [
+        19,
+        24
+      ],
+      [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "NEW",
+      "The source explicitly distinguishes milonga’s rhythmic identity from tango and vals; Tango is related rather than exact."
+    ],
+    [
+      "social-dance-floor-navigation",
+      "Social dance floor navigation",
+      "Circulación compartida en la pista",
+      "Practice moving considerately with others on a dance floor.",
+      "Practicar una circulación cuidadosa con otras personas en la pista.",
+      "music",
+      [
+        4,
+        19
+      ],
+      [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "RELATED",
+      "A documented social skill within tango/milonga practice, retained without splitting choreography into a separate canonical identity."
+    ],
+    [
+      "telar-maria-weaving",
+      "Telar María weaving",
+      "Tejido en telar María",
+      "Explore weaving with a telar María loom.",
+      "Explorar el tejido con telar María.",
+      "making",
+      [
+        18,
+        24
+      ],
+      [
+        "AR-E2-SALTA"
+      ],
+      "NEW",
+      "A specific locally named loom practice; general textiles and knitting do not establish equivalence."
+    ],
+    [
+      "puna-hand-spinning",
+      "Puna hand-spinning",
+      "Hilado de la Puna",
+      "Learn hand-spinning through Puna textile knowledge.",
+      "Aprender hilado a partir de saberes textiles de la Puna.",
+      "making",
+      [
+        16,
+        18,
+        24
+      ],
+      [
+        "AR-E2-SALTA"
+      ],
+      "NEW",
+      "Spinning fiber into thread is distinct from knitting or weaving finished thread; regional knowledge is retained."
+    ],
+    [
+      "glass-fusion-craft",
+      "Glass fusion craft",
+      "Vitrofusión",
+      "Explore crafted forms made through glass fusion.",
+      "Explorar formas artesanales realizadas mediante vitrofusión.",
+      "making",
+      [
+        18,
+        16
+      ],
+      [
+        "AR-E2-SALTA"
+      ],
+      "oz:od:90030801000000000",
+      "The verified craft Glass identity covers the named local technique as a placement."
+    ],
+    [
+      "paper-quilling",
+      "Paper quilling",
+      "Filigrana de papel",
+      "Build raised compositions from shaped paper strips.",
+      "Crear composiciones con relieve a partir de tiras de papel.",
+      "making",
+      [
+        18,
+        16
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "NEW",
+      "A specific paper-shaping technique distinct from folding origami or general paper sculpture."
+    ],
+    [
+      "shared-wood-fired-pottery",
+      "Shared wood-fired pottery",
+      "Quema colectiva de cerámica a leña",
+      "Join a shared firing of handmade clay pieces.",
+      "Participar en una quema compartida de piezas de arcilla.",
+      "making",
+      [
+        18,
+        24
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "oz:activity:try-pottery",
+      "The existing pottery activity covers this locally documented collaborative firing method."
+    ],
+    [
+      "raku-pottery",
+      "Raku pottery",
+      "Cerámica raku",
+      "Explore ceramic finishes through raku practice.",
+      "Explorar acabados cerámicos mediante la práctica de raku.",
+      "making",
+      [
+        18,
+        16
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "NEW",
+      "A recognizable named firing practice; source includes prerequisites, without copying technical procedures."
+    ],
+    [
+      "anthotype-printing",
+      "Anthotype printing",
+      "Antotipía",
+      "Create photographic experiments using plant-derived color.",
+      "Crear experimentos fotográficos con pigmentos vegetales.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "NEW",
+      "Same plant-pigment photographic process proposed in Mexico; central governance should share one identity."
+    ],
+    [
+      "soft-textile-sculpture",
+      "Soft textile sculpture",
+      "Escultura blanda textil",
+      "Build sculptural volume with flexible textile materials.",
+      "Construir volumen escultórico con materiales textiles flexibles.",
+      "visual",
+      [
+        18,
+        16
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "NEW",
+      "The sculptural use of flexible textile volume differs from sewing garments or functional basketry."
+    ],
+    [
+      "mail-art-exchange",
+      "Mail-art exchange",
+      "Arte correo",
+      "Create and circulate artworks through personal correspondence.",
+      "Crear y hacer circular obras mediante correspondencia personal.",
+      "visual",
+      [
+        18,
+        1
+      ],
+      [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "NEW",
+      "Sending and circulating the artwork is intrinsic to the practice, beyond making an artist book or general correspondence."
+    ],
+    [
+      "leather-bookbinding",
+      "Leather bookbinding",
+      "Encuadernación en cuero",
+      "Explore leather as a handmade book-cover material.",
+      "Explorar el cuero como material para cubiertas artesanales.",
+      "making",
+      [
+        18,
+        17
+      ],
+      [
+        "AR-E2-GODOY-LEATHER"
+      ],
+      "oz:activity:try-leatherwork",
+      "Verified leatherwork activity covers this material-specific practice; existing Argentine bookbinding remains related context."
+    ],
+    [
+      "leather-surface-embellishment",
+      "Leather surface embellishment",
+      "Intervención y bordado sobre cuero",
+      "Experiment with patterned and embroidered leather surfaces.",
+      "Experimentar con diseños y bordados sobre superficies de cuero.",
+      "making",
+      [
+        18,
+        17
+      ],
+      [
+        "AR-E2-GODOY-LEATHER"
+      ],
+      "RELATED",
+      "A documented component of leatherwork; avoid separate identities for every surface treatment."
+    ]
+  ],
+  "backlog": [
+    "Contemporary indigenous-led, Patagonian and interior-city research remains incomplete.",
+    "Rojas tango starter page now advertises February 2027; that future page was excluded as 2026 evidence.",
+    "Older Museo Terry/Palais diversity program lacks a confirmed current offering date and was not counted.",
+    "The Buenos Aires PCB 2026 ZIP could not be examined and contributes no counted inventory."
+  ],
+  "comparisonsByKey": {
+    "relationship-fatigue": [
+      "oz:od:75110000000000000",
+      "oz:mc:8edd17a97f462c47c730"
+    ],
+    "romantic-provider-pressure": [
+      "oz:od:75110000000000000",
+      "oz:mc:0cffbb202aff8534f333"
+    ],
+    "fear-of-romantic-misinterpretation": [
+      "oz:od:75110200000000000",
+      "oz:mc:438649de5d4d8f515ba5"
+    ],
+    "appearance-pressure-in-dating": [
+      "oz:od:75110200000000000",
+      "oz:mc:0cffbb202aff8534f333"
+    ],
+    "emotional-availability-for-dating": [
+      "oz:od:75110200000000000",
+      "oz:mc:2d740f2e4e494c62d125"
+    ],
+    "nonexclusive-relationship-agreements": [
+      "oz:od:75110000000000000",
+      "oz:od:75110908000000000"
+    ],
+    "copla-music": [
+      "oz:od:50070700000000000",
+      "oz:od:40070806007002000"
+    ],
+    "baguala-music": [
+      "oz:od:40070806007002000",
+      "oz:od:40070000000000000"
+    ],
+    "vidala-music": [
+      "oz:od:40070806007002000",
+      "oz:od:40070000000000000"
+    ],
+    "chamame-music": [
+      "oz:od:40070806007002000",
+      "oz:od:40070000000000000"
+    ],
+    "murga-argentina": [
+      "oz:od:50080204000000000",
+      "oz:od:40070501000000000"
+    ],
+    "milonga-dancing": [
+      "oz:od:50080202007000000",
+      "oz:od:50080204000000000"
+    ],
+    "telar-maria-weaving": [
+      "oz:od:50010307000000000",
+      "oz:od:90030700000000000"
+    ],
+    "puna-hand-spinning": [
+      "oz:od:50010307000000000",
+      "oz:od:90030700000000000"
+    ],
+    "paper-quilling": [
+      "oz:od:50010904000000000",
+      "oz:od:90030804000000000"
+    ],
+    "raku-pottery": [
+      "oz:activity:try-pottery",
+      "oz:od:50011002000000000"
+    ],
+    "anthotype-printing": [
+      "oz:od:50010700000000000"
+    ],
+    "soft-textile-sculpture": [
+      "oz:od:50010900000000000",
+      "oz:od:50010307000000000"
+    ],
+    "mail-art-exchange": [
+      "oz:od:50010303000000000",
+      "oz:activity:exchange-books"
+    ]
+  },
+  "relatedRegionalIdsByKey": {}
+}

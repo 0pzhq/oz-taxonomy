@@ -1,0 +1,1147 @@
+{
+  "status": "REVIEWED_PENDING_FACTORY_QUALIFICATION",
+  "edition": "E2",
+  "candidateCount": 540,
+  "dispositions": {
+    "NEW": 157,
+    "DEFER": 14,
+    "PLACEMENT": 240,
+    "RELATED": 49,
+    "REUSE": 80
+  },
+  "newDistinctCanonicalIds": 150,
+  "overridesAndSharedDecisions": [
+    {
+      "candidateId": "FR-E2-0010",
+      "before": {
+        "disposition": "NEW",
+        "reason": "Scenography concerns the performance environment; theater broadly, costumes and building architecture do not supply the same practice.",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50080800000000000",
+          "oz:od:50080701000000000",
+          "oz:od:50010100000000000"
+        ],
+        "definition": "Designing the visual environment, spaces and scenic elements of a performance.",
+        "englishName": "Stage scenography",
+        "type": "I",
+        "semanticKey": "stage-scenography"
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:50080705000000000",
+        "reason": "The existing Set Design identity includes the source alias Escenografía and represents designing scenic environments. Retain this French scenography contribution under that established identity rather than creating a second one.",
+        "centralReview": "Explicit comparison against the established canonical meaning."
+      }
+    },
+    {
+      "candidateId": "IT-E2-0019",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The source documents a participatory procession format, not a general costume interest or a medical/violence activity.",
+        "groupId": "l2:games-hobbies:hobbies-collecting",
+        "existingIdsReviewed": [
+          "oz:od:50080701000000000"
+        ],
+        "definition": "Taking part in a public costume procession themed around zombies.",
+        "englishName": "Zombie walk",
+        "type": "A",
+        "semanticKey": "zombie-walk",
+        "regionalIdsReviewed": [
+          "oz:concept:fandom-community"
+        ]
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:concept:cosplay-parade",
+        "reason": "The established Cosplay parade meaning is a public procession with costumed participants. A zombie theme is a documented local form of that same participatory format, retained as discovery wording.",
+        "centralReview": "Explicit comparison against the established canonical meaning."
+      }
+    },
+    {
+      "candidateId": "PE-E2-0029",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "radio-announcing-practice",
+        "englishName": "Radio announcing practice",
+        "definition": "Develop spoken presentation for audio programs.",
+        "type": "A",
+        "groupId": "l2:arts-culture:film-books-stories",
+        "existingIdsReviewed": [
+          "oz:od:40090000000000000",
+          "oz:od:40090806000000000"
+        ],
+        "reason": "Announcing is a performance skill distinct from producing an entire radio program or informal conversation.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [
+          "oz:concept:making-radio-programs"
+        ]
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:concept:announcing",
+        "reason": "The existing Announcing meaning is practising clear spoken presentation. Radio is the documented medium of this contribution, not a separate fundamental presentation skill.",
+        "centralReview": "Explicit comparison against the established canonical meaning."
+      }
+    },
+    {
+      "candidateId": "IT-E2-0004",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The process explicitly connects an urban walk with collaborative place planning; ordinary volunteering or memory collection does not fully identify it.",
+        "groupId": "l2:community-causes:community-belonging",
+        "existingIdsReviewed": [
+          "oz:activity:volunteer-for-a-cause"
+        ],
+        "definition": "Walking through a neighbourhood together to gather observations and contribute ideas for shared places.",
+        "englishName": "Participatory neighbourhood walk",
+        "type": "A",
+        "semanticKey": "participatory-neighbourhood-walk",
+        "regionalIdsReviewed": [
+          "oz:concept:community-memory-projects"
+        ]
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:activity:walk-the-neighborhood-together",
+        "reason": "The programme documents a neighbourhood walk with observation and discussion of shared places. The existing walking activity supplies the participation identity; collaborative planning remains local context. Solve a Neighborhood Problem was also reviewed, but the source does not require resolving a particular problem.",
+        "centralReview": "Explicit comparison against the established canonical meaning."
+      }
+    },
+    {
+      "candidateId": "JP-E2-0105",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The named practice joins poetry and stylized chant; neither poetry as a literary subject nor singers generally is an exact identity.",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50070700000000000",
+          "oz:od:40070211000000000"
+        ],
+        "definition": "Explore the voiced chanting of poetry.",
+        "englishName": "Shigin",
+        "type": "I",
+        "semanticKey": "shigin",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "The named practice joins poetry and stylized chant; neither poetry as a literary subject nor singers generally is an exact identity.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:50070700000000000",
+          "oz:od:40070211000000000"
+        ],
+        "definition": "Explore the voiced chanting of poetry.",
+        "englishName": "Shigin",
+        "type": "I",
+        "semanticKey": "shigin",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "reason": "Shigin is voiced poetry chanting; music and performance is the correct placement."
+    },
+    {
+      "candidateId": "AR-E2-0030",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "anthotype-printing",
+        "englishName": "Anthotype printing",
+        "definition": "Create photographic experiments using plant-derived color.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "Same plant-pigment photographic process proposed in Mexico; central governance should share one identity.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "anthotype-printing",
+        "englishName": "Anthotype printing",
+        "definition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000",
+          "oz:od:50010709000000000"
+        ],
+        "reason": "Same plant-pigment photographic process proposed in Mexico; central governance should share one identity. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "anthotype-printing"
+    },
+    {
+      "candidateId": "MX-E2-0010",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "anthotype-printing",
+        "englishName": "Anthotype printing",
+        "definition": "Experiment with photographic images made using plant-derived color.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "Anthotype is a plant-pigment photographic process, distinct from cyanotype and general photography.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "anthotype-printing",
+        "englishName": "Anthotype printing",
+        "definition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000",
+          "oz:od:50010709000000000"
+        ],
+        "reason": "Anthotype is a plant-pigment photographic process, distinct from cyanotype and general photography. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "anthotype-printing"
+    },
+    {
+      "candidateId": "IN-E2-0034",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The source explicitly identifies a cameraless plant-pigment light process. Generic Photography is broader; this is distinct from botanical contact printing already recorded.",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000",
+          "oz:od:50010709000000000"
+        ],
+        "definition": "Make camera-free images using plant pigments and light.",
+        "englishName": "Anthotype photography",
+        "type": "I",
+        "semanticKey": "anthotype-photography",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "The source explicitly identifies a cameraless plant-pigment light process. Generic Photography is broader; this is distinct from botanical contact printing already recorded. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000",
+          "oz:od:50010709000000000"
+        ],
+        "definition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+        "englishName": "Anthotype printing",
+        "type": "A",
+        "semanticKey": "anthotype-printing",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "anthotype-printing"
+    },
+    {
+      "candidateId": "BR-E2-0006",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "chlorophyll-printing",
+        "englishName": "Chlorophyll printing",
+        "definition": "Explore photographic images formed on plant leaves.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "The Brazilian fitotipia practice matches the leaf-image process proposed as chlorophyll-printing in Mexico; central governance should share that identity.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "chlorophyll-printing",
+        "englishName": "Chlorophyll printing",
+        "definition": "Making photographic images directly on plant leaves through exposure to light.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "The Brazilian fitotipia practice matches the leaf-image process proposed as chlorophyll-printing in Mexico; central governance should share that identity. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "chlorophyll-printing"
+    },
+    {
+      "candidateId": "MX-E2-0011",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "chlorophyll-printing",
+        "englishName": "Chlorophyll printing",
+        "definition": "Explore sunlight-produced images on leaves as a photographic practice.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "Printing on living leaf material has a separate process and medium from anthotype or conventional photography.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "chlorophyll-printing",
+        "englishName": "Chlorophyll printing",
+        "definition": "Making photographic images directly on plant leaves through exposure to light.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010700000000000"
+        ],
+        "reason": "Printing on living leaf material has a separate process and medium from anthotype or conventional photography. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "chlorophyll-printing"
+    },
+    {
+      "candidateId": "MX-E2-0006",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "plant-based-art-pigments",
+        "englishName": "Plant-based art pigments",
+        "definition": "Make drawing materials from plant colors and compare their effects.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50011004000000000",
+          "oz:od:50010700000000000",
+          "oz:od:90030000000000000"
+        ],
+        "reason": "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "plant-based-art-pigments",
+        "englishName": "Plant-based art pigments",
+        "definition": "Preparing and using plant-derived pigments as materials for visual art.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50011004000000000",
+          "oz:od:50010700000000000",
+          "oz:od:90030000000000000"
+        ],
+        "reason": "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "plant-based-art-pigments"
+    },
+    {
+      "candidateId": "CO-E2-0026",
+      "before": {
+        "disposition": "NEW",
+        "semanticKey": "plant-based-art-pigments",
+        "englishName": "Plant-based art pigments",
+        "definition": "Explore art materials made with botanical color.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50011004000000000",
+          "oz:od:50010700000000000",
+          "oz:od:90030000000000000"
+        ],
+        "reason": "Same proposed pigment-making semantic identity as Mexico; a separate local contribution supported by the Rionegro workshop.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ]
+      },
+      "after": {
+        "disposition": "NEW",
+        "semanticKey": "plant-based-art-pigments",
+        "englishName": "Plant-based art pigments",
+        "definition": "Preparing and using plant-derived pigments as materials for visual art.",
+        "type": "A",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50011004000000000",
+          "oz:od:50010700000000000",
+          "oz:od:90030000000000000"
+        ],
+        "reason": "Same proposed pigment-making semantic identity as Mexico; a separate local contribution supported by the Rionegro workshop. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "roleHints": [
+          "connecting",
+          "learning",
+          "collaborating"
+        ],
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "plant-based-art-pigments"
+    },
+    {
+      "candidateId": "KR-E2-0010",
+      "before": {
+        "disposition": "NEW",
+        "reason": "An ocarina is a vessel-flute instrument; the existing Flute and Wind Instruments subjects are broader. Central review may retain it as a subtype rather than mint a new ID.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070507003000000",
+          "oz:od:40070507000000000"
+        ],
+        "definition": "Share and practice ocarina melodies.",
+        "englishName": "Ocarina",
+        "type": "I",
+        "semanticKey": "ocarina",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "An ocarina is a vessel-flute instrument; the existing Flute and Wind Instruments subjects are broader. Central review may retain it as a subtype rather than mint a new ID. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070507003000000",
+          "oz:od:40070507000000000"
+        ],
+        "definition": "Playing, learning or sharing music made with the ocarina, a vessel-flute instrument.",
+        "englishName": "Ocarina",
+        "type": "I",
+        "semanticKey": "ocarina",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "ocarina"
+    },
+    {
+      "candidateId": "JP-E2-0110",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The named vessel flute is distinct from broader Flute and Wind Instruments. This shares one semantic proposal with Korea ocarina, not a Japan-only identity.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070507003000000",
+          "oz:od:40070507000000000"
+        ],
+        "definition": "Play melodies on the vessel flute.",
+        "englishName": "Ocarina",
+        "type": "I",
+        "semanticKey": "ocarina",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "The named vessel flute is distinct from broader Flute and Wind Instruments. This shares one semantic proposal with Korea ocarina, not a Japan-only identity. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070507003000000",
+          "oz:od:40070507000000000"
+        ],
+        "definition": "Playing, learning or sharing music made with the ocarina, a vessel-flute instrument.",
+        "englishName": "Ocarina",
+        "type": "I",
+        "semanticKey": "ocarina",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "ocarina"
+    },
+    {
+      "candidateId": "IN-E2-0006",
+      "before": {
+        "disposition": "NEW",
+        "reason": "The museum distinguishes wet felting from needle felting. Fibre matting with moisture and agitation is not sewing.",
+        "groupId": "l2:arts-culture:visual-arts-making",
+        "existingIdsReviewed": [
+          "oz:od:50010307000000000",
+          "oz:od:90030710000000000"
+        ],
+        "definition": "Turn loose wool into fabric with moisture and friction.",
+        "englishName": "Wet felting",
+        "type": "I",
+        "semanticKey": "wet-felting",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "The museum distinguishes wet felting from needle felting. Fibre matting with moisture and agitation is not sewing. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:making-repair:make-build",
+        "existingIdsReviewed": [
+          "oz:od:50010307000000000",
+          "oz:od:90030710000000000",
+          "oz:od:90030000000000000",
+          "oz:od:90030706000000000"
+        ],
+        "definition": "Making felt fabric or objects by working wool fibres with moisture and friction.",
+        "englishName": "Wet felting",
+        "type": "I",
+        "semanticKey": "wet-felting",
+        "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "wet-felting"
+    },
+    {
+      "candidateId": "DE-E2-0001",
+      "before": {
+        "disposition": "NEW",
+        "reason": "Felting bonds fibres rather than knitting loops; the source names the wet-felting method explicitly.",
+        "groupId": "l2:making-repair:make-build",
+        "existingIdsReviewed": [
+          "oz:od:90030000000000000",
+          "oz:od:90030706000000000"
+        ],
+        "definition": "Making felt objects by working wool fibres with moisture and friction.",
+        "englishName": "Wet felting",
+        "type": "I",
+        "semanticKey": "wet-felting"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "Felting bonds fibres rather than knitting loops; the source names the wet-felting method explicitly. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:making-repair:make-build",
+        "existingIdsReviewed": [
+          "oz:od:50010307000000000",
+          "oz:od:90030710000000000",
+          "oz:od:90030000000000000",
+          "oz:od:90030706000000000"
+        ],
+        "definition": "Making felt fabric or objects by working wool fibres with moisture and friction.",
+        "englishName": "Wet felting",
+        "type": "I",
+        "semanticKey": "wet-felting",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "wet-felting"
+    },
+    {
+      "candidateId": "DE-E2-0010",
+      "before": {
+        "disposition": "NEW",
+        "reason": "Gospel is a distinct repertoire tradition; choir and vocal music identify performance form rather than this named repertoire.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070806011000000",
+          "oz:od:40070806011002000"
+        ],
+        "definition": "Singing gospel repertoire in a shared vocal setting.",
+        "englishName": "Gospel singing",
+        "type": "I",
+        "semanticKey": "gospel-singing"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "Gospel is a distinct repertoire tradition; choir and vocal music identify performance form rather than this named repertoire. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070806011000000",
+          "oz:od:40070806011002000",
+          "oz:od:40070211000000000"
+        ],
+        "definition": "Learning and singing gospel repertoire in a shared vocal setting.",
+        "englishName": "Gospel singing",
+        "type": "I",
+        "semanticKey": "gospel-singing",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "gospel-singing"
+    },
+    {
+      "candidateId": "JP-E2-0113",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source offers shared gospel singing. Choirs is a vocal-group placement; no religious belief is inferred from participation.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070806011002000",
+          "oz:od:40070211000000000"
+        ],
+        "definition": "Sing gospel repertoire with fellow singers.",
+        "englishName": "Gospel singing",
+        "type": "I",
+        "semanticKey": "gospel-singing",
+        "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+        "id": "oz:od:40070806011002000"
+      },
+      "after": {
+        "disposition": "NEW",
+        "reason": "The source offers shared gospel singing. Choirs is a vocal-group placement; no religious belief is inferred from participation. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+        "groupId": "l2:arts-culture:music-performance",
+        "existingIdsReviewed": [
+          "oz:od:40070806011000000",
+          "oz:od:40070806011002000",
+          "oz:od:40070211000000000"
+        ],
+        "definition": "Learning and singing gospel repertoire in a shared vocal setting.",
+        "englishName": "Gospel singing",
+        "type": "I",
+        "semanticKey": "gospel-singing",
+        "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+        "id": "oz:od:40070806011002000",
+        "relatedRegionalIdsReviewed": [],
+        "centralReview": "Shared canonical definition, type and placement reconciled across the named country contributions."
+      },
+      "sharedSemanticKey": "gospel-singing"
+    },
+    {
+      "candidateId": "AR-E2-0003",
+      "before": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:75110300000000000",
+        "reason": "Friendship covers the documented quantity-versus-depth reflection; no new identity is required.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110300000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "AR-E2-0012",
+      "before": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:75110202000000000",
+        "reason": "The existing Online Relationships subject receives this documented hybrid expression as a contextual placement.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110202000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "AR-E2-0013",
+      "before": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:75110200000000000",
+        "reason": "This is a documented route into dating; avoid conflation with the culturally specific Korean group-introduction identity.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110200000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "IN-E2-0024",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source describes the explicit what-are-we conversation. It is a relationship-communication practice, not proof of a commitment or a new relationship state.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110201000000000",
+          "oz:concept:situationship"
+        ],
+        "definition": "Talk together about what a relationship means.",
+        "englishName": "Defining the relationship",
+        "type": "I",
+        "semanticKey": "defining-the-relationship",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110201000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "IN-E2-0029",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The guide contrasts passing time with seeking a marriage match. Existing Dating Advice covers expectations; do not label a person timepass or infer intentions.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110201000000000",
+          "oz:od:75110500000000000"
+        ],
+        "definition": "Discuss whether people want casual or committed dating.",
+        "englishName": "Casual dating expectations",
+        "type": "I",
+        "semanticKey": "casual-dating-expectations",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110201000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "IN-E2-0030",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The guide explicitly uses tea as a low-pressure date invitation. This is a date-setting placement, not an assertion that every tea gathering is romantic.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:activity:have-a-first-date",
+          "oz:od:70040207000000000"
+        ],
+        "definition": "Get to know someone over tea.",
+        "englishName": "Tea dates",
+        "type": "A",
+        "semanticKey": "tea-dates",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:activity:have-a-first-date"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:activity:have-a-first-date",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "JP-E2-0080",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source describes avatars resembling familiar people or favorites in a life-simulation game. Preserve a character-creation placement without adding a product ID or copying likenesses.",
+        "groupId": "l2:technology:software-internet",
+        "existingIdsReviewed": [
+          "oz:activity:create-a-fantasy-character",
+          "oz:od:40040900000000000"
+        ],
+        "definition": "Make characters for imagined everyday lives.",
+        "englishName": "Life-simulation character making",
+        "type": "A",
+        "semanticKey": "life-simulation-character-making",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:activity:create-a-fantasy-character"
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:40040900000000000",
+        "reason": "The inspected source concerns avatar creation in a life-simulation video game. The proposed Create a Fantasy Character identity is explicitly scoped to Adult Media and adult roleplay, which is not this meaning. Use the existing Video Games participation context and retain avatar creation in the local description.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "KR-E2-0052",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "A specific pre-wedding invitation-and-meal ritual belongs within Weddings. It does not equal the wedding ceremony itself or require a new event identity.",
+        "groupId": "l2:people-relationships:connections-friendship",
+        "existingIdsReviewed": [
+          "oz:od:75111000000000000",
+          "oz:activity:share-a-table"
+        ],
+        "definition": "Meet friends personally to share wedding invitations.",
+        "englishName": "Wedding-invitation visits",
+        "type": "I",
+        "semanticKey": "wedding-invitation-visits",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75111000000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75111000000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "KR-E2-0061",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source lists anniversary observance as a relationship practice but exposes no response options. No specific 100-day or commercial holiday is inferred.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110200000000000"
+        ],
+        "definition": "Discuss anniversaries partners choose to mark.",
+        "englishName": "Relationship anniversaries",
+        "type": "I",
+        "semanticKey": "relationship-anniversaries",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110200000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110200000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "KR-E2-0062",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source explicitly asks about app-mediated dating and trust. This is a discussion context for Dating Advice, not a claim that a platform or person is trustworthy.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110201000000000",
+          "oz:od:20081005000000000"
+        ],
+        "definition": "Discuss trust and expectations when meeting through apps.",
+        "englishName": "Dating-app trust discussion",
+        "type": "I",
+        "semanticKey": "dating-app-trust-discussion",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110201000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "KR-E2-0064",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The summary documents attitudes to a matchmaking route. A service route is a Marriage/Dating context, not proof of suitability or a provider recommendation.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110500000000000",
+          "oz:od:75110200000000000"
+        ],
+        "definition": "Discuss meeting potential partners through matchmaking services.",
+        "englishName": "Matchmaking-service conversation",
+        "type": "I",
+        "semanticKey": "matchmaking-service-conversation",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110500000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110500000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "KR-E2-0065",
+      "before": {
+        "disposition": "PLACEMENT",
+        "reason": "The source explicitly discusses perceived necessity of marriage. Existing Marriage covers the conversation without assigning a marital intention to users.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:od:75110500000000000"
+        ],
+        "definition": "Talk about whether marriage fits one’s life.",
+        "englishName": "Marriage-choice conversation",
+        "type": "I",
+        "semanticKey": "marriage-choice-conversation",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:od:75110500000000000"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75110500000000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "PE-E2-0019",
+      "before": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:75070410004000000",
+        "reason": "The verified Sexual harassment subject supports help, experience and expertise roles. Place this documented digital prevention and awareness context under that identity; no new harassment identity or prevalence claim is needed.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED"
+      },
+      "after": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75070410004000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "Actual pinned partition and full canonical record checked after the compiler eligibility guard rejected the mapping."
+    },
+    {
+      "candidateId": "IN-E2-0030",
+      "before": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:activity:have-a-first-date",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "reason": "The guide explicitly uses tea as a low-pressure date invitation. This is a date-setting placement, not an assertion that every tea gathering is romantic.",
+        "groupId": "l2:people-relationships:human-interaction-emotions",
+        "existingIdsReviewed": [
+          "oz:activity:have-a-first-date",
+          "oz:od:70040207000000000"
+        ],
+        "definition": "Get to know someone over tea.",
+        "englishName": "Tea dates",
+        "type": "A",
+        "semanticKey": "tea-dates",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "id": "oz:activity:have-a-first-date",
+        "overrideSharedSemantics": true
+      },
+      "reason": "ANYTHING pack membership is not itself an adult flag or a regional-topic exclusion rule. The full pinned records are nonadult and the existing factory permits such overlap; preserve the qualified canonical identity."
+    },
+    {
+      "candidateId": "PE-E2-0019",
+      "before": {
+        "disposition": "DEFER",
+        "proposedCanonicalId": "oz:od:75070410004000000",
+        "reason": "The proposed canonical identity belongs to ANYTHING in the pinned, operative global partition. This automatically acquired country candidate does not change that classification or distribute restricted identities through a replacement ID. Retain the documented cultural meaning for a separate eligibility/governance reconciliation. The deferral describes catalog metadata, not a claim that the source subject is intrinsically adult.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "after": {
+        "disposition": "PLACEMENT",
+        "id": "oz:od:75070410004000000",
+        "reason": "The verified Sexual harassment subject supports help, experience and expertise roles. Place this documented digital prevention and awareness context under that identity; no new harassment identity or prevalence claim is needed.",
+        "comparisonStatus": "CENTRAL_AI_REVIEWED",
+        "overrideSharedSemantics": true
+      },
+      "reason": "ANYTHING pack membership is not itself an adult flag or a regional-topic exclusion rule. The full pinned records are nonadult and the existing factory permits such overlap; preserve the qualified canonical identity."
+    }
+  ],
+  "sharedMeanings": [
+    {
+      "key": "anthotype-printing",
+      "candidates": [
+        "AR-E2-0030",
+        "MX-E2-0010",
+        "IN-E2-0034"
+      ],
+      "name": "Anthotype printing",
+      "definition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+      "type": "A",
+      "group": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "key": "chlorophyll-printing",
+      "candidates": [
+        "BR-E2-0006",
+        "MX-E2-0011"
+      ],
+      "name": "Chlorophyll printing",
+      "definition": "Making photographic images directly on plant leaves through exposure to light.",
+      "type": "A",
+      "group": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "key": "plant-based-art-pigments",
+      "candidates": [
+        "MX-E2-0006",
+        "CO-E2-0026"
+      ],
+      "name": "Plant-based art pigments",
+      "definition": "Preparing and using plant-derived pigments as materials for visual art.",
+      "type": "A",
+      "group": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "key": "ocarina",
+      "candidates": [
+        "KR-E2-0010",
+        "JP-E2-0110"
+      ],
+      "name": "Ocarina",
+      "definition": "Playing, learning or sharing music made with the ocarina, a vessel-flute instrument.",
+      "type": "I",
+      "group": "l2:arts-culture:music-performance"
+    },
+    {
+      "key": "wet-felting",
+      "candidates": [
+        "IN-E2-0006",
+        "DE-E2-0001"
+      ],
+      "name": "Wet felting",
+      "definition": "Making felt fabric or objects by working wool fibres with moisture and friction.",
+      "type": "I",
+      "group": "l2:making-repair:make-build"
+    },
+    {
+      "key": "gospel-singing",
+      "candidates": [
+        "DE-E2-0010",
+        "JP-E2-0113"
+      ],
+      "name": "Gospel singing",
+      "definition": "Learning and singing gospel repertoire in a shared vocal setting.",
+      "type": "I",
+      "group": "l2:arts-culture:music-performance"
+    }
+  ],
+  "nativeHumanReview": "NOT_PERFORMED",
+  "independentCrossReview": [
+    {
+      "scope": "Asia and Europe/Israel NEW proposals",
+      "proposalsInspected": 87,
+      "confirmedCorrections": [
+        "FR-E2-0010 → Set Design",
+        "IT-E2-0019 → Cosplay parade",
+        "JP-E2-0105 → Music & Performance placement",
+        "IT-E2-0004 → existing neighbourhood walk after closer comparison"
+      ]
+    },
+    {
+      "scope": "Latin America NEW proposals",
+      "proposalsInspected": 73,
+      "distinctSemanticKeysInspected": 70,
+      "confirmedCorrections": [
+        "PE-E2-0029 → Announcing"
+      ],
+      "additionalConfirmedCollisions": 0
+    }
+  ],
+  "countingRule": "Every candidate is counted once. Duplicate cross-references and excluded-inventory notes are retained separately without increasing contributions.",
+  "operativePartitionReview": {
+    "scope": "Full canonical flags control this authoring gate; ANYTHING pack membership alone is not a regional exclusion rule.",
+    "deferredContributions": [
+      {
+        "candidateId": "AR-E2-0003",
+        "proposedCanonicalId": "oz:od:75110300000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "AR-E2-0012",
+        "proposedCanonicalId": "oz:od:75110202000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "AR-E2-0013",
+        "proposedCanonicalId": "oz:od:75110200000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "IN-E2-0024",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "IN-E2-0029",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "KR-E2-0052",
+        "proposedCanonicalId": "oz:od:75111000000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "KR-E2-0061",
+        "proposedCanonicalId": "oz:od:75110200000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "KR-E2-0062",
+        "proposedCanonicalId": "oz:od:75110201000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "KR-E2-0064",
+        "proposedCanonicalId": "oz:od:75110500000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      },
+      {
+        "candidateId": "KR-E2-0065",
+        "proposedCanonicalId": "oz:od:75110500000000000",
+        "canonicalAdultFlag": true,
+        "candidateSourceEligibilityAdultRequired": false
+      }
+    ],
+    "correctedAdultMediaHomonym": "JP-E2-0080",
+    "nonadultOverlapPlacementsRetained": [
+      "IN-E2-0030",
+      "PE-E2-0019"
+    ]
+  }
+}

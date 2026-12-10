@@ -4,6 +4,13 @@ This program adds independently versioned candidates for Korea, Israel, Japan,
 India, Germany, France, Brazil, Argentina, Mexico, Italy, Colombia and Peru.
 It uses the existing OZ-CATALOG-002 factory and Client catalog API.
 
+The current working edition is **E2**, recorded in `edition.json`. It extends
+the first candidate edition at `1bc217f998c96738829e67a88eded90098b1a333`.
+The first edition's 933 country placements, 294 regional identities, bilingual
+editorial copy and source records remain preserved. Existing aliases, search
+terms and provenance may be extended. All 87 pinned global input files remain
+unchanged. `reports/previous-edition-preservation.json` records the actual check.
+
 **Candidate status is deliberate.** Native human review has not been performed.
 Final rights and editorial publication review remain outstanding. Technical
 qualification does not promote a candidate to approved production content.
@@ -32,6 +39,39 @@ Counts of contributions, unique Topics within a country, and unique shared
 canonical identities are different measures. A concept reused across countries
 does not acquire a separate identity merely because its local wording differs.
 Shared regional governance does not add it to either global catalog.
+
+## Adding a reviewed edition
+
+`expansion/<region>/<ISO>.json` retains the bounded second-pass research.
+`decisions-proposed.json` files are researcher proposals; central governance is
+recorded separately in `expansion/decisions-reviewed.json`. The importer refuses
+an unreviewed contribution and rejects changes to earlier candidate/source rows.
+Its default operation is a read-only plan. Use `--write` only with the reviewed
+decision file to append the selected contributions, then run the existing source
+compiler. The compiler begins with the full first-edition governance snapshot,
+so a country may reuse an established regional identity regardless of country
+iteration order.
+
+`decisions-imported.json` preserves the initial import checkpoint. The final
+reviewed file also records corrections made after inspecting complete pinned
+canonical metadata. Ten mappings are deferred because their legacy `adult:true`
+flags conflict with candidate source-eligibility metadata. The existing authoring
+guard is retained; no canonical flag or global partition is changed. Membership
+of ANYTHING alone does not exclude an otherwise qualified nonadult regional
+placement. Duplicate references and discarded inventory notes are retained as
+uncounted research notes rather than inflated contribution totals.
+
+```bash
+python catalogs/programs/OZ-CATALOG-003/apply_expansion.py --reviewed-decisions catalogs/programs/OZ-CATALOG-003/expansion/decisions-reviewed.json --report /tmp/oz003-expansion-plan.json
+python catalogs/programs/OZ-CATALOG-003/qualify_previous_edition.py --report /tmp/oz003-preservation.json
+```
+
+Archive names use `OZ-CATALOG-003-E2`; the earlier delivered archives remain
+separate. Country releases advance to KR v3 and the other eleven countries v2.
+Current technical reports describe E2. Selected first-edition provenance remains
+under `reports/edition1/`, and the frozen first-edition package retains its full
+evidence. Research contribution totals and newly approved regional identity
+counts are reported separately for the continuation and the complete program.
 
 ## Research scope and limits
 

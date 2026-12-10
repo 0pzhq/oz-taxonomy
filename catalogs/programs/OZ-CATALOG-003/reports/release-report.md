@@ -1,91 +1,40 @@
-# OZ-CATALOG-003 · Contemporary country catalog release report
+# OZ-CATALOG-003-E2 · manufacturing and qualification report
 
-**Twelve country catalog candidates have been manufactured from 1,220 governed research contributions.** They contain **933 selected country-topic placements**, representing **551 distinct canonical identities**, with **1,866 native/English localized records**. Each catalog is independently versioned. The expanded KOREA catalog preserves its predecessor’s 24 Topics. All countries remain review candidates. [Recorded totals](technical-summary.json)
-
-The shared identities comprise **257 existing MASTER IDs**, **282 new governed regional IDs** and **12 preserved regional IDs**. Equivalent meanings reuse identities across countries while retaining regional expressions, descriptions and aliases. Distinct cultural meanings are not collapsed merely because English glosses overlap. Regional additions do not automatically enter MAINSTREAM or ANYTHING; the global catalogs and their partition remain unchanged. [Identity reconciliation](identity-reconciliation.json) · [Cross-country equivalence](cross-country-equivalence.json)
+The second candidate edition contains **1,760 research contributions**, **1,337 country Topic placements**, **782 distinct identities** and **2,674 English/native localized records**. It adds 540 contributions, 404 country placements and 150 shared regional identities to the frozen first edition. Local source and publication checks are complete; final native-browser CI evidence is pending at this source checkpoint.
 
 ## Country results
 
-| Country | Governed contributions | Selected Topics | Registered / examined sources | Localized records |
-|---|---:|---:|---:|---:|
-| KOREA | 108 | 101 | 51 / 50 | 202 |
-| ISRAEL | 98 | 83 | 31 / 30 | 166 |
-| JAPAN | 105 | 76 | 31 / 31 | 152 |
-| INDIA | 108 | 91 | 28 / 28 | 182 |
-| GERMANY | 110 | 87 | 25 / 25 | 174 |
-| FRANCE | 98 | 69 | 30 / 30 | 138 |
-| BRAZIL | 99 | 66 | 18 / 18 | 132 |
-| ARGENTINA | 95 | 66 | 14 / 14 | 132 |
-| MEXICO | 95 | 62 | 18 / 18 | 124 |
-| ITALY | 104 | 81 | 34 / 34 | 162 |
-| COLOMBIA | 101 | 74 | 18 / 18 | 148 |
-| PERU | 99 | 77 | 22 / 22 | 154 |
+| Country | Research contributions | Selectable placements | English/native records | Sources examined / identified |
+| --- | ---: | ---: | ---: | ---: |
+| KOREA | 176 | 136 | 272 | 54 / 55 |
+| ISRAEL | 147 | 123 | 246 | 54 / 55 |
+| JAPAN | 219 | 167 | 334 | 37 / 37 |
+| INDIA | 162 | 128 | 256 | 46 / 46 |
+| GERMANY | 158 | 126 | 252 | 52 / 52 |
+| FRANCE | 135 | 97 | 194 | 38 / 38 |
+| BRAZIL | 120 | 82 | 164 | 26 / 26 |
+| ARGENTINA | 129 | 91 | 182 | 23 / 23 |
+| MEXICO | 128 | 90 | 180 | 34 / 34 |
+| ITALY | 128 | 100 | 200 | 47 / 47 |
+| COLOMBIA | 130 | 97 | 194 | 24 / 24 |
+| PERU | 128 | 100 | 200 | 33 / 33 |
 
-There are **300 newly registered source records, 298 examined**, plus **20 preserved KOREA source records**: **320 registered and 318 examined including predecessor evidence**. These are source records, not distinct publishers. A source may support several concepts, and several contributions may reconcile to one Topic. [Country dashboard](dashboard.json)
+## Identity and preservation
 
-## Research coverage and ambition
+The current edition uses 338 established MASTER identities and 444 regional identities: 294 preserved from the first edition and 150 newly governed meanings. It adds no identity to the global MAINSTREAM or ANYTHING catalogs. Their 4,578 / 515 partition and all 18 languages remain pinned. All 933 first-edition placements, their names/descriptions and their earlier aliases/provenance are preserved. [Preservation check](previous-edition-preservation.json) · [Identity reconciliation](identity-reconciliation.json)
 
-**The 500–1,000-contribution-per-country ambition has not been achieved.** Actual country contributions range from 95 to 110. The combined 1,220 are **4,780 below the lower 6,000-contribution program ambition**. This is a bounded first candidate edition, not exhaustive national coverage or evidence that available source material has been exhausted.
+The 540 additions resolve as 80 REUSE, 240 PLACEMENT, 157 NEW contributions representing 150 shared identities, 49 RELATED, and 14 DEFER. Cross-country reconciliation shares anthotype printing, chlorophyll printing, plant-based art pigments, ocarina, wet felting and gospel singing. Existing Set Design, Cosplay parade, Announcing and Shogi prevent duplicate identities. [Semantic review](expansion-semantic-review.json)
 
-Registers distinguish the source’s advertised inventory from the portion actually examined. Larger youth, linguistic, university, community and event inventories remain only partly investigated. Public summaries, access failures, rights uncertainty and regional/language gaps constrain coverage. Unverified discovery leads remain in separate backlogs and do not count as examined evidence.
+Ten mappings remain deferred because full pinned canonical records carry `adult:true` while their candidate source-eligibility metadata says `adultRequired:false`. The existing authoring gate requires that conflict to be resolved separately. This does not describe the benign source subjects as intrinsically adult. Membership of the ANYTHING pack alone is not a regional exclusion rule; existing nonadult overlaps remain preserved. Two further deferrals concern adult-intimacy terminology, one concerns an ambiguous guitar subtype, and one concerns a craft listing whose linked detail dates to 2018. The life-simulation avatar contribution uses Video Games, after rejecting an unrelated Adult Media homonym.
 
-India includes Hindi/Hinglish and specific Tamil, Marathi, Bengali and Gujarati contexts; many other language communities remain underexamined. Israel includes Hebrew, Arabic, Russian and bilingual evidence with bounded community/cohort coverage. The other countries likewise retain regional, demographic and source-specific limitations. No national prevalence follows simply from a club listing, event announcement or narrow survey. [Complete country dossiers and backlogs](../research)
+## Evidence and coverage
 
-Governance records **117 REUSE, 5 ALIAS, 482 PLACEMENT and 417 NEW contribution decisions**, alongside **148 RELATED, 36 DEFER and 15 REJECT decisions**. NEW is a contribution disposition, not necessarily a new distinct canonical ID. Related, deferred and rejected material remains visible for review. [Full governed ledger](candidate-ledger.json)
+The release contains 470 source records, 468 examined, including 150 additional examined sources in this pass. Public source inventories, examined definitions and source-bound findings remain separate. Original concise bilingual prose is supplied; publisher bodies, media, complete dictionaries and private communications are excluded. Native human review remains NOT_PERFORMED. Every country remains below the 500–1,000 contribution research ambition; this is a bounded manufactured edition with explicit coverage gaps. [Country dashboard](dashboard.json)
 
-## Editorial and rights qualification
-
-**Native human review has not been performed. Final rights and editorial publication review remain pending.** Current editorial review is AI-assisted; human reviewer/date fields remain blank. Native reviewers must assess idiom, register, ambiguity, regional applicability, transliteration, search aliases and meaning fidelity.
-
-Public accessibility is not treated as unrestricted permission to reuse source content. The delivery contains original OZ editorial copy, bounded factual concepts and bibliographic references. Publisher article bodies, copied media, private profiles and wholesale dictionary exports are excluded. Source-specific restrictions and unresolved issues remain recorded. Technical qualification does not confer native approval, rights clearance or production approval. [Review boundaries](../README.md)
-
-<!-- BEGIN TECHNICAL QUALIFICATION -->
 ## Technical qualification
 
-**Technical qualification: PASS for all twelve country candidates.** The corrected full [publication CI run](https://github.com/ulaf/oz-www/actions/runs/48631138626) and the [taxonomy CI run](https://github.com/0pzhq/oz-taxonomy/actions/runs/48631080097) both completed successfully. The publication run reproduced all **94 committed public files and the publication receipt byte for byte**.
+Status at this source checkpoint: PENDING_CI. Source compilation, schema/integrity, actual Client modules, WWW intake and complete first-edition preservation have passed locally. All 12 independent updates and country reproductions passed against the final frozen bytes, along with all 15 factory tests and 25 existing Client tests. The browser workflow checks exact committed publication bytes, native fetch, integrity, IndexedDB restart, OFF-state persistence and offline reactivation against the pinned Client. Final results and exact tested source pins will replace this checkpoint after CI. [Technical status](technical-summary.json)
 
-The tested taxonomy source commit is [c6e42264302870476aa2acfbd8a5981bb747cebb](https://github.com/0pzhq/oz-taxonomy/commit/c6e42264302870476aa2acfbd8a5981bb747cebb); the WWW candidate commit is [6e430630ebdcafdb77441ee70cb03d0a41444301](https://github.com/ulaf/oz-www/commit/6e430630ebdcafdb77441ee70cb03d0a41444301). The unchanged Client is pinned to `ab26e9db9a3cdcc16591e5715adbd573418967ee`.
+## Delivery
 
-Evidence covers serialized schema/integrity; actual Client engine, graph, locale and aliases; GeoIP/manual acquisition; deactivation and persisted preferences; WWW candidate admission/staging; independent updates; and country reproduction matching the combined publication. It includes **15 factory acceptance tests**, **25 existing Client tests**, and **12 independent-country update probes**, with **132 unchanged-country comparisons** and **918 immutable-preservation comparisons**. These are distinct program tests and comparisons, not counts inflated by repeated runs. [Technical summary](technical-summary.json) · [Country reproduction](country-reproduction.json) · [Independent updates](independent-country-update.json)
-
-Native Chromium **151.0.7922.34** passed all twelve country cases: native fetch and verification, geographic selection, IndexedDB restart, explicit OFF after travel, offline reactivation, retained metadata and an unchanged unrelated participation-state sentinel. The first browser attempt exposed a missing production Web Locks adapter in the harness; the fixture was corrected without changing Client or catalog code. Live broker traffic, a complete HUD interaction and a real JOIN transaction were not exercised. [Exact browser report](ci-browser-acceptance.json)
-
-GitHub's artifact storage quota prevented its optional artifact upload. All **seven machine-readable CI reports were recovered from the job log and verified against their original SHA-256 values**, then retained with this source/evidence package. This retention issue did not alter the acceptance result. [CI evidence](ci-publication.json) · [Report recovery](ci-report-recovery.json)
-<!-- END TECHNICAL QUALIFICATION -->
-
-## Distribution and reproduction
-
-Catalog deployment uses an additive overlay rooted at **`catalogs/**`**, with **no `public/` wrapper**, merged into the existing website output root. Existing immutable resources and unrelated website files are preserved. No Client overlay, new protocol or Persona mechanism is required. Production deployment remains founder-owned.
-
-Each country’s manufacturing output includes its public payloads, manifest, decoded inspection editions, registry-entry fragment and source/review material. Country resources are independently inspectable; reproduction uses the common factory and pinned global inputs supplied with the offline materials. Small country bundles are not self-contained factory distributions. A country `registry-entry.json` is an integration fragment, not a replacement combined registry.
-
-Generated country reports, full localized inventories, source-register exports and native-review worksheets belong to the offline materials; they are deliberately not duplicated under GitHub `reports/countries/**`. Committed normalized research, compiled sources, governance, central evidence and generators provide the authoritative inputs.
-
-Manufacture works offline with Python 3.10+ and its standard library. Schema validation needs the existing `jsonschema` dependency installed. Client/browser replay additionally requires the pinned Client and corresponding runtimes. [Reproduction wrapper](../reproduce_country.py) · [Report generator](../generate_reports.py) · [Release packager](../package_release.py)
-
-## Founder-controlled review installation
-
-Run from the final `ulaf/oz-www` checkout root. Replace the paths below with the exact deployed website **directory** and new output locations. The staging destination must not already exist; keep the ZIP outside both website trees. The default production source remains `data/catalogs/OZ-CATALOG-002`, so candidate selection is explicit.
-
-```bash
-oz003_baseline='../exact-deployed-website'
-oz003_staged='../new-oz003-review-staging'
-oz003_overlay='../review-artifacts/OZ-CATALOG-003-CATALOGS-OVERLAY.zip'
-
-python3 tools/catalog_publication.py \
-  --source data/catalogs/OZ-CATALOG-003-CANDIDATE \
-  --allow-candidates
-
-python3 tools/catalog_publication.py \
-  --source data/catalogs/OZ-CATALOG-003-CANDIDATE \
-  --allow-candidates \
-  --baseline "$oz003_baseline" \
-  --destination "$oz003_staged" \
-  --overlay "$oz003_overlay"
-```
-
-The first command validates the candidate receipt and resources. The second copies the complete baseline, stages only receipt-listed catalog files, rejects immutable collisions before changing selectors, writes the registry pointer last and checks hosting limits. Its optional ZIP contains `catalogs/**` relative to the website root. [Existing staging implementation](https://github.com/ulaf/oz-www/blob/main/tools/catalog_publication.py)
-
-The staging tree retains the complete website and existing Client. An overlay alone is not a complete website: use additive merges without deletion or directory replacement. The existing staging tool’s ZIP timestamp can differ from the program packager’s timestamp, so archive hashes can differ while their catalog bytes remain receipt-pinned.
-
-These commands perform local validation and staging only. Review the staged tree and final qualification; any upload or production activation remains the founder’s action through the existing hosting process.
+The E2 delivery is separately named `OZ-CATALOG-003-E2`. It includes a catalogs-only overlay, a complete offline manufacturing/research archive and twelve independently reproduced country bundles with inventories and SHA-256 hashes. The first-edition delivery remains unchanged. No Client overlay or production deployment is performed by this task.

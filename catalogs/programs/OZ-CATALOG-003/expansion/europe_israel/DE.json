@@ -1,0 +1,2758 @@
+{
+  "schema": "oz.catalog003.research-additions.v1",
+  "country": "DE",
+  "nativeLocale": "de",
+  "researchDate": "2026-12-10",
+  "baselineCommit": "1bc217f998c96738829e67a88eded90098b1a333",
+  "sources": [
+    {
+      "id": "DE-E2-S001",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/mode-textiles-gestalten-460-CAT-KAT6698",
+      "title": "Mode und textiles Gestalten",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn117982331view1"
+      ],
+      "actualCoverage": "Selected current workshop extract and technique overview, including wet felting and garment patterns.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Munich adult-learning programme; dates include advertised 2027 classes, not records of completed participation.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "DE-E2-S002",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/musizieren-460-CAT-KAT6927",
+      "title": "Musizieren: Gruppen, Instrumente und Gesang",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn117982331view2"
+      ],
+      "actualCoverage": "Selected descriptions of intercultural choir, yodelling, recorder ensemble, gospel, cajon and musical multimedia.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Munich programme evidence; original source claims of wellbeing or popularity are not imported.",
+      "candidateConceptsDiscovered": 8
+    },
+    {
+      "id": "DE-E2-S003",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kreatives-schreiben-460-CAT-KAT6709",
+      "title": "Kreatives Schreiben: aktuelle Werkstätten",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn117982331view5"
+      ],
+      "actualCoverage": "Selected workshop descriptions for autobiographical writing, family stories, reportage, method writing and image-text combinations.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Selected Munich workshops; no claim of national popularity and no copied teaching exercises.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "DE-E2-S004",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/meshcore-meshtastic-for-beginners",
+      "title": "Meshcore & Meshtastic for Beginners",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view0"
+      ],
+      "actualCoverage": "Workshop teaches configuring a LoRa node and joining a regional mesh network.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S005",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/build-your-own-satellite-ground-station",
+      "title": "Build Your Own Satellite Ground Station",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view1"
+      ],
+      "actualCoverage": "The beginner workshop assembles a TinyGS receiver and antenna.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S006",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/trigg-build-an-openhardware-portable-handheld-game",
+      "title": "Trigg open-hardware handheld",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view2"
+      ],
+      "actualCoverage": "The workshop combines console assembly, electronics and browser-programmed games.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S007",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/pixelprinting-with-bricks",
+      "title": "Pixelprint:ing with bricks",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view4"
+      ],
+      "actualCoverage": "The workshop makes printing plates from construction-brick tiles and prints on paper.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S008",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/kivoodoo-extracting-future-sealife-with-genai",
+      "title": "KI.VooDoo",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view5"
+      ],
+      "actualCoverage": "An art workshop imagines future marine life under utopian or dystopian conditions using image and video generators.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S009",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/post-platform-digital-publishing",
+      "title": "Post-Platform Digital Publishing",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view6"
+      ],
+      "actualCoverage": "Workshop creates personal RSS files and discusses independent online publishing.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S010",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/glasfaser-spleiworkshop",
+      "title": "Glasfaser-Spleißworkshop",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view7"
+      ],
+      "actualCoverage": "Hands-on workshop includes fibre joining and testing the completed connection.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "additionalLanguages": [
+        "en"
+      ],
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S011",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/rust-programming-language-an-absolute-beginner-wor",
+      "title": "Rust workshop",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view8"
+      ],
+      "actualCoverage": "Beginner programming session offers Rustlings exercises and peer help in German and English.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "additionalLanguages": [
+        "en"
+      ],
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S012",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/building-antennas-and-tinkering-with-them",
+      "title": "Antennen bauen",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn253595373view9"
+      ],
+      "actualCoverage": "Workshop builds and analyses antennas for LoRa or 70 cm radio.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "additionalLanguages": [
+        "en"
+      ],
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S013",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/scrapergeist-zeitungsgedichte-in-retro-und-visiona",
+      "title": "Scrapergeist",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view0"
+      ],
+      "actualCoverage": "Workshop cuts and remixes old computer-magazine pages into poetry.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S014",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/1965-60-jahre-algorithmisches-zeichnen-mit-compute",
+      "title": "Algorithmisches Zeichnen",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view1"
+      ],
+      "actualCoverage": "Participatory workshops accompany an exhibition of algorithmic drawing.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "additionalLanguages": [
+        "en"
+      ],
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S015",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/intro-workshop-to-openmates-an-open-source-alterna",
+      "title": "OpenMates workshop",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view2"
+      ],
+      "actualCoverage": "Workshop sets up a self-hosted open-source chatbot interface; no claim that all model processing is local.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S016",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/pitch-power-zeichnen-machtdynamiken-sichtbar-_ea0y",
+      "title": "Power Zeichnen",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view3"
+      ],
+      "actualCoverage": "Workshop uses drawing to understand and communicate power relationships.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S017",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/kann-das-schon-weg-workshop-wie-kann-ich-daten-bei",
+      "title": "Digitale Kehrwoche",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view4"
+      ],
+      "actualCoverage": "Public workshop supports personal data access and deletion requests; no legal entitlement or outcome is independently asserted.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S018",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/lockpicking-for-beginners_cwot",
+      "title": "Lockpicking for beginners",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view5"
+      ],
+      "actualCoverage": "Beginner locksport session provides practice locks and tools.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S019",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/disability-justice-art-as-praxis",
+      "title": "Disability Justice Art as Praxis",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view6"
+      ],
+      "actualCoverage": "Public workshop discusses collage postcards challenging ableism; no therapeutic efficacy is claimed.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "additionalLanguages": [
+        "de"
+      ],
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S020",
+      "country": "DE",
+      "url": "https://events.ccc.de/congress/2025/hub/de/event/detail/catware-python-playground",
+      "title": "Catware Python Sensor Playground",
+      "publisher": "Chaos Computer Club / 39C3 community",
+      "language": "en",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn451492860view7"
+      ],
+      "actualCoverage": "Beginner session explores microcontroller inputs and outputs with CircuitPython.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S021",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kunsthandwerk/kunstschmieden-460-CAT-KAT18910",
+      "title": "Kunstschmieden",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view0"
+      ],
+      "actualCoverage": "Current beginner workshop explicitly teaches supervised shielded-gas welding using practice samples.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S022",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kunsthandwerk/goldschmieden-460-CAT-KAT6681",
+      "title": "Goldschmieden",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view1"
+      ],
+      "actualCoverage": "Jewellery studio offers design, silver work and stone setting; the programme warns most sessions do not work gold.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "DE-E2-S023",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kunsthandwerk/holz-460-CAT-KAT18718",
+      "title": "Holz",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view2"
+      ],
+      "actualCoverage": "Woodcarving workshops support beginner and experienced participants making individual projects.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S024",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kunsthandwerk/floristik-460-CAT-KAT6697",
+      "title": "Floristik",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view3"
+      ],
+      "actualCoverage": "January 2027 bouquet workshop teaches arranging flowers and colours for different occasions.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S025",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/tanz-460-CAT-KAT6787",
+      "title": "Tanz",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view4"
+      ],
+      "actualCoverage": "Examined January 2027 dance entries: expressionist improvisation, cancan, streetdance and participatory Bavarian folk music.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "DE-E2-S026",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/it-digitales/netzwerke-maker-themen-460-CAT-KAT21419",
+      "title": "Netzwerke und Maker-Themen",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view5"
+      ],
+      "actualCoverage": "Current programme offers practical computer-network basics and home-router configuration.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "DE-E2-S027",
+      "country": "DE",
+      "url": "https://www.mvhs.de/kurse/kultur-kunst-kreativitaet/kunsthandwerk-460-CAT-KAT6673",
+      "title": "Kunsthandwerk",
+      "publisher": "Münchner Volkshochschule",
+      "language": "de",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn811034251view6"
+      ],
+      "actualCoverage": "Current ceramic studio offers clay shaping, kiln firing and glazing; selected ceramic entries only.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "candidateConceptsDiscovered": 2
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "DE-E2-0001",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "wet-felting",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Wet felting",
+          "description": "Shape wool into felt through water, pressure and shared practice.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Nassfilzen",
+          "description": "Wolle mit Wasser und Bewegung gemeinsam zu Filz gestalten.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Felting bonds fibres rather than knitting loops; the source names the wet-felting method explicitly.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0002",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "sewing-pattern-making",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sewing pattern making",
+          "description": "Develop and adapt patterns for clothes that fit.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Schnittmuster gestalten",
+          "description": "Schnittmuster für passende Kleidung entwickeln und anpassen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        11,
+        16,
+        18
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90030710000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Developing a sewing pattern is a concrete stage of the existing Sewing practice.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0003",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "patchwork-making",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Patchwork making",
+          "description": "Combine fabric pieces into new patterns and useful objects.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Patchwork",
+          "description": "Stoffstücke zu neuen Mustern und brauchbaren Dingen verbinden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Patchwork construction does not necessarily include quilt layers or quilting stitches; the programme distinguishes the practice.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0004",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "macrame-making",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Macramé making",
+          "description": "Explore decorative knotting and exchange handmade projects.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Makramee",
+          "description": "Dekorative Knoten ausprobieren und selbstgemachte Projekte austauschen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Decorative knot construction is different from knitting loops and sewing seams; the programme explicitly names macramé.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0005",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "dirndl-sewing",
+      "conceptType": "A",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Dirndl sewing",
+          "description": "Make or adapt a dirndl through shared sewing practice.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Dirndl nähen",
+          "description": "Ein Dirndl in gemeinsamer Nähpraxis anfertigen oder anpassen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        11,
+        18,
+        24
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:activity:sew-something-wearable",
+      "expansionEdition": "E2",
+      "mappingRationale": "Making a dirndl is a culturally specific instance of sewing wearable clothing; it adds a meaningful regional search context.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0006",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "knitting-community",
+      "conceptType": "I",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "DE-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Knitting community",
+          "description": "Exchange knitting techniques and work alongside other makers.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Gemeinsam stricken",
+          "description": "Stricktechniken austauschen und mit anderen an eigenen Arbeiten sitzen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        16,
+        18
+      ],
+      "usageContext": "Munich adult learners sharing textile-making skills in the current public programme.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course text and technique overview explicitly support each selected practice.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90030706000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Shared knitting sessions preserve the established craft meaning.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0007",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "intercultural-choir",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Intercultural choir",
+          "description": "Meet across language backgrounds through shared singing.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Interkultureller Chor",
+          "description": "Durch gemeinsames Singen Menschen verschiedener Sprachhintergründe begegnen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40070806011002000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The intercultural participation setting is a context for the existing Choirs identity, not a new identity based on language background.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0008",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "natural-yodelling",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Natural yodelling",
+          "description": "Explore Alpine wordless singing and its shared harmonies.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Naturjodeln",
+          "description": "Alpenländischen wortlosen Gesang und gemeinsame Mehrstimmigkeit entdecken.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The Alpine natural-yodelling workshop documents a named vocal technique; generic vocal or folk music does not identify the technique.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0009",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "recorder-ensemble",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Recorder ensemble",
+          "description": "Play several recorder voices together in an ensemble.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Blockflötenensemble",
+          "description": "Mehrere Blockflötenstimmen im Ensemble zusammenführen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Recorder ensemble practice is narrower than all wind instruments; the unqualified Flute record is not proven equivalent to recorder.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0010",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "gospel-singing",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gospel singing",
+          "description": "Explore gospel songs and shared vocal arrangements.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Gospel singen",
+          "description": "Gospelsongs und gemeinsame Gesangsarrangements erarbeiten.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Gospel is a distinct repertoire tradition; choir and vocal music identify performance form rather than this named repertoire.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0011",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "cajon-playing",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cajón playing",
+          "description": "Build grooves on a box drum with other musicians.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Cajón spielen",
+          "description": "Mit anderen auf der Kistentrommel gemeinsame Grooves entwickeln.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The cajón is explicitly taught as a named instrument; the broader percussion identity does not distinguish it.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0012",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "ukulele-playing",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ukulele playing",
+          "description": "Share chords, rhythms and songs on the ukulele.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Ukulele spielen",
+          "description": "Akkorde, Rhythmen und Lieder auf der Ukulele teilen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Ukulele is not the Guitar identity, and retail string instruments is the wrong context for playing.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0013",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "madrigal-singing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Madrigal singing",
+          "description": "Bring several vocal parts together in chamber singing.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Madrigale singen",
+          "description": "Mehrere Gesangsstimmen im kleinen Vokalensemble zusammenbringen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40070806011002000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Madrigal singing is a small-group polyphonic repertoire context within choirs; no new singer or composer identity is needed.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0014",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "irish-folk-ensemble",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Irish folk ensemble",
+          "description": "Explore Irish folk repertoire through ensemble playing.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Irish-Folk-Ensemble",
+          "description": "Irisches Folk-Repertoire beim gemeinsamen Musizieren erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Public group music opportunities in Munich; current courses and advertised forthcoming sessions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly describes these distinct ensemble or musical practices.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40070806007002000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source provides an Irish ensemble expression of the existing Folk music interest.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0015",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "autobiographical-writing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Autobiographical writing",
+          "description": "Turn remembered experiences into personal literary work.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Autobiografisches Schreiben",
+          "description": "Erinnerte Erfahrungen in persönliche literarische Texte verwandeln.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        6,
+        16,
+        18
+      ],
+      "usageContext": "Public literary workshops for personal expression and collaborative feedback.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Each writing form is explicitly described in the inspected programme.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070302000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Autobiographical subject matter supplies a personal-memory context within Creative Writing.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0016",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "family-history-writing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Family history writing",
+          "description": "Explore family memories and shape them into readable stories.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Familiengeschichten schreiben",
+          "description": "Familienerinnerungen erkunden und zu lesbaren Geschichten gestalten.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        6,
+        16,
+        18
+      ],
+      "usageContext": "Public literary workshops for personal expression and collaborative feedback.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Each writing form is explicitly described in the inspected programme.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070302000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Writing family stories is a narrative writing practice; genealogical research alone does not describe the creative activity.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0017",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "reportage-writing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Reportage writing",
+          "description": "Combine observation, research and scenes in nonfiction writing.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Reportagen schreiben",
+          "description": "Beobachtungen, Recherche und Szenen in Sachtexten verbinden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Public literary workshops for personal expression and collaborative feedback.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Each writing form is explicitly described in the inspected programme.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070302000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The course uses the literary-reportage form within its creative-writing programme; no journalism employment claim is added.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0018",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "method-writing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Method writing",
+          "description": "Use embodied improvisation to explore fictional characters.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Method Writing",
+          "description": "Figuren durch körperliches Ausprobieren und Improvisation erschließen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        16,
+        18
+      ],
+      "usageContext": "Public literary workshops for personal expression and collaborative feedback.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Each writing form is explicitly described in the inspected programme.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070302000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source names a workshop method for Creative Writing, not an independent genre or publishing profession.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0019",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "photo-text-storytelling",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photo-text storytelling",
+          "description": "Explore how photographs and written passages work together.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Geschichten aus Bild und Text",
+          "description": "Das Zusammenspiel von Fotografien und geschriebenen Passagen erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        6,
+        16,
+        18
+      ],
+      "usageContext": "Public literary workshops for personal expression and collaborative feedback.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Each writing form is explicitly described in the inspected programme.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070302000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Combining a photograph and written narrative is a source-backed multimodal context within Creative Writing.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0020",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "off-grid-mesh-messaging",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Off-grid mesh messaging",
+          "description": "Explore community radio messaging with a mesh-network device.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Off-Grid-Mesh-Kommunikation",
+          "description": "Gemeinsam Funknachrichten mit einem Mesh-Netzwerkgerät erproben.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        10,
+        16
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop teaches configuring a LoRa node and joining a regional mesh network.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The observed LoRa mesh participation is neither internet connectivity nor exclusively licensed amateur radio; it is a distinct community communication format.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0021",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "satellite-ground-station-making",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S005"
+      ],
+      "localized": {
+        "en": {
+          "name": "Build a satellite ground station",
+          "description": "Build a receiver for public satellite and weather-probe experiments.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Satelliten-Bodenstation bauen",
+          "description": "Einen Empfänger für Experimente mit Satelliten- und Wettersondensignalen bauen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The beginner workshop assembles a TinyGS receiver and antenna.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90060100000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Building a receive-oriented satellite experiment is a concrete radio-hobby participation context; no satellite-television identity or transmission authority is implied.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0022",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "handheld-game-console-making",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S006"
+      ],
+      "localized": {
+        "en": {
+          "name": "Build a handheld games console",
+          "description": "Assemble an open-hardware console and create a small game.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Handheld-Spielkonsole bauen",
+          "description": "Eine offene Spielkonsole zusammenbauen und ein kleines Spiel gestalten.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        10,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The workshop combines console assembly, electronics and browser-programmed games.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The observed practice is making and programming a personal console, not merely interest in commercial console platforms.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0023",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "brick-pixel-printmaking",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S007"
+      ],
+      "localized": {
+        "en": {
+          "name": "Brick pixel printmaking",
+          "description": "Arrange small building-brick tiles to print geometric images.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Pixeldruck mit Klemmbausteinen",
+          "description": "Kleine Klemmbausteinfliesen zu geometrischen Druckbildern anordnen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The workshop makes printing plates from construction-brick tiles and prints on paper.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:concept:printmaking",
+      "expansionEdition": "E2",
+      "mappingRationale": "Construction-brick tiles are a distinct plate-making context within the existing printmaking identity.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "DE-E2-0024",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "speculative-ai-ecology-art",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S008"
+      ],
+      "localized": {
+        "en": {
+          "name": "Speculative AI ecology art",
+          "description": "Use generated images and video to imagine possible ecological futures.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Spekulative KI-Ökologiekunst",
+          "description": "Mit generierten Bildern und Videos mögliche ökologische Zukünfte entwerfen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18,
+        20
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "An art workshop imagines future marine life under utopian or dystopian conditions using image and video generators.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:60050303001000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Speculative ecological imagery is a public creative application of AI; the source does not establish a new technology or actual ecological forecast.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0025",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "independent-web-publishing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S009"
+      ],
+      "localized": {
+        "en": {
+          "name": "Independent web publishing",
+          "description": "Publish personal work through websites, blogs and RSS feeds.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Unabhängiges Web-Publishing",
+          "description": "Eigene Arbeiten über Websites, Blogs und RSS-Feeds veröffentlichen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        18,
+        21
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop creates personal RSS files and discusses independent online publishing.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:20060600000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Personal websites and RSS are a platform-independent expression of digital Publishing; no professional publishing-house identity is implied.",
+      "proposedGroupId": "l2:technology:software-internet"
+    },
+    {
+      "candidateId": "DE-E2-0026",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "fibre-splicing-practice",
+      "conceptType": "A",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S010"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fibre splicing practice",
+          "description": "Practise joining optical fibres in a supervised technical workshop.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Glasfaserspleißen ausprobieren",
+          "description": "Das Verbinden von Glasfasern in einem begleiteten Technikworkshop erproben.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Hands-on workshop includes fibre joining and testing the completed connection.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "This is a particular hands-on network craft, distinct from generic networking or hardware engineering.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0027",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "rust-programming-community",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S011"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rust programming community",
+          "description": "Learn Rust through exercises and help from other developers.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Rust-Programmiergemeinschaft",
+          "description": "Rust mit Übungen und Unterstützung anderer Entwicklerinnen und Entwickler lernen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        10,
+        16
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Beginner programming session offers Rustlings exercises and peer help in German and English.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The named language has no equivalent reviewed MASTER language record; the public workshop adds peer-learning evidence.",
+      "proposedGroupId": "l2:technology:software-internet"
+    },
+    {
+      "candidateId": "DE-E2-0028",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "antenna-making",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S012"
+      ],
+      "localized": {
+        "en": {
+          "name": "Antenna making",
+          "description": "Build and compare radio antennas with other experimenters.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Antennen bauen",
+          "description": "Funkantennen mit anderen Experimentierenden bauen und vergleichen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop builds and analyses antennas for LoRa or 70 cm radio.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90060100000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The observed antenna-building workshop is a practical radio-hobby expression; specific frequencies are evidence context, not new catalog identities.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0029",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "found-text-poetry",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S013"
+      ],
+      "localized": {
+        "en": {
+          "name": "Found-text poetry",
+          "description": "Remix found printed words into new poems and collages.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Fundtextlyrik",
+          "description": "Gefundene Drucktexte zu neuen Gedichten und Collagen zusammensetzen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        18,
+        23
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop cuts and remixes old computer-magazine pages into poetry.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50070700000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Remixing found magazine text into poems is a concrete creative method within Poetry.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories"
+    },
+    {
+      "candidateId": "DE-E2-0030",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "algorithmic-drawing",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S014"
+      ],
+      "localized": {
+        "en": {
+          "name": "Algorithmic drawing",
+          "description": "Explore images made through rules and computer processes.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Algorithmisches Zeichnen",
+          "description": "Bilder erkunden, die durch Regeln und Computerprozesse entstehen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Participatory workshops accompany an exhibition of algorithmic drawing.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Artistic rule-based drawing has its own participatory method; generic drawing or software algorithms alone does not identify the combination.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "DE-E2-0031",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "self-hosted-ai-community",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S015"
+      ],
+      "localized": {
+        "en": {
+          "name": "Self-hosted AI community",
+          "description": "Explore running and adapting open AI interfaces with peers.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Community für selbst gehostete KI",
+          "description": "Das eigene Betreiben und Anpassen offener KI-Oberflächen gemeinsam erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        10,
+        21
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop sets up a self-hosted open-source chatbot interface; no claim that all model processing is local.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The source concerns administration and adaptation of an open AI interface; it is not a claim of local model inference or VPN use.",
+      "proposedGroupId": "l2:technology:software-internet"
+    },
+    {
+      "candidateId": "DE-E2-0032",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "social-power-visualisation",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S016"
+      ],
+      "localized": {
+        "en": {
+          "name": "Visualising social power",
+          "description": "Use drawing to discuss relationships of power and influence.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Machtverhältnisse zeichnen",
+          "description": "Mit Zeichnungen über Macht und Einfluss sprechen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        4,
+        18,
+        20
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Workshop uses drawing to understand and communicate power relationships.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50011004000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The workshop uses drawing to discuss power relationships; this is an expressive drawing context, not a claim about the user’s personality or power.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "DE-E2-0033",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "personal-data-cleanup",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S017"
+      ],
+      "localized": {
+        "en": {
+          "name": "Personal data cleanup",
+          "description": "Learn with others to review personal tracking data and request its removal.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Digitale Kehrwoche",
+          "description": "Gemeinsam eigene Trackingdaten prüfen und deren Löschung anfragen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        16,
+        23
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop supports personal data access and deletion requests; no legal entitlement or outcome is independently asserted.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:20081005000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Reviewing and requesting removal of personal tracking data is a practical context within digital Privacy; no new legal entitlement or outcome is asserted.",
+      "proposedGroupId": "l2:technology:software-internet"
+    },
+    {
+      "candidateId": "DE-E2-0034",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "locksport",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S018"
+      ],
+      "localized": {
+        "en": {
+          "name": "Locksport",
+          "description": "Explore locks as a puzzle using workshop-provided practice equipment.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Sportliches Schlossöffnen",
+          "description": "Schlösser als Rätsel mit bereitgestelltem Übungsmaterial erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        16
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Beginner locksport session provides practice locks and tools.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The prior generic hobby lead was deferred; this individual 39C3 practice-lock workshop establishes the recreational, provided-equipment scope. No operational instructions or third-party lock access are part of the concept.",
+      "proposedGroupId": "l2:games-hobbies:hobbies-collecting"
+    },
+    {
+      "candidateId": "DE-E2-0035",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "disability-justice-art",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S019"
+      ],
+      "localized": {
+        "en": {
+          "name": "Disability-justice art",
+          "description": "Explore collage and affirming messages in disability-justice art.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Kunst für Behindertengerechtigkeit",
+          "description": "Collagen und bestärkende Botschaften in der Kunst für Behindertengerechtigkeit erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18,
+        20,
+        21
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop discusses collage postcards challenging ableism; no therapeutic efficacy is claimed.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The source describes an art practice and public justice conversation, not merely collage technique or classifying people by disability.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making"
+    },
+    {
+      "candidateId": "DE-E2-0036",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "circuitpython-tinkering",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S020"
+      ],
+      "localized": {
+        "en": {
+          "name": "CircuitPython tinkering",
+          "description": "Write small Python programs that interact with sensors and lights.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Tüfteln mit CircuitPython",
+          "description": "Kleine Python-Programme für Sensoren und Lichter schreiben.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        18
+      ],
+      "usageContext": "39C3 Hamburg 2025 public self-organised workshop archive. The source supports a documented convention practice, not national prevalence or a current booking.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Beginner session explores microcontroller inputs and outputs with CircuitPython.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "CircuitPython physical-computing practice has no exact reviewed language or platform identity; hardware engineering is broader.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech"
+    },
+    {
+      "candidateId": "DE-E2-0037",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "welding-workshop",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S021"
+      ],
+      "localized": {
+        "en": {
+          "name": "Welding workshop",
+          "description": "Explore metal joining in a supervised practical workshop.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Schweißwerkstatt",
+          "description": "Das Verbinden von Metall in einem angeleiteten Workshop erproben.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The course provides guided welding practice; no procedural instructions are reproduced.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90030600000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Supervised welding practice belongs to recreational Metalworking, not industrial machinery procurement.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0038",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "jewellery-making",
+      "conceptType": "A",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "DE-E2-S022"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jewellery making",
+          "description": "Design and make personal jewellery in a shared studio.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Schmuckgestaltung",
+          "description": "Persönlichen Schmuck in einer gemeinsamen Werkstatt entwerfen und fertigen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        11,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The public studio programme offers individually designed jewellery and supervised fabrication.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:activity:make-jewelry",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source supports the existing act of designing and making jewellery.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0039",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "stone-setting",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S022"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jewellery stone setting",
+          "description": "Learn to secure decorative stones in handmade jewellery.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Steinfassen für Schmuck",
+          "description": "Das Fassen von Schmucksteinen in handgefertigten Stücken lernen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        11,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The public studio programme offers individually designed jewellery and supervised fabrication.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90030500000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Setting stones is a practical technique within the existing Jewellery craft identity.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0040",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "woodcarving",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S023"
+      ],
+      "localized": {
+        "en": {
+          "name": "Woodcarving",
+          "description": "Shape wood into personal objects with workshop guidance.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Holzschnitzen",
+          "description": "Holz mit Werkstattbegleitung zu eigenen Objekten formen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "A current woodcarving workshop describes guided work on participants’ own designs.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:90031000000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Carving is a local workshop expression of Woodworking; it does not require a duplicate umbrella identity.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0041",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "flower-arranging",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S024"
+      ],
+      "localized": {
+        "en": {
+          "name": "Flower arranging",
+          "description": "Combine flowers and colours into a personal arrangement.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Blumenbinden",
+          "description": "Blumen und Farben zu einem eigenen Arrangement verbinden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        11,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly offers practical bouquet arrangement.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "Making a floral arrangement is not growing houseplants; the source documents the distinct compositional craft.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0042",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "expressionist-dance",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S025"
+      ],
+      "localized": {
+        "en": {
+          "name": "Expressionist dance",
+          "description": "Explore expressive movement and improvisation through dance.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Ausdruckstanz",
+          "description": "Ausdrucksbewegung und Improvisation im Tanz erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly names and describes this participatory dance format.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50080207000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The expressionist improvisation class is a Modern dance participation context; the source-specific Wigman lineage remains context.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0043",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "cancan-dancing",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S025"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cancan dancing",
+          "description": "Learn lively cancan sequences with other dancers.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Cancan tanzen",
+          "description": "Lebhafte Cancan-Folgen mit anderen Tanzenden lernen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly names and describes this participatory dance format.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The programme names a recognised dance form; generic dance and folk dance are not equivalent labels.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0044",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "streetdance-practice",
+      "conceptType": "I",
+      "proposedDisposition": "NEW",
+      "sourceIds": [
+        "DE-E2-S025"
+      ],
+      "localized": {
+        "en": {
+          "name": "Streetdance practice",
+          "description": "Practise streetdance combinations and choreography in a group.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Streetdance",
+          "description": "Streetdance-Kombinationen und Choreografien in einer Gruppe üben.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly names and describes this participatory dance format.",
+      "newIdentityApproved": false,
+      "proposedExistingId": null,
+      "expansionEdition": "E2",
+      "mappingRationale": "The source describes choreographed streetdance, distinct from broad dance, modern-jazz dance, and the separately governed breaking activity.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0045",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "bavarian-folk-music-social",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S025"
+      ],
+      "localized": {
+        "en": {
+          "name": "Bavarian folk music gathering",
+          "description": "Share songs and dances at a participatory Bavarian music evening.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Bayerisch singen und tanzen",
+          "description": "Bei einem bayerischen Musikabend gemeinsam singen und tanzen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18,
+        24
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The inspected programme explicitly names and describes this participatory dance format.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:40070806007002000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Participatory Bavarian song and dance supplies a regional social setting within Folk music; separate polka/waltz date variants are not counted.",
+      "proposedGroupId": "l2:arts-culture:music-performance"
+    },
+    {
+      "candidateId": "DE-E2-0046",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "networking-skills-community",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S026"
+      ],
+      "localized": {
+        "en": {
+          "name": "Computer-network skills community",
+          "description": "Learn practical computer networking with other participants.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Computernetze gemeinsam verstehen",
+          "description": "Praktische Computernetzwerke mit anderen Teilnehmenden kennenlernen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16,
+        17
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The public programme combines network theory and practical configuration.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:20010000000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Shared practical networking learning reuses the communications-and-networking subject without implying professional qualification.",
+      "proposedGroupId": "l2:technology:software-internet"
+    },
+    {
+      "candidateId": "DE-E2-0047",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "ceramics",
+      "conceptType": "I",
+      "proposedDisposition": "REUSE",
+      "sourceIds": [
+        "DE-E2-S027"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ceramics",
+          "description": "Shape and finish personal clay work in a ceramic studio.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Keramik",
+          "description": "Eigene Tonarbeiten in einer Keramikwerkstatt formen und fertigstellen.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly supports clay objects and glazing in a shared studio.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50011002000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "The source is hands-on ceramic craft rather than a ceramics-industry listing.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    },
+    {
+      "candidateId": "DE-E2-0048",
+      "country": "DE",
+      "nativeLocale": "de",
+      "semanticKey": "ceramic-glazing",
+      "conceptType": "I",
+      "proposedDisposition": "PLACEMENT",
+      "sourceIds": [
+        "DE-E2-S027"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ceramic glazing",
+          "description": "Explore ceramic surfaces with glazes in a studio.",
+          "aliases": []
+        },
+        "de": {
+          "name": "Keramik glasieren",
+          "description": "Keramische Oberflächen mit Glasuren in einer Werkstatt erkunden.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Münchner Volkshochschule public 2026–2027 adult programme; contemporary local practice opportunities. Session repetitions and object variants are not separate contributions.",
+      "register": "Contemporary public community/programme terminology; context is local, not nationally representative.",
+      "geographicRelevance": [
+        "DE"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "The programme explicitly supports clay objects and glazing in a shared studio.",
+      "newIdentityApproved": false,
+      "proposedExistingId": "oz:od:50011002000000000",
+      "expansionEdition": "E2",
+      "mappingRationale": "Glazing supplies a finishing-technique context within the same ceramic craft meaning.",
+      "proposedGroupId": "l2:making-repair:make-build"
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "newCandidateContributions": 48,
+    "baselineContributions": 110,
+    "combinedContributionsBeforeCentralGovernance": 158,
+    "sourcesIdentified": 27,
+    "sourcesExamined": 27,
+    "dimensionsWithContributions": [
+      1,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not an ID quota.",
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "New contributions are selected, source-supported cultural and participation contexts. Source inventories, audience sizes and class sessions are not counted as concepts. Existing baseline meanings are excluded from this addition set.",
+    "limits": [
+      "Local programme evidence establishes availability or a documented practice; it does not establish national prevalence or actual attendance.",
+      "Current advertised future programmes are identified as such in source coverage.",
+      "No private profiles, chats, full publisher articles or media are redistributed.",
+      "Central semantic review, native human review and publication review remain separate."
+    ]
+  }
+}

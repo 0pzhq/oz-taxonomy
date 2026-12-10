@@ -16,8 +16,8 @@
     "en",
     "fr"
   ],
-  "release": "OZ-CATALOG-003-FR-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-FR-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -848,6 +848,206 @@
       "researchStatus": "SELECTED_CONTENT_EXAMINED",
       "candidateConceptsDiscovered": 0,
       "rejectedOrDeferredTerms": 8
+    },
+    {
+      "id": "FR-E2-S001",
+      "country": "FR",
+      "url": "https://www.paris.fr/pages/les-ateliers-beaux-arts-2123",
+      "title": "Ateliers beaux-arts de Paris 2026–2027",
+      "publisher": "Ville de Paris",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-12-07",
+      "retrievalRefs": [
+        "turn209610587view0"
+      ],
+      "actualCoverage": "Teaching overview and listed practices, lines 60–83. Ten distinct practices selected; no schedules or teacher profiles imported.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Municipal amateur arts practice in Paris; programme participation, not a national prevalence estimate.",
+      "candidateConceptsDiscovered": 10
+    },
+    {
+      "id": "FR-E2-S002",
+      "country": "FR",
+      "url": "https://cdn.paris.fr/paris/2026/06/09/brochure-aba-web-26-27-tBrn.pdf",
+      "title": "Programme des Ateliers Beaux-Arts 2026–2027",
+      "publisher": "Ville de Paris",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-06-09",
+      "retrievalRefs": [
+        "turn589561365view0"
+      ],
+      "actualCoverage": "Brochure discipline list and selected studio descriptions: pages 0–3, especially printed-image, sketchbook and printmaking workshops.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A selected part of one Paris programme; individual course variants and age groups are not separate contributions.",
+      "candidateConceptsDiscovered": 8
+    },
+    {
+      "id": "FR-E2-S003",
+      "country": "FR",
+      "url": "https://www.mjc-igny.org/inscriptions/",
+      "title": "Activités MJC Jean Vilar 2026–2027",
+      "publisher": "MPT/MJC Jean Vilar Igny",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn277928017view3"
+      ],
+      "actualCoverage": "Public activity families, lines 58–69; eight distinct additional practices assessed.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "One community centre programme in Igny; source documents offered activities, not attendance.",
+      "candidateConceptsDiscovered": 8
+    },
+    {
+      "id": "FR-E2-S004",
+      "country": "FR",
+      "url": "https://www.mjctheatre.org/regularClassFilter",
+      "title": "Activités de la MJC Théâtre",
+      "publisher": "MJC Théâtre",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn277928017view4"
+      ],
+      "actualCoverage": "Selected public activity headings and adult/youth group descriptions; no timetable or instructor details retained.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "An activity register, not representative national data; distinct practices retained once regardless of sessions.",
+      "candidateConceptsDiscovered": 7
+    },
+    {
+      "id": "FR-E2-S005",
+      "country": "FR",
+      "url": "https://www.jeveuxaider.gouv.fr/missions-benevolat/114516/benevolat-institut-de-la-langue-savoyarde-le-francoprovencal-de-savoie-12",
+      "title": "Cartographie des noms de lieux savoyards",
+      "publisher": "JeVeuxAider / Institut de la Langue Savoyarde",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847view0"
+      ],
+      "actualCoverage": "Remote collaborative GIS mission maps and documents Savoyard place names; competence in mapping tools is requested.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Public volunteer opportunities and regional-language projects in France; no general eligibility guarantee and no user identity inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "FR-E2-S006",
+      "country": "FR",
+      "url": "https://www.jeveuxaider.gouv.fr/missions-benevolat/95334/benevolat-institut-de-la-langue-savoyarde-le-francoprovencal-de-savoie-10",
+      "title": "Contenus autour de la langue savoyarde",
+      "publisher": "JeVeuxAider / Institut de la Langue Savoyarde",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847view1"
+      ],
+      "actualCoverage": "Volunteers co-write public articles and educational material supporting Savoyard language transmission.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Public volunteer opportunities and regional-language projects in France; no general eligibility guarantee and no user identity inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "FR-E2-S007",
+      "country": "FR",
+      "url": "https://www.jeveuxaider.gouv.fr/activites/valorisation-du-patrimoine",
+      "title": "Valorisation du patrimoine",
+      "publisher": "JeVeuxAider",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847view3"
+      ],
+      "actualCoverage": "Public overview describes supervised restoration camps and traditional construction skills, including international volunteer encounters.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Public volunteer opportunities and regional-language projects in France; no general eligibility guarantee and no user identity inference.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "FR-E2-S008",
+      "country": "FR",
+      "url": "https://shogi.fr/2026/07/le-shogi-sinvite-a-la-japan-expo-venez-nous-rencontrer/",
+      "title": "Le shogi à Japan Expo",
+      "publisher": "Fédération Française de Shogi",
+      "language": "fr",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn831055847view2"
+      ],
+      "actualCoverage": "Federation invites beginner and experienced participants to introductions, games and lessons.",
+      "availableInventory": "Only the selected, explicitly documented subjects were assessed; full website inventory not harvested.",
+      "accessMethod": "Public web search/open retrieval; no login or private data.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual concepts and source references; original concise OZ text. No publisher article bodies, media or wholesale database extraction.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "French Shogi Federation public account of its Île-de-France league stand at Japan Expo, 9–12 July 2026.",
+      "candidateConceptsDiscovered": 1
     }
   ],
   "items": [
@@ -5004,6 +5204,1528 @@
             "Sobriété numérique en groupe",
             "fresque du numérique",
             "numérique responsable"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011004000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drawings — All topics > Arts and Humanities > Art > Visual Arts > Drawings",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "mappingReason": "Guided observational drawing is a participation context within Drawings; no separate drawing identity is needed.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S001",
+        "FR-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drawings",
+          "description": "Develop sketches and exchange observations about line and form.",
+          "aliases": [
+            "Drawing practice",
+            "Artistic anatomy",
+            "Architectural drawing",
+            "Artist sketchbooks"
+          ],
+          "searchKeywords": [
+            "Drawing practice",
+            "Artistic anatomy",
+            "Architectural drawing",
+            "Artist sketchbooks"
+          ]
+        },
+        "fr": {
+          "name": "Dessins",
+          "description": "Développer ses croquis et échanger autour du trait et des formes.",
+          "aliases": [
+            "Pratique du dessin",
+            "Morphologie artistique",
+            "Dessin d’architecture",
+            "Carnet d’artiste"
+          ],
+          "searchKeywords": [
+            "Pratique du dessin",
+            "Morphologie artistique",
+            "Dessin d’architecture",
+            "Carnet d’artiste"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:printmaking",
+      "type": "I",
+      "englishName": "Printmaking",
+      "canonicalDefinition": "Printmaking: Create images through plates and printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed printmaking describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S001",
+        "FR-E2-S002"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Printmaking",
+          "description": "Explore marks, plates and printed images with other makers.",
+          "aliases": [
+            "Art engraving",
+            "Lithography",
+            "Monotype printing",
+            "Collagraph printmaking"
+          ],
+          "searchKeywords": [
+            "Art engraving",
+            "Lithography",
+            "Monotype printing",
+            "Collagraph printmaking"
+          ]
+        },
+        "fr": {
+          "name": "Gravure artistique",
+          "description": "Explorer les marques, les plaques et les images imprimées entre créateurs.",
+          "aliases": [
+            "Lithographie",
+            "Monotype",
+            "Collagraphie"
+          ],
+          "searchKeywords": [
+            "Gravure artistique",
+            "Lithographie",
+            "Monotype",
+            "Collagraphie"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Sculpture — All topics > Arts and Humanities > Art > Sculpture",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000"
+      ],
+      "mappingReason": "The source supports practical sculpture rather than the separate profession of sculptor.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sculpture",
+          "description": "Shape volumes and discuss three-dimensional artistic work.",
+          "aliases": [
+            "Sculpture practice",
+            "Clay modelling",
+            "Direct carving",
+            "Sculpture mould making"
+          ],
+          "searchKeywords": [
+            "Sculpture practice",
+            "Clay modelling",
+            "Direct carving",
+            "Sculpture mould making"
+          ]
+        },
+        "fr": {
+          "name": "Sculpture",
+          "description": "Créer des volumes et discuter des œuvres en trois dimensions.",
+          "aliases": [
+            "Pratique de la sculpture",
+            "Modelage",
+            "Taille directe",
+            "Moulage artistique"
+          ],
+          "searchKeywords": [
+            "Pratique de la sculpture",
+            "Modelage",
+            "Taille directe",
+            "Moulage artistique"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:build-a-collage",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Build a Collage — Arts & Culture → Visual Arts & Making → Build a Collage",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:build-a-collage"
+      ],
+      "mappingReason": "The offered act is assembling a collage, matching the existing activity.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Build a Collage",
+          "description": "Compose images from fragments and share visual experiments.",
+          "aliases": [
+            "Collage making"
+          ],
+          "searchKeywords": [
+            "Collage making"
+          ]
+        },
+        "fr": {
+          "name": "Créer un collage",
+          "description": "Composer des images à partir de fragments et partager ses expériences visuelles.",
+          "aliases": [
+            "Création de collages"
+          ],
+          "searchKeywords": [
+            "Création de collages"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080705000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Set Design — All topics > Arts and Humanities > Performing Arts > Theatrical Arts > Set Design",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080705000000000"
+      ],
+      "mappingReason": "The existing Set Design identity includes the source alias Escenografía and represents designing scenic environments. Retain this French scenography contribution under that established identity rather than creating a second one.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S001"
+      ],
+      "localized": {
+        "en": {
+          "name": "Set Design",
+          "description": "Imagine spaces and visual arrangements for performance.",
+          "aliases": [
+            "Stage scenography"
+          ],
+          "searchKeywords": [
+            "Stage scenography"
+          ]
+        },
+        "fr": {
+          "name": "Scénographie",
+          "description": "Imaginer des espaces et des dispositifs visuels pour le spectacle.",
+          "aliases": [],
+          "searchKeywords": [
+            "Scénographie"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40060601000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Animation — All topics > Media and Entertainment > Movies > Industry > Animation",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060601000000000"
+      ],
+      "mappingReason": "The source is animation filmmaking. The movie-industry Animation meaning is preferable to algorithm animation or animated GIFs.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Animation",
+          "description": "Create movement through sequences of images and share experiments.",
+          "aliases": [
+            "Animation filmmaking"
+          ],
+          "searchKeywords": [
+            "Animation filmmaking"
+          ]
+        },
+        "fr": {
+          "name": "Animation",
+          "description": "Créer du mouvement par des suites d’images et partager ses essais.",
+          "aliases": [
+            "Cinéma d’animation"
+          ],
+          "searchKeywords": [
+            "Cinéma d’animation"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comics — All topics > Media and Entertainment > Comics",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Creating comics is a participatory expression of the Comics medium; collecting is a different motive.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comics",
+          "description": "Combine panels, characters and dialogue to tell visual stories.",
+          "aliases": [
+            "Comics making"
+          ],
+          "searchKeywords": [
+            "Comics making"
+          ]
+        },
+        "fr": {
+          "name": "Bandes dessinées",
+          "description": "Associer cases, personnages et dialogues pour raconter en images.",
+          "aliases": [
+            "Création de bandes dessinées"
+          ],
+          "searchKeywords": [
+            "Création de bandes dessinées"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010200000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Art History — All topics > Arts and Humanities > Art > Art History",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010200000000000"
+      ],
+      "mappingReason": "The source documents discussion and learning within the existing Art History subject.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "exploring",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Art History",
+          "description": "Discuss artworks and the contexts that shape them.",
+          "aliases": [
+            "Art history discussion"
+          ],
+          "searchKeywords": [
+            "Art history discussion"
+          ]
+        },
+        "fr": {
+          "name": "Histoire de l'art",
+          "description": "Discuter des œuvres et des contextes qui les façonnent.",
+          "aliases": [
+            "Échanges en histoire de l’art"
+          ],
+          "searchKeywords": [
+            "Échanges en histoire de l’art"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-zine",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a Zine — Arts & Culture → Visual Arts & Making → Make a Zine",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-zine"
+      ],
+      "mappingReason": "Producing a personal artist fanzine matches the existing zine-making activity.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expressing",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S002"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a Zine",
+          "description": "Make small printed publications combining images and personal text.",
+          "aliases": [
+            "Artist zine making"
+          ],
+          "searchKeywords": [
+            "Artist zine making"
+          ]
+        },
+        "fr": {
+          "name": "Créer un fanzine",
+          "description": "Créer de petites publications mêlant images et textes personnels.",
+          "aliases": [
+            "Fanzines d’artistes"
+          ],
+          "searchKeywords": [
+            "Fanzines d’artistes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070504004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Piano — All topics > Media and Entertainment > Music > Instruments > Keyboard > Piano",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070504004000000"
+      ],
+      "mappingReason": "This is playing the piano instrument; the classical-performer-by-instrument branch describes a different subject.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Piano",
+          "description": "Play piano and exchange practice ideas with fellow learners.",
+          "aliases": [
+            "Piano practice"
+          ],
+          "searchKeywords": [
+            "Piano practice"
+          ]
+        },
+        "fr": {
+          "name": "Piano",
+          "description": "Jouer du piano et échanger des idées avec d’autres élèves.",
+          "aliases": [
+            "Pratique du piano"
+          ],
+          "searchKeywords": [
+            "Pratique du piano"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070506002000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Bass — All topics > Media and Entertainment > Music > Instruments > Electronic Instruments > Bass",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070506002000000"
+      ],
+      "mappingReason": "The source names bass-guitar lessons, matching the Bass instrument branch rather than bass vocalists.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Bass",
+          "description": "Explore bass lines and playing with other musicians.",
+          "aliases": [
+            "Bass guitar practice"
+          ],
+          "searchKeywords": [
+            "Bass guitar practice"
+          ]
+        },
+        "fr": {
+          "name": "Basse",
+          "description": "Explorer les lignes de basse et le jeu collectif.",
+          "aliases": [
+            "Pratique de la basse"
+          ],
+          "searchKeywords": [
+            "Pratique de la basse"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drums and Percussion — All topics > Media and Entertainment > Music > Instruments > Drums and Percussion",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "Drum-kit practice is a named participation context within Drums and Percussion, not retail equipment.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drums and Percussion",
+          "description": "Build rhythms and practise listening within a group.",
+          "aliases": [
+            "Drum kit practice"
+          ],
+          "searchKeywords": [
+            "Drum kit practice"
+          ]
+        },
+        "fr": {
+          "name": "Batterie et percussions",
+          "description": "Construire des rythmes et travailler l’écoute en groupe.",
+          "aliases": [
+            "Pratique de la batterie"
+          ],
+          "searchKeywords": [
+            "Pratique de la batterie"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:share-a-workshop",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Share a Workshop — Making & Repair → Make & Build → Share a Workshop",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop"
+      ],
+      "mappingReason": "The programme supplies a shared creative workspace for musical rehearsal; this is a purpose-specific placement under Share a Workshop, not a lexical equivalence with live-audio production.",
+      "roleHints": [
+        "offering",
+        "looking-for",
+        "collaborating",
+        "creating",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Share a Workshop",
+          "description": "Meet other musicians to rehearse and refine a shared sound.",
+          "aliases": [
+            "Shared music rehearsal"
+          ],
+          "searchKeywords": [
+            "Shared music rehearsal"
+          ]
+        },
+        "fr": {
+          "name": "Partager un atelier",
+          "description": "Retrouver des musiciens pour répéter et affiner un son commun.",
+          "aliases": [
+            "Répétition musicale partagée"
+          ],
+          "searchKeywords": [
+            "Répétition musicale partagée"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:30020605000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Qigong — All topics > Health > Alternative Medicine > Eastern Practices > Qigong",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:30020605000000000"
+      ],
+      "mappingReason": "The local movement practice is Qigong. Reuse does not import medical efficacy claims from its legacy taxonomy path.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Qigong",
+          "description": "Explore coordinated movement and breathing in a group.",
+          "aliases": [
+            "Qigong practice"
+          ],
+          "searchKeywords": [
+            "Qigong practice"
+          ]
+        },
+        "fr": {
+          "name": "Qi gong",
+          "description": "Explorer les mouvements coordonnés et la respiration en groupe.",
+          "aliases": [
+            "Pratique du qi gong"
+          ],
+          "searchKeywords": [
+            "Pratique du qi gong"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:nanbudo-practice",
+      "type": "I",
+      "englishName": "Nanbudo practice",
+      "canonicalDefinition": "Learning and practising Nanbudo in an organised martial-arts setting.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:80090601000000000",
+        "oz:od:80090606000000000",
+        "oz:od:80090607000000000"
+      ],
+      "mappingReason": "Nanbudo is explicitly named by the local programme and is not an alias for Aikido, Judo or Karate.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "localized": {
+        "en": {
+          "name": "Nanbudo practice",
+          "description": "Learn this martial practice with training partners.",
+          "aliases": [],
+          "searchKeywords": [
+            "Nanbudo practice"
+          ]
+        },
+        "fr": {
+          "name": "Pratique du nanbudo",
+          "description": "Découvrir cette pratique martiale avec des partenaires d’entraînement.",
+          "aliases": [],
+          "searchKeywords": [
+            "Pratique du nanbudo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:flow-arts-practice",
+      "type": "I",
+      "englishName": "Flow arts practice",
+      "canonicalDefinition": "Practising expressive movement with manipulated props in a flow-arts setting.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080105000000000",
+        "oz:od:50080200000000000"
+      ],
+      "mappingReason": "The source names flow arts as its own practice; juggling and dance each cover only part of its movement-and-prop scope.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Flow arts practice",
+          "description": "Explore rhythmic movement with manipulated objects.",
+          "aliases": [],
+          "searchKeywords": [
+            "Flow arts practice"
+          ]
+        },
+        "fr": {
+          "name": "Pratique des flow arts",
+          "description": "Explorer les mouvements rythmiques à l’aide d’objets manipulés.",
+          "aliases": [],
+          "searchKeywords": [
+            "Pratique des flow arts"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Cycling — All topics > Sports > Other Sports > Cycling",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Sports & Teams",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090300000000000"
+      ],
+      "mappingReason": "Shared cycling outings provide a local participation context within Cycling, with no new riding discipline implied.",
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "learning",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S003"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cycling",
+          "description": "Share a ride and discover routes with companions.",
+          "aliases": [
+            "Cycling outings"
+          ],
+          "searchKeywords": [
+            "Cycling outings"
+          ]
+        },
+        "fr": {
+          "name": "Cyclisme",
+          "description": "Partager une sortie et découvrir des itinéraires à plusieurs.",
+          "aliases": [
+            "Randonnées à vélo"
+          ],
+          "searchKeywords": [
+            "Randonnées à vélo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-a-chair-exercise-session",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Try a Chair-Exercise Session — Health & Wellbeing → Physical Health → Try a Chair-Exercise Session",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "categoryIndex": 15,
+      "group": "Physical Health",
+      "groupId": "l2:health-wellbeing:physical-health",
+      "existingIdsReviewed": [
+        "oz:activity:try-a-chair-exercise-session"
+      ],
+      "mappingReason": "The seated group exercise course matches the existing chair-exercise activity; no new identity or promised health effect is needed.",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "expertise",
+        "companionship",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Try a Chair-Exercise Session",
+          "description": "Move together through exercises performed while seated.",
+          "aliases": [
+            "Seated group exercise"
+          ],
+          "searchKeywords": [
+            "Seated group exercise"
+          ]
+        },
+        "fr": {
+          "name": "Essayer une séance d'exercices sur chaise",
+          "description": "Bouger ensemble grâce à des exercices pratiqués en position assise.",
+          "aliases": [
+            "Gymnastique assise"
+          ],
+          "searchKeywords": [
+            "Gymnastique assise"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:stretch-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Stretch Together — Sports & Fitness → Training & Competition → Stretch Together",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:activity:stretch-together"
+      ],
+      "mappingReason": "The advertised collective stretching session matches the existing shared-stretching activity.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "expertise",
+        "offer-help"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Stretch Together",
+          "description": "Share a regular session devoted to movement and flexibility.",
+          "aliases": [
+            "Group stretching"
+          ],
+          "searchKeywords": [
+            "Group stretching"
+          ]
+        },
+        "fr": {
+          "name": "S'étirer ensemble",
+          "description": "Partager une séance consacrée au mouvement et à la souplesse.",
+          "aliases": [
+            "Étirements en groupe"
+          ],
+          "searchKeywords": [
+            "Étirements en groupe"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:zumba-community",
+      "type": "I",
+      "englishName": "Zumba community",
+      "canonicalDefinition": "Participating in Zumba dance-fitness sessions with others.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000",
+        "oz:od:80090702001000000"
+      ],
+      "mappingReason": "The source names Zumba, a distinct dance-fitness participation format; no general dance or gymnastics synonym is claimed.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "localized": {
+        "en": {
+          "name": "Zumba community",
+          "description": "Enjoy group movement built around energetic dance routines.",
+          "aliases": [],
+          "searchKeywords": [
+            "Zumba community"
+          ]
+        },
+        "fr": {
+          "name": "Zumba en groupe",
+          "description": "Partager des mouvements collectifs autour de chorégraphies dynamiques.",
+          "aliases": [],
+          "searchKeywords": [
+            "Zumba en groupe"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090601000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Aikido — All topics > Sports > Other Sports > Martial Arts > Aikido",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:80090601000000000"
+      ],
+      "mappingReason": "The named practice is Aikido; the local course is a participation context.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Aikido",
+          "description": "Explore movement and paired techniques with fellow practitioners.",
+          "aliases": [
+            "Aikido practice"
+          ],
+          "searchKeywords": [
+            "Aikido practice"
+          ]
+        },
+        "fr": {
+          "name": "Aïkido",
+          "description": "Explorer les déplacements et les techniques à deux entre pratiquants.",
+          "aliases": [
+            "Pratique de l’aïkido"
+          ],
+          "searchKeywords": [
+            "Pratique de l’aïkido"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:dao-yin-practice",
+      "type": "I",
+      "englishName": "Dao yin practice",
+      "canonicalDefinition": "Practising Dao Yin as a guided movement and meditation discipline.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:30020605000000000",
+        "oz:od:80090612000000000"
+      ],
+      "mappingReason": "The source names Dao Yin separately; neither Qigong nor Tai Chi has been established as its exact lexical equivalent.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "localized": {
+        "en": {
+          "name": "Dao yin practice",
+          "description": "Explore coordinated movement and attentive breathing.",
+          "aliases": [],
+          "searchKeywords": [
+            "Dao yin practice"
+          ]
+        },
+        "fr": {
+          "name": "Pratique du dao yin",
+          "description": "Explorer des mouvements coordonnés et une respiration attentive.",
+          "aliases": [],
+          "searchKeywords": [
+            "Pratique du dao yin"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:80090606000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Judo — All topics > Sports > Other Sports > Martial Arts > Judo",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:80090606000000000"
+      ],
+      "mappingReason": "The named practice is Judo; the source adds an organised community-learning context.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Judo",
+          "description": "Practise throws and controlled groundwork with partners.",
+          "aliases": [
+            "Judo practice"
+          ],
+          "searchKeywords": [
+            "Judo practice"
+          ]
+        },
+        "fr": {
+          "name": "Judo",
+          "description": "Travailler les projections et les techniques au sol avec des partenaires.",
+          "aliases": [
+            "Pratique du judo"
+          ],
+          "searchKeywords": [
+            "Pratique du judo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:60050303008000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Robotics — All topics > Science and Education > Exact Sciences > Mathematics and Computing > Computer Science > Robotics",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Devices & Emerging Tech",
+      "groupId": "l2:technology:devices-emerging-tech",
+      "existingIdsReviewed": [
+        "oz:od:60050303008000000"
+      ],
+      "mappingReason": "The source supports educational robotics, not the manufacturing-automation industry.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S004"
+      ],
+      "localized": {
+        "en": {
+          "name": "Robotics",
+          "description": "Build and explore small robotic projects with others.",
+          "aliases": [
+            "Robotics workshops"
+          ],
+          "searchKeywords": [
+            "Robotics workshops"
+          ]
+        },
+        "fr": {
+          "name": "Robotique",
+          "description": "Construire et explorer de petits projets robotiques à plusieurs.",
+          "aliases": [
+            "Ateliers de robotique"
+          ],
+          "searchKeywords": [
+            "Ateliers de robotique"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50040400000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Geographic Information Systems — All topics > Arts and Humanities > Geography > Geographic Information Systems",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50040400000000000"
+      ],
+      "mappingReason": "Collaborative toponym mapping is a cultural application of GIS; the source-specific Savoyard context is retained without a new mapping identity.",
+      "roleHints": [
+        "expertise",
+        "learning",
+        "answers",
+        "creating",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S005"
+      ],
+      "localized": {
+        "en": {
+          "name": "Geographic Information Systems",
+          "description": "Map place names and their histories with a regional-language community.",
+          "aliases": [
+            "Linguistic heritage mapping"
+          ],
+          "searchKeywords": [
+            "Linguistic heritage mapping"
+          ]
+        },
+        "fr": {
+          "name": "Systèmes d'information géographique",
+          "description": "Cartographier les noms de lieux et leur histoire avec une communauté linguistique régionale.",
+          "aliases": [
+            "Cartographie du patrimoine linguistique"
+          ],
+          "searchKeywords": [
+            "Cartographie du patrimoine linguistique"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:regional-language-outreach",
+      "type": "A",
+      "englishName": "Regional-language outreach",
+      "canonicalDefinition": "Creating and sharing accessible material to sustain and transmit a regional language.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50060500000000000",
+        "oz:od:50060600000000000"
+      ],
+      "mappingReason": "Community language transmission through editorial outreach is a sustained participatory practice, not language policy or generic language classification.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S006"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Regional-language outreach",
+          "description": "Create accessible material that shares and sustains a regional language.",
+          "aliases": [],
+          "searchKeywords": [
+            "Regional-language outreach"
+          ]
+        },
+        "fr": {
+          "name": "Médiation des langues régionales",
+          "description": "Créer des contenus accessibles pour partager et transmettre une langue régionale.",
+          "aliases": [],
+          "searchKeywords": [
+            "Médiation des langues régionales"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:heritage-restoration-volunteering",
+      "type": "A",
+      "englishName": "Heritage-restoration volunteering",
+      "canonicalDefinition": "Volunteering with a team to restore built or material cultural heritage.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:activity:volunteer-for-a-cause",
+        "oz:od:70080800000000000"
+      ],
+      "mappingReason": "Supervised collective cultural-heritage work combines volunteering with a defined restoration purpose; home repair and generic cause volunteering are broader.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S007"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "localized": {
+        "en": {
+          "name": "Heritage-restoration volunteering",
+          "description": "Help restore a heritage site while learning with a volunteer team.",
+          "aliases": [],
+          "searchKeywords": [
+            "Heritage-restoration volunteering"
+          ]
+        },
+        "fr": {
+          "name": "Chantier bénévole de restauration",
+          "description": "Aider à restaurer un lieu patrimonial en apprenant avec une équipe bénévole.",
+          "aliases": [],
+          "searchKeywords": [
+            "Chantier bénévole de restauration"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "FR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:shogi",
+      "type": "I",
+      "englishName": "Shogi",
+      "canonicalDefinition": "Shogi: Find shogi opponents.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040100000000000",
+        "oz:activity:join-a-tabletop-campaign"
+      ],
+      "mappingReason": "Source-backed shogi describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR-E2-S008"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Games & Play",
+      "localized": {
+        "en": {
+          "name": "Shogi",
+          "description": "Learn and play Japanese chess with other enthusiasts.",
+          "aliases": [],
+          "searchKeywords": [
+            "Shogi"
+          ]
+        },
+        "fr": {
+          "name": "Shogi",
+          "description": "Apprendre et jouer aux échecs japonais avec d’autres passionnés.",
+          "aliases": [],
+          "searchKeywords": [
+            "Shogi"
           ]
         }
       },

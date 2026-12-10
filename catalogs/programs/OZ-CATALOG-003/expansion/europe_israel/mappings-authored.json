@@ -1,0 +1,2116 @@
+{
+  "art-drawing-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "Guided observational drawing is a participation context within Drawings; no separate drawing identity is needed.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "art-drawing-practice"
+  },
+  "art-engraving": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "The French gravure workshop is an artistic printmaking context, not industrial engraving.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "art-engraving"
+  },
+  "lithography-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Lithography supplies a named printing technique and search context within the existing printmaking identity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "lithography-practice"
+  },
+  "monotype-printing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Single-impression monotype work is a printmaking technique, not an independent umbrella interest.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "monotype-printing"
+  },
+  "collagraph-printmaking": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Textured-plate printing is a narrower practical expression of the already governed printmaking meaning.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "collagraph-printmaking"
+  },
+  "sculpture-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010900000000000",
+    "reason": "The source supports practical sculpture rather than the separate profession of sculptor.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010900000000000"
+    ],
+    "definition": "Sculpture",
+    "englishName": "Sculpture",
+    "type": "I",
+    "semanticKey": "sculpture-practice"
+  },
+  "clay-modelling": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010900000000000",
+    "reason": "Clay modelling is an additive sculpture technique; the contribution preserves that material context.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010900000000000"
+    ],
+    "definition": "Sculpture",
+    "englishName": "Sculpture",
+    "type": "I",
+    "semanticKey": "clay-modelling"
+  },
+  "direct-carving": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010900000000000",
+    "reason": "Direct carving is a subtractive sculpture practice, not a manufacturing-service topic.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010900000000000"
+    ],
+    "definition": "Sculpture",
+    "englishName": "Sculpture",
+    "type": "I",
+    "semanticKey": "direct-carving"
+  },
+  "sculpture-mould-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010900000000000",
+    "reason": "Making moulds for sculpture belongs within artistic sculpture; industrial Casting, Molding and Machining was reviewed and is inapplicable.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010900000000000",
+      "oz:od:10060702000000000"
+    ],
+    "definition": "Sculpture",
+    "englishName": "Sculpture",
+    "type": "I",
+    "semanticKey": "sculpture-mould-making"
+  },
+  "artistic-anatomy-drawing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "Anatomy is used as a drawing-study context; medical and sexuality Anatomy identities would misclassify the source.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000",
+      "oz:od:60090101000000000",
+      "oz:mc:91beda8bd35bdc5c13a9"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "artistic-anatomy-drawing"
+  },
+  "collage-making": {
+    "disposition": "REUSE",
+    "id": "oz:activity:build-a-collage",
+    "reason": "The offered act is assembling a collage, matching the existing activity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:activity:build-a-collage"
+    ],
+    "definition": "Build a Collage",
+    "englishName": "Build a Collage",
+    "type": "A",
+    "semanticKey": "collage-making"
+  },
+  "stage-scenography": {
+    "disposition": "NEW",
+    "reason": "Scenography concerns the performance environment; theater broadly, costumes and building architecture do not supply the same practice.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50080800000000000",
+      "oz:od:50080701000000000",
+      "oz:od:50010100000000000"
+    ],
+    "definition": "Designing the visual environment, spaces and scenic elements of a performance.",
+    "englishName": "Stage scenography",
+    "type": "I",
+    "semanticKey": "stage-scenography"
+  },
+  "animation-film-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40060601000000000",
+    "reason": "The source is animation filmmaking. The movie-industry Animation meaning is preferable to algorithm animation or animated GIFs.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:40060601000000000",
+      "oz:od:20060402000000000",
+      "oz:od:20070101000000000"
+    ],
+    "definition": "Animation",
+    "englishName": "Animation",
+    "type": "I",
+    "semanticKey": "animation-film-making"
+  },
+  "comics-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40030000000000000",
+    "reason": "Creating comics is a participatory expression of the Comics medium; collecting is a different motive.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:40030000000000000",
+      "oz:od:90020400000000000"
+    ],
+    "definition": "Comics",
+    "englishName": "Comics",
+    "type": "I",
+    "semanticKey": "comics-making"
+  },
+  "architecture-sketching": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "Architectural sketching is a subject-specific drawing practice; the source does not establish architectural professional services.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000",
+      "oz:od:50010100000000000"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "architecture-sketching"
+  },
+  "art-history-discussion": {
+    "disposition": "REUSE",
+    "id": "oz:od:50010200000000000",
+    "reason": "The source documents discussion and learning within the existing Art History subject.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010200000000000"
+    ],
+    "definition": "Art History",
+    "englishName": "Art History",
+    "type": "I",
+    "semanticKey": "art-history-discussion"
+  },
+  "artist-sketchbook": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "A sketchbook is the recurring format for drawing practice, not a separate stationery-shopping identity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "artist-sketchbook"
+  },
+  "artist-zine-making": {
+    "disposition": "REUSE",
+    "id": "oz:activity:make-a-zine",
+    "reason": "Producing a personal artist fanzine matches the existing zine-making activity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:activity:make-a-zine"
+    ],
+    "definition": "Make a Zine",
+    "englishName": "Make a Zine",
+    "type": "A",
+    "semanticKey": "artist-zine-making"
+  },
+  "piano-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070504004000000",
+    "reason": "This is playing the piano instrument; the classical-performer-by-instrument branch describes a different subject.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070504004000000",
+      "oz:od:40070201006000000"
+    ],
+    "definition": "Piano",
+    "englishName": "Piano",
+    "type": "I",
+    "semanticKey": "piano-practice"
+  },
+  "bass-guitar-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070506002000000",
+    "reason": "The source names bass-guitar lessons, matching the Bass instrument branch rather than bass vocalists.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070506002000000",
+      "oz:od:40070211002000000"
+    ],
+    "definition": "Bass",
+    "englishName": "Bass",
+    "type": "I",
+    "semanticKey": "bass-guitar-practice"
+  },
+  "drum-kit-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070501000000000",
+    "reason": "Drum-kit practice is a named participation context within Drums and Percussion, not retail equipment.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070501000000000"
+    ],
+    "definition": "Drums and Percussion",
+    "englishName": "Drums and Percussion",
+    "type": "I",
+    "semanticKey": "drum-kit-practice"
+  },
+  "music-rehearsal-space": {
+    "disposition": "PLACEMENT",
+    "id": "oz:activity:share-a-workshop",
+    "reason": "The programme supplies a shared creative workspace for musical rehearsal; this is a purpose-specific placement under Share a Workshop, not a lexical equivalence with live-audio production.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:activity:share-a-workshop",
+      "oz:concept:live-audio-collaboration"
+    ],
+    "definition": "Share a Workshop",
+    "englishName": "Share a Workshop",
+    "type": "A",
+    "semanticKey": "music-rehearsal-space"
+  },
+  "qigong-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:30020605000000000",
+    "reason": "The local movement practice is Qigong. Reuse does not import medical efficacy claims from its legacy taxonomy path.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:30020605000000000"
+    ],
+    "definition": "Qigong",
+    "englishName": "Qigong",
+    "type": "I",
+    "semanticKey": "qigong-practice"
+  },
+  "nanbudo-practice": {
+    "disposition": "NEW",
+    "reason": "Nanbudo is explicitly named by the local programme and is not an alias for Aikido, Judo or Karate.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:80090601000000000",
+      "oz:od:80090606000000000",
+      "oz:od:80090607000000000"
+    ],
+    "definition": "Learning and practising Nanbudo in an organised martial-arts setting.",
+    "englishName": "Nanbudo practice",
+    "type": "I",
+    "semanticKey": "nanbudo-practice"
+  },
+  "flow-arts-practice": {
+    "disposition": "NEW",
+    "reason": "The source names flow arts as its own practice; juggling and dance each cover only part of its movement-and-prop scope.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080105000000000",
+      "oz:od:50080200000000000"
+    ],
+    "definition": "Practising expressive movement with manipulated props in a flow-arts setting.",
+    "englishName": "Flow arts practice",
+    "type": "I",
+    "semanticKey": "flow-arts-practice"
+  },
+  "cycling-outing-community": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:80090300000000000",
+    "reason": "Shared cycling outings provide a local participation context within Cycling, with no new riding discipline implied.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80090300000000000"
+    ],
+    "definition": "Cycling",
+    "englishName": "Cycling",
+    "type": "I",
+    "semanticKey": "cycling-outing-community"
+  },
+  "seated-exercise-community": {
+    "disposition": "REUSE",
+    "id": "oz:activity:try-a-chair-exercise-session",
+    "reason": "The seated group exercise course matches the existing chair-exercise activity; no new identity or promised health effect is needed.",
+    "groupId": "l2:health-wellbeing:physical-health",
+    "existingIdsReviewed": [
+      "oz:activity:try-a-chair-exercise-session"
+    ],
+    "definition": "Try a Chair-Exercise Session",
+    "englishName": "Try a Chair-Exercise Session",
+    "type": "A",
+    "semanticKey": "seated-exercise-community"
+  },
+  "stretching-community": {
+    "disposition": "REUSE",
+    "id": "oz:activity:stretch-together",
+    "reason": "The advertised collective stretching session matches the existing shared-stretching activity.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:activity:stretch-together"
+    ],
+    "definition": "Stretch Together",
+    "englishName": "Stretch Together",
+    "type": "A",
+    "semanticKey": "stretching-community"
+  },
+  "zumba-community": {
+    "disposition": "NEW",
+    "reason": "The source names Zumba, a distinct dance-fitness participation format; no general dance or gymnastics synonym is claimed.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:50080200000000000",
+      "oz:od:80090702001000000"
+    ],
+    "definition": "Participating in Zumba dance-fitness sessions with others.",
+    "englishName": "Zumba community",
+    "type": "I",
+    "semanticKey": "zumba-community"
+  },
+  "aikido-practice": {
+    "disposition": "REUSE",
+    "id": "oz:od:80090601000000000",
+    "reason": "The named practice is Aikido; the local course is a participation context.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:80090601000000000"
+    ],
+    "definition": "Aikido",
+    "englishName": "Aikido",
+    "type": "I",
+    "semanticKey": "aikido-practice"
+  },
+  "dao-yin-practice": {
+    "disposition": "NEW",
+    "reason": "The source names Dao Yin separately; neither Qigong nor Tai Chi has been established as its exact lexical equivalent.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:30020605000000000",
+      "oz:od:80090612000000000"
+    ],
+    "definition": "Practising Dao Yin as a guided movement and meditation discipline.",
+    "englishName": "Dao yin practice",
+    "type": "I",
+    "semanticKey": "dao-yin-practice"
+  },
+  "judo-practice": {
+    "disposition": "REUSE",
+    "id": "oz:od:80090606000000000",
+    "reason": "The named practice is Judo; the source adds an organised community-learning context.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:od:80090606000000000"
+    ],
+    "definition": "Judo",
+    "englishName": "Judo",
+    "type": "I",
+    "semanticKey": "judo-practice"
+  },
+  "robotics-workshop": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:60050303008000000",
+    "reason": "The source supports educational robotics, not the manufacturing-automation industry.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:60050303008000000",
+      "oz:od:10060404000000000",
+      "oz:activity:build-a-robot"
+    ],
+    "definition": "Robotics",
+    "englishName": "Robotics",
+    "type": "I",
+    "semanticKey": "robotics-workshop"
+  },
+  "linguistic-heritage-mapping": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50040400000000000",
+    "reason": "Collaborative toponym mapping is a cultural application of GIS; the source-specific Savoyard context is retained without a new mapping identity.",
+    "groupId": "l2:learning-ideas:languages-knowledge",
+    "existingIdsReviewed": [
+      "oz:od:50040400000000000"
+    ],
+    "definition": "Geographic Information Systems",
+    "englishName": "Geographic Information Systems",
+    "type": "I",
+    "semanticKey": "linguistic-heritage-mapping"
+  },
+  "regional-language-outreach": {
+    "disposition": "NEW",
+    "reason": "Community language transmission through editorial outreach is a sustained participatory practice, not language policy or generic language classification.",
+    "groupId": "l2:learning-ideas:languages-knowledge",
+    "existingIdsReviewed": [
+      "oz:od:50060500000000000",
+      "oz:od:50060600000000000"
+    ],
+    "definition": "Creating and sharing accessible material to sustain and transmit a regional language.",
+    "englishName": "Regional-language outreach",
+    "type": "A",
+    "semanticKey": "regional-language-outreach",
+    "regionalIdsReviewed": [
+      "oz:concept:peer-skill-sharing"
+    ]
+  },
+  "heritage-restoration-volunteering": {
+    "disposition": "NEW",
+    "reason": "Supervised collective cultural-heritage work combines volunteering with a defined restoration purpose; home repair and generic cause volunteering are broader.",
+    "groupId": "l2:community-causes:causes-public-life",
+    "existingIdsReviewed": [
+      "oz:activity:volunteer-for-a-cause",
+      "oz:od:70080800000000000"
+    ],
+    "definition": "Volunteering with a team to restore built or material cultural heritage.",
+    "englishName": "Heritage-restoration volunteering",
+    "type": "A",
+    "semanticKey": "heritage-restoration-volunteering"
+  },
+  "shogi": {
+    "semanticKey": "shogi",
+    "disposition": "REUSE",
+    "id": "oz:concept:shogi",
+    "reason": "The existing governed Shogi identity already covers finding opponents and shared play; the French federation contributes a new local participation context.",
+    "groupId": "l2:games-hobbies:games-play",
+    "existingIdsReviewed": [
+      "oz:concept:shogi",
+      "oz:od:40040100000000000",
+      "oz:od:40040103000000000"
+    ],
+    "definition": "Shogi: Find shogi opponents.",
+    "englishName": "Shogi",
+    "type": "I"
+  },
+  "wet-felting": {
+    "disposition": "NEW",
+    "reason": "Felting bonds fibres rather than knitting loops; the source names the wet-felting method explicitly.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030000000000000",
+      "oz:od:90030706000000000"
+    ],
+    "definition": "Making felt objects by working wool fibres with moisture and friction.",
+    "englishName": "Wet felting",
+    "type": "I",
+    "semanticKey": "wet-felting"
+  },
+  "sewing-pattern-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030710000000000",
+    "reason": "Developing a sewing pattern is a concrete stage of the existing Sewing practice.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030710000000000"
+    ],
+    "definition": "Sewing",
+    "englishName": "Sewing",
+    "type": "I",
+    "semanticKey": "sewing-pattern-making"
+  },
+  "patchwork-making": {
+    "disposition": "NEW",
+    "reason": "Patchwork construction does not necessarily include quilt layers or quilting stitches; the programme distinguishes the practice.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030900000000000",
+      "oz:od:90030710000000000"
+    ],
+    "definition": "Joining fabric pieces into a designed textile surface.",
+    "englishName": "Patchwork making",
+    "type": "I",
+    "semanticKey": "patchwork-making"
+  },
+  "macrame-making": {
+    "disposition": "NEW",
+    "reason": "Decorative knot construction is different from knitting loops and sewing seams; the programme explicitly names macramé.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030706000000000",
+      "oz:od:90030710000000000"
+    ],
+    "definition": "Creating textile forms by decorative knotting.",
+    "englishName": "Macramé making",
+    "type": "I",
+    "semanticKey": "macrame-making"
+  },
+  "dirndl-sewing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:activity:sew-something-wearable",
+    "reason": "Making a dirndl is a culturally specific instance of sewing wearable clothing; it adds a meaningful regional search context.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:activity:sew-something-wearable"
+    ],
+    "definition": "Sew Something Wearable",
+    "englishName": "Sew Something Wearable",
+    "type": "A",
+    "semanticKey": "dirndl-sewing"
+  },
+  "knitting-community": {
+    "disposition": "REUSE",
+    "id": "oz:od:90030706000000000",
+    "reason": "Shared knitting sessions preserve the established craft meaning.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030706000000000"
+    ],
+    "definition": "Knitting",
+    "englishName": "Knitting",
+    "type": "I",
+    "semanticKey": "knitting-community"
+  },
+  "intercultural-choir": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070806011002000",
+    "reason": "The intercultural participation setting is a context for the existing Choirs identity, not a new identity based on language background.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806011002000"
+    ],
+    "definition": "Choirs",
+    "englishName": "Choirs",
+    "type": "I",
+    "semanticKey": "intercultural-choir"
+  },
+  "natural-yodelling": {
+    "disposition": "NEW",
+    "reason": "The Alpine natural-yodelling workshop documents a named vocal technique; generic vocal or folk music does not identify the technique.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806011000000",
+      "oz:od:40070806007002000"
+    ],
+    "definition": "Practising wordless yodelling through changes of vocal register.",
+    "englishName": "Natural yodelling",
+    "type": "I",
+    "semanticKey": "natural-yodelling"
+  },
+  "recorder-ensemble": {
+    "disposition": "NEW",
+    "reason": "Recorder ensemble practice is narrower than all wind instruments; the unqualified Flute record is not proven equivalent to recorder.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070507000000000",
+      "oz:od:40070507003000000"
+    ],
+    "definition": "Playing recorder parts together in an ensemble.",
+    "englishName": "Recorder ensemble",
+    "type": "A",
+    "semanticKey": "recorder-ensemble"
+  },
+  "gospel-singing": {
+    "disposition": "NEW",
+    "reason": "Gospel is a distinct repertoire tradition; choir and vocal music identify performance form rather than this named repertoire.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806011000000",
+      "oz:od:40070806011002000"
+    ],
+    "definition": "Singing gospel repertoire in a shared vocal setting.",
+    "englishName": "Gospel singing",
+    "type": "I",
+    "semanticKey": "gospel-singing"
+  },
+  "cajon-playing": {
+    "disposition": "NEW",
+    "reason": "The cajón is explicitly taught as a named instrument; the broader percussion identity does not distinguish it.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070501000000000"
+    ],
+    "definition": "Playing rhythmic patterns on a cajón box percussion instrument.",
+    "englishName": "Cajón playing",
+    "type": "I",
+    "semanticKey": "cajon-playing"
+  },
+  "ukulele-playing": {
+    "disposition": "NEW",
+    "reason": "Ukulele is not the Guitar identity, and retail string instruments is the wrong context for playing.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070506007000000",
+      "oz:od:70010403003000000"
+    ],
+    "definition": "Playing and learning the ukulele.",
+    "englishName": "Ukulele playing",
+    "type": "I",
+    "semanticKey": "ukulele-playing"
+  },
+  "madrigal-singing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070806011002000",
+    "reason": "Madrigal singing is a small-group polyphonic repertoire context within choirs; no new singer or composer identity is needed.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806011002000"
+    ],
+    "definition": "Choirs",
+    "englishName": "Choirs",
+    "type": "I",
+    "semanticKey": "madrigal-singing"
+  },
+  "irish-folk-ensemble": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070806007002000",
+    "reason": "The source provides an Irish ensemble expression of the existing Folk music interest.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806007002000"
+    ],
+    "definition": "Folk",
+    "englishName": "Folk",
+    "type": "I",
+    "semanticKey": "irish-folk-ensemble"
+  },
+  "autobiographical-writing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070302000000000",
+    "reason": "Autobiographical subject matter supplies a personal-memory context within Creative Writing.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000"
+    ],
+    "definition": "Creative Writing",
+    "englishName": "Creative Writing",
+    "type": "I",
+    "semanticKey": "autobiographical-writing"
+  },
+  "family-history-writing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070302000000000",
+    "reason": "Writing family stories is a narrative writing practice; genealogical research alone does not describe the creative activity.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000",
+      "oz:od:50050500000000000"
+    ],
+    "definition": "Creative Writing",
+    "englishName": "Creative Writing",
+    "type": "I",
+    "semanticKey": "family-history-writing"
+  },
+  "reportage-writing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070302000000000",
+    "reason": "The course uses the literary-reportage form within its creative-writing programme; no journalism employment claim is added.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000"
+    ],
+    "definition": "Creative Writing",
+    "englishName": "Creative Writing",
+    "type": "I",
+    "semanticKey": "reportage-writing"
+  },
+  "method-writing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070302000000000",
+    "reason": "The source names a workshop method for Creative Writing, not an independent genre or publishing profession.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000"
+    ],
+    "definition": "Creative Writing",
+    "englishName": "Creative Writing",
+    "type": "I",
+    "semanticKey": "method-writing"
+  },
+  "photo-text-storytelling": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070302000000000",
+    "reason": "Combining a photograph and written narrative is a source-backed multimodal context within Creative Writing.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000"
+    ],
+    "definition": "Creative Writing",
+    "englishName": "Creative Writing",
+    "type": "I",
+    "semanticKey": "photo-text-storytelling"
+  },
+  "off-grid-mesh-messaging": {
+    "disposition": "NEW",
+    "reason": "The observed LoRa mesh participation is neither internet connectivity nor exclusively licensed amateur radio; it is a distinct community communication format.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:20010000000000000",
+      "oz:od:90060100000000000"
+    ],
+    "definition": "Exploring decentralised short-message communication through community radio mesh devices.",
+    "englishName": "Off-grid mesh messaging",
+    "type": "I",
+    "semanticKey": "off-grid-mesh-messaging"
+  },
+  "satellite-ground-station-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90060100000000000",
+    "reason": "Building a receive-oriented satellite experiment is a concrete radio-hobby participation context; no satellite-television identity or transmission authority is implied.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:90060100000000000",
+      "oz:od:40100703000000000"
+    ],
+    "definition": "Amateur Radio",
+    "englishName": "Amateur Radio",
+    "type": "I",
+    "semanticKey": "satellite-ground-station-making"
+  },
+  "handheld-game-console-making": {
+    "disposition": "NEW",
+    "reason": "The observed practice is making and programming a personal console, not merely interest in commercial console platforms.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:40040902000000000",
+      "oz:od:60040401000000000"
+    ],
+    "definition": "Assembling an open-hardware handheld console and creating games for it.",
+    "englishName": "Build a handheld games console",
+    "type": "A",
+    "semanticKey": "handheld-game-console-making"
+  },
+  "brick-pixel-printmaking": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Construction-brick tiles are a distinct plate-making context within the existing printmaking identity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "brick-pixel-printmaking"
+  },
+  "speculative-ai-ecology-art": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:60050303001000000",
+    "reason": "Speculative ecological imagery is a public creative application of AI; the source does not establish a new technology or actual ecological forecast.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:60050303001000000"
+    ],
+    "definition": "Artificial intelligence",
+    "englishName": "Artificial intelligence",
+    "type": "I",
+    "semanticKey": "speculative-ai-ecology-art"
+  },
+  "independent-web-publishing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:20060600000000000",
+    "reason": "Personal websites and RSS are a platform-independent expression of digital Publishing; no professional publishing-house identity is implied.",
+    "groupId": "l2:technology:software-internet",
+    "existingIdsReviewed": [
+      "oz:od:20060600000000000"
+    ],
+    "definition": "Publishing",
+    "englishName": "Publishing",
+    "type": "I",
+    "semanticKey": "independent-web-publishing"
+  },
+  "fibre-splicing-practice": {
+    "disposition": "NEW",
+    "reason": "This is a particular hands-on network craft, distinct from generic networking or hardware engineering.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:20010000000000000",
+      "oz:od:60040401000000000"
+    ],
+    "definition": "Practising optical-fibre joining and connection testing in a supervised learning setting.",
+    "englishName": "Fibre splicing practice",
+    "type": "A",
+    "semanticKey": "fibre-splicing-practice"
+  },
+  "rust-programming-community": {
+    "disposition": "NEW",
+    "reason": "The named language has no equivalent reviewed MASTER language record; the public workshop adds peer-learning evidence.",
+    "groupId": "l2:technology:software-internet",
+    "existingIdsReviewed": [
+      "oz:od:20070900000000000"
+    ],
+    "definition": "Learning, using and exchanging knowledge about the Rust programming language.",
+    "englishName": "Rust programming community",
+    "type": "I",
+    "semanticKey": "rust-programming-community"
+  },
+  "antenna-making": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90060100000000000",
+    "reason": "The observed antenna-building workshop is a practical radio-hobby expression; specific frequencies are evidence context, not new catalog identities.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:90060100000000000"
+    ],
+    "definition": "Amateur Radio",
+    "englishName": "Amateur Radio",
+    "type": "I",
+    "semanticKey": "antenna-making"
+  },
+  "found-text-poetry": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070700000000000",
+    "reason": "Remixing found magazine text into poems is a concrete creative method within Poetry.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070700000000000"
+    ],
+    "definition": "Poetry",
+    "englishName": "Poetry",
+    "type": "I",
+    "semanticKey": "found-text-poetry"
+  },
+  "algorithmic-drawing": {
+    "disposition": "NEW",
+    "reason": "Artistic rule-based drawing has its own participatory method; generic drawing or software algorithms alone does not identify the combination.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000",
+      "oz:od:20070100000000000"
+    ],
+    "definition": "Creating drawings through explicit rules, algorithms or computer processes.",
+    "englishName": "Algorithmic drawing",
+    "type": "I",
+    "semanticKey": "algorithmic-drawing"
+  },
+  "self-hosted-ai-community": {
+    "disposition": "NEW",
+    "reason": "The source concerns administration and adaptation of an open AI interface; it is not a claim of local model inference or VPN use.",
+    "groupId": "l2:technology:software-internet",
+    "existingIdsReviewed": [
+      "oz:od:60050303001000000",
+      "oz:activity:make-a-website"
+    ],
+    "definition": "Sharing practical knowledge about running and adapting self-hosted AI interfaces and related services.",
+    "englishName": "Self-hosted AI community",
+    "type": "I",
+    "semanticKey": "self-hosted-ai-community"
+  },
+  "social-power-visualisation": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "The workshop uses drawing to discuss power relationships; this is an expressive drawing context, not a claim about the user’s personality or power.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "social-power-visualisation"
+  },
+  "personal-data-cleanup": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:20081005000000000",
+    "reason": "Reviewing and requesting removal of personal tracking data is a practical context within digital Privacy; no new legal entitlement or outcome is asserted.",
+    "groupId": "l2:technology:software-internet",
+    "existingIdsReviewed": [
+      "oz:od:20081005000000000",
+      "oz:od:75080109009000000"
+    ],
+    "definition": "Privacy",
+    "englishName": "Privacy",
+    "type": "I",
+    "semanticKey": "personal-data-cleanup"
+  },
+  "locksport": {
+    "disposition": "NEW",
+    "reason": "The prior generic hobby lead was deferred; this individual 39C3 practice-lock workshop establishes the recreational, provided-equipment scope. No operational instructions or third-party lock access are part of the concept.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:90030000000000000"
+    ],
+    "definition": "Exploring practice locks as mechanical puzzles in an authorised hobby setting.",
+    "englishName": "Locksport",
+    "type": "I",
+    "semanticKey": "locksport"
+  },
+  "disability-justice-art": {
+    "disposition": "NEW",
+    "reason": "The source describes an art practice and public justice conversation, not merely collage technique or classifying people by disability.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011010002000000",
+      "oz:od:75010100000000000"
+    ],
+    "definition": "Artistic expression and discussion challenging ableism and supporting disability justice.",
+    "englishName": "Disability-justice art",
+    "type": "I",
+    "semanticKey": "disability-justice-art"
+  },
+  "circuitpython-tinkering": {
+    "disposition": "NEW",
+    "reason": "CircuitPython physical-computing practice has no exact reviewed language or platform identity; hardware engineering is broader.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:20070900000000000",
+      "oz:od:60040401000000000"
+    ],
+    "definition": "Creating small CircuitPython programs that interact with microcontroller sensors and outputs.",
+    "englishName": "CircuitPython tinkering",
+    "type": "I",
+    "semanticKey": "circuitpython-tinkering"
+  },
+  "welding-workshop": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030600000000000",
+    "reason": "Supervised welding practice belongs to recreational Metalworking, not industrial machinery procurement.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030600000000000",
+      "oz:od:10060708000000000"
+    ],
+    "definition": "Metalworking",
+    "englishName": "Metalworking",
+    "type": "I",
+    "semanticKey": "welding-workshop"
+  },
+  "jewellery-making": {
+    "disposition": "REUSE",
+    "id": "oz:activity:make-jewelry",
+    "reason": "The source supports the existing act of designing and making jewellery.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:activity:make-jewelry"
+    ],
+    "definition": "Make Jewelry",
+    "englishName": "Make Jewelry",
+    "type": "A",
+    "semanticKey": "jewellery-making"
+  },
+  "stone-setting": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030500000000000",
+    "reason": "Setting stones is a practical technique within the existing Jewellery craft identity.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030500000000000"
+    ],
+    "definition": "Jewelry and Gems",
+    "englishName": "Jewelry and Gems",
+    "type": "I",
+    "semanticKey": "stone-setting"
+  },
+  "woodcarving": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90031000000000000",
+    "reason": "Carving is a local workshop expression of Woodworking; it does not require a duplicate umbrella identity.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90031000000000000"
+    ],
+    "definition": "Woodworking",
+    "englishName": "Woodworking",
+    "type": "I",
+    "semanticKey": "woodcarving"
+  },
+  "flower-arranging": {
+    "disposition": "NEW",
+    "reason": "Making a floral arrangement is not growing houseplants; the source documents the distinct compositional craft.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:70050400000000000",
+      "oz:od:90030000000000000"
+    ],
+    "definition": "Composing flowers and plant materials into decorative arrangements.",
+    "englishName": "Flower arranging",
+    "type": "I",
+    "semanticKey": "flower-arranging"
+  },
+  "expressionist-dance": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080207000000000",
+    "reason": "The expressionist improvisation class is a Modern dance participation context; the source-specific Wigman lineage remains context.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080207000000000"
+    ],
+    "definition": "Modern and Jazz",
+    "englishName": "Modern and Jazz",
+    "type": "I",
+    "semanticKey": "expressionist-dance"
+  },
+  "cancan-dancing": {
+    "disposition": "NEW",
+    "reason": "The programme names a recognised dance form; generic dance and folk dance are not equivalent labels.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080200000000000",
+      "oz:od:50080204000000000"
+    ],
+    "definition": "Learning and performing cancan dance sequences.",
+    "englishName": "Cancan dancing",
+    "type": "I",
+    "semanticKey": "cancan-dancing"
+  },
+  "streetdance-practice": {
+    "disposition": "NEW",
+    "reason": "The source describes choreographed streetdance, distinct from broad dance, modern-jazz dance, and the separately governed breaking activity.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080200000000000",
+      "oz:od:50080207000000000"
+    ],
+    "definition": "Practising streetdance movement combinations and choreography.",
+    "englishName": "Streetdance practice",
+    "type": "I",
+    "semanticKey": "streetdance-practice"
+  },
+  "bavarian-folk-music-social": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070806007002000",
+    "reason": "Participatory Bavarian song and dance supplies a regional social setting within Folk music; separate polka/waltz date variants are not counted.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070806007002000"
+    ],
+    "definition": "Folk",
+    "englishName": "Folk",
+    "type": "I",
+    "semanticKey": "bavarian-folk-music-social"
+  },
+  "networking-skills-community": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:20010000000000000",
+    "reason": "Shared practical networking learning reuses the communications-and-networking subject without implying professional qualification.",
+    "groupId": "l2:technology:software-internet",
+    "existingIdsReviewed": [
+      "oz:od:20010000000000000"
+    ],
+    "definition": "Communications and Networking",
+    "englishName": "Communications and Networking",
+    "type": "I",
+    "semanticKey": "networking-skills-community"
+  },
+  "ceramics": {
+    "disposition": "REUSE",
+    "id": "oz:od:50011002000000000",
+    "reason": "The source is hands-on ceramic craft rather than a ceramics-industry listing.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:50011002000000000"
+    ],
+    "definition": "Ceramics",
+    "englishName": "Ceramics",
+    "type": "I",
+    "semanticKey": "ceramics"
+  },
+  "ceramic-glazing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011002000000000",
+    "reason": "Glazing supplies a finishing-technique context within the same ceramic craft meaning.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:50011002000000000"
+    ],
+    "definition": "Ceramics",
+    "englishName": "Ceramics",
+    "type": "I",
+    "semanticKey": "ceramic-glazing"
+  },
+  "suminagashi-practice": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Floating-ink transfer is a named printmaking method; its Japanese origin and Haifa workshop remain contextual evidence.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "suminagashi-practice"
+  },
+  "sumi-e-painting": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010600000000000",
+    "reason": "Japanese ink-and-brush practice is a concrete Painting context; it is not automatically calligraphy.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010600000000000",
+      "oz:od:50011010001000000"
+    ],
+    "definition": "Painting",
+    "englishName": "Painting",
+    "type": "I",
+    "semanticKey": "sumi-e-painting"
+  },
+  "photo-embroidery": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030703000000000",
+    "reason": "Embroidery on photographic paper is a material and memory context of Embroidery.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030703000000000"
+    ],
+    "definition": "Embroidery",
+    "englishName": "Embroidery",
+    "type": "I",
+    "semanticKey": "photo-embroidery"
+  },
+  "kumiko-woodcraft": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90031000000000000",
+    "reason": "Fitted wooden lattice patterns provide a Japanese joinery context within Woodworking; no national ownership is implied.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90031000000000000"
+    ],
+    "definition": "Woodworking",
+    "englishName": "Woodworking",
+    "type": "I",
+    "semanticKey": "kumiko-woodcraft"
+  },
+  "orthodox-women-fandom-community": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:fandom-community",
+    "reason": "The source adds a self-described English-speaking Orthodox women’s fan gathering; reuse avoids manufacturing a new identity from a demographic combination.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:concept:fandom-community"
+    ],
+    "definition": "Social identification and connection through a shared cultural enthusiasm or fictional world, across media and fan practices.",
+    "englishName": "Fandom communities",
+    "type": "I",
+    "semanticKey": "orthodox-women-fandom-community"
+  },
+  "kokedama-making": {
+    "disposition": "REUSE",
+    "id": "oz:concept:making-kokedama",
+    "reason": "The existing governed definition explicitly covers moss-wrapped plant balls.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:concept:making-kokedama"
+    ],
+    "definition": "Making kokedama: Make moss-wrapped plant balls.",
+    "englishName": "Making kokedama",
+    "type": "I",
+    "semanticKey": "kokedama-making"
+  },
+  "perfume-blending": {
+    "disposition": "NEW",
+    "reason": "The source supports a hands-on creative practice; the existing fragrance topic is a shopping and beauty interest.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:70020304000000000",
+      "oz:activity:make-a-gift-by-hand"
+    ],
+    "definition": "Composing a personal fragrance by combining aromatic materials and scent notes.",
+    "englishName": "Perfume blending",
+    "type": "A",
+    "semanticKey": "perfume-blending"
+  },
+  "after-hours-museum-drawing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011004000000000",
+    "reason": "Drawing after gallery closing offers a specific cultural setting within Drawings; time of day does not create a new art discipline.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50011004000000000"
+    ],
+    "definition": "Drawings",
+    "englishName": "Drawings",
+    "type": "I",
+    "semanticKey": "after-hours-museum-drawing"
+  },
+  "etching-printmaking": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Etched-plate work is a named method within printmaking.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "etching-printmaking"
+  },
+  "linocut-printmaking": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Carved linoleum plates supply a specific workshop and search context within printmaking.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "linocut-printmaking"
+  },
+  "botanical-printing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Plant-based images provide a distinct material context within printmaking.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "botanical-printing"
+  },
+  "letterpress-printing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:printmaking",
+    "reason": "Raised-type printing is a specific process under printmaking; it is not an industrial printing-service identity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:printmaking"
+    ],
+    "definition": "Printmaking: Create images through plates and printing.",
+    "englishName": "Printmaking",
+    "type": "I",
+    "semanticKey": "letterpress-printing"
+  },
+  "screen-printing": {
+    "disposition": "REUSE",
+    "id": "oz:concept:screen-printing",
+    "reason": "The governed screen-printing meaning matches the museum workshop.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:screen-printing"
+    ],
+    "definition": "Creating printed images through a prepared screen, including personal projects, collective art and community expression.",
+    "englishName": "Screen printing",
+    "type": "I",
+    "semanticKey": "screen-printing"
+  },
+  "eco-bookbinding": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:experimental-bookbinding",
+    "reason": "Ecological approaches to binding supply a source-supported workshop context within experimental page assembly; material details remain limited to evidence.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:concept:experimental-bookbinding"
+    ],
+    "definition": "Experimental bookbinding: Invent ways to assemble pages.",
+    "englishName": "Experimental bookbinding",
+    "type": "I",
+    "semanticKey": "eco-bookbinding"
+  },
+  "japanese-bookbinding": {
+    "disposition": "NEW",
+    "reason": "The museum names a defined binding tradition; inventing new assembly methods or treating books as artworks is not equivalent.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030000000000000"
+    ],
+    "definition": "Assembling books using Japanese binding methods.",
+    "englishName": "Japanese bookbinding",
+    "type": "I",
+    "semanticKey": "japanese-bookbinding",
+    "regionalIdsReviewed": [
+      "oz:concept:experimental-bookbinding",
+      "oz:concept:artist-books"
+    ]
+  },
+  "basketball": {
+    "disposition": "REUSE",
+    "id": "oz:od:80020000000000000",
+    "reason": "The student-team evidence supports the existing Basketball sport.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80020000000000000"
+    ],
+    "definition": "Basketball",
+    "englishName": "Basketball",
+    "type": "I",
+    "semanticKey": "basketball"
+  },
+  "chess-club": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40040103000000000",
+    "reason": "A campus chess team is a social and competitive context within board-game Chess, not online computer chess.",
+    "groupId": "l2:games-hobbies:games-play",
+    "existingIdsReviewed": [
+      "oz:od:40040103000000000",
+      "oz:od:20020405009000000"
+    ],
+    "definition": "Chess",
+    "englishName": "Chess",
+    "type": "I",
+    "semanticKey": "chess-club"
+  },
+  "table-tennis": {
+    "disposition": "REUSE",
+    "id": "oz:od:80090703009000000",
+    "reason": "The student-team evidence names Table tennis.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80090703009000000"
+    ],
+    "definition": "Table tennis",
+    "englishName": "Table tennis",
+    "type": "I",
+    "semanticKey": "table-tennis"
+  },
+  "frisbee-team-play": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:80090701013000000",
+    "reason": "The source says a frisbee team without specifying the full ruleset; retain the broader Frisbee identity rather than assuming Ultimate.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80090701013000000"
+    ],
+    "definition": "Frisbee",
+    "englishName": "Frisbee",
+    "type": "I",
+    "semanticKey": "frisbee-team-play"
+  },
+  "orienteering": {
+    "disposition": "REUSE",
+    "id": "oz:od:80090702008000000",
+    "reason": "The competitive navigation team matches Orienteering.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80090702008000000"
+    ],
+    "definition": "Orienteering",
+    "englishName": "Orienteering",
+    "type": "I",
+    "semanticKey": "orienteering"
+  },
+  "climbing": {
+    "disposition": "REUSE",
+    "id": "oz:concept:climbing",
+    "reason": "The existing governed climbing meaning includes route work and finding climbing partners.",
+    "groupId": "l2:sports-fitness:training-competition",
+    "existingIdsReviewed": [
+      "oz:concept:climbing"
+    ],
+    "definition": "Climbing: Work on routes and meet climbing partners.",
+    "englishName": "Climbing",
+    "type": "I",
+    "semanticKey": "climbing"
+  },
+  "footvolley": {
+    "disposition": "NEW",
+    "reason": "The named university team establishes footvolley as a distinct sport; it is not football or volleyball.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80110000000000000",
+      "oz:od:80090703012000000"
+    ],
+    "definition": "Playing the net sport footvolley using football-style ball control.",
+    "englishName": "Footvolley",
+    "type": "I",
+    "semanticKey": "footvolley"
+  },
+  "wheelchair-tennis": {
+    "disposition": "NEW",
+    "reason": "The source explicitly offers the adaptive sport; general Tennis is broader and a demographic category does not represent the sport.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80120000000000000",
+      "oz:od:75010100000000000"
+    ],
+    "definition": "Playing tennis using sport wheelchairs and the wheelchair-tennis format.",
+    "englishName": "Wheelchair tennis",
+    "type": "I",
+    "semanticKey": "wheelchair-tennis"
+  },
+  "wheelchair-basketball": {
+    "disposition": "NEW",
+    "reason": "The source names a specific adaptive team sport, not simply basketball fans who share a disability.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80020000000000000",
+      "oz:od:75010100000000000"
+    ],
+    "definition": "Playing basketball in its sport-wheelchair team format.",
+    "englishName": "Wheelchair basketball",
+    "type": "I",
+    "semanticKey": "wheelchair-basketball"
+  },
+  "goalball": {
+    "disposition": "NEW",
+    "reason": "Goalball is a named distinct sport; disability categories and other ball sports do not provide an equivalent identity.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:75010100000000000",
+      "oz:od:80020000000000000"
+    ],
+    "definition": "Playing the team sport goalball in an organised recreational or competitive setting.",
+    "englishName": "Goalball",
+    "type": "I",
+    "semanticKey": "goalball"
+  },
+  "para-rowing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:80091104000000000",
+    "reason": "The organised para-rowing group is an adaptive competitive expression of Rowing; the access context is preserved without diagnosing participants.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:od:80091104000000000"
+    ],
+    "definition": "Rowing",
+    "englishName": "Rowing",
+    "type": "I",
+    "semanticKey": "para-rowing"
+  },
+  "sea-kayaking": {
+    "disposition": "PLACEMENT",
+    "id": "oz:activity:go-kayaking",
+    "reason": "The source offers sea-kayak outings; this is a setting-specific expression of the existing kayaking activity.",
+    "groupId": "l2:sports-fitness:sports-teams",
+    "existingIdsReviewed": [
+      "oz:activity:go-kayaking"
+    ],
+    "definition": "Go Kayaking",
+    "englishName": "Go Kayaking",
+    "type": "A",
+    "semanticKey": "sea-kayaking"
+  },
+  "bridge-game": {
+    "disposition": "REUSE",
+    "id": "oz:od:40040202000000000",
+    "reason": "The club programme names Bridge the card game, not architectural bridges.",
+    "groupId": "l2:games-hobbies:games-play",
+    "existingIdsReviewed": [
+      "oz:od:40040202000000000"
+    ],
+    "definition": "Bridge",
+    "englishName": "Bridge",
+    "type": "I",
+    "semanticKey": "bridge-game"
+  },
+  "stone-sculpture": {
+    "disposition": "REUSE",
+    "id": "oz:od:50010907000000000",
+    "reason": "The source directly matches Stone within the Sculpture branch.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010907000000000"
+    ],
+    "definition": "Stone",
+    "englishName": "Stone",
+    "type": "I",
+    "semanticKey": "stone-sculpture"
+  },
+  "wire-sculpture": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50010902000000000",
+    "reason": "Wire construction is a technique within Metal sculpture, not industrial metalworking.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50010902000000000"
+    ],
+    "definition": "Metal",
+    "englishName": "Metal",
+    "type": "I",
+    "semanticKey": "wire-sculpture"
+  },
+  "glass-fusing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030801000000000",
+    "reason": "Fused-glass workshop practice is a concrete expression of the recreational Glass craft identity.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030801000000000",
+      "oz:od:50011006000000000",
+      "oz:od:70010101000000000"
+    ],
+    "definition": "Glass",
+    "englishName": "Glass",
+    "type": "I",
+    "semanticKey": "glass-fusing"
+  },
+  "hopepunk-fiction": {
+    "disposition": "NEW",
+    "reason": "The public lecture names a recognisable literary subgenre, not a new user mood or a synonym for all fantasy.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070510000000000"
+    ],
+    "definition": "Speculative fiction foregrounding hope, kindness and collective resistance.",
+    "englishName": "Hopepunk fiction",
+    "type": "I",
+    "semanticKey": "hopepunk-fiction",
+    "regionalIdsReviewed": [
+      "oz:concept:fantasy-fandom"
+    ]
+  },
+  "cosmere-fandom": {
+    "disposition": "NEW",
+    "reason": "The annual public reader gathering establishes a specific fan community that broad fantasy fandom does not identify.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:50070510000000000"
+    ],
+    "definition": "Shared enthusiasm and conversation around the connected fictional worlds of the Cosmere.",
+    "englishName": "Cosmere fandom",
+    "type": "I",
+    "semanticKey": "cosmere-fandom",
+    "regionalIdsReviewed": [
+      "oz:concept:fantasy-fandom",
+      "oz:concept:fandom-community"
+    ]
+  },
+  "animation-maker-community": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40060601000000000",
+    "reason": "Student, professional and amateur animator exchange supplies a social making context within animation; no employment or skill is inferred for users.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:40060601000000000"
+    ],
+    "definition": "Animation",
+    "englishName": "Animation",
+    "type": "I",
+    "semanticKey": "animation-maker-community"
+  },
+  "cozy-horror-fiction": {
+    "disposition": "NEW",
+    "reason": "The source names a literary subgenre; general Horror is broader and the atmospheric metaphor Velvet darkness is not a genre. No wellbeing effect is promised.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070504000000000",
+      "oz:mc:ee04734aa42562e686a6"
+    ],
+    "definition": "Interest in horror fiction discussed for its coexistence of fear, familiarity or comfort.",
+    "englishName": "Cozy horror fiction",
+    "type": "I",
+    "semanticKey": "cozy-horror-fiction"
+  },
+  "face-painting": {
+    "semanticKey": "face-painting",
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:expressive-makeup",
+    "reason": "The existing expressive-makeup definition explicitly covers creative character and visual expression; the face-painting workshop is a concrete contextual placement.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:concept:expressive-makeup",
+      "oz:od:50010600000000000",
+      "oz:od:50080701000000000"
+    ],
+    "definition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+    "englishName": "Expressive makeup",
+    "type": "I"
+  },
+  "literary-tea-party": {
+    "disposition": "NEW",
+    "reason": "A themed social experience around tea does not require a book discussion club or an ongoing café setting.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070000000000000",
+      "oz:od:70040000000000000"
+    ],
+    "definition": "Sharing tea and conversation in a gathering inspired by literature or a fictional world.",
+    "englishName": "Literary tea party",
+    "type": "A",
+    "semanticKey": "literary-tea-party",
+    "regionalIdsReviewed": [
+      "oz:concept:book-clubs",
+      "oz:concept:book-caf-adda"
+    ]
+  },
+  "multilingual-fiction-discussion": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070301000000000",
+    "reason": "Comparing code-switching in fiction and speech is a specific comparative-literature discussion context, not a user language or identity classification.",
+    "groupId": "l2:learning-ideas:languages-knowledge",
+    "existingIdsReviewed": [
+      "oz:od:50070301000000000"
+    ],
+    "definition": "Comparative Literature",
+    "englishName": "Comparative Literature",
+    "type": "I",
+    "semanticKey": "multilingual-fiction-discussion"
+  },
+  "flesh-and-blood-card-game": {
+    "disposition": "NEW",
+    "reason": "The source offers a beginner session for a distinct named card game, which the generic Card Games identity does not distinguish.",
+    "groupId": "l2:games-hobbies:games-play",
+    "existingIdsReviewed": [
+      "oz:od:40040200000000000"
+    ],
+    "definition": "Playing and learning the strategic card game Flesh and Blood.",
+    "englishName": "Flesh and Blood card game",
+    "type": "I",
+    "semanticKey": "flesh-and-blood-card-game"
+  },
+  "live-literary-podcast": {
+    "semanticKey": "live-literary-podcast",
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:podcast-listening",
+    "reason": "The existing podcast-listening identity covers listening to spoken programmes and exchanging interpretations. A live literary audience is a specific setting; it does not require a separate identity or imply podcast production.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:concept:podcast-listening",
+      "oz:od:50070000000000000",
+      "oz:od:40090000000000000"
+    ],
+    "definition": "Listening to spoken audio programmes and exchanging shows, interpretations and recommendations; producing a podcast is not required.",
+    "englishName": "Podcast listening",
+    "type": "I"
+  },
+  "mermaid-melody-fandom": {
+    "disposition": "NEW",
+    "reason": "A named community singalong and screening documents this specific anime fandom.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40100602000000000"
+    ],
+    "definition": "Shared enthusiasm for Mermaid Melody stories, characters and songs.",
+    "englishName": "Mermaid Melody fandom",
+    "type": "I",
+    "semanticKey": "mermaid-melody-fandom",
+    "regionalIdsReviewed": [
+      "oz:concept:anime-fandom",
+      "oz:concept:fandom-community"
+    ]
+  },
+  "starkid-musical-fandom": {
+    "disposition": "NEW",
+    "reason": "The named public fan gathering is a specific musical-theatre fandom rather than theater participation in general.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:50080800000000000"
+    ],
+    "definition": "Shared enthusiasm for StarKid musicals, songs, characters and fan theories.",
+    "englishName": "StarKid musical fandom",
+    "type": "I",
+    "semanticKey": "starkid-musical-fandom",
+    "regionalIdsReviewed": [
+      "oz:concept:fandom-community"
+    ]
+  },
+  "furry-fandom": {
+    "disposition": "REUSE",
+    "id": "oz:concept:furry-fandom",
+    "reason": "The existing governed definition covers community interest in anthropomorphic characters and creative expression; no sexual meaning is added.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:concept:furry-fandom"
+    ],
+    "definition": "Community interest in anthropomorphic animal characters, fictional identities and creative expression; no sexual meaning is assumed.",
+    "englishName": "Furry fandom",
+    "type": "I",
+    "semanticKey": "furry-fandom"
+  },
+  "palestinian-tatreez": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:90030703000000000",
+    "reason": "Palestinian tatreez is a named cultural embroidery tradition; preserve attribution and bilingual Haifa context as a meaningful expression of Embroidery.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:90030703000000000"
+    ],
+    "definition": "Embroidery",
+    "englishName": "Embroidery",
+    "type": "I",
+    "semanticKey": "palestinian-tatreez"
+  },
+  "found-object-lighting": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:upcycling",
+    "reason": "Turning existing objects into lighting is a concrete object-and-design expression of the governed Upcycling meaning.",
+    "groupId": "l2:making-repair:fix-restore",
+    "existingIdsReviewed": [
+      "oz:concept:upcycling"
+    ],
+    "definition": "Upcycling: Give old materials new uses.",
+    "englishName": "Upcycling",
+    "type": "I",
+    "semanticKey": "found-object-lighting"
+  },
+  "upcycling": {
+    "disposition": "REUSE",
+    "id": "oz:concept:upcycling",
+    "reason": "The local studio activity directly matches giving old materials new uses.",
+    "groupId": "l2:making-repair:fix-restore",
+    "existingIdsReviewed": [
+      "oz:concept:upcycling"
+    ],
+    "definition": "Upcycling: Give old materials new uses.",
+    "englishName": "Upcycling",
+    "type": "I",
+    "semanticKey": "upcycling"
+  },
+  "library-of-things": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:local-reuse-and-exchange",
+    "reason": "Neighbourhood borrowing is a sharing-place mechanism within the governed circulation-of-goods meaning, distinct in context from swaps or purchases.",
+    "groupId": "l2:buy-sell-share:goods-creative-items",
+    "existingIdsReviewed": [
+      "oz:concept:local-reuse-and-exchange"
+    ],
+    "definition": "Circulating usable goods through local markets, swaps and sharing places; items need not be clothing or vintage.",
+    "englishName": "Local reuse and exchange",
+    "type": "I",
+    "semanticKey": "library-of-things"
+  },
+  "intergenerational-toy-repair": {
+    "disposition": "PLACEMENT",
+    "id": "oz:concept:repair-cafe-community",
+    "reason": "Volunteer repair and reuse of games adds an intergenerational context within collaborative everyday-object repair; no commercial service is implied.",
+    "groupId": "l2:making-repair:fix-restore",
+    "existingIdsReviewed": [
+      "oz:concept:repair-cafe-community"
+    ],
+    "definition": "Participation in collaborative gatherings that repair everyday objects, including learners, repairers and visitors; organising the whole event is optional.",
+    "englishName": "Repair cafe",
+    "type": "I",
+    "semanticKey": "intergenerational-toy-repair"
+  },
+  "recycled-material-theatre": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080801002000000",
+    "reason": "Making theatre with reused materials is a source-supported participatory expression of Community Theater.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080801002000000"
+    ],
+    "definition": "Community Theater",
+    "englishName": "Community Theater",
+    "type": "I",
+    "semanticKey": "recycled-material-theatre"
+  },
+  "collective-ceramic-panel": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50011002000000000",
+    "reason": "A shared ceramic panel is a collective project context within ceramic craft; separate tile objects are not new identities.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:od:50011002000000000"
+    ],
+    "definition": "Ceramics",
+    "englishName": "Ceramics",
+    "type": "I",
+    "semanticKey": "collective-ceramic-panel"
+  },
+  "handmade-ceramic-gifts": {
+    "disposition": "PLACEMENT",
+    "id": "oz:activity:make-a-gift-by-hand",
+    "reason": "Ceramic gifts are a material-specific expression of the existing handmade-gift activity.",
+    "groupId": "l2:making-repair:make-build",
+    "existingIdsReviewed": [
+      "oz:activity:make-a-gift-by-hand"
+    ],
+    "definition": "Make a Gift by Hand",
+    "englishName": "Make a Gift by Hand",
+    "type": "A",
+    "semanticKey": "handmade-ceramic-gifts"
+  },
+  "maker-avionics": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:60040100000000000",
+    "reason": "Educational avionics prototyping is a hands-on learning context within Aeronautical Engineering; the source does not claim that participants build launch systems.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:od:60040100000000000",
+      "oz:od:60040401000000000",
+      "oz:od:90060800000000000"
+    ],
+    "definition": "Aeronautical Engineering",
+    "englishName": "Aeronautical Engineering",
+    "type": "I",
+    "semanticKey": "maker-avionics"
+  },
+  "participatory-neighbourhood-walk": {
+    "disposition": "NEW",
+    "reason": "The process explicitly connects an urban walk with collaborative place planning; ordinary volunteering or memory collection does not fully identify it.",
+    "groupId": "l2:community-causes:community-belonging",
+    "existingIdsReviewed": [
+      "oz:activity:volunteer-for-a-cause"
+    ],
+    "definition": "Walking through a neighbourhood together to gather observations and contribute ideas for shared places.",
+    "englishName": "Participatory neighbourhood walk",
+    "type": "A",
+    "semanticKey": "participatory-neighbourhood-walk",
+    "regionalIdsReviewed": [
+      "oz:concept:community-memory-projects"
+    ]
+  },
+  "poetry-and-music-performance": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070700000000000",
+    "reason": "A live performance combining poetry and music provides a contemporary audience context within Poetry; the source does not offer audience performance instruction.",
+    "groupId": "l2:arts-culture:film-books-stories",
+    "existingIdsReviewed": [
+      "oz:od:50070700000000000"
+    ],
+    "definition": "Poetry",
+    "englishName": "Poetry",
+    "type": "I",
+    "semanticKey": "poetry-and-music-performance"
+  },
+  "robot-building": {
+    "disposition": "REUSE",
+    "id": "oz:activity:build-a-robot",
+    "reason": "The public beginner activity assembles and programs a robot, matching the existing activity.",
+    "groupId": "l2:technology:devices-emerging-tech",
+    "existingIdsReviewed": [
+      "oz:activity:build-a-robot"
+    ],
+    "definition": "Build a Robot",
+    "englishName": "Build a Robot",
+    "type": "A",
+    "semanticKey": "robot-building"
+  },
+  "audio-reactive-visual-making": {
+    "disposition": "NEW",
+    "reason": "Reactive visual creation is distinct from static graphic design and managing live sound; the workshop explicitly joins audio input and programmed light output.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:20060408000000000"
+    ],
+    "definition": "Creating visual effects that respond to sound through code and electronics.",
+    "englishName": "Audio-reactive visual making",
+    "type": "A",
+    "semanticKey": "audio-reactive-visual-making",
+    "regionalIdsReviewed": [
+      "oz:concept:live-audio-collaboration"
+    ]
+  },
+  "robot-combat-sport": {
+    "disposition": "NEW",
+    "reason": "Competing with a provided robot is not equivalent to assembling one or studying robotics; the source documents an arena-based play format.",
+    "groupId": "l2:games-hobbies:games-play",
+    "existingIdsReviewed": [
+      "oz:activity:build-a-robot",
+      "oz:od:60050303008000000"
+    ],
+    "definition": "Controlling small purpose-built robots in organised competition matches.",
+    "englishName": "Robot combat sport",
+    "type": "I",
+    "semanticKey": "robot-combat-sport"
+  },
+  "ai-assisted-multimedia-storytelling": {
+    "disposition": "NEW",
+    "reason": "The workshop supports a multimedia authorship format; creative writing or AI as broad subjects do not fully describe the activity.",
+    "groupId": "l2:arts-culture:visual-arts-making",
+    "existingIdsReviewed": [
+      "oz:od:50070302000000000",
+      "oz:od:60050303001000000"
+    ],
+    "definition": "Combining narrative, images, sound and interactive elements in an AI-assisted creative work.",
+    "englishName": "AI-assisted multimedia storytelling",
+    "type": "A",
+    "semanticKey": "ai-assisted-multimedia-storytelling"
+  },
+  "harry-potter-fandom": {
+    "disposition": "REUSE",
+    "id": "oz:concept:harry-potter-fandom",
+    "reason": "Lucca adds an Italian public-parade context to the existing fictional-world fandom.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:concept:harry-potter-fandom"
+    ],
+    "definition": "Harry Potter fandom: Discuss the fictional wizarding world.",
+    "englishName": "Harry Potter fandom",
+    "type": "I",
+    "semanticKey": "harry-potter-fandom"
+  },
+  "dragon-ball-fandom": {
+    "disposition": "REUSE",
+    "id": "oz:concept:dragon-ball-fandom",
+    "reason": "The named Italian anniversary gathering matches the existing Dragon Ball community meaning.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:concept:dragon-ball-fandom"
+    ],
+    "definition": "Dragon Ball fandom: Share enthusiasm for Dragon Ball stories and characters.",
+    "englishName": "Dragon Ball fandom",
+    "type": "I",
+    "semanticKey": "dragon-ball-fandom"
+  },
+  "one-piece-fandom": {
+    "disposition": "REUSE",
+    "id": "oz:concept:one-piece-fandom",
+    "reason": "The named public One Piece parade adds an Italian participation context without a translation duplicate.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:concept:one-piece-fandom"
+    ],
+    "definition": "One Piece fandom: Discuss the story and characters of One Piece.",
+    "englishName": "One Piece fandom",
+    "type": "I",
+    "semanticKey": "one-piece-fandom"
+  },
+  "tolkien-fandom": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50070510001019000",
+    "reason": "The Tolkien literary-fantasy author branch supports shared Middle-earth enthusiasm; the constructed-language Tolkien branch would be too narrow.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:50070510001019000",
+      "oz:od:50070121000000000",
+      "oz:od:50060204000000000"
+    ],
+    "definition": "Tolkien, J.R.R.",
+    "englishName": "Tolkien, J.R.R.",
+    "type": "I",
+    "semanticKey": "tolkien-fandom"
+  },
+  "assassins-creed-fandom": {
+    "disposition": "NEW",
+    "reason": "The official programme names a specific game-franchise community; generic console platforms and all-fandom community do not identify it.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40040902000000000"
+    ],
+    "definition": "Shared enthusiasm and fan expression around the Assassin’s Creed game universe.",
+    "englishName": "Assassin’s Creed fandom",
+    "type": "I",
+    "semanticKey": "assassins-creed-fandom",
+    "regionalIdsReviewed": [
+      "oz:concept:fandom-community"
+    ]
+  },
+  "fairy-tail-fandom": {
+    "disposition": "NEW",
+    "reason": "The source names a specific manga/anime community, not a generic comics or anime synonym.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40030000000000000"
+    ],
+    "definition": "Shared enthusiasm and fan expression around Fairy Tail stories and characters.",
+    "englishName": "Fairy Tail fandom",
+    "type": "I",
+    "semanticKey": "fairy-tail-fandom",
+    "regionalIdsReviewed": [
+      "oz:concept:anime-fandom"
+    ]
+  },
+  "final-fantasy-fandom": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40040910006000000",
+    "reason": "The series-wide existing video-game identity accommodates a fan gathering; one title or the RPG genre branch is not required.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40040910006000000",
+      "oz:od:20020806000000000",
+      "oz:od:20020403017000000"
+    ],
+    "definition": "Final Fantasy Series",
+    "englishName": "Final Fantasy Series",
+    "type": "I",
+    "semanticKey": "final-fantasy-fandom"
+  },
+  "marvel-fandom": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40030106000000000",
+    "reason": "The existing Marvel fan-sites branch represents the fandom interest; Lucca supplies a contemporary physical gathering context.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40030106000000000"
+    ],
+    "definition": "Marvel",
+    "englishName": "Marvel",
+    "type": "I",
+    "semanticKey": "marvel-fandom"
+  },
+  "dylan-dog-fandom": {
+    "disposition": "NEW",
+    "reason": "The anniversary parade establishes a named comic fandom; Comics and literary Horror are broader, differently scoped subjects.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:40030000000000000",
+      "oz:od:50070504000000000"
+    ],
+    "definition": "Shared enthusiasm for Dylan Dog comics, stories and related fan expression.",
+    "englishName": "Dylan Dog fandom",
+    "type": "I",
+    "semanticKey": "dylan-dog-fandom"
+  },
+  "zombie-walk": {
+    "disposition": "NEW",
+    "reason": "The source documents a participatory procession format, not a general costume interest or a medical/violence activity.",
+    "groupId": "l2:games-hobbies:hobbies-collecting",
+    "existingIdsReviewed": [
+      "oz:od:50080701000000000"
+    ],
+    "definition": "Taking part in a public costume procession themed around zombies.",
+    "englishName": "Zombie walk",
+    "type": "A",
+    "semanticKey": "zombie-walk",
+    "regionalIdsReviewed": [
+      "oz:concept:fandom-community"
+    ]
+  },
+  "peloritani-ballettu": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080204000000000",
+    "reason": "The workshop contributes a precisely attributed Sicilian partner-dance tradition within Folk Dance.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080204000000000"
+    ],
+    "definition": "Folk Dance",
+    "englishName": "Folk Dance",
+    "type": "I",
+    "semanticKey": "peloritani-ballettu"
+  },
+  "pizzica-dancing": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080204000000000",
+    "reason": "Pizzica is a named southern Italian dance tradition with current workshop evidence; use the existing Folk Dance identity and retain the term as contextual expression.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080204000000000"
+    ],
+    "definition": "Folk Dance",
+    "englishName": "Folk Dance",
+    "type": "I",
+    "semanticKey": "pizzica-dancing"
+  },
+  "montemarano-tarantella": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080204000000000",
+    "reason": "The source contributes a named Montemarano collective-rhythm practice within Folk Dance; ritual role descriptions are context, not new user Roles.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080204000000000"
+    ],
+    "definition": "Folk Dance",
+    "englishName": "Folk Dance",
+    "type": "I",
+    "semanticKey": "montemarano-tarantella"
+  },
+  "frame-drumming": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:40070501000000000",
+    "reason": "Frame-drum practice is a named instrument context within Drums and Percussion; it does not duplicate a separate event date.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:40070501000000000"
+    ],
+    "definition": "Drums and Percussion",
+    "englishName": "Drums and Percussion",
+    "type": "I",
+    "semanticKey": "frame-drumming"
+  },
+  "tango-community-evening": {
+    "disposition": "PLACEMENT",
+    "id": "oz:od:50080202007000000",
+    "reason": "The source supports a social entry into Tango that also welcomes listeners and beginners; no dance proficiency or partner requirement is inferred.",
+    "groupId": "l2:arts-culture:music-performance",
+    "existingIdsReviewed": [
+      "oz:od:50080202007000000"
+    ],
+    "definition": "Tango",
+    "englishName": "Tango",
+    "type": "I",
+    "semanticKey": "tango-community-evening"
+  }
+}

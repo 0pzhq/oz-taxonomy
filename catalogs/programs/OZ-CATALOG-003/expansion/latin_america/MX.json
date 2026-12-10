@@ -1,0 +1,2067 @@
+{
+  "schema": "oz.catalog003.research-ledger.v1",
+  "country": "MX",
+  "nativeLocale": "es",
+  "researchDate": "2026-12-10",
+  "masterRevision": "74f42ce2ff915eeffe782070abf348aedc0a596c",
+  "masterSourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+  "sources": [
+    {
+      "id": "MX-E2-UVA-BOT",
+      "country": "MX",
+      "title": "Bitácora botánica de plantas medicinales y otros bichos",
+      "url": "https://tlatelolcounam.mx/uva/classes/identificacion-floristica-y-farmacia-viviente-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view0"
+      ],
+      "activityStartDate": "2026-09-07",
+      "actualCoverage": "Public workshop description, lines 75–92; adult Tlatelolco program for September–October 2026.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The workshop combines a medicinal-plant garden with narrative and artistic observation; no medicinal efficacy is endorsed.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-CODE",
+      "country": "MX",
+      "title": "Creación de videojuegos y mundos interactivos con P5.JS",
+      "url": "https://tlatelolcounam.mx/uva/classes/creaciondevideojuegos/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view1"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public workshop description, lines 74–86; 2026 virtual creative-programming course.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "Participants create images, animations and interactions with p5.js and explore collective code-based art.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-MAGIC",
+      "country": "MX",
+      "title": "Magia de ilusionismo escénico",
+      "url": "https://tlatelolcounam.mx/uva/classes/magia-de-ilusionismo-escenico-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view2"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public course description, lines 74–89; beginner illusion workshop and collective performance.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The course teaches stage and close-range illusion, culminating in a group presentation.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "MX-E2-UVA-INK",
+      "country": "MX",
+      "title": "Colores de la UVA: tintas naturales y dibujo experimental de la biodiversidad",
+      "url": "https://tlatelolcounam.mx/uva/classes/colores-de-la-uva-tintas-naturales-y-dibujo-botanico-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view3"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public workshop description, lines 73–85; selected material-making and observational practices.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The workshop names plant-derived inks and watercolors, handmade paper, and drawing based on observing biodiversity.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "MX-E2-UVA-PHOTO",
+      "country": "MX",
+      "title": "Cazando imágenes: Fotografía alternativa",
+      "url": "https://tlatelolcounam.mx/uva/classes/cazando-imagenes-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view4"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "MX-E2-UVA-BASKET",
+      "country": "MX",
+      "title": "Caracoles para la escucha: Taller de cestería",
+      "url": "https://tlatelolcounam.mx/uva/classes/caracoles-para-la-escucha-taller-de-cesteria-nuevo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn435995677view5"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 74–82; recycled-material coiling and communal listening.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "Participants make coiled baskets from reused materials in a deliberately social listening and crafting setting.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-SCRIPT",
+      "country": "MX",
+      "title": "Taller de guion para medios audiovisuales: Desdoblamientos, criaturas y sombras",
+      "url": "https://tlatelolcounam.mx/uva/classes/taller-de-guion/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn983485617view0"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public workshop description, lines 73–81; audiovisual script creation.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The course combines audiovisual story structure with practical script writing.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "MX-E2-UVA-CARTON",
+      "country": "MX",
+      "title": "Criaturas del umbral: Máscaras, calaveras y seres del más allá",
+      "url": "https://tlatelolcounam.mx/uva/classes/taller-de-diablos-en-cartoneria-nuevo-intensivo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn983485617view1"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 73–82; contemporary movable objects using Mexican cartonería.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The workshop applies traditional Mexican cartonería to handmade automata inspired by personal stories and popular imagery.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-MEMORY",
+      "country": "MX",
+      "title": "Autobiografía escénica para la memoria",
+      "url": "https://tlatelolcounam.mx/uva/classes/autobiografia-escenica-para-la-memoria/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn983485617view2"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 77–85; autobiographical, documentary and object-based theatrical practices.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "Personal memories and objects become performance material, using documentary theatre and interaction with an audience.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-STANDUP",
+      "country": "MX",
+      "title": "Standup autobiográfico",
+      "url": "https://tlatelolcounam.mx/uva/classes/standup/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn983485617view3"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 74–80; adults develop autobiographical comic routines.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The course develops stand-up from participants’ own experiences, opinions, irony and absurdity.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "MX-E2-UVA-WALK",
+      "country": "MX",
+      "title": "Escritura creativa para paseantes",
+      "url": "https://tlatelolcounam.mx/uva/classes/la-ciudad-al-desnudo/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view0"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 74–84; walking-based mixed-genre writing and visual narrative.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "Walks supply material for diaries, fictionalized autobiography and combined written, photographic and video narratives.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-VOICE",
+      "country": "MX",
+      "title": "Cuerpos que cantan: Laboratorio de voz y movimiento",
+      "url": "https://tlatelolcounam.mx/uva/classes/cuerpos-que-cantan/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view1"
+      ],
+      "activityStartDate": "2026-04-15",
+      "actualCoverage": "Public description, lines 81–94; 2026-1 collective voice/movement practice; physiological claims are excluded.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The workshop combines body-led vocal improvisation with a shared repertoire in different languages.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-DARKROOM",
+      "country": "MX",
+      "title": "Laboratorio de fotografía química",
+      "url": "https://tlatelolcounam.mx/uva/classes/laboratorio-de-fotografia-quimica/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view2"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 74–87; analogue black-and-white capture, developing, enlargement and discussion.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The laboratory explicitly practices traditional black-and-white photography, developing and enlargement, with public discussion of those processes.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "MX-E2-UVA-RADIO",
+      "country": "MX",
+      "title": "Central Radio: Taller de Producción Radiofónica",
+      "url": "https://tlatelolcounam.mx/uva/classes/centralradio/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view3"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 75–83; internet-radio production and named formats.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "Participants make radio programs, podcasts, audio capsules, scripts and interviews for internet transmission.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "MX-E2-UVA-JOURNAL",
+      "country": "MX",
+      "title": "Sketchbook y el dibujo como experiencia",
+      "url": "https://tlatelolcounam.mx/uva/classes/sketchbook/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view4"
+      ],
+      "activityStartDate": "2026-04-15",
+      "actualCoverage": "Public description, lines 80–89; 2026-1 personal drawing practice; no therapeutic outcome asserted.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "A sketchbook records ordinary thoughts and sensations using drawing, color and collage.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "MX-E2-UVA-SON",
+      "country": "MX",
+      "title": "Sembrando música (Son Jarocho)",
+      "url": "https://tlatelolcounam.mx/uva/classes/sembrando_musica/",
+      "publisher": "UNAM · Unidad de Vinculación Artística",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn912244039view5"
+      ],
+      "activityStartDate": "2026-08-31",
+      "actualCoverage": "Public description, lines 78–90; community learning of Sotavento son jarocho, selected instruments and dance.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The program teaches son jarocho collectively through jarana, violin, guitarra de son, singing and zapateado.",
+      "candidateConceptsDiscovered": 3
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "MX-E2-0001",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "botanical-journaling",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-BOT"
+      ],
+      "localized": {
+        "en": {
+          "name": "Botanical journaling",
+          "description": "Record encounters with plants through observation, drawing and short writing.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Bitácora botánica",
+          "description": "Registrar encuentros con plantas mediante observación, dibujo y textos breves.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop combines a medicinal-plant garden with narrative and artistic observation; no medicinal efficacy is endorsed.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 75–92; adult Tlatelolco program for September–October 2026.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A botanical observation journal combines recording and creative practice; it is narrower than general botany or drawing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:activity:identify-wild-plants",
+        "oz:od:60080300000000000",
+        "oz:od:50011004000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0002",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "medicinal-plant-gardening",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-BOT"
+      ],
+      "localized": {
+        "en": {
+          "name": "Medicinal-plant gardening",
+          "description": "Grow plants associated with traditional knowledge and share cultivation experience.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Huertos de plantas medicinales",
+          "description": "Cultivar plantas vinculadas a saberes tradicionales y compartir experiencias de cultivo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        24
+      ],
+      "usageContext": "The workshop combines a medicinal-plant garden with narrative and artistic observation; no medicinal efficacy is endorsed.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 75–92; adult Tlatelolco program for September–October 2026.",
+      "proposedGroupId": "l2:home-living:garden-daily-living",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The interest concerns cultivation and knowledge preservation, without endorsing remedies; general gardening lacks that specific focus.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:70050000000000000",
+        "oz:od:70050500000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0003",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "creative-coding",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-CODE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Creative coding",
+          "description": "Use code as a medium for images, motion and interaction.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Programación creativa",
+          "description": "Usar código como medio para crear imágenes, movimiento e interacción.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Participants create images, animations and interactions with p5.js and explore collective code-based art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 74–86; 2026 virtual creative-programming course.",
+      "proposedGroupId": "l2:technology:software-internet",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Art-oriented coding has a distinct creative objective beyond general programming; p5.js is an example, not the identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:20070000000000000",
+        "oz:od:20060402000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0004",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "collective-code-art",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-CODE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Collective code art",
+          "description": "Develop and discuss artistic code projects with other makers.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Arte colectivo con código",
+          "description": "Desarrollar y comentar proyectos artísticos de código con otras personas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Participants create images, animations and interactions with p5.js and explore collective code-based art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 74–86; 2026 virtual creative-programming course.",
+      "proposedGroupId": "l2:technology:software-internet",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The source supports collaboration in creative coding; retain as a related social form rather than duplicate the creative-coding identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "MX-E2-0005",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "stage-illusion",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-MAGIC"
+      ],
+      "localized": {
+        "en": {
+          "name": "Stage illusion",
+          "description": "Build a magic performance around gesture, storytelling and audience interaction.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Ilusionismo escénico",
+          "description": "Crear una actuación de magia con gestos, relatos e interacción con el público.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The course teaches stage and close-range illusion, culminating in a group presentation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public course description, lines 74–89; beginner illusion workshop and collective performance.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified performing-arts Magic identity covers the documented illusion practice; it is unrelated to spiritual magic.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:od:50080106000000000"
+    },
+    {
+      "candidateId": "MX-E2-0006",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "plant-based-art-pigments",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-INK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Plant-based art pigments",
+          "description": "Make drawing materials from plant colors and compare their effects.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Tintas y acuarelas naturales",
+          "description": "Preparar materiales de dibujo con colores vegetales y comparar sus efectos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop names plant-derived inks and watercolors, handmade paper, and drawing based on observing biodiversity.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 73–85; selected material-making and observational practices.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Preparing natural art pigments is a distinct material-making practice, not a synonym for general drawing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50011004000000000",
+        "oz:od:50010700000000000",
+        "oz:od:90030000000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0007",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "handmade-paper",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-INK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Handmade paper",
+          "description": "Create paper supports for personal drawings and visual experiments.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Papel artesanal",
+          "description": "Crear soportes de papel para dibujos propios y experimentos visuales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop names plant-derived inks and watercolors, handmade paper, and drawing based on observing biodiversity.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 73–85; selected material-making and observational practices.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Paper making is a manufacturing craft; the MASTER Paper sculpture entry describes a different scope.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010904000000000",
+        "oz:od:90030000000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0008",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "biodiversity-drawing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-INK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Biodiversity drawing",
+          "description": "Observe nearby living things and explore their forms through drawing.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Dibujo de la biodiversidad",
+          "description": "Observar seres vivos cercanos y explorar sus formas mediante el dibujo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop names plant-derived inks and watercolors, handmade paper, and drawing based on observing biodiversity.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 73–85; selected material-making and observational practices.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A locally documented observational form fits the existing Drawings subject; botanical focus remains contextual.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:50011004000000000"
+    },
+    {
+      "candidateId": "MX-E2-0009",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "cyanotype-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cyanotype printing",
+          "description": "Explore blue photographic prints and exchange handmade image experiments.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cianotipia",
+          "description": "Explorar copias fotográficas azules y compartir experimentos de imagen artesanal.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Cyanotype identifies a specific photographic printing process absent from the inspected broader photography subjects.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0010",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "anthotype-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Anthotype printing",
+          "description": "Experiment with photographic images made using plant-derived color.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Antotipia",
+          "description": "Experimentar con imágenes fotográficas realizadas con color de origen vegetal.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Anthotype is a plant-pigment photographic process, distinct from cyanotype and general photography.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0011",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "chlorophyll-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Chlorophyll printing",
+          "description": "Explore sunlight-produced images on leaves as a photographic practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Clorotipia",
+          "description": "Explorar imágenes producidas con luz solar sobre hojas vegetales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Printing on living leaf material has a separate process and medium from anthotype or conventional photography.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0012",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "photographic-object-books",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-PHOTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photographic object-books",
+          "description": "Arrange personal photographs into a tactile, expressive book object.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Libros-objeto fotográficos",
+          "description": "Organizar fotografías propias en un libro-objeto táctil y expresivo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        3
+      ],
+      "usageContext": "The workshop explicitly includes cyanotypes, anthotypes, leaf prints and a personal photographic object-book.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; three named alternative photographic processes and an object-book project.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing artist-books definition includes books made as visual art; personal photography supplies the documented medium.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:artist-books"
+    },
+    {
+      "candidateId": "MX-E2-0013",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "recycled-coiled-basketry",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-BASKET"
+      ],
+      "localized": {
+        "en": {
+          "name": "Recycled coiled basketry",
+          "description": "Weave discarded materials into useful baskets while sharing techniques.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cestería enrollada con materiales recuperados",
+          "description": "Tejer materiales recuperados para crear cestos útiles y compartir técnicas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        23
+      ],
+      "usageContext": "Participants make coiled baskets from reused materials in a deliberately social listening and crafting setting.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–82; recycled-material coiling and communal listening.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Basketry identity covers this coiling practice; material reuse is retained as its documented local context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:90030100000000000"
+    },
+    {
+      "candidateId": "MX-E2-0014",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "craft-and-listening-circles",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-BASKET"
+      ],
+      "localized": {
+        "en": {
+          "name": "Craft-and-listening circles",
+          "description": "Make things slowly together while listening to others’ stories.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Círculos de tejido y escucha",
+          "description": "Crear despacio en compañía y escuchar las historias de otras personas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        18
+      ],
+      "usageContext": "Participants make coiled baskets from reused materials in a deliberately social listening and crafting setting.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–82; recycled-material coiling and communal listening.",
+      "proposedGroupId": "l2:people-relationships:connections-friendship",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A documented social format within the basket workshop; keep related context without inventing another canonical craft.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "MX-E2-0015",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "audiovisual-screenwriting",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-SCRIPT"
+      ],
+      "localized": {
+        "en": {
+          "name": "Audiovisual screenwriting",
+          "description": "Develop scenes, dialogue and narrative rhythm for screen projects.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Escritura de guion audiovisual",
+          "description": "Desarrollar escenas, diálogos y ritmo narrativo para proyectos audiovisuales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The course combines audiovisual story structure with practical script writing.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public workshop description, lines 73–81; audiovisual script creation.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing Screenplays identity explicitly carries creating and collaboration roles and covers audiovisual script writing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:od:40060308000000000"
+    },
+    {
+      "candidateId": "MX-E2-0016",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "mexican-cartoneria",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-CARTON"
+      ],
+      "localized": {
+        "en": {
+          "name": "Mexican cartonería",
+          "description": "Shape paper and card into figures rooted in popular imagery.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cartonería mexicana",
+          "description": "Dar forma al papel y cartón para crear figuras del imaginario popular.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24
+      ],
+      "usageContext": "The workshop applies traditional Mexican cartonería to handmade automata inspired by personal stories and popular imagery.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 73–82; contemporary movable objects using Mexican cartonería.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Mexican cartonería is a culturally situated craft tradition; broad Paper sculpture does not retain its full meaning.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010904000000000",
+        "oz:od:90030000000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0017",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "handmade-automata",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-CARTON"
+      ],
+      "localized": {
+        "en": {
+          "name": "Handmade automata",
+          "description": "Build movable craft objects that express characters and small stories.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Autómatas artesanales",
+          "description": "Construir objetos artesanales móviles que expresen personajes y pequeñas historias.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop applies traditional Mexican cartonería to handmade automata inspired by personal stories and popular imagery.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 73–82; contemporary movable objects using Mexican cartonería.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Build a Tiny Machine activity covers handmade moving mechanisms; cartonería and storytelling remain the local expression.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:build-a-tiny-machine"
+    },
+    {
+      "candidateId": "MX-E2-0018",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "autobiographical-theatre",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-MEMORY"
+      ],
+      "localized": {
+        "en": {
+          "name": "Autobiographical theatre",
+          "description": "Turn selected personal experiences into scenes shared with an audience.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Teatro autobiográfico",
+          "description": "Convertir experiencias personales elegidas en escenas compartidas con un público.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18
+      ],
+      "usageContext": "Personal memories and objects become performance material, using documentary theatre and interaction with an audience.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 77–85; autobiographical, documentary and object-based theatrical practices.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "First-person life material defines a distinct theatrical practice; general theatre is broader.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080800000000000",
+        "oz:od:50080807000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0019",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "documentary-theatre",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-MEMORY"
+      ],
+      "localized": {
+        "en": {
+          "name": "Documentary theatre",
+          "description": "Create performances that engage with documented lives and public memory.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Teatro documental",
+          "description": "Crear actuaciones vinculadas con vidas documentadas y memoria pública.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Personal memories and objects become performance material, using documentary theatre and interaction with an audience.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 77–85; autobiographical, documentary and object-based theatrical practices.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Documentary evidence and memory supply a distinct theatrical method, beyond ordinary fictional performance.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080800000000000",
+        "oz:od:40080303000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0020",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "autobiographical-stand-up",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-STANDUP"
+      ],
+      "localized": {
+        "en": {
+          "name": "Autobiographical stand-up",
+          "description": "Develop comic routines from personal experiences and individual viewpoints.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Stand-up autobiográfico",
+          "description": "Crear rutinas de comedia desde experiencias personales y miradas propias.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18
+      ],
+      "usageContext": "The course develops stand-up from participants’ own experiences, opinions, irony and absurdity.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–80; adults develop autobiographical comic routines.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing Comedy identity covers personal stand-up routines; autobiographical material is the source-supported local approach.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:40040501000000000"
+    },
+    {
+      "candidateId": "MX-E2-0021",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "walking-based-writing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-WALK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Walking-based writing",
+          "description": "Let walks through ordinary places become material for creative writing.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Escritura para paseantes",
+          "description": "Convertir paseos por lugares cotidianos en material para escribir.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        13
+      ],
+      "usageContext": "Walks supply material for diaries, fictionalized autobiography and combined written, photographic and video narratives.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–84; walking-based mixed-genre writing and visual narrative.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Walking functions as a deliberate creative method; general writing or travel alone omits that relation.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50070302000000000",
+        "oz:activity:walk-and-talk",
+        "oz:activity:walk-the-neighborhood-together"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0022",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "fictionalized-autobiography",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-WALK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fictionalized autobiography",
+          "description": "Reshape lived experience into narratives that deliberately mix memory and invention.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Autobiografía ficcionalizada",
+          "description": "Transformar vivencias en relatos que mezclan deliberadamente memoria e invención.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18
+      ],
+      "usageContext": "Walks supply material for diaries, fictionalized autobiography and combined written, photographic and video narratives.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–84; walking-based mixed-genre writing and visual narrative.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The source distinguishes fictionalized autobiography among writing forms; its deliberate memory/fiction relation merits separate review.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50070302000000000",
+        "oz:od:50070507000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0023",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "voice-and-movement-improvisation",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-VOICE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Voice and movement improvisation",
+          "description": "Explore improvised sound and bodily movement with a group.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Improvisación de voz y movimiento",
+          "description": "Explorar sonidos improvisados y movimiento corporal en grupo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop combines body-led vocal improvisation with a shared repertoire in different languages.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 81–94; 2026-1 collective voice/movement practice; physiological claims are excluded.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The combined improvisational practice is not equivalent to singing alone; unverified physiological explanations are excluded.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080800000000000",
+        "oz:od:40070000000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0024",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "multilingual-song-sharing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-VOICE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Multilingual song sharing",
+          "description": "Learn and sing a shared repertoire across languages.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cantos compartidos en varias lenguas",
+          "description": "Aprender y cantar un repertorio compartido en varias lenguas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "The workshop combines body-led vocal improvisation with a shared repertoire in different languages.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 81–94; 2026-1 collective voice/movement practice; physiological claims are excluded.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Retain the documented multilingual repertoire as context for group vocal practice, without creating a language-based copy of singing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "MX-E2-0025",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "analogue-darkroom-practice",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-DARKROOM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Analogue darkroom practice",
+          "description": "Work with film, developing and enlargement in a shared photographic practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Laboratorio de fotografía analógica",
+          "description": "Trabajar con película, revelado y ampliación como práctica fotográfica compartida.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The laboratory explicitly practices traditional black-and-white photography, developing and enlargement, with public discussion of those processes.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; analogue black-and-white capture, developing, enlargement and discussion.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Darkroom work is a concrete analogue process, distinct from general image capture and digital photography.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0026",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "photographic-process-discussion",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-DARKROOM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photographic process discussion",
+          "description": "Exchange experiences and perspectives on traditional photographic processes.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Conversatorios sobre procesos fotográficos",
+          "description": "Intercambiar experiencias y perspectivas sobre procesos fotográficos tradicionales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "The laboratory explicitly practices traditional black-and-white photography, developing and enlargement, with public discussion of those processes.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 74–87; analogue black-and-white capture, developing, enlargement and discussion.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The named discussion event supplies participation context for analogue photography, rather than a separate technique.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "MX-E2-0027",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "internet-radio-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-RADIO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet radio making",
+          "description": "Collaborate on programs and stories intended for online radio.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Creación de radio por internet",
+          "description": "Colaborar en programas y relatos destinados a la radio por internet.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        18
+      ],
+      "usageContext": "Participants make radio programs, podcasts, audio capsules, scripts and interviews for internet transmission.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 75–83; internet-radio production and named formats.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Verified existing radio-program production identity covers internet distribution; the medium is local context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:making-radio-programs"
+    },
+    {
+      "candidateId": "MX-E2-0028",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "audio-interview-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-RADIO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Audio interview making",
+          "description": "Prepare and record conversations as part of an audio project.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Entrevistas radiofónicas",
+          "description": "Preparar y grabar conversaciones como parte de un proyecto sonoro.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Participants make radio programs, podcasts, audio capsules, scripts and interviews for internet transmission.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 75–83; internet-radio production and named formats.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing Journalism identity covers preparing and recording interviews; audio format is retained as local context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:40080303000000000"
+    },
+    {
+      "candidateId": "MX-E2-0029",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "radio-script-writing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-RADIO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Radio script writing",
+          "description": "Write spoken structure and sound cues for a radio program.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Guion radiofónico",
+          "description": "Escribir estructura oral e indicaciones sonoras para un programa de radio.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Participants make radio programs, podcasts, audio capsules, scripts and interviews for internet transmission.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 75–83; internet-radio production and named formats.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Radio scripting is a documented component of existing radio-program production; preserve the contribution without another identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:making-radio-programs"
+    },
+    {
+      "candidateId": "MX-E2-0030",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "visual-diary-practice",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-JOURNAL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Visual diary practice",
+          "description": "Use drawings and collage to record everyday thoughts and experiences.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Diario visual",
+          "description": "Usar dibujos y collage para registrar pensamientos y experiencias cotidianas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        6
+      ],
+      "usageContext": "A sketchbook records ordinary thoughts and sensations using drawing, color and collage.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 80–89; 2026-1 personal drawing practice; no therapeutic outcome asserted.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "An ongoing personal visual record differs from general drawing; therapeutic effects are not claimed.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50011004000000000",
+        "oz:od:50011010002000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0031",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "son-jarocho-community",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-SON"
+      ],
+      "localized": {
+        "en": {
+          "name": "Son jarocho community practice",
+          "description": "Share the music and participatory traditions of Sotavento son jarocho.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Son jarocho en comunidad",
+          "description": "Compartir la música y las tradiciones participativas del son jarocho del Sotavento.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        16
+      ],
+      "usageContext": "The program teaches son jarocho collectively through jarana, violin, guitarra de son, singing and zapateado.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 78–90; community learning of Sotavento son jarocho, selected instruments and dance.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Son jarocho is a particular musical tradition and community practice; broad Latin music would erase its scope.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0032",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "jarana-jarocha-playing",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-SON"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jarana jarocha playing",
+          "description": "Learn and share jarana playing within son jarocho practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Tocar jarana jarocha",
+          "description": "Aprender y compartir la jarana dentro de la práctica del son jarocho.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        16
+      ],
+      "usageContext": "The program teaches son jarocho collectively through jarana, violin, guitarra de son, singing and zapateado.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 78–90; community learning of Sotavento son jarocho, selected instruments and dance.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The jarana jarocha is a specific instrument with a documented practice, not a synonym for generic guitar.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070506007000000",
+        "oz:od:40070806007002000"
+      ]
+    },
+    {
+      "candidateId": "MX-E2-0033",
+      "country": "MX",
+      "nativeLocale": "es",
+      "semanticKey": "jarocho-zapateado",
+      "conceptType": "A",
+      "sourceIds": [
+        "MX-E2-UVA-SON"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jarocho zapateado",
+          "description": "Explore rhythmic footwork in the context of son jarocho.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Zapateado jarocho",
+          "description": "Explorar el zapateado rítmico dentro del son jarocho.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        19
+      ],
+      "usageContext": "The program teaches son jarocho collectively through jarana, violin, guitarra de son, singing and zapateado.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "MX"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public description, lines 78–90; community learning of Sotavento son jarocho, selected instruments and dance.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Jarocho percussive footwork has a culturally specific musical function beyond generic folk dancing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080204000000000",
+        "oz:od:40070501000000000"
+      ]
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "sourcesIdentified": 16,
+    "sourcesExamined": 16,
+    "candidates": 33,
+    "dimensionsWithContributions": [
+      1,
+      3,
+      6,
+      8,
+      10,
+      13,
+      16,
+      18,
+      19,
+      23,
+      24
+    ],
+    "baselineContributions": 95,
+    "combinedContributions": 128,
+    "gapTo500": 372,
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "Bounded verified expansion, with actual source and cultural scope retained. No claim of source exhaustion or national representativeness.",
+    "unexaminedMaterial": [
+      "Further regional and Indigenous-led practice outside Mexico City; relationship and work dimensions require additional primary evidence.",
+      "UNAM workshop pages provide documented local offerings, not nationwide popularity or evidence of completed participation."
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not a production quota."
+  }
+}

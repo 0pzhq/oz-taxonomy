@@ -1,0 +1,10 @@
+{
+  "status": "BLOCKED_ENVIRONMENT",
+  "clientRevision": "ab26e9db9a3cdcc16591e5715adbd573418967ee",
+  "phase": "browser-launch",
+  "browserTestsStarted": false,
+  "browserExecutable": "playwright-default",
+  "scope": "Native fetch, gzip streaming, WebCrypto verification and actual IndexedDB persistence using unchanged catalog modules. No live broker, full HUD or real JOIN transaction is exercised.",
+  "countries": [],
+  "error": "browserType.launch: Executable doesn't exist at /home/agent/.cache/ms-playwright/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell\n╔════════════════════════════════════════════════════════════╗\n║ Looks like Playwright was just installed or updated.       ║\n║ Please run the following command to download new browsers: ║\n║                                                            ║\n║     npx playwright install                                 ║\n║                                                            ║\n║ <3 Playwright Team                                         ║\n╚════════════════════════════════════════════════════════════╝\n    at <taxonomy-root>/catalogs/programs/OZ-CATALOG-003/qualify_browser.mjs:58:25"
+}

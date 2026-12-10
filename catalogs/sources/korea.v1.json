@@ -16,8 +16,8 @@
     "en",
     "ko"
   ],
-  "release": "OZ-CATALOG-003-KR-v2",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-KR-v3",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -1981,6 +1981,143 @@
       "examinedUnitType": "public page or described page section; linked reports not implied",
       "candidateConceptsDiscovered": 0,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "KR-E2-GWANAK-ARTS",
+      "country": "KR",
+      "url": "https://culture.seoul.go.kr/culture/cmmn/file/fileDown.do?atchFileId=091305b0814b44719bd35d34dbd0dac7&bbsId=&fileSn=2&menuNo=200050#page=1",
+      "title": "2026 싱글벙글교육센터 평생학습 교육프로그램 안내",
+      "publisher": "서울문화포털 / 관악구",
+      "language": [
+        "ko"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": "Only the inspected public page sections; linked items are not automatically included.",
+      "actualCoverage": "PDF page 1 public text: program orientation and rows 1–19; subsequent pages unexamined.",
+      "accessMethod": "Public web text retrieved through search service",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Short factual labels and original editorial descriptions. No article, image, course instructions or proprietary database redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn662633666view0"
+      ],
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "public page sections stated in actualCoverage",
+      "limitations": [
+        "Gwanak municipal learning-center offerings in Seoul; adult and intergenerational class context, with no claim of youth slang.",
+        "Current offering or categorization is evidence of practice, not national popularity or actual attendance."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "accessedDate": "2026-12-10",
+      "candidateConceptsDiscovered": 14
+    },
+    {
+      "id": "KR-E2-KNO-SELECTED",
+      "country": "KR",
+      "url": "https://github.com/KorNEO/KNO/blob/5c16989d1f7088e2437301e612afed4328a0d0e0/docs/assets/data/neologism2025/headwords.json",
+      "title": "KNO neologism2025: selected cultural records and definitions",
+      "publisher": "KorNEO research project (Yonsei / Kyungpook researchers)",
+      "language": [
+        "ko"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "889-record headword metadata inventory parsed for search. Fifty-four selected nonblank definitions were actually read; candidate-specific record IDs below identify the evidence used. Parsing the inventory does not count all889 definitions as examined.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "PUBLIC_FACT_RESEARCH_ONLY_NO_DATASET_LICENSE_VERIFIED",
+      "retrievalRefs": [
+        "turn261858697view1",
+        "github.fetch_file:KorNEO/KNO@5c16989d1f7088e2437301e612afed4328a0d0e0:docs/assets/data/neologism2025/headwords.json",
+        "github.fetch_file:KorNEO/KNO@5c16989d1f7088e2437301e612afed4328a0d0e0:docs/assets/data/neologism2025/defs.json"
+      ],
+      "examined": true,
+      "examinedUnits": 54,
+      "examinedUnitType": "selected headword definitions; metadata inventory is separate",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Academic Korean neologism corpus containing 2024–2025 attestations, accessed in December 2026. Corpus counts are not population popularity. The project uses AI-assisted processing and human research review; this is not official language approval.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "publicationDate": "2026-07-21",
+      "candidateConceptsDiscovered": 44
+    },
+    {
+      "id": "KR-E2-20SLAB-RELATIONSHIPS",
+      "country": "KR",
+      "url": "https://www.20slab.org/Archives/39060",
+      "title": "관계·커뮤니케이션 정기조사 2026 — public findings and questionnaire",
+      "publisher": "대학내일20대연구소",
+      "language": [
+        "ko"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public summary lines 79–96 and questionnaire D7–D39 lines 106–158 inspected. Paid data tables and response-option inventories were not accessed.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn725093937view2",
+        "turn912975007view0"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Public Korean relationship-survey summary and listed questions. Questions evidence research attention; they do not establish the prevalence or contents of unexposed responses.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 7
+    },
+    {
+      "id": "KR-E2-20SLAB-LIFESTYLE",
+      "country": "KR",
+      "url": "https://www.20slab.org/Archives/39109",
+      "title": "2026 상반기 라이프스타일 데이터: 소비, 직장, 가치관",
+      "publisher": "대학내일20대연구소",
+      "language": [
+        "ko"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public overview and eight stated insights, lines 85–122, inspected. Linked PDF and unexposed detailed data not treated as read.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn725093937view1"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Korean institute synthesis of its first-half 2026 studies; only clearly described public contexts are used.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 3
     }
   ],
   "items": [
@@ -2762,20 +2899,26 @@
         "en": {
           "name": "Learn a Dance",
           "description": "Learn a dance with someone, including a K-pop cover if that is what you want to practise.",
-          "aliases": [],
+          "aliases": [
+            "Baseball cheer dance"
+          ],
           "searchKeywords": [
             "K-pop cover dance",
-            "dance practice"
+            "dance practice",
+            "Baseball cheer dance"
           ]
         },
         "ko": {
           "name": "춤 배우기",
           "description": "함께 춤을 배워요. 연습하고 싶은 케이팝 안무가 있다면 곡을 정해봐요.",
-          "aliases": [],
+          "aliases": [
+            "삐끼삐끼 댄스"
+          ],
           "searchKeywords": [
             "케이팝 안무",
             "커버댄스",
-            "댄스 연습"
+            "댄스 연습",
+            "삐끼삐끼 댄스"
           ]
         }
       },
@@ -2788,7 +2931,8 @@
       ],
       "sourceIds": [
         "K03",
-        "K04"
+        "K04",
+        "KR-E2-KNO-SELECTED"
       ],
       "eligibility": {
         "adultRequired": false,
@@ -3362,27 +3506,36 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "KR-20SLAB-Y2026"
+        "KR-20SLAB-Y2026",
+        "KR-E2-KNO-SELECTED"
       ],
       "localized": {
         "en": {
           "name": "Artificial intelligence",
           "description": "Make and explore AI content together.",
           "aliases": [
-            "AI-assisted creative experimenting"
+            "AI-assisted creative experimenting",
+            "AI anthropomorphism discussion",
+            "Critical AI use"
           ],
           "searchKeywords": [
-            "AI-assisted creative experimenting"
+            "AI-assisted creative experimenting",
+            "AI anthropomorphism discussion",
+            "Critical AI use"
           ]
         },
         "ko": {
           "name": "인공지능",
           "description": "AI로 콘텐츠 만들기를 시도하며 과정을 나눕니다.",
           "aliases": [
-            "트라이에이터"
+            "트라이에이터",
+            "AI 의인화 이야기",
+            "AI 결과물 비평"
           ],
           "searchKeywords": [
-            "트라이에이터"
+            "트라이에이터",
+            "AI 의인화 이야기",
+            "AI 결과물 비평"
           ]
         }
       },
@@ -5927,7 +6080,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "KR-DAILYPOP-BUKAE2026"
+        "KR-DAILYPOP-BUKAE2026",
+        "KR-E2-KNO-SELECTED"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 12,
@@ -5936,19 +6090,24 @@
         "en": {
           "name": "Content creation",
           "description": "Connect through making original content.",
-          "aliases": [],
+          "aliases": [
+            "AI mukbang creation"
+          ],
           "searchKeywords": [
-            "Content creation"
+            "Content creation",
+            "AI mukbang creation"
           ]
         },
         "ko": {
           "name": "콘텐츠 크리에이터",
           "description": "자기 관심사를 콘텐츠로 만드는 사람들과 연결됩니다.",
           "aliases": [
-            "콘텐츠 만들기"
+            "콘텐츠 만들기",
+            "AI 먹방 만들기"
           ],
           "searchKeywords": [
             "콘텐츠 크리에이터",
+            "AI 먹방 만들기",
             "콘텐츠 만들기"
           ]
         }
@@ -6804,7 +6963,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "KR-VINU-CAREER2026"
+        "KR-VINU-CAREER2026",
+        "KR-E2-KNO-SELECTED"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 4,
@@ -6814,20 +6974,24 @@
           "name": "Work–life balance",
           "description": "Explore balance between work and life.",
           "aliases": [
-            "Work-life balance"
+            "Work-life balance",
+            "Promotion boundaries discussion"
           ],
           "searchKeywords": [
-            "Work-life balance"
+            "Work-life balance",
+            "Promotion boundaries discussion"
           ]
         },
         "ko": {
           "name": "워라밸",
           "description": "일과 개인 생활의 균형을 이야기합니다.",
           "aliases": [
-            "워크 라이프 밸런스"
+            "워크 라이프 밸런스",
+            "승진과 삶의 균형"
           ],
           "searchKeywords": [
             "워라밸",
+            "승진과 삶의 균형",
             "워크 라이프 밸런스"
           ]
         }
@@ -7375,6 +7539,1898 @@
           "searchKeywords": [
             "ASMR 감상",
             "ASMR"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010608000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Watercolors — All topics > Arts and Humanities > Art > Painting > Watercolors",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010608000000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Watercolor painting subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Watercolors",
+          "description": "Paint with transparent water-based color.",
+          "aliases": [
+            "Watercolor painting"
+          ],
+          "searchKeywords": [
+            "Watercolor painting"
+          ]
+        },
+        "ko": {
+          "name": "수채화",
+          "description": "물에 푼 물감으로 색과 빛을 그립니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "수채화"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011004000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drawings — All topics > Arts and Humanities > Art > Visual Arts > Drawings",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "mappingReason": "Drawing plants is a documented local subject within Drawings; the course title alone does not establish a separate canonical identity.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drawings",
+          "description": "Observe plants through detailed drawing.",
+          "aliases": [
+            "Botanical drawing",
+            "Urban sketching"
+          ],
+          "searchKeywords": [
+            "Botanical drawing",
+            "Urban sketching"
+          ]
+        },
+        "ko": {
+          "name": "드로잉",
+          "description": "식물을 살피며 형태와 특징을 그립니다.",
+          "aliases": [
+            "보타니컬 드로잉",
+            "어반 스케치"
+          ],
+          "searchKeywords": [
+            "보타니컬 드로잉",
+            "어반 스케치"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010600000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Painting — All topics > Arts and Humanities > Art > Painting",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000"
+      ],
+      "mappingReason": "The advertised pop-art painting session is a local painting context; no new identity is inferred from this course label.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Painting",
+          "description": "Create images using bold popular visual motifs.",
+          "aliases": [
+            "Pop art making"
+          ],
+          "searchKeywords": [
+            "Pop art making"
+          ]
+        },
+        "ko": {
+          "name": "회화",
+          "description": "익숙한 대중적 이미지를 선명한 색으로 표현합니다.",
+          "aliases": [
+            "팝아트 만들기"
+          ],
+          "searchKeywords": [
+            "팝아트 만들기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011010001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Calligraphy — All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Calligraphy",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010001000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Calligraphy subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Calligraphy",
+          "description": "Explore expressive lettering by hand.",
+          "aliases": [],
+          "searchKeywords": [
+            "Calligraphy"
+          ]
+        },
+        "ko": {
+          "name": "캘리그래피",
+          "description": "손글씨의 모양과 리듬으로 느낌을 표현합니다.",
+          "aliases": [
+            "캘리그라피"
+          ],
+          "searchKeywords": [
+            "캘리그라피"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-leatherwork",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Try Leatherwork — Making & Repair → Make & Build → Try Leatherwork",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:try-leatherwork"
+      ],
+      "mappingReason": "This offered leathercraft course fits the existing leatherworking activity; the materials interest and the participation activity are not asserted to be exact lexical synonyms.",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "creating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Try Leatherwork",
+          "description": "Shape and stitch leather into useful objects.",
+          "aliases": [
+            "Leathercraft"
+          ],
+          "searchKeywords": [
+            "Leathercraft"
+          ]
+        },
+        "ko": {
+          "name": "가죽 공예 체험하기",
+          "description": "가죽을 자르고 엮어 생활 물건을 만듭니다.",
+          "aliases": [
+            "가죽공예"
+          ],
+          "searchKeywords": [
+            "가죽공예"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70010105000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Pottery — All topics > Shopping and Lifestyle > Arts and Entertainment > Arts and Crafts > Pottery",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70010105000000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Pottery subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "creating",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Pottery",
+          "description": "Form clay into personal ceramic pieces.",
+          "aliases": [],
+          "searchKeywords": [
+            "Pottery"
+          ]
+        },
+        "ko": {
+          "name": "도자기",
+          "description": "흙을 빚어 나만의 도자기를 만듭니다.",
+          "aliases": [
+            "도자기 만들기"
+          ],
+          "searchKeywords": [
+            "도자기 만들기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010700000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Photography — All topics > Arts and Humanities > Art > Photography",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Photography subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Photography",
+          "description": "Explore framing and camera-based expression.",
+          "aliases": [],
+          "searchKeywords": [
+            "Photography"
+          ]
+        },
+        "ko": {
+          "name": "사진",
+          "description": "카메라로 구도와 표현을 탐구합니다.",
+          "aliases": [
+            "사진 촬영"
+          ],
+          "searchKeywords": [
+            "사진 촬영"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:harmonica",
+      "type": "I",
+      "englishName": "Harmonica",
+      "canonicalDefinition": "Play melodies on the harmonica.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070507000000000",
+        "oz:od:40070500000000000"
+      ],
+      "mappingReason": "A harmonica is a specific free-reed instrument; the reviewed Wind Instruments and Instruments identities are broader. No harmonica-specific pinned identity was found.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Harmonica",
+          "description": "Play melodies on the harmonica.",
+          "aliases": [],
+          "searchKeywords": [
+            "Harmonica"
+          ]
+        },
+        "ko": {
+          "name": "하모니카",
+          "description": "하모니카로 선율을 연주합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "하모니카"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:ocarina",
+      "type": "I",
+      "englishName": "Ocarina",
+      "canonicalDefinition": "Playing, learning or sharing music made with the ocarina, a vessel-flute instrument.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070507003000000",
+        "oz:od:40070507000000000"
+      ],
+      "mappingReason": "An ocarina is a vessel-flute instrument; the existing Flute and Wind Instruments subjects are broader. Central review may retain it as a subtype rather than mint a new ID. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Ocarina",
+          "description": "Share and practice ocarina melodies.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ocarina"
+          ]
+        },
+        "ko": {
+          "name": "오카리나",
+          "description": "오카리나 선율을 함께 연습합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "오카리나"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070806011002000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Choirs — All topics > Media and Entertainment > Music > Music Styles > Other Styles > Vocal > Choirs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806011002000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Choral singing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "collaborating",
+        "organizing",
+        "looking-for",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Choirs",
+          "description": "Combine voices in a shared musical performance.",
+          "aliases": [
+            "Choral singing"
+          ],
+          "searchKeywords": [
+            "Choral singing"
+          ]
+        },
+        "ko": {
+          "name": "합창단",
+          "description": "여러 목소리를 모아 함께 노래합니다.",
+          "aliases": [
+            "합창"
+          ],
+          "searchKeywords": [
+            "합창"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070209000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Orchestras — All topics > Media and Entertainment > Music > Classical Music > Orchestras",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070209000000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Orchestra playing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "companionship",
+        "collaborating",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Orchestras",
+          "description": "Rehearse instrumental music as an ensemble.",
+          "aliases": [
+            "Orchestra playing"
+          ],
+          "searchKeywords": [
+            "Orchestra playing"
+          ]
+        },
+        "ko": {
+          "name": "오케스트라",
+          "description": "여러 악기를 맞추며 합주합니다.",
+          "aliases": [
+            "오케스트라 연주"
+          ],
+          "searchKeywords": [
+            "오케스트라 연주"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080201000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Ballet — All topics > Arts and Humanities > Performing Arts > Dance > Ballet",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080201000000000"
+      ],
+      "mappingReason": "The inspected source-language label denotes the existing Ballet subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating",
+        "expressing",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ballet",
+          "description": "Practice ballet movement and expression.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ballet"
+          ]
+        },
+        "ko": {
+          "name": "발레",
+          "description": "발레의 움직임과 표현을 연습합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "발레"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75120303004000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Yoga — All topics > Society and Culture > Religion and Spirituality > Eastern Beliefs > Hinduism > Yoga",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "categoryIndex": 10,
+      "group": "Training & Competition",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:75120303004000000"
+      ],
+      "mappingReason": "The source offers yoga movement practice; the existing Yoga identity has a broader historical/religious path. This is an explicit placement, not a claim that attendees share a religious identity.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-GWANAK-ARTS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Yoga",
+          "description": "Explore yoga movement and shared practice.",
+          "aliases": [],
+          "searchKeywords": [
+            "Yoga"
+          ]
+        },
+        "ko": {
+          "name": "요가",
+          "description": "요가의 움직임을 배우고 함께 수련합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "요가"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fandom-community",
+      "type": "I",
+      "englishName": "Fandom communities",
+      "canonicalDefinition": "Social identification and connection through a shared cultural enthusiasm or fictional world, across media and fan practices.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Broad fan pursuits cover more than anime and manga. Reuse the shared fandom-community meaning; retain locally specific otaku communities separately.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "localized": {
+        "en": {
+          "name": "Fandom communities",
+          "description": "Follow and support a small-audience streamer.",
+          "aliases": [
+            "Small-streamer fandom",
+            "Idol fan practices",
+            "Playful fan-event banter"
+          ],
+          "searchKeywords": [
+            "Small-streamer fandom",
+            "Idol fan practices",
+            "Playful fan-event banter"
+          ]
+        },
+        "ko": {
+          "name": "나작스 팬덤",
+          "description": "시청자가 적은 방송인의 활동을 함께 즐깁니다.",
+          "aliases": [
+            "돌판 문화",
+            "팬 싸움회"
+          ],
+          "searchKeywords": [
+            "나작스 팬덤",
+            "돌판 문화",
+            "팬 싸움회"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040503003000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet Humor — All topics > Media and Entertainment > Games and Humor > Humor > Computers > Internet Humor",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "mappingReason": "This is an internet-humor format about quitting, not career advice or a new Harry Potter fandom identity. Character references remain context.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet Humor",
+          "description": "Share humorous images about leaving a job.",
+          "aliases": [
+            "Job-quitting memes",
+            "Meme enthusiasm"
+          ],
+          "searchKeywords": [
+            "Job-quitting memes",
+            "Meme enthusiasm"
+          ]
+        },
+        "ko": {
+          "name": "인터넷 유머",
+          "description": "퇴사의 해방감을 표현하는 유머 이미지를 나눕니다.",
+          "aliases": [
+            "퇴사 밈",
+            "밈 덕질"
+          ],
+          "searchKeywords": [
+            "퇴사 밈",
+            "밈 덕질"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90080300000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Dogs — All topics > Recreation and Travel > Pets > Dogs",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:90080300000000000"
+      ],
+      "mappingReason": "The specific online affection context does not imply owning, contacting or tracking the animal’s owner. Place it under Dogs with the online-viewing qualifier.",
+      "roleHints": [
+        "experiences",
+        "answers",
+        "seek-help",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Dogs",
+          "description": "Enjoy publicly shared pet images without owning the pet.",
+          "aliases": [
+            "Online pet fandom"
+          ],
+          "searchKeywords": [
+            "Online pet fandom"
+          ]
+        },
+        "ko": {
+          "name": "개",
+          "description": "직접 키우지 않는 강아지의 공개된 모습을 즐깁니다.",
+          "aliases": [
+            "랜선 강아지 덕질"
+          ],
+          "searchKeywords": [
+            "랜선 강아지 덕질"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:media-literacy-community",
+      "type": "I",
+      "englishName": "Media literacy community",
+      "canonicalDefinition": "Media literacy community: Examine news, claims and online content together.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed media literacy community describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Media literacy community",
+          "description": "Recognize content designed to provoke angry engagement.",
+          "aliases": [
+            "Ragebait literacy",
+            "Alcohol media critique"
+          ],
+          "searchKeywords": [
+            "Ragebait literacy",
+            "Alcohol media critique"
+          ]
+        },
+        "ko": {
+          "name": "레이지 베이트 읽기",
+          "description": "분노 반응을 끌어내려는 콘텐츠를 비판적으로 살핍니다.",
+          "aliases": [
+            "술스라이팅 이야기"
+          ],
+          "searchKeywords": [
+            "레이지 베이트 읽기",
+            "술스라이팅 이야기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40030501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Comic Creation — All topics > Media and Entertainment > Comics > Resources and Creation > Comic Creation",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40030501000000000"
+      ],
+      "mappingReason": "The source documents a short-video comic format. Reuse Comic Creation as a format-specific placement instead of creating another broad comics identity.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Comic Creation",
+          "description": "Make comics for short-video presentation.",
+          "aliases": [
+            "Reels comics"
+          ],
+          "searchKeywords": [
+            "Reels comics"
+          ]
+        },
+        "ko": {
+          "name": "만화 제작",
+          "description": "짧은 영상 형식에 맞춰 만화를 표현합니다.",
+          "aliases": [
+            "릴스 툰"
+          ],
+          "searchKeywords": [
+            "릴스 툰"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:close-friends-sharing",
+      "type": "I",
+      "englishName": "Close friends sharing",
+      "canonicalDefinition": "Close friends sharing: Everyday sharing with a deliberately small circle.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Source-backed close friends sharing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED",
+        "KR-E2-20SLAB-RELATIONSHIPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Close friends sharing",
+          "description": "Share everyday updates with a chosen small circle.",
+          "aliases": [
+            "Close-circle platform sharing",
+            "Couple private channels"
+          ],
+          "searchKeywords": [
+            "Close-circle platform sharing",
+            "Couple private channels"
+          ]
+        },
+        "ko": {
+          "name": "친친폼",
+          "description": "정한 가까운 사람들과 일상을 나눕니다.",
+          "aliases": [
+            "둘만의 소통 채널"
+          ],
+          "searchKeywords": [
+            "친친폼",
+            "둘만의 소통 채널"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20050000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet — All topics > Computers and Internet > Internet",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20050000000000000"
+      ],
+      "mappingReason": "The record concerns users changing platforms. It is broader than federation and does not describe refugee status; retain a neutral Internet participation context.",
+      "roleHints": [
+        "exploring",
+        "answers",
+        "expertise",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet",
+          "description": "Exchange experiences of moving between social platforms.",
+          "aliases": [
+            "Platform migration community"
+          ],
+          "searchKeywords": [
+            "Platform migration community"
+          ]
+        },
+        "ko": {
+          "name": "인터넷",
+          "description": "다른 SNS로 옮기며 겪는 일을 나눕니다.",
+          "aliases": [
+            "SNS 이주 이야기"
+          ],
+          "searchKeywords": [
+            "SNS 이주 이야기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75010607000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Philanthropy — All topics > Society and Culture > Cultures and Groups > Social Organizations > Philanthropy",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:75010607000000000"
+      ],
+      "mappingReason": "Fandom is the organizing context for philanthropy, not a new kind of donation system. Existing Philanthropy preserves the human action.",
+      "roleHints": [
+        "offer-help",
+        "offering",
+        "organizing",
+        "networking",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Philanthropy",
+          "description": "Join fans in voluntary giving for a shared cause.",
+          "aliases": [
+            "Fandom philanthropy"
+          ],
+          "searchKeywords": [
+            "Fandom philanthropy"
+          ]
+        },
+        "ko": {
+          "name": "자선 활동",
+          "description": "팬들과 함께 자발적인 나눔에 참여합니다.",
+          "aliases": [
+            "팬트리뷰션"
+          ],
+          "searchKeywords": [
+            "팬트리뷰션"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:romantasy-reading",
+      "type": "I",
+      "englishName": "Romantasy reading",
+      "canonicalDefinition": "Read stories combining romance and fantasy.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070509000000000",
+        "oz:od:50070510000000000"
+      ],
+      "mappingReason": "The source identifies a literary hybrid combining romance and fantasy. Each reviewed existing genre alone is broader/differently bounded; central review can preserve the hybrid without duplicating all fantasy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Romantasy reading",
+          "description": "Read stories combining romance and fantasy.",
+          "aliases": [],
+          "searchKeywords": [
+            "Romantasy reading"
+          ]
+        },
+        "ko": {
+          "name": "로맨타시 읽기",
+          "description": "로맨스와 판타지가 만나는 이야기를 읽습니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "로맨타시 읽기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50070504000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Horror — All topics > Arts and Humanities > Literature > Genres > Horror",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070504000000000"
+      ],
+      "mappingReason": "The documented genre is a specific horror/speculative scenario; retain it under literary Horror, with cross-media evidence scope explicit.",
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Horror",
+          "description": "Explore fictional societies facing zombie collapse.",
+          "aliases": [
+            "Zombie-apocalypse fiction"
+          ],
+          "searchKeywords": [
+            "Zombie-apocalypse fiction"
+          ]
+        },
+        "ko": {
+          "name": "공포",
+          "description": "좀비로 사회가 무너지는 허구의 이야기를 즐깁니다.",
+          "aliases": [
+            "좀아포"
+          ],
+          "searchKeywords": [
+            "좀아포"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Fashion — All topics > Shopping and Lifestyle > Fashion",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "categoryIndex": 9,
+      "group": "Hobbies & Collecting",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "The source names a layering style and combined garment. Retain this fashion context under Fashion, without manufacturing separate skirt/pants combination identities.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "exploring",
+        "opinions",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fashion",
+          "description": "Explore skirts layered over trousers.",
+          "aliases": [
+            "Skirt-over-trousers style",
+            "Versatile wardrobe style"
+          ],
+          "searchKeywords": [
+            "Skirt-over-trousers style",
+            "Versatile wardrobe style"
+          ]
+        },
+        "ko": {
+          "name": "패션",
+          "description": "바지 위에 치마를 겹치는 옷차림을 즐깁니다.",
+          "aliases": [
+            "스칸트 스타일",
+            "옴니 패션"
+          ],
+          "searchKeywords": [
+            "스칸트 스타일",
+            "옴니 패션"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "type": "I",
+      "englishName": "Expressive makeup",
+      "canonicalDefinition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70020300000000000",
+        "oz:od:50080000000000000"
+      ],
+      "mappingReason": "Creative application and character expression are distinct from the existing cosmetics product category. Stage use is one context, not a condition of participation.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Expressive makeup",
+          "description": "Create a sun-kissed effect with blush.",
+          "aliases": [
+            "Sunburn-effect makeup"
+          ],
+          "searchKeywords": [
+            "Sunburn-effect makeup"
+          ]
+        },
+        "ko": {
+          "name": "선번 메이크업",
+          "description": "블러셔로 햇빛을 머금은 듯한 느낌을 표현합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "선번 메이크업"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070803009000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Techno — All topics > Media and Entertainment > Music > Music Styles > Electronics > Techno",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070803009000000"
+      ],
+      "mappingReason": "The Korean term names a texture within Techno. The exact existing genre is retained; the timbral phrase is local discovery wording.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "creating",
+        "organizing",
+        "learning",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Techno",
+          "description": "Explore techno with sharp metallic textures.",
+          "aliases": [
+            "Metallic techno"
+          ],
+          "searchKeywords": [
+            "Metallic techno"
+          ]
+        },
+        "ko": {
+          "name": "테크노",
+          "description": "금속성 질감이 두드러지는 테크노를 즐깁니다.",
+          "aliases": [
+            "쇠크노"
+          ],
+          "searchKeywords": [
+            "쇠크노"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:swap-favorite-songs",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Swap Favorite Songs — Arts & Culture → Music & Performance → Swap Favorite Songs",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:swap-favorite-songs"
+      ],
+      "mappingReason": "The source names a favorite-song collection. Sharing such selections fits the existing song-exchange activity; a playlist itself is not a new music genre.",
+      "roleHints": [
+        "opinions",
+        "experiences",
+        "expressing",
+        "connecting",
+        "exploring"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Swap Favorite Songs",
+          "description": "Gather favorite songs into a personal sequence.",
+          "aliases": [
+            "Favorite-song playlists"
+          ],
+          "searchKeywords": [
+            "Favorite-song playlists"
+          ]
+        },
+        "ko": {
+          "name": "좋아하는 노래 교환하기",
+          "description": "좋아하는 곡을 골라 나만의 목록을 만듭니다.",
+          "aliases": [
+            "최애 플리"
+          ],
+          "searchKeywords": [
+            "최애 플리"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:70040709000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Desserts — All topics > Shopping and Lifestyle > Food and Drink > Cooking and Recipes > Desserts",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "mappingReason": "The food name and abbreviated alias denote the same dessert. Keep one local dessert placement without a commercial brand identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "experiences",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Desserts",
+          "description": "Explore chewy cookies inspired by Dubai chocolate.",
+          "aliases": [
+            "Dubai-style chewy cookies",
+            "Towel crêpe cakes"
+          ],
+          "searchKeywords": [
+            "Dubai-style chewy cookies",
+            "Towel crêpe cakes"
+          ]
+        },
+        "ko": {
+          "name": "디저트",
+          "description": "두바이 초콜릿에서 착안한 쫀득한 쿠키를 즐깁니다.",
+          "aliases": [
+            "두바이 쫀득 쿠키",
+            "수건 케이크"
+          ],
+          "searchKeywords": [
+            "두바이 쫀득 쿠키",
+            "수건 케이크"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:hanwoo-chefs-menu",
+      "type": "I",
+      "englishName": "Hanwoo chef’s menu",
+      "canonicalDefinition": "Explore a chef-led sequence of Korean beef dishes.",
+      "categoryId": "oz:l1:mainstream:food-drink",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:od:70040700000000000"
+      ],
+      "mappingReason": "The source identifies a chef-curated Hanwoo course-meal format. Generic shared meals and cooking do not preserve this dining format; final identity remains centrally reviewed.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 7,
+      "group": "Cooking & Food",
+      "localized": {
+        "en": {
+          "name": "Hanwoo chef’s menu",
+          "description": "Explore a chef-led sequence of Korean beef dishes.",
+          "aliases": [],
+          "searchKeywords": [
+            "Hanwoo chef’s menu"
+          ]
+        },
+        "ko": {
+          "name": "한우카세",
+          "description": "셰프가 구성한 한우 요리를 차례로 맛봅니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "한우카세"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:peer-skill-sharing",
+      "type": "I",
+      "englishName": "Peer skill sharing",
+      "canonicalDefinition": "People exchange practical knowledge and skills reciprocally; the practice need not be career training, equipment sharing or a timed lesson.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:activity:teach-me-something-in-ten-minutes"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Peer skill sharing",
+          "description": "Explore mutual help among independent bakeries.",
+          "aliases": [
+            "Bakery mutual support"
+          ],
+          "searchKeywords": [
+            "Bakery mutual support"
+          ]
+        },
+        "ko": {
+          "name": "빵부빵조",
+          "description": "빵집들이 서로 돕는 방식을 이야기합니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "빵부빵조"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:75031003001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Feminism — All topics > Society and Culture > Family and People > Women > Issues > Feminism",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75031003001000000"
+      ],
+      "mappingReason": "The source documents a privacy-related feminism context. Preserve voluntary self-expression without identifying or inferring anyone’s beliefs.",
+      "roleHints": [
+        "debating",
+        "opinions",
+        "experiences",
+        "organizing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Feminism",
+          "description": "Discuss keeping feminist views private amid social pressure.",
+          "aliases": [
+            "Private feminism discussion"
+          ],
+          "searchKeywords": [
+            "Private feminism discussion"
+          ]
+        },
+        "ko": {
+          "name": "페미니즘",
+          "description": "사회적 부담 속에서 페미니즘을 드러내지 않는 경험을 이야기합니다.",
+          "aliases": [
+            "스텔스 페미니즘 이야기"
+          ],
+          "searchKeywords": [
+            "스텔스 페미니즘 이야기"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:explore-a-career-change",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Explore a Career Change — Work & Money → Careers & Work Life → Explore a Career Change",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-career-change"
+      ],
+      "mappingReason": "The record describes a job-search path, not guaranteed hiring advice. Existing career-change exploration preserves the participation meaning.",
+      "roleHints": [
+        "exploring",
+        "answers",
+        "experiences",
+        "looking-for",
+        "networking",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED",
+        "KR-E2-20SLAB-LIFESTYLE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Explore a Career Change",
+          "description": "Discuss applying for entry roles after prior employment.",
+          "aliases": [
+            "Experienced entry-level career change",
+            "Independent career transition"
+          ],
+          "searchKeywords": [
+            "Experienced entry-level career change",
+            "Independent career transition"
+          ]
+        },
+        "ko": {
+          "name": "커리어 전환 탐색하기",
+          "description": "경력을 쌓은 뒤 신입 채용에 지원하는 일을 이야기합니다.",
+          "aliases": [
+            "중고 신입 전략 이야기",
+            "회사 밖 커리어 탐색"
+          ],
+          "searchKeywords": [
+            "중고 신입 전략 이야기",
+            "회사 밖 커리어 탐색"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010305000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Interior Design — All topics > Arts and Humanities > Art > Design > Interior Design",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:50010305000000000"
+      ],
+      "mappingReason": "Home/interior presentation is a creative context under Interior Design. Only consensually public home tours are intended; private residences are not researched.",
+      "roleHints": [
+        "creating",
+        "expertise",
+        "learning",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-KNO-SELECTED"
+      ],
+      "localized": {
+        "en": {
+          "name": "Interior Design",
+          "description": "Introduce a home through its spaces and daily routines.",
+          "aliases": [
+            "Home-tour storytelling"
+          ],
+          "searchKeywords": [
+            "Home-tour storytelling"
+          ]
+        },
+        "ko": {
+          "name": "인테리어 디자인",
+          "description": "집의 공간과 생활 방식을 이야기로 소개합니다.",
+          "aliases": [
+            "홈슨트"
+          ],
+          "searchKeywords": [
+            "홈슨트"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:alcohol-free-social-partying",
+      "type": "I",
+      "englishName": "Alcohol-free socializing",
+      "canonicalDefinition": "Enjoying parties, gatherings and other social outings where drinking alcohol is not part of the plan.",
+      "categoryId": "oz:l1:mainstream:health-wellbeing",
+      "groupId": "l2:health-wellbeing:emotional-wellbeing",
+      "existingIdsReviewed": [
+        "oz:activity:spend-an-evening-offline"
+      ],
+      "mappingReason": "Source-backed alcohol-free social partying describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "experiences",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-20SLAB-LIFESTYLE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 15,
+      "group": "Emotional Wellbeing",
+      "localized": {
+        "en": {
+          "name": "Alcohol-free socializing",
+          "description": "Explore social routines with less or no alcohol.",
+          "aliases": [
+            "Sober social life"
+          ],
+          "searchKeywords": [
+            "Sober social life"
+          ]
+        },
+        "ko": {
+          "name": "소버 라이프",
+          "description": "술을 줄이거나 마시지 않는 일상과 만남을 살펴봅니다.",
+          "aliases": [],
+          "searchKeywords": [
+            "소버 라이프"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "KR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90080000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Pets — All topics > Recreation and Travel > Pets",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:od:90080000000000000"
+      ],
+      "mappingReason": "The study concerns pet-friendly venues and clear access rules. Pets is the broader accurate subject; the dog-specific gathering identity is related but not universally equivalent.",
+      "roleHints": [
+        "experiences",
+        "answers",
+        "expertise",
+        "seek-help",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-E2-20SLAB-LIFESTYLE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Pets",
+          "description": "Discuss shared outings with clear pet-access rules.",
+          "aliases": [
+            "Pet-friendly outings"
+          ],
+          "searchKeywords": [
+            "Pet-friendly outings"
+          ]
+        },
+        "ko": {
+          "name": "반려동물",
+          "description": "반려동물 동반 규칙을 확인하며 외출을 이야기합니다.",
+          "aliases": [
+            "반려동물 동반 외출"
+          ],
+          "searchKeywords": [
+            "반려동물 동반 외출"
           ]
         }
       },

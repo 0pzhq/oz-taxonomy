@@ -1,0 +1,3560 @@
+{
+  "schema": "oz.catalog003.identity-review.v1",
+  "baselineCommit": "1bc217f998c96738829e67a88eded90098b1a333",
+  "method": "Exact IDs and source paths checked in pinned MASTER lookup and canonical-additions; distinct source contexts can be PLACEMENT without asserting lexical equivalence. NEW remains a proposal for central governance.",
+  "reviewedIds": [
+    {
+      "id": "oz:activity:build-a-collage",
+      "t": "A",
+      "l": 8,
+      "n": "Build a Collage",
+      "d": "",
+      "p": "Arts & Culture → Visual Arts & Making → Build a Collage",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "collaborating",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:activity:build-a-robot",
+      "t": "A",
+      "l": 12,
+      "n": "Build a Robot",
+      "d": "",
+      "p": "Technology → Devices & Emerging Tech → Build a Robot",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "learning",
+        "looking-for"
+      ]
+    },
+    {
+      "id": "oz:activity:go-kayaking",
+      "t": "A",
+      "l": 11,
+      "n": "Go Kayaking",
+      "d": "",
+      "p": "Nature & Outdoors → Outdoor Activities → Go Kayaking",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-gift-by-hand",
+      "t": "A",
+      "l": 13,
+      "n": "Make a Gift by Hand",
+      "d": "",
+      "p": "Making & Repair → Make & Build → Make a Gift by Hand",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-website",
+      "t": "A",
+      "l": 12,
+      "n": "Make a Website",
+      "d": "",
+      "p": "Technology → Software & Internet → Make a Website",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expertise",
+        "seek-help",
+        "offering",
+        "looking-for"
+      ]
+    },
+    {
+      "id": "oz:activity:make-a-zine",
+      "t": "A",
+      "l": 8,
+      "n": "Make a Zine",
+      "d": "",
+      "p": "Arts & Culture → Visual Arts & Making → Make a Zine",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "expressing",
+        "opinions"
+      ]
+    },
+    {
+      "id": "oz:activity:make-jewelry",
+      "t": "A",
+      "l": 13,
+      "n": "Make Jewelry",
+      "d": "",
+      "p": "Making & Repair → Make & Build → Make Jewelry",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise"
+      ]
+    },
+    {
+      "id": "oz:activity:sew-something-wearable",
+      "t": "A",
+      "l": 13,
+      "n": "Sew Something Wearable",
+      "d": "",
+      "p": "Making & Repair → Make & Build → Sew Something Wearable",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise"
+      ]
+    },
+    {
+      "id": "oz:activity:share-a-workshop",
+      "t": "A",
+      "l": 13,
+      "n": "Share a Workshop",
+      "d": "",
+      "p": "Making & Repair → Make & Build → Share a Workshop",
+      "roleHints": [
+        "offering",
+        "looking-for",
+        "collaborating",
+        "creating",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:activity:stretch-together",
+      "t": "A",
+      "l": 10,
+      "n": "Stretch Together",
+      "d": "",
+      "p": "Sports & Fitness → Training & Competition → Stretch Together",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "expertise",
+        "offer-help"
+      ]
+    },
+    {
+      "id": "oz:activity:try-a-chair-exercise-session",
+      "t": "A",
+      "l": 15,
+      "n": "Try a Chair-Exercise Session",
+      "d": "",
+      "p": "Health & Wellbeing → Physical Health → Try a Chair-Exercise Session",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "expertise",
+        "companionship",
+        "offer-help"
+      ]
+    },
+    {
+      "id": "oz:activity:volunteer-for-a-cause",
+      "t": "A",
+      "l": 16,
+      "n": "Volunteer for a Cause",
+      "d": "",
+      "p": "Community & Causes → Causes & Public Life → Volunteer for a Cause",
+      "roleHints": [
+        "offer-help",
+        "looking-for",
+        "connecting",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:concept:anime-fandom",
+      "type": "I",
+      "englishName": "Anime fandom",
+      "canonicalDefinition": "Anime screenings: Watch anime together.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed anime screenings describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-CUK-CLUBS",
+        "IL05",
+        "FR14",
+        "BR-OFFLINE25",
+        "BR-TIKTOK26",
+        "MX-ANIMOLE26"
+      ]
+    },
+    {
+      "id": "oz:concept:artist-books",
+      "type": "I",
+      "englishName": "Artist books",
+      "canonicalDefinition": "Artist books: Make books as visual artworks.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed artist books describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-MIGRA26"
+      ]
+    },
+    {
+      "id": "oz:concept:book-caf-adda",
+      "type": "I",
+      "englishName": "Book-café adda",
+      "canonicalDefinition": "Book-café adda: Linger over books and conversation.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Source-backed book-café adda describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-ANANDABAZAR-BOOKCAFE"
+      ]
+    },
+    {
+      "id": "oz:concept:book-clubs",
+      "type": "I",
+      "englishName": "Book clubs",
+      "canonicalDefinition": "A community reading and discussing books together; participants may share one book or bring different reading. Membership is not restricted to two people.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "MASTER contains Start a Two-Person Book Club, which is explicitly limited to two participants. General group book clubs are distinct; regional formats become presentations of this shared identity.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-MUNTO-READ",
+        "KR-LINKAREER-ANNOTATED2026",
+        "IL04",
+        "IN-SOOTR-SLOW2026",
+        "DE03",
+        "PE-READ25",
+        "PE-COREA25"
+      ]
+    },
+    {
+      "id": "oz:concept:book-events",
+      "type": "I",
+      "englishName": "Book gatherings and events",
+      "canonicalDefinition": "Visiting book fairs, art-book gatherings and publisher events to discover publications and meet readers or makers.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-CAREET-TEXTPOPUP",
+        "PE-READ25",
+        "PE-FILMUSICA26"
+      ]
+    },
+    {
+      "id": "oz:concept:climbing",
+      "type": "I",
+      "englishName": "Climbing",
+      "canonicalDefinition": "Climbing: Work on routes and meet climbing partners.",
+      "categoryId": "oz:l1:mainstream:sports-fitness",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:activity:find-a-workout-buddy"
+      ],
+      "mappingReason": "The Korean source describes indoor gym climbing. Shared climbing covers this practice; outdoor-only climbing would be too narrow.",
+      "roleHints": [
+        "companionship",
+        "learning",
+        "looking-for"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-MUNTO-CLIMB",
+        "DE01"
+      ]
+    },
+    {
+      "id": "oz:concept:community-memory-projects",
+      "type": "I",
+      "englishName": "Community memory projects",
+      "canonicalDefinition": "Creating and sharing accounts of lived community experience through collective art, stories and reflection.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50050000000000000"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-TINTAZ25"
+      ]
+    },
+    {
+      "id": "oz:concept:dragon-ball-fandom",
+      "type": "I",
+      "englishName": "Dragon Ball fandom",
+      "canonicalDefinition": "Dragon Ball fandom: Share enthusiasm for Dragon Ball stories and characters.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed dragon ball fandom describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL05"
+      ]
+    },
+    {
+      "id": "oz:concept:experimental-bookbinding",
+      "type": "I",
+      "englishName": "Experimental bookbinding",
+      "canonicalDefinition": "Experimental bookbinding: Invent ways to assemble pages.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed experimental bookbinding describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-MIGRA26"
+      ]
+    },
+    {
+      "id": "oz:concept:fandom-community",
+      "type": "I",
+      "englishName": "Fandom communities",
+      "canonicalDefinition": "Social identification and connection through a shared cultural enthusiasm or fictional world, across media and fan practices.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Broad fan pursuits cover more than anime and manga. Reuse the shared fandom-community meaning; retain locally specific otaku communities separately.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "JP-HAKUHODO-FANDOM2026",
+        "DE03",
+        "BR-PERIFA24",
+        "IT11"
+      ]
+    },
+    {
+      "id": "oz:concept:fantasy-fandom",
+      "type": "I",
+      "englishName": "Fantasy fandom",
+      "canonicalDefinition": "Shared enthusiasm for fantasy worlds across books, screen stories and games.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:50070510000000000"
+      ],
+      "mappingReason": "Literature-only fantasy does not cover the documented cross-media fan community.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL07"
+      ]
+    },
+    {
+      "id": "oz:concept:furry-fandom",
+      "type": "I",
+      "englishName": "Furry fandom",
+      "canonicalDefinition": "Community interest in anthropomorphic animal characters, fictional identities and creative expression; no sexual meaning is assumed.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IT33",
+        "IT32"
+      ]
+    },
+    {
+      "id": "oz:concept:harry-potter-fandom",
+      "type": "I",
+      "englishName": "Harry Potter fandom",
+      "canonicalDefinition": "Harry Potter fandom: Discuss the fictional wizarding world.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed harry potter fandom describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-TINDER-INTERESTS2026"
+      ]
+    },
+    {
+      "id": "oz:concept:live-audio-collaboration",
+      "type": "I",
+      "englishName": "Live audio collaboration",
+      "canonicalDefinition": "Live audio collaboration: Collaborate on sound for rehearsals and events.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Source-backed live audio collaboration describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "learning",
+        "connecting",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IT14"
+      ]
+    },
+    {
+      "id": "oz:concept:local-reuse-and-exchange",
+      "type": "I",
+      "englishName": "Local reuse and exchange",
+      "canonicalDefinition": "Circulating usable goods through local markets, swaps and sharing places; items need not be clothing or vintage.",
+      "categoryId": "oz:l1:mainstream:buy-sell-share",
+      "groupId": "l2:buy-sell-share:goods-creative-items",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL30",
+        "IN-PIB-COMMUNITY2026",
+        "DE02",
+        "IT27"
+      ]
+    },
+    {
+      "id": "oz:concept:making-kokedama",
+      "type": "I",
+      "englishName": "Making kokedama",
+      "canonicalDefinition": "Making kokedama: Make moss-wrapped plant balls.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-gift-by-hand",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "Source-backed making kokedama describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "JP-TSUKUBA-AQUA"
+      ]
+    },
+    {
+      "id": "oz:concept:one-piece-fandom",
+      "type": "I",
+      "englishName": "One Piece fandom",
+      "canonicalDefinition": "One Piece fandom: Discuss the story and characters of One Piece.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:od:40030000000000000"
+      ],
+      "mappingReason": "Source-backed one piece fandom describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IL05"
+      ]
+    },
+    {
+      "id": "oz:concept:peer-book-reviewing",
+      "type": "I",
+      "englishName": "Peer book reviewing",
+      "canonicalDefinition": "Peer book reviewing: Exchange considered opinions about books.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Source-backed peer book reviewing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "PE-READ25"
+      ]
+    },
+    {
+      "id": "oz:concept:peer-skill-sharing",
+      "type": "I",
+      "englishName": "Peer skill sharing",
+      "canonicalDefinition": "People exchange practical knowledge and skills reciprocally; the practice need not be career training, equipment sharing or a timed lesson.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:activity:teach-me-something-in-ten-minutes"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "CO-ECONOMIA24"
+      ]
+    },
+    {
+      "id": "oz:concept:printmaking",
+      "type": "I",
+      "englishName": "Printmaking",
+      "canonicalDefinition": "Printmaking: Create images through plates and printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed printmaking describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25"
+      ]
+    },
+    {
+      "id": "oz:concept:repair-cafe-community",
+      "type": "I",
+      "englishName": "Repair cafe",
+      "canonicalDefinition": "Participation in collaborative gatherings that repair everyday objects, including learners, repairers and visitors; organising the whole event is optional.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe",
+        "oz:od:70080800000000000"
+      ],
+      "mappingReason": "Existing Run a Repair Café is an organising action. The sources document a broader community and attendance meaning; preserve the role distinction.",
+      "roleHints": [
+        "offer-help",
+        "seek-help",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "DE06",
+        "FR08"
+      ]
+    },
+    {
+      "id": "oz:concept:screen-printing",
+      "type": "I",
+      "englishName": "Screen printing",
+      "canonicalDefinition": "Creating printed images through a prepared screen, including personal projects, collective art and community expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:activity:make-a-gift-by-hand"
+      ],
+      "mappingReason": "Source-backed screen printing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "MX-FARO25",
+        "CO-TINTAZ25"
+      ]
+    },
+    {
+      "id": "oz:concept:upcycling",
+      "type": "I",
+      "englishName": "Upcycling",
+      "canonicalDefinition": "Upcycling: Give old materials new uses.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:fix-restore",
+      "existingIdsReviewed": [
+        "oz:activity:run-a-repair-cafe"
+      ],
+      "mappingReason": "Source-backed upcycling describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "KR-MUNTO-DIY",
+        "IL10",
+        "IN-WEEK-THRIFT2025",
+        "IN-PIB-COMMUNITY2026",
+        "DE06",
+        "FR08",
+        "BR-SENAC26"
+      ]
+    },
+    {
+      "id": "oz:mc:91beda8bd35bdc5c13a9",
+      "t": "I",
+      "l": 0,
+      "sourceParent": "oz:od:75110900000000000",
+      "disposition": "BROWSE",
+      "n": "Anatomy",
+      "d": "The physical structure and parts of a body.",
+      "p": "All topics > Society and Culture > Relationships and Sexuality > Sexuality > Anatomy",
+      "sourceAliases": [
+        {
+          "language": "en",
+          "value": "anatomy",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:mc:ee04734aa42562e686a6",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070302000000000",
+      "disposition": "BROWSE",
+      "n": "Velvet darkness",
+      "d": "A soft, enveloping atmosphere of mystery, depth or comfortable obscurity.",
+      "p": "All topics > Arts and Humanities > Literature > Education and Studies > Creative Writing > Velvet darkness",
+      "sourceAliases": [
+        {
+          "language": "en",
+          "value": "velvet-darkness",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "expressing",
+        "creating",
+        "exploring",
+        "companionship",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:10060404000000000",
+      "t": "I",
+      "l": 4,
+      "sourceParent": "oz:od:10060400000000000",
+      "disposition": "BROWSE",
+      "n": "Robotics",
+      "d": "",
+      "p": "All topics > Business > Manufacturing > Factory Automation > Robotics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Robótica",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expertise",
+        "collaborating",
+        "learning",
+        "seek-help"
+      ]
+    },
+    {
+      "id": "oz:od:10060702000000000",
+      "t": "I",
+      "l": 4,
+      "sourceParent": "oz:od:10060700000000000",
+      "disposition": "BROWSE",
+      "n": "Casting, Molding and Machining",
+      "d": "",
+      "p": "All topics > Business > Manufacturing > Machinery and Tools > Casting, Molding and Machining",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Fundición, molduras y maquinado",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:10060708000000000",
+      "t": "I",
+      "l": 4,
+      "sourceParent": "oz:od:10060700000000000",
+      "disposition": "BROWSE",
+      "n": "Metalworking",
+      "d": "",
+      "p": "All topics > Business > Manufacturing > Machinery and Tools > Metalworking",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Trabajos en metal",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expertise",
+        "collaborating",
+        "learning",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:20010000000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20000000000000000",
+      "disposition": "BROWSE",
+      "n": "Communications and Networking",
+      "d": "",
+      "p": "All topics > Computers and Internet > Communications and Networking",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Comunicaciones y redes",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "expertise",
+        "answers",
+        "seek-help",
+        "learning",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:20020403017000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:20020403000000000",
+      "disposition": "BROWSE",
+      "n": "Final Fantasy",
+      "d": "",
+      "p": "All topics > Computers and Internet > Computer and Online Games > Genres > Role-Playing Games > Final Fantasy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Final Fantasy",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "experiences",
+        "connecting",
+        "answers",
+        "exploring"
+      ]
+    },
+    {
+      "id": "oz:od:20020405009000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:20020405000000000",
+      "disposition": "BROWSE",
+      "n": "Chess",
+      "d": "",
+      "p": "All topics > Computers and Internet > Computer and Online Games > Genres > Sports > Chess",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Ajedrez",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:20020806000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:20020800000000000",
+      "disposition": "BROWSE",
+      "n": "Final Fantasy",
+      "d": "",
+      "p": "All topics > Computers and Internet > Computer and Online Games > Computer and Online Game Titles > Final Fantasy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Final Fantasy",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "experiences",
+        "connecting",
+        "answers",
+        "exploring"
+      ]
+    },
+    {
+      "id": "oz:od:20060402000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20060400000000000",
+      "disposition": "BROWSE",
+      "n": "Animation",
+      "d": "",
+      "p": "All topics > Computers and Internet > Multimedia and Design > Graphics and 3D > Animation",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Animación",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "expressing"
+      ]
+    },
+    {
+      "id": "oz:od:20060408000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20060400000000000",
+      "disposition": "BROWSE",
+      "n": "Graphic Design",
+      "d": "",
+      "p": "All topics > Computers and Internet > Multimedia and Design > Graphics and 3D > Graphic Design",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Diseño gráfico",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering",
+        "expertise",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:20060600000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20060000000000000",
+      "disposition": "BROWSE",
+      "n": "Publishing",
+      "d": "",
+      "p": "All topics > Computers and Internet > Multimedia and Design > Publishing",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Editorial",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:20070100000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20070000000000000",
+      "disposition": "BROWSE",
+      "n": "Algorithm Programming",
+      "d": "",
+      "p": "All topics > Computers and Internet > Programming > Algorithm Programming",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Programación de algoritmos",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:20070101000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20070100000000000",
+      "disposition": "BROWSE",
+      "n": "Animation",
+      "d": "",
+      "p": "All topics > Computers and Internet > Programming > Algorithm Programming > Animation",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Animación",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:20070900000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20070000000000000",
+      "disposition": "BROWSE",
+      "n": "Programming Languages",
+      "d": "",
+      "p": "All topics > Computers and Internet > Programming > Programming Languages",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Lenguajes de programación",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:20081005000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:20081000000000000",
+      "disposition": "BROWSE",
+      "n": "Privacy",
+      "d": "",
+      "p": "All topics > Computers and Internet > Security > Resources > Privacy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Privacidad",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "debating",
+        "expertise",
+        "seek-help",
+        "answers",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:30020605000000000",
+      "t": "I",
+      "l": 15,
+      "sourceParent": "oz:od:30020600000000000",
+      "disposition": "BROWSE",
+      "n": "Qigong",
+      "d": "",
+      "p": "All topics > Health > Alternative Medicine > Eastern Practices > Qigong",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Qigong",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:40030000000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40000000000000000",
+      "disposition": "BROWSE",
+      "n": "Comics",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Comics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Cómics",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "expressing"
+      ]
+    },
+    {
+      "id": "oz:od:40030106000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40030100000000000",
+      "disposition": "BROWSE",
+      "n": "Marvel",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Comics > Fan Sites > Marvel",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Marvel",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:40040100000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040000000000000",
+      "disposition": "BROWSE",
+      "n": "Board Games",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Board Games",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Juegos de mesa",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "organizing",
+        "connecting",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:40040103000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040100000000000",
+      "disposition": "BROWSE",
+      "n": "Chess",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Board Games > Chess",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Ajedrez",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:40040200000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040000000000000",
+      "disposition": "BROWSE",
+      "n": "Card Games",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Card Games",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Juegos de naipes",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "organizing",
+        "connecting",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:40040202000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040200000000000",
+      "disposition": "BROWSE",
+      "n": "Bridge",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Card Games > Bridge",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Bridge",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:40040902000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040900000000000",
+      "disposition": "BROWSE",
+      "n": "Console Platforms",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Video Games > Console Platforms",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Plataformas para consolas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "answers",
+        "expertise",
+        "looking-for",
+        "offering",
+        "experiences",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:40040910006000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:40040910000000000",
+      "disposition": "BROWSE",
+      "n": "Final Fantasy Series",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Games and Humor > Video Games > Video Game Titles > Final Fantasy Series",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Final Fantasy Series",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "answers",
+        "experiences",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:40060601000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40060600000000000",
+      "disposition": "BROWSE",
+      "n": "Animation",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Movies > Industry > Animation",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Animación",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "learning",
+        "expertise",
+        "looking-for"
+      ]
+    },
+    {
+      "id": "oz:od:40070201006000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070201000000000",
+      "disposition": "BROWSE",
+      "n": "Piano",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Classical Music > Artists by Instrument > Piano",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Piano",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "learning",
+        "expertise",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:40070211002000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070211000000000",
+      "disposition": "BROWSE",
+      "n": "Basses",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Classical Music > Singers > Basses",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Bajos",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "collaborating",
+        "looking-for",
+        "opinions"
+      ]
+    },
+    {
+      "id": "oz:od:40070501000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070500000000000",
+      "disposition": "BROWSE",
+      "n": "Drums and Percussion",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Drums and Percussion",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Baterías y percusión",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070504004000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070504000000000",
+      "disposition": "BROWSE",
+      "n": "Piano",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Keyboard > Piano",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Piano",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070506002000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070506000000000",
+      "disposition": "BROWSE",
+      "n": "Bass",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Electronic Instruments > Bass",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Bajo",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070506007000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070506000000000",
+      "disposition": "BROWSE",
+      "n": "Guitar",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Electronic Instruments > Guitar",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Guitarra",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070507000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070500000000000",
+      "disposition": "BROWSE",
+      "n": "Wind Instruments",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Wind Instruments",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Instrumentos de viento",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070507003000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070507000000000",
+      "disposition": "BROWSE",
+      "n": "Flute",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Instruments > Wind Instruments > Flute",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Flauta",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:40070806007002000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070806007000000",
+      "disposition": "BROWSE",
+      "n": "Folk",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Music Styles > Other Styles > More Styles > Folk",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Folk",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "expressing",
+        "learning",
+        "expertise",
+        "companionship"
+      ]
+    },
+    {
+      "id": "oz:od:40070806011000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070806000000000",
+      "disposition": "BROWSE",
+      "n": "Vocal",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Music Styles > Other Styles > Vocal",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Vocal",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "creating",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:40070806011002000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40070806011000000",
+      "disposition": "BROWSE",
+      "n": "Choirs",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Music > Music Styles > Other Styles > Vocal > Choirs",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Coros",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "collaborating",
+        "organizing",
+        "looking-for",
+        "learning",
+        "expertise",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:40090000000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40000000000000000",
+      "disposition": "BROWSE",
+      "n": "Radio",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Radio",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Radio",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "experiences",
+        "creating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:40100602000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40100600000000000",
+      "disposition": "BROWSE",
+      "n": "Cartoons and Animation",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Television > TV Shows > Cartoons and Animation",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Caricaturas y animaciones",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "companionship"
+      ]
+    },
+    {
+      "id": "oz:od:40100703000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:40100700000000000",
+      "disposition": "BROWSE",
+      "n": "Satellite",
+      "d": "",
+      "p": "All topics > Media and Entertainment > Television > Technology > Satellite",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Satélite",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "answers",
+        "expertise",
+        "seek-help",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:50010100000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010000000000000",
+      "disposition": "BROWSE",
+      "n": "Architecture",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Architecture",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Arquitectura",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expertise",
+        "learning",
+        "exploring",
+        "collaborating",
+        "networking"
+      ]
+    },
+    {
+      "id": "oz:od:50010200000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010000000000000",
+      "disposition": "BROWSE",
+      "n": "Art History",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Art History",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Historia del arte",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "exploring",
+        "opinions"
+      ]
+    },
+    {
+      "id": "oz:od:50010600000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010000000000000",
+      "disposition": "BROWSE",
+      "n": "Painting",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Painting",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Pintura",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:50010900000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010000000000000",
+      "disposition": "BROWSE",
+      "n": "Sculpture",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Sculpture",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Escultura",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:50010902000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010900000000000",
+      "disposition": "BROWSE",
+      "n": "Metal",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Sculpture > Metal",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Metal",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating",
+        "seek-help"
+      ]
+    },
+    {
+      "id": "oz:od:50010907000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50010900000000000",
+      "disposition": "BROWSE",
+      "n": "Stone",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Sculpture > Stone",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Piedra",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating",
+        "seek-help"
+      ]
+    },
+    {
+      "id": "oz:od:50011002000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50011000000000000",
+      "disposition": "BROWSE",
+      "n": "Ceramics",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Visual Arts > Ceramics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Cerámica",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:50011004000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50011000000000000",
+      "disposition": "BROWSE",
+      "n": "Drawings",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Visual Arts > Drawings",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Dibujos",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:50011006000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50011000000000000",
+      "disposition": "BROWSE",
+      "n": "Glass",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Visual Arts > Glass",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Vidrio",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:50011010001000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50011010000000000",
+      "disposition": "BROWSE",
+      "n": "Calligraphy",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Calligraphy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Caligrafía",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:50011010002000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50011010000000000",
+      "disposition": "BROWSE",
+      "n": "Collage",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Collage",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Collage",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:50040400000000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:50040000000000000",
+      "disposition": "BROWSE",
+      "n": "Geographic Information Systems",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Geography > Geographic Information Systems",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Sist. de información geográfica",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "expertise",
+        "learning",
+        "answers",
+        "creating",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:50050500000000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:50050000000000000",
+      "disposition": "BROWSE",
+      "n": "Genealogy",
+      "d": "",
+      "p": "All topics > Arts and Humanities > History > Genealogy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Genealogía",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "answers",
+        "collaborating",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:50060204000000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:50060200000000000",
+      "disposition": "BROWSE",
+      "n": "Tolkien",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Language and Linguistics > Constructed Languages > Tolkien",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tolkien",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "connecting",
+        "expertise",
+        "exploring",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50060500000000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:50060000000000000",
+      "disposition": "BROWSE",
+      "n": "Language Policy",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Language and Linguistics > Language Policy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Política lingüística",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "debating",
+        "opinions",
+        "expertise",
+        "learning",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:50060600000000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:50060000000000000",
+      "disposition": "BROWSE",
+      "n": "Languages",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Language and Linguistics > Languages",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Lenguas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "connecting",
+        "companionship",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:50070000000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50000000000000000",
+      "disposition": "BROWSE",
+      "n": "Literature",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Literatura",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "exploring",
+        "learning",
+        "connecting",
+        "creating",
+        "expressing"
+      ]
+    },
+    {
+      "id": "oz:od:50070121000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070100000000000",
+      "disposition": "BROWSE",
+      "n": "Tolkien, J.R.R.",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Authors > Tolkien, J.R.R.",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tolkien, J.R.R.",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "learning",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50070301000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070300000000000",
+      "disposition": "BROWSE",
+      "n": "Comparative Literature",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Education and Studies > Comparative Literature",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Literatura comparada",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "opinions",
+        "debating",
+        "exploring"
+      ]
+    },
+    {
+      "id": "oz:od:50070302000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070300000000000",
+      "disposition": "BROWSE",
+      "n": "Creative Writing",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Education and Studies > Creative Writing",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Escritura creativa",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "collaborating",
+        "expertise"
+      ]
+    },
+    {
+      "id": "oz:od:50070504000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070500000000000",
+      "disposition": "BROWSE",
+      "n": "Horror",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Genres > Horror",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Horror",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "companionship"
+      ]
+    },
+    {
+      "id": "oz:od:50070510000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070500000000000",
+      "disposition": "BROWSE",
+      "n": "Science Fiction and Fantasy",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Genres > Science Fiction and Fantasy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Ciencia ficción y fantasía",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "creating",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:50070510001019000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070510001000000",
+      "disposition": "BROWSE",
+      "n": "Tolkien, J.R.R.",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Genres > Science Fiction and Fantasy > Authors > Tolkien, J.R.R.",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tolkien, J.R.R.",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "opinions",
+        "connecting",
+        "exploring",
+        "learning",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50070700000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50070000000000000",
+      "disposition": "BROWSE",
+      "n": "Poetry",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Literature > Poetry",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Poesía",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "expressing",
+        "connecting",
+        "opinions",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:50080105000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080100000000000",
+      "disposition": "BROWSE",
+      "n": "Juggling",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Circus Arts > Juggling",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Malabarismo",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "companionship",
+        "connecting",
+        "expressing",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50080200000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080000000000000",
+      "disposition": "BROWSE",
+      "n": "Dance",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Dance",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Danza",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "looking-for",
+        "learning",
+        "expressing",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50080202007000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080202000000000",
+      "disposition": "BROWSE",
+      "n": "Tango",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Dance > Ballroom > Tango",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tango",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "connecting",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:50080204000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080200000000000",
+      "disposition": "BROWSE",
+      "n": "Folk Dance",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Dance > Folk Dance",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Baile popular",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "expertise",
+        "experiences",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:50080207000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080200000000000",
+      "disposition": "BROWSE",
+      "n": "Modern and Jazz",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Dance > Modern and Jazz",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Moderno y jazz",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "expressing",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating",
+        "creating"
+      ]
+    },
+    {
+      "id": "oz:od:50080701000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080700000000000",
+      "disposition": "BROWSE",
+      "n": "Costumes",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Theatrical Arts > Costumes",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Vestuario",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "looking-for",
+        "offering",
+        "expertise",
+        "learning",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:50080800000000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080000000000000",
+      "disposition": "BROWSE",
+      "n": "Theater",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Theater",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Teatro",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "connecting",
+        "learning",
+        "opinions",
+        "companionship"
+      ]
+    },
+    {
+      "id": "oz:od:50080801002000000",
+      "t": "I",
+      "l": 8,
+      "sourceParent": "oz:od:50080801000000000",
+      "disposition": "BROWSE",
+      "n": "Community Theater",
+      "d": "",
+      "p": "All topics > Arts and Humanities > Performing Arts > Theater > Forms > Community Theater",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Teatro comunitario",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "collaborating",
+        "organizing",
+        "connecting",
+        "creating",
+        "looking-for",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:60040100000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:60040000000000000",
+      "disposition": "BROWSE",
+      "n": "Aeronautical Engineering",
+      "d": "",
+      "p": "All topics > Science and Education > Engineering > Aeronautical Engineering",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Aeronáutica",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:60040401000000000",
+      "t": "I",
+      "l": 12,
+      "sourceParent": "oz:od:60040400000000000",
+      "disposition": "BROWSE",
+      "n": "Hardware Engineering",
+      "d": "",
+      "p": "All topics > Science and Education > Engineering > Computer Engineering > Hardware Engineering",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Ingeniería de hardware ",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:60050303001000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:60050303000000000",
+      "disposition": "BROWSE",
+      "n": "Artificial intelligence",
+      "d": "",
+      "p": "All topics > Science and Education > Exact Sciences > Mathematics and Computing > Computer Science > Artificial intelligence",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Inteligencia artificial",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "debating",
+        "opinions"
+      ]
+    },
+    {
+      "id": "oz:od:60050303008000000",
+      "t": "I",
+      "l": 14,
+      "sourceParent": "oz:od:60050303000000000",
+      "disposition": "BROWSE",
+      "n": "Robotics",
+      "d": "",
+      "p": "All topics > Science and Education > Exact Sciences > Mathematics and Computing > Computer Science > Robotics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Robótica",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:60090101000000000",
+      "t": "I",
+      "l": 15,
+      "sourceParent": "oz:od:60090100000000000",
+      "disposition": "BROWSE",
+      "n": "Anatomy",
+      "d": "",
+      "p": "All topics > Science and Education > Medicine > A > Anatomy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Anatomía",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "exploring",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:70010101000000000",
+      "t": "I",
+      "l": 5,
+      "sourceParent": "oz:od:70010100000000000",
+      "disposition": "BROWSE",
+      "n": "Glass",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Arts and Entertainment > Arts and Crafts > Glass",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Vidrio",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "creating",
+        "expertise",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:70010403003000000",
+      "t": "I",
+      "l": 5,
+      "sourceParent": "oz:od:70010403000000000",
+      "disposition": "BROWSE",
+      "n": "String instruments",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Arts and Entertainment > Music > Instruments > String instruments",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Instrumentos de cuerdas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "answers",
+        "learning"
+      ]
+    },
+    {
+      "id": "oz:od:70020304000000000",
+      "t": "I",
+      "l": 5,
+      "sourceParent": "oz:od:70020300000000000",
+      "disposition": "BROWSE",
+      "n": "Perfumes and Fragrances",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Beauty > Cosmetics > Perfumes and Fragrances",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Perfumes y fragancias",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "opinions",
+        "experiences",
+        "exploring"
+      ]
+    },
+    {
+      "id": "oz:od:70040000000000000",
+      "t": "I",
+      "l": 7,
+      "sourceParent": "oz:od:70000000000000000",
+      "disposition": "BROWSE",
+      "n": "Food and Drink",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Food and Drink",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Alimentos y bebidas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "companionship",
+        "exploring",
+        "learning",
+        "expertise",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:70050400000000000",
+      "t": "I",
+      "l": 3,
+      "sourceParent": "oz:od:70050000000000000",
+      "disposition": "BROWSE",
+      "n": "Houseplants",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Gardening > Houseplants",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Plantas de interior",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "learning",
+        "expertise",
+        "answers",
+        "seek-help"
+      ]
+    },
+    {
+      "id": "oz:od:70080800000000000",
+      "t": "I",
+      "l": 3,
+      "sourceParent": "oz:od:70080000000000000",
+      "disposition": "BROWSE",
+      "n": "Repair and Restoration",
+      "d": "",
+      "p": "All topics > Shopping and Lifestyle > Home > Repair and Restoration",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Reparación y restauración",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "seek-help",
+        "offer-help",
+        "expertise",
+        "learning",
+        "looking-for",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:75010100000000000",
+      "t": "I",
+      "l": 16,
+      "sourceParent": "oz:od:75010000000000000",
+      "disposition": "BROWSE",
+      "n": "People with Disabilities",
+      "d": "",
+      "p": "All topics > Society and Culture > Cultures and Groups > People with Disabilities",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Discapacitados",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "experiences",
+        "seek-help",
+        "offer-help",
+        "connecting",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:75080109009000000",
+      "t": "I",
+      "l": 16,
+      "sourceParent": "oz:od:75080109000000000",
+      "disposition": "BROWSE",
+      "n": "Privacy",
+      "d": "",
+      "p": "All topics > Society and Culture > Law > Branches of Law > Personal Matters > Privacy",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Privacidad",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "answers",
+        "expertise",
+        "seek-help",
+        "opinions",
+        "debating"
+      ]
+    },
+    {
+      "id": "oz:od:80020000000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80000000000000000",
+      "disposition": "BROWSE",
+      "n": "Basketball",
+      "d": "",
+      "p": "All topics > Sports > Basketball",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Básquetbol",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:80090300000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090000000000000",
+      "disposition": "BROWSE",
+      "n": "Cycling",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Cycling",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Ciclismo",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "companionship",
+        "looking-for",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:80090601000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090600000000000",
+      "disposition": "BROWSE",
+      "n": "Aikido",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Martial Arts > Aikido",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Aikido",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090606000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090600000000000",
+      "disposition": "BROWSE",
+      "n": "Judo",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Martial Arts > Judo",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Judo",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090607000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090600000000000",
+      "disposition": "BROWSE",
+      "n": "Karate",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Martial Arts > Karate",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Karate",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "companionship",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090612000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090600000000000",
+      "disposition": "BROWSE",
+      "n": "Tai Chi",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Martial Arts > Tai Chi",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tai Chi",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "experiences",
+        "companionship",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090701013000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090701000000000",
+      "disposition": "BROWSE",
+      "n": "Frisbee",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Miscellaneous > A–F > Frisbee",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Frisbee",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "organizing",
+        "learning",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090702001000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090702000000000",
+      "disposition": "BROWSE",
+      "n": "Gymnastics",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Miscellaneous > G–R > Gymnastics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Gimnasia",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "learning",
+        "expertise",
+        "looking-for",
+        "experiences",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:od:80090702008000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090702000000000",
+      "disposition": "BROWSE",
+      "n": "Orienteering",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Miscellaneous > G–R > Orienteering",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Deporte de orientación",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "companionship",
+        "organizing",
+        "looking-for",
+        "learning",
+        "expertise"
+      ]
+    },
+    {
+      "id": "oz:od:80090703009000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090703000000000",
+      "disposition": "BROWSE",
+      "n": "Table tennis",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Miscellaneous > S–Z > Table tennis",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tenis de mesa",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:80090703012000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80090703000000000",
+      "disposition": "BROWSE",
+      "n": "Volleyball",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Miscellaneous > S–Z > Volleyball",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Voleibol",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "collaborating",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:80091104000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80091100000000000",
+      "disposition": "BROWSE",
+      "n": "Rowing",
+      "d": "",
+      "p": "All topics > Sports > Other Sports > Water Sports > Rowing",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Remo",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "collaborating",
+        "learning",
+        "expertise"
+      ]
+    },
+    {
+      "id": "oz:od:80110000000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80000000000000000",
+      "disposition": "BROWSE",
+      "n": "Soccer",
+      "d": "",
+      "p": "All topics > Sports > Soccer",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Fútbol",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:80120000000000000",
+      "t": "I",
+      "l": 10,
+      "sourceParent": "oz:od:80000000000000000",
+      "disposition": "BROWSE",
+      "n": "Tennis",
+      "d": "",
+      "p": "All topics > Sports > Tennis",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tenis",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "expertise",
+        "organizing"
+      ]
+    },
+    {
+      "id": "oz:od:90020400000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:90020000000000000",
+      "disposition": "BROWSE",
+      "n": "Comics",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Collecting > Comics",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Cómics",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "looking-for",
+        "offering",
+        "expertise",
+        "connecting",
+        "experiences"
+      ]
+    },
+    {
+      "id": "oz:od:90030000000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90000000000000000",
+      "disposition": "BROWSE",
+      "n": "Crafts",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Artesanías",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90030500000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030000000000000",
+      "disposition": "BROWSE",
+      "n": "Jewelry and Gems",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Jewelry and Gems",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Joyería y gemas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating",
+        "offering"
+      ]
+    },
+    {
+      "id": "oz:od:90030600000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030000000000000",
+      "disposition": "BROWSE",
+      "n": "Metalworking",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Metalworking",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Trabajo en metal",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90030703000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030700000000000",
+      "disposition": "BROWSE",
+      "n": "Embroidery",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Needlework > Embroidery",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Bordado",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90030706000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030700000000000",
+      "disposition": "BROWSE",
+      "n": "Knitting",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Needlework > Knitting",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Tejido",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90030710000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030700000000000",
+      "disposition": "BROWSE",
+      "n": "Sewing",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Needlework > Sewing",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Costura",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "seek-help",
+        "offer-help"
+      ]
+    },
+    {
+      "id": "oz:od:90030801000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030800000000000",
+      "disposition": "BROWSE",
+      "n": "Glass",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Other Crafts > Glass",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Vidrio",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90030900000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030000000000000",
+      "disposition": "BROWSE",
+      "n": "Quilting",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Quilting",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Colchas",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "companionship",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90031000000000000",
+      "t": "I",
+      "l": 13,
+      "sourceParent": "oz:od:90030000000000000",
+      "disposition": "BROWSE",
+      "n": "Woodworking",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Crafts > Woodworking",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Artesanía en madera",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ]
+    },
+    {
+      "id": "oz:od:90060100000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:90060000000000000",
+      "disposition": "BROWSE",
+      "n": "Amateur Radio",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Other Hobbies > Amateur Radio",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Radio aficionados",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "connecting",
+        "learning",
+        "expertise",
+        "answers"
+      ]
+    },
+    {
+      "id": "oz:od:90060800000000000",
+      "t": "I",
+      "l": 9,
+      "sourceParent": "oz:od:90060000000000000",
+      "disposition": "BROWSE",
+      "n": "Scale Models",
+      "d": "",
+      "p": "All topics > Recreation and Travel > Other Hobbies > Scale Models",
+      "sourceAliases": [
+        {
+          "language": "es",
+          "value": "Modelos",
+          "kind": "source_label"
+        }
+      ],
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "connecting"
+      ]
+    },
+    {
+      "id": "oz:concept:shogi",
+      "type": "I",
+      "englishName": "Shogi",
+      "canonicalDefinition": "Shogi: Find shogi opponents.",
+      "categoryId": "oz:l1:mainstream:games-hobbies",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040100000000000",
+        "oz:activity:join-a-tabletop-campaign"
+      ],
+      "mappingReason": "Source-backed shogi describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "learning",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "JP-TUNAGATE-NAV"
+      ]
+    },
+    {
+      "id": "oz:concept:expressive-makeup",
+      "type": "I",
+      "englishName": "Expressive makeup",
+      "canonicalDefinition": "Using makeup for creative character, visual or personal expression, including stage presentation without requiring a performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70020300000000000",
+        "oz:od:50080000000000000"
+      ],
+      "mappingReason": "Creative application and character expression are distinct from the existing cosmetics product category. Stage use is one context, not a condition of participation.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "FR22",
+        "BR-CRJ26"
+      ]
+    },
+    {
+      "id": "oz:concept:podcast-listening",
+      "type": "I",
+      "englishName": "Podcast listening",
+      "canonicalDefinition": "Listening to spoken audio programmes and exchanging shows, interpretations and recommendations; producing a podcast is not required.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-two-person-book-club",
+        "oz:od:50070000000000000"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "DE02"
+      ]
+    }
+  ]
+}

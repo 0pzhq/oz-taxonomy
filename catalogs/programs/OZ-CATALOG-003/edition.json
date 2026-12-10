@@ -1,0 +1,22 @@
+{
+  "program": "OZ-CATALOG-003",
+  "edition": "E2",
+  "baselineCommit": "1bc217f998c96738829e67a88eded90098b1a333",
+  "previousPublicationCommit": "152955eccb39e2598bad46fc84bfa7e8d2c8218d",
+  "publishedAt": "2026-12-10T20:39:02Z",
+  "governanceBaseline": "baseline/edition1-canonical-additions.json",
+  "countryReleases": {
+    "KR": "OZ-CATALOG-003-KR-v3",
+    "IL": "OZ-CATALOG-003-IL-v2",
+    "JP": "OZ-CATALOG-003-JP-v2",
+    "IN": "OZ-CATALOG-003-IN-v2",
+    "DE": "OZ-CATALOG-003-DE-v2",
+    "FR": "OZ-CATALOG-003-FR-v2",
+    "BR": "OZ-CATALOG-003-BR-v2",
+    "AR": "OZ-CATALOG-003-AR-v2",
+    "MX": "OZ-CATALOG-003-MX-v2",
+    "IT": "OZ-CATALOG-003-IT-v2",
+    "CO": "OZ-CATALOG-003-CO-v2",
+    "PE": "OZ-CATALOG-003-PE-v2"
+  }
+}

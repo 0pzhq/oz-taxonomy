@@ -1,0 +1,1617 @@
+{
+  "schema": "oz.catalog003.research-ledger.v1",
+  "country": "CO",
+  "nativeLocale": "es",
+  "researchDate": "2026-12-10",
+  "masterRevision": "74f42ce2ff915eeffe782070abf348aedc0a596c",
+  "masterSourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+  "sources": [
+    {
+      "id": "CO-E2-CREA",
+      "country": "CO",
+      "title": "Crear videojuegos y hacer cine: Bogotá abre talleres gratuitos",
+      "url": "https://www.idartes.gov.co/es/noticias/crear-videojuegos-y-hacer-cine-bogota-abre-talleres-gratuitos",
+      "publisher": "Instituto Distrital de las Artes — Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-05-29",
+      "retrievalRefs": [
+        "turn212443649view1",
+        "turn301380084view2"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Bosa San Pablo cohort ages 18–25; La Pepita 12–17; Roma 7–12; La Campiña 10–16. These are offerings, not attendance claims.",
+      "evidenceSummary": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "CO-E2-MEDIALAB",
+      "country": "CO",
+      "title": "Temporada imágenes y sonidos experimentales: saberes, oficios y tecnologías del común",
+      "url": "https://www.idartes.gov.co/es/noticias/la-cinemateca-de-bogota-presenta-la-temporada-imagenes-y-sonidos-experimentales-saberes",
+      "publisher": "Idartes · Cinemateca de Bogotá",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-08-24",
+      "retrievalRefs": [
+        "turn735715976view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "CO-E2-SENSAR",
+      "country": "CO",
+      "title": "SENSAR / TESELAR — Laboratorio de contra-mapeo y visualización, sonificación de datos geográficos",
+      "url": "https://invitaciones.scrd.gov.co/verInvitacion/1168",
+      "publisher": "Secretaría de Cultura, Recreación y Deporte / Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-30",
+      "retrievalRefs": [
+        "turn735715976view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A bounded adult experimental arts laboratory. Technical names do not imply broad uptake or permission to access private systems.",
+      "evidenceSummary": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "CO-E2-ARTSCIENCE",
+      "country": "CO",
+      "title": "Arte, Ciencia y Tecnología",
+      "url": "https://www.idartes.gov.co/es/lineas-estrategicas/arte-ciencia-tecnologia",
+      "publisher": "Idartes",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn502451089view2",
+        "turn301380084view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Living institutional overview mixes 2023–2024 history and ongoing programs; no claim every example occurred in 2026.",
+      "evidenceSummary": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "CO-E2-PLATOHEDRO",
+      "country": "CO",
+      "title": "Platohedro — Buen Vivir, Buen Conocer",
+      "url": "https://platohedro.org/",
+      "publisher": "Platohedro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn512178320view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public program and residency descriptions, retrieval lines 44–86 and 109–183; Medellín community organization.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Provider self-description. Projected counters and testimonials are excluded as outcome evidence.",
+      "evidenceSummary": "The organization describes shared creative facilities, arts residencies and community technology learning.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "CO-E2-BAZAR",
+      "country": "CO",
+      "title": "Programación de espacios — Bazar de la Confianza 2026",
+      "url": "https://www.confiar.coop/bazar-de-la-confianza-medellin/programacion/espacios/",
+      "publisher": "Confiar Cooperativa Financiera / Fundación Confiar",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn512178320view0",
+        "turn511943097view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Unverified health claims in the program are excluded; source proves announced activities and their named community contexts only.",
+      "evidenceSummary": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "candidateConceptsDiscovered": 8
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "CO-E2-0001",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "creative-electronic-tinkering",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Creative electronic tinkering",
+          "description": "Explore artistic ideas by experimenting with electronic objects.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cacharreo electrónico creativo",
+          "description": "Explorar ideas artísticas experimentando con objetos electrónicos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Electronic Design supplies the existing canonical subject for exploratory construction; cacharreo retains the local creative register.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:60040602000000000"
+    },
+    {
+      "candidateId": "CO-E2-0002",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "sounding-object-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sounding-object making",
+          "description": "Build objects whose sounds become creative material.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Construcción de objetos sonoros",
+          "description": "Construir objetos cuyos sonidos se convierten en material creativo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing musical-instrument hacking activity accommodates experimental sound-producing objects; do not mint a second making identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:hack-a-musical-instrument"
+    },
+    {
+      "candidateId": "CO-E2-0003",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "cardboard-screen-props",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Cardboard screen props",
+          "description": "Make simple props and sets for screen projects.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Escenarios y utilería de cartón",
+          "description": "Crear utilería y escenarios sencillos para proyectos audiovisuales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Set Design identity covers constructing screen sets and props; cardboard is a material choice.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:50080705000000000"
+    },
+    {
+      "candidateId": "CO-E2-0004",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "digital-animation-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Digital animation making",
+          "description": "Create animated images in a shared digital workshop.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Creación de animación digital",
+          "description": "Crear imágenes animadas en un taller digital compartido.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18,
+        16
+      ],
+      "usageContext": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Verified animation identity covers the named digital practice; the childhood cohort is kept in evidence scope.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:od:20060402000000000"
+    },
+    {
+      "candidateId": "CO-E2-0005",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "interactive-world-building",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-CREA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Interactive world building",
+          "description": "Design characters and stories for playable digital worlds.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Creación de mundos interactivos",
+          "description": "Diseñar personajes y relatos para mundos digitales interactivos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Workshops document electronic tinkering, sounding objects, 3D/animation and cardboard screen-production objects.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected practices in public program retrieval lines 10–19; separate Bogotá neighborhood cohorts.",
+      "proposedGroupId": "l2:games-hobbies:games-play",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A narrative component of existing game-development participation; retain without another near-duplicate game identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "CO-E2-0006",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "audiovisual-equipment-repair",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "localized": {
+        "en": {
+          "name": "Audiovisual equipment repair",
+          "description": "Repair and reuse equipment for creative audiovisual work.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Reparación de equipos audiovisuales",
+          "description": "Reparar y reutilizar equipos para la creación audiovisual.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        23
+      ],
+      "usageContext": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Electronics > Repair identity covers the material practice; audiovisual sustainability is documented context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:60040605000000000"
+    },
+    {
+      "candidateId": "CO-E2-0007",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "living-community-archives",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "localized": {
+        "en": {
+          "name": "Living community archives",
+          "description": "Keep shared creative knowledge available for reuse and reinterpretation.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Archivos comunitarios vivos",
+          "description": "Mantener saberes creativos compartidos disponibles para reutilizar y reinterpretar.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        20
+      ],
+      "usageContext": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Maintaining a reusable community archive differs from making a single memory artwork or viewing historical archives.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50050200000000000",
+        "oz:od:50070802000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0008",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "low-tech-digital-craft",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "localized": {
+        "en": {
+          "name": "Low-tech digital craft",
+          "description": "Combine handcraft, accessible electronics and open digital tools.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Artesanía digital de baja tecnología",
+          "description": "Combinar artesanía, electrónica accesible y herramientas digitales abiertas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18,
+        23
+      ],
+      "usageContext": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The hybrid material/digital practice is explicitly named and not reducible to separate generic craft or programming categories.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:90030000000000000",
+        "oz:od:60040602000000000",
+        "oz:od:20070000000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0009",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "territorial-and-technical-knowledge-exchange",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-MEDIALAB"
+      ],
+      "localized": {
+        "en": {
+          "name": "Territorial and technical knowledge exchange",
+          "description": "Bring local and technical experience into shared creative work.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Intercambio entre saberes técnicos y territoriales",
+          "description": "Reunir experiencia territorial y técnica en una creación compartida.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24
+      ],
+      "usageContext": "The MediaLab links audiovisual repair, living archives, reciprocal knowledge and low-tech digital craft.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three announced thematic strands, retrieval lines 17–26, for September–December 2026.",
+      "proposedGroupId": "l2:community-causes:community-belonging",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Preserve this locally grounded form of baseline skill-sharing circles, avoiding a second identity for the same reciprocal practice.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "CO-E2-0010",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "critical-countermapping",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Critical counter-mapping",
+          "description": "Create maps that express lived relationships with places.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Contramapeo crítico",
+          "description": "Crear mapas que expresen relaciones vividas con los lugares.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18,
+        20
+      ],
+      "usageContext": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Participatory counter-mapping deliberately questions representational choices; it is more than generic map use or geographic browsing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50040000000000000",
+        "oz:od:50010303000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0011",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "geographic-data-sonification",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Geographic data sonification",
+          "description": "Turn place-based measurements into audible compositions.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Sonificación de datos geográficos",
+          "description": "Convertir mediciones del territorio en composiciones audibles.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific data-to-sound creative method, distinct from recording ambient sound or generic music production.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070506000000000",
+        "oz:od:20060000000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0012",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "sensor-based-urban-exploration",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sensor-based urban exploration",
+          "description": "Observe urban environments through shared sensory measurements.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Exploración urbana con sensores",
+          "description": "Observar entornos urbanos mediante mediciones sensoriales compartidas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        13,
+        18
+      ],
+      "usageContext": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "proposedGroupId": "l2:technology:devices-emerging-tech",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Retain the documented field method within counter-mapping and baseline citizen science instead of splitting each sensor into a topic.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "CO-E2-0013",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "community-data-autonomy",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-SENSAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Community data autonomy",
+          "description": "Discuss how communities collect and represent their own information.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Autonomía comunitaria sobre los datos",
+          "description": "Conversar sobre cómo las comunidades recopilan y representan sus datos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        10,
+        20
+      ],
+      "usageContext": "Participants develop alternative maps and visual or sonic representations from locally gathered sensor data.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public laboratory description, aims and methods, retrieval lines 43–114; October–November 2026 Bogotá program.",
+      "proposedGroupId": "l2:learning-ideas:philosophy-big-questions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Control over local measurement and representation is the explicit participatory question, beyond general digital literacy.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:20070801000000000",
+        "oz:od:75070300000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0014",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "media-archaeology-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Media archaeology dialogue",
+          "description": "Explore the histories and assumptions embedded in media technologies.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Diálogos de arqueología de los medios",
+          "description": "Explorar historias y supuestos presentes en las tecnologías mediáticas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        16
+      ],
+      "usageContext": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "proposedGroupId": "l2:learning-ideas:philosophy-big-questions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "This critical history-of-media practice is not equivalent to learning to use software or a generic museum visit.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0015",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "ancestral-knowledge-and-technology-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Ancestral knowledge and technology dialogue",
+          "description": "Discuss technology through different inherited systems of knowledge.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Diálogos entre ancestralidad y tecnología",
+          "description": "Conversar sobre tecnología desde distintos saberes heredados.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        10,
+        24
+      ],
+      "usageContext": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "proposedGroupId": "l2:learning-ideas:philosophy-big-questions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The source identifies the relation between knowledge traditions and technology as a substantive inquiry, without endorsing medical claims.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:60110600000000000",
+        "oz:od:60110401000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0016",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "fulldome-audiovisual-art",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fulldome audiovisual art",
+          "description": "Explore immersive sound and images in a dome format.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Arte audiovisual para domo",
+          "description": "Explorar sonido e imágenes inmersivas en formato de domo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A spatial production and exhibition format distinct from ordinary video art or a two-dimensional screen.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50011010006000000",
+        "oz:od:20060411000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0017",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "mixed-reality-art-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Mixed-reality art making",
+          "description": "Experiment artistically with virtual and physical environments together.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Creación artística con realidades mixtas",
+          "description": "Experimentar artísticamente con entornos virtuales y físicos combinados.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18
+      ],
+      "usageContext": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The documented creative use of mixed realities is broader than virtual-reality viewing and distinct from a social VR outing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:20060411000000000",
+        "oz:od:50011010006000000",
+        "oz:activity:try-virtual-reality-together"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0018",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "internet-radio-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-ARTSCIENCE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet radio making",
+          "description": "Produce audio programs for online listening.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Creación de radio por internet",
+          "description": "Producir programas sonoros para escuchar en internet.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        18
+      ],
+      "usageContext": "The institutional arts network documents experimental radio, immersive visual formats and critical discussion of technology.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected program descriptions: media archaeology, online radio, fulldome and mixed-reality arts; retrieval lines 28–51 and 90–116.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Exact existing radio-program production identity; online distribution is a contextual expression shared with Mexico.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:making-radio-programs"
+    },
+    {
+      "candidateId": "CO-E2-0019",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "community-makerspace-participation",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-PLATOHEDRO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Community makerspace participation",
+          "description": "Share tools and space while developing creative projects.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Participación en laboratorios creativos comunitarios",
+          "description": "Compartir herramientas y espacios al desarrollar proyectos creativos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        18,
+        1
+      ],
+      "usageContext": "The organization describes shared creative facilities, arts residencies and community technology learning.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public program and residency descriptions, retrieval lines 44–86 and 109–183; Medellín community organization.",
+      "proposedGroupId": "l2:community-causes:community-belonging",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Share a Workshop activity covers shared making space and tools; community access is the documented local context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:share-a-workshop"
+    },
+    {
+      "candidateId": "CO-E2-0020",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "community-art-residencies",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-PLATOHEDRO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Community art residencies",
+          "description": "Develop art while exchanging knowledge with a host community.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Residencias artísticas en comunidad",
+          "description": "Desarrollar arte intercambiando saberes con una comunidad anfitriona.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        22
+      ],
+      "usageContext": "The organization describes shared creative facilities, arts residencies and community technology learning.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public program and residency descriptions, retrieval lines 44–86 and 109–183; Medellín community organization.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A sustained hosted creative exchange differs from an ordinary travel outing or a one-day arts workshop.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:activity:share-a-workshop",
+        "oz:od:50010000000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0021",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "creative-research-residencies",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-PLATOHEDRO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Creative research residencies",
+          "description": "Investigate artistic practices through situated exchange.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Residencias de investigación creativa",
+          "description": "Investigar prácticas artísticas mediante intercambios situados.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "The organization describes shared creative facilities, arts residencies and community technology learning.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public program and residency descriptions, retrieval lines 44–86 and 109–183; Medellín community organization.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A documented research-oriented variation of community residency; retain context without duplicating the hosted-exchange identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "CO-E2-0022",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "food-heritage-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Food heritage dialogue",
+          "description": "Discuss the shared histories behind familiar dishes.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Conversaciones sobre patrimonio alimentario",
+          "description": "Conversar sobre las historias compartidas detrás de los platos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        12,
+        24
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:food-drink:cooking-food",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Discussion of culinary ownership and transmission is a social practice beyond cooking a recipe.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:70040000000000000",
+        "oz:activity:share-a-cultural-tradition"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0023",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "food-scrap-seasoning-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Food-scrap seasoning making",
+          "description": "Turn suitable kitchen leftovers into creative seasonings.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Condimentos con aprovechamiento de sobrantes",
+          "description": "Transformar sobrantes adecuados de cocina en condimentos creativos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        12,
+        23
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:food-drink:cooking-food",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A concrete food-reuse craft documented at a community event; no health or food-safety outcome is inferred.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:70040700000000000",
+        "oz:activity:try-a-zero-waste-week"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0024",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "fermented-food-tasting",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fermented-food tasting",
+          "description": "Taste fermented foods and exchange observations.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cata de fermentos",
+          "description": "Probar alimentos fermentados e intercambiar impresiones.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        12,
+        1
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:food-drink:dining-drinks",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Tasting and discussion differ from the verified ferment-something production activity; source health assertions are excluded.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:activity:ferment-something",
+        "oz:od:70040000000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0025",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "seed-and-cutting-exchange",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Seed and cutting exchange",
+          "description": "Exchange plant material and cultivation knowledge.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Trueque de semillas y esquejes",
+          "description": "Intercambiar material vegetal y conocimientos de cultivo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        20,
+        23,
+        24
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:home-living:garden-daily-living",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Exact barter identity covers the documented reciprocal seed/cutting exchange; farming context remains explicit.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:barter-exchange"
+    },
+    {
+      "candidateId": "CO-E2-0026",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "plant-based-art-pigments",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Plant-based art pigments",
+          "description": "Explore art materials made with botanical color.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Tintas botánicas",
+          "description": "Explorar materiales artísticos realizados con colores botánicos.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Same proposed pigment-making semantic identity as Mexico; a separate local contribution supported by the Rionegro workshop.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50011004000000000",
+        "oz:od:50010700000000000",
+        "oz:od:90030000000000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0027",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "anti-stigma-sticker-art",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Anti-stigma sticker art",
+          "description": "Create images challenging stereotypes about young neighborhoods.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Stickers contra el estigma barrial",
+          "description": "Crear imágenes que cuestionen estereotipos sobre jóvenes y barrios.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18,
+        20
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified Graphic Design identity supports this civic image-making application; neighborhood anti-stigma intent remains source context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:50010303000000000"
+    },
+    {
+      "candidateId": "CO-E2-0028",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "rural-youth-solidarity-economies",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Rural youth solidarity economies",
+          "description": "Explore community economic projects across rural territories.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Economías solidarias de juventudes rurales",
+          "description": "Explorar proyectos económicos comunitarios entre territorios rurales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        20,
+        24
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:work-money:business-enterprise",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The documented Northern Cauca youth exchange concerns collective territorial economies, beyond individual entrepreneurship.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:60110100000000000",
+        "oz:od:75010601001000000"
+      ]
+    },
+    {
+      "candidateId": "CO-E2-0029",
+      "country": "CO",
+      "nativeLocale": "es",
+      "semanticKey": "gender-inclusive-nail-art-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "CO-E2-BAZAR"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gender-inclusive nail-art dialogue",
+          "description": "Share nail painting and conversation about gender expectations.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Uñas de colores y diálogo de género",
+          "description": "Compartir pintura de uñas y conversación sobre expectativas de género.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        11,
+        20
+      ],
+      "usageContext": "Community groups host food, exchange, neighborhood-image, rural-economy and gender conversations.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "CO"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Eight selected distinctive practices from public Medellín event program, retrieval lines 210–385; not an exhaustive program copy.",
+      "proposedGroupId": "l2:community-causes:causes-public-life",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Keep this distinctive community expression of gender dialogue; do not mint an identity for every facilitation material.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "sourcesIdentified": 6,
+    "sourcesExamined": 6,
+    "candidates": 29,
+    "dimensionsWithContributions": [
+      1,
+      3,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      20,
+      22,
+      23,
+      24
+    ],
+    "baselineContributions": 101,
+    "combinedContributions": 130,
+    "gapTo500": 370,
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "Bounded verified expansion, with actual source and cultural scope retained. No claim of source exhaustion or national representativeness.",
+    "unexaminedMaterial": [
+      "Current expansion is concentrated in Bogotá and Medellín; coastal and rural contemporary microcultures need further independent primary sources.",
+      "The adolescent digital-behavior paper DOI 10.4995/reinad.2025.19466 could not be opened and contributes no counted concepts."
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not a production quota."
+  }
+}

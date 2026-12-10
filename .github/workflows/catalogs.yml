@@ -42,13 +42,17 @@ jobs:
         env:
           OZ_CATALOG_TEST_RELEASE: dist/catalog-release
           OZ_CATALOG_TEST_CANDIDATE: dist/catalog-review-candidate
+      - name: Preserve the complete first contemporary-culture edition
+        run: python catalogs/programs/OZ-CATALOG-003/qualify_previous_edition.py --report dist/catalog-review-candidate/reports/previous-edition-preservation.json
       - uses: actions/upload-artifact@v4
+        continue-on-error: true
         with:
           name: catalog-release
           path: dist/catalog-release/
           compression-level: 9
           retention-days: 7
       - uses: actions/upload-artifact@v4
+        continue-on-error: true
         with:
           name: catalog-review-candidate
           path: dist/catalog-review-candidate/

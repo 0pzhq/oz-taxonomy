@@ -16,8 +16,8 @@
     "en",
     "pt-br"
   ],
-  "release": "OZ-CATALOG-003-BR-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-BR-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -889,6 +889,224 @@
       "examinedUnitType": null,
       "candidateConceptsDiscovered": 4,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "BR-E2-AMIGURUMI",
+      "country": "BR",
+      "title": "Amigurumi – Trocas de experiências",
+      "url": "https://www.sescsp.org.br/programacao/amigurumi-trocas-de-experiencias/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete public course description retrieved in indexed primary-page extract; Santo Amaro, 4–25 August 2026.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Indexed source text examined; direct open failed. Documents this local offering only.",
+      "evidenceSummary": "A shared workshop teaches three-dimensional crochet figures.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-ORIXA",
+      "country": "BR",
+      "title": "Pontos com Asè: Orixá de crochê",
+      "url": "https://www.sescsp.org.br/programacao/pontos-com-ase-orixa-de-croche/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete public course description in indexed primary-page extract; Campinas, 8–17 December 2026, age 14+.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Partial future schedule; no attendance or participants’ religious identity inferred. Direct open failed.",
+      "evidenceSummary": "Participants use amigurumi to portray Orixás through crafted figures.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-CITYTEXTURE",
+      "country": "BR",
+      "title": "A cidade: paisagem e textura",
+      "url": "https://www.sescsp.org.br/programacao/a-cidade-paisagem-e-textura/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn939370435search0",
+        "turn939370435search1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Indexed public description of Pompeia workshop; selected urban-image and collaborative methods only.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Direct open failed; selected source extract examined, not a complete inventory.",
+      "evidenceSummary": "The workshop uses urban texture rubbings, collective surrealist drawing and handmade image reproduction.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "BR-E2-FITOTIPIA",
+      "country": "BR",
+      "title": "Fitotipia: impressões sobre folhas",
+      "url": "https://www.casaguilhermedealmeida.org.br/programacao/ver-programacao.php?iddata=6109&idprogramacao=1758",
+      "publisher": "Casa Guilherme de Almeida",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search3"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete indexed primary workshop description; 19 September 2026, São Paulo museum garden.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "A group creates photographic images on leaves; instructor biography is excluded from current participation evidence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-UFRB-FUTURE",
+      "country": "BR",
+      "title": "UFRB celebra Novembro Negro com Fórum 2026 sobre ancestralidade e afrofuturismo",
+      "url": "https://ufrb.edu.br/portal/noticias/ufrb-celebra-novembro-negro-com-forum-2026-sobre-ancestralidade-e-afrofuturismo/",
+      "publisher": "Universidade Federal do Recôncavo da Bahia",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-03",
+      "retrievalRefs": [
+        "turn939370435view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Article and selected November 2026 campus program; racial/gender equity, Afrofuturism and representation discussions.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The university convenes public learning around Black futures, ancestry and representation.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "BR-E2-UFRB-PROGRAM",
+      "country": "BR",
+      "title": "20º Fórum Pró-Igualdade Racial e Inclusão Social no Recôncavo — programação CAHL",
+      "url": "https://www1.ufrb.edu.br/gestaopublica/images/phocadownload/programacao.pdf",
+      "publisher": "Universidade Federal do Recôncavo da Bahia",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn939370435view1",
+        "turn212443649view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Women’s percussion workshop explicitly limited to women; no medical outcomes drawn from other program entries.",
+      "evidenceSummary": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "BR-E2-MARACATU",
+      "country": "BR",
+      "title": "Maracatu Infantil de Baque Solto Sonho de Criança inicia projeto de salvaguarda do patrimônio imaterial",
+      "url": "https://www.cultura.pe.gov.br/canal/funcultura/maracatu-infantil-de-baque-solto-sonho-de-crianca-inicia-projeto-de-salvaguarda-do-patrimonio-imaterial/",
+      "publisher": "Secretaria de Cultura de Pernambuco / Fundarpe",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-11-25",
+      "retrievalRefs": [
+        "turn347409111view4"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A specific intergenerational project with child/adolescent performers; no adult or national prevalence inferred.",
+      "evidenceSummary": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "BR-E2-CINEICLUBE",
+      "country": "BR",
+      "title": "Práticas Cineclubistas na Escola das Infâncias e Juventudes — CINEICLUBE",
+      "url": "https://www.gov.br/secom/pt-br/assuntos/educacao-midiatica/mapa/todas-as-fichas/cineiclube",
+      "publisher": "Secretaria de Comunicação Social / UFRN",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-01",
+      "retrievalRefs": [
+        "turn212443649view2"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public project profile, retrieval lines 213–216 and technical identification; Natal school/university outreach.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Institutional self-report about one continuing youth project, not a national survey.",
+      "evidenceSummary": "Students organize screenings, discuss media critically and produce short films.",
+      "candidateConceptsDiscovered": 3
     }
   ],
   "items": [
@@ -4025,23 +4243,30 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "BR-TIKTOK26"
+        "BR-TIKTOK26",
+        "BR-E2-AMIGURUMI"
       ],
       "localized": {
         "en": {
           "name": "Crochet",
           "description": "Make pieces and exchange crafting techniques.",
-          "aliases": [],
+          "aliases": [
+            "Amigurumi making"
+          ],
           "searchKeywords": [
-            "Crochet"
+            "Crochet",
+            "Amigurumi making"
           ]
         },
         "pt-br": {
           "name": "Crochê",
           "description": "Fazer peças e trocar técnicas manuais.",
-          "aliases": [],
+          "aliases": [
+            "Criação de amigurumis"
+          ],
           "searchKeywords": [
-            "Crochê"
+            "Crochê",
+            "Criação de amigurumis"
           ]
         }
       },
@@ -4466,27 +4691,842 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "BR-BAHIA26"
+        "BR-BAHIA26",
+        "BR-E2-MARACATU"
       ],
       "localized": {
         "en": {
           "name": "Share a Cultural Tradition",
           "description": "Bring collective creations into public gatherings.",
           "aliases": [
-            "Community arts processions"
+            "Community arts processions",
+            "Intergenerational cultural apprenticeship"
           ],
           "searchKeywords": [
-            "Community arts processions"
+            "Community arts processions",
+            "Intergenerational cultural apprenticeship"
           ]
         },
         "pt-br": {
           "name": "Compartilhar uma tradição cultural",
           "description": "Levar criações coletivas para um encontro na rua.",
           "aliases": [
-            "Cortejo artístico"
+            "Cortejo artístico",
+            "Aprendizagem entre mestres e brincantes"
           ],
           "searchKeywords": [
-            "Cortejo artístico"
+            "Cortejo artístico",
+            "Aprendizagem entre mestres e brincantes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:urban-frottage",
+      "type": "A",
+      "englishName": "Urban frottage",
+      "canonicalDefinition": "Collect impressions of city surfaces through texture rubbings.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000",
+        "oz:od:50010904000000000"
+      ],
+      "mappingReason": "Frottage is a specific observational printmaking method, not a synonym for graffiti or urban photography.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Urban frottage",
+          "description": "Collect impressions of city surfaces through texture rubbings.",
+          "aliases": [],
+          "searchKeywords": [
+            "Urban frottage"
+          ]
+        },
+        "pt-br": {
+          "name": "Decalque de texturas urbanas",
+          "description": "Registrar superfícies da cidade por meio de decalques de textura.",
+          "aliases": [],
+          "searchKeywords": [
+            "Decalque de texturas urbanas"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:collective-exquisite-corpse",
+      "type": "A",
+      "englishName": "Collective exquisite corpse",
+      "canonicalDefinition": "Build unpredictable images together through a shared surrealist game.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010204002000000",
+        "oz:od:50011004000000000",
+        "oz:activity:tell-a-story-one-line-at-a-time"
+      ],
+      "mappingReason": "The structured collaborative drawing game is distinct from general drawing and source-supported as a method.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Collective exquisite corpse",
+          "description": "Build unpredictable images together through a shared surrealist game.",
+          "aliases": [],
+          "searchKeywords": [
+            "Collective exquisite corpse"
+          ]
+        },
+        "pt-br": {
+          "name": "Cadáver esquisito coletivo",
+          "description": "Criar imagens inesperadas em conjunto com um jogo surrealista.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cadáver esquisito coletivo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:handmade-stamp-printing",
+      "type": "A",
+      "englishName": "Handmade stamp printing",
+      "canonicalDefinition": "Create handmade stamps and use them in visual compositions.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010303000000000",
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "A repeatable handmade stamping process differs from the already represented street-poster product.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Handmade stamp printing",
+          "description": "Create handmade stamps and use them in visual compositions.",
+          "aliases": [],
+          "searchKeywords": [
+            "Handmade stamp printing"
+          ]
+        },
+        "pt-br": {
+          "name": "Impressão com carimbos artesanais",
+          "description": "Criar carimbos artesanais e usá-los em composições visuais.",
+          "aliases": [],
+          "searchKeywords": [
+            "Impressão com carimbos artesanais"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:chlorophyll-printing",
+      "type": "A",
+      "englishName": "Chlorophyll printing",
+      "canonicalDefinition": "Making photographic images directly on plant leaves through exposure to light.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "mappingReason": "The Brazilian fitotipia practice matches the leaf-image process proposed as chlorophyll-printing in Mexico; central governance should share that identity. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-FITOTIPIA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Chlorophyll printing",
+          "description": "Explore photographic images formed on plant leaves.",
+          "aliases": [],
+          "searchKeywords": [
+            "Chlorophyll printing"
+          ]
+        },
+        "pt-br": {
+          "name": "Fitotipia",
+          "description": "Explorar imagens fotográficas formadas sobre folhas vegetais.",
+          "aliases": [],
+          "searchKeywords": [
+            "Fitotipia"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:afrofuturism-dialogue",
+      "type": "A",
+      "englishName": "Afrofuturism dialogue",
+      "canonicalDefinition": "Discuss Black futures through imagination, ancestry and contemporary culture.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:philosophy-big-questions",
+      "existingIdsReviewed": [
+        "oz:od:75010207000000000",
+        "oz:od:60110603000000000"
+      ],
+      "mappingReason": "Afrofuturism is a distinct cultural and intellectual focus, not equivalent to generic sociology or futurism.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Philosophy & Big Questions",
+      "localized": {
+        "en": {
+          "name": "Afrofuturism dialogue",
+          "description": "Discuss Black futures through imagination, ancestry and contemporary culture.",
+          "aliases": [],
+          "searchKeywords": [
+            "Afrofuturism dialogue"
+          ]
+        },
+        "pt-br": {
+          "name": "Diálogos sobre afrofuturismo",
+          "description": "Conversar sobre futuros negros a partir da imaginação, ancestralidade e cultura contemporânea.",
+          "aliases": [],
+          "searchKeywords": [
+            "Diálogos sobre afrofuturismo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:racial-and-gender-equity-learning",
+      "type": "A",
+      "englishName": "Racial and gender equity learning",
+      "canonicalDefinition": "Explore how race and gender shape shared institutional life.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ],
+      "mappingReason": "A documented intersectional educational practice is more specific than the broad civil-rights or feminism subjects.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "localized": {
+        "en": {
+          "name": "Racial and gender equity learning",
+          "description": "Explore how race and gender shape shared institutional life.",
+          "aliases": [],
+          "searchKeywords": [
+            "Racial and gender equity learning"
+          ]
+        },
+        "pt-br": {
+          "name": "Aprendizagem sobre equidade racial e de gênero",
+          "description": "Explorar como raça e gênero atravessam a vida institucional compartilhada.",
+          "aliases": [],
+          "searchKeywords": [
+            "Aprendizagem sobre equidade racial e de gênero"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:black-media-representation",
+      "type": "A",
+      "englishName": "Black media representation",
+      "canonicalDefinition": "Discuss Black visibility and narrative choices in communication.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:60110401000000000",
+        "oz:od:75070300000000000"
+      ],
+      "mappingReason": "Representation is the substantive cultural question; broader media literacy does not capture its full subject.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE",
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Black media representation",
+          "description": "Discuss Black visibility and narrative choices in communication.",
+          "aliases": [],
+          "searchKeywords": [
+            "Black media representation"
+          ]
+        },
+        "pt-br": {
+          "name": "Representatividade negra na comunicação",
+          "description": "Debater a presença negra e escolhas narrativas na comunicação.",
+          "aliases": [],
+          "searchKeywords": [
+            "Representatividade negra na comunicação"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:samba-reggae-practice",
+      "type": "A",
+      "englishName": "Samba-reggae practice",
+      "canonicalDefinition": "Learn samba-reggae rhythms in a shared percussion setting.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202005000000",
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "The source concerns Bahia-linked samba-reggae percussion; the MASTER ballroom Samba identity is not equivalent.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Samba-reggae practice",
+          "description": "Learn samba-reggae rhythms in a shared percussion setting.",
+          "aliases": [],
+          "searchKeywords": [
+            "Samba-reggae practice"
+          ]
+        },
+        "pt-br": {
+          "name": "Vivências de samba-reggae",
+          "description": "Aprender ritmos de samba-reggae em uma vivência coletiva de percussão.",
+          "aliases": [],
+          "searchKeywords": [
+            "Vivências de samba-reggae"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:escrevivencia-writing",
+      "type": "A",
+      "englishName": "Escrevivência writing",
+      "canonicalDefinition": "Write from lived experience while connecting personal and collective memory.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50070507000000000"
+      ],
+      "mappingReason": "The named culturally grounded writing practice warrants semantic review beyond a literal synonym for creative writing; the source is a Black women’s workshop.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Escrevivência writing",
+          "description": "Write from lived experience while connecting personal and collective memory.",
+          "aliases": [],
+          "searchKeywords": [
+            "Escrevivência writing"
+          ]
+        },
+        "pt-br": {
+          "name": "Escrevivências",
+          "description": "Escrever a partir da experiência vivida, ligando memória pessoal e coletiva.",
+          "aliases": [],
+          "searchKeywords": [
+            "Escrevivências"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:shared-screen-viewing",
+      "type": "I",
+      "englishName": "Watching films and series together",
+      "canonicalDefinition": "Watching films or television episodes with others in a shared social session, including cinema outings, community screenings and home viewing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060000000000000",
+        "oz:od:40100000000000000",
+        "oz:activity:watch-a-terrible-movie"
+      ],
+      "mappingReason": "Shared viewing has one common identity across regional screening and series-night contexts. Current Movies and Television are broad interests, while Watch a Terrible Movie imposes a specific film judgment; earlier group-screening actions are retired and cannot be reused as selectable Topics.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Watching films and series together",
+          "description": "Watch and discuss films within a Black cinema program.",
+          "aliases": [
+            "Black cinema gatherings"
+          ],
+          "searchKeywords": [
+            "Black cinema gatherings"
+          ]
+        },
+        "pt-br": {
+          "name": "Encontros de cinema negro",
+          "description": "Assistir e conversar sobre filmes em uma programação de cinema negro.",
+          "aliases": [],
+          "searchKeywords": [
+            "Encontros de cinema negro"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anti-racist-education-dialogue",
+      "type": "A",
+      "englishName": "Anti-racist education dialogue",
+      "canonicalDefinition": "Exchange ideas about anti-racist education and new technologies.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:causes-public-life",
+      "existingIdsReviewed": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ],
+      "mappingReason": "This public educational practice addresses racism specifically and is not an alias of all civil-rights participation.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Causes & Public Life",
+      "localized": {
+        "en": {
+          "name": "Anti-racist education dialogue",
+          "description": "Exchange ideas about anti-racist education and new technologies.",
+          "aliases": [],
+          "searchKeywords": [
+            "Anti-racist education dialogue"
+          ]
+        },
+        "pt-br": {
+          "name": "Diálogos de educação antirracista",
+          "description": "Trocar ideias sobre educação antirracista e novas tecnologias.",
+          "aliases": [],
+          "searchKeywords": [
+            "Diálogos de educação antirracista"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:maracatu-baque-solto",
+      "type": "A",
+      "englishName": "Maracatu de baque solto",
+      "canonicalDefinition": "Share the rhythms, performance and collective life of maracatu rural.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:50080204000000000"
+      ],
+      "mappingReason": "Maracatu de baque solto is a specific Pernambuco tradition; generic percussion cannot preserve its cultural scope.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Maracatu de baque solto",
+          "description": "Share the rhythms, performance and collective life of maracatu rural.",
+          "aliases": [],
+          "searchKeywords": [
+            "Maracatu de baque solto"
+          ]
+        },
+        "pt-br": {
+          "name": "Maracatu de baque solto",
+          "description": "Compartilhar ritmos, apresentações e convivência do maracatu rural.",
+          "aliases": [],
+          "searchKeywords": [
+            "Maracatu de baque solto"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:maracatu-costume-restoration",
+      "type": "A",
+      "englishName": "Maracatu costume restoration",
+      "canonicalDefinition": "Restore performance garments with local craft knowledge.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030710000000000",
+        "oz:od:70080800000000000"
+      ],
+      "mappingReason": "The documented restoration practice sustains ceremonial performance objects; generic sewing omits the conservation function.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Maracatu costume restoration",
+          "description": "Restore performance garments with local craft knowledge.",
+          "aliases": [],
+          "searchKeywords": [
+            "Maracatu costume restoration"
+          ]
+        },
+        "pt-br": {
+          "name": "Restauro de indumentárias de maracatu",
+          "description": "Restaurar indumentárias de apresentação com saberes artesanais locais.",
+          "aliases": [],
+          "searchKeywords": [
+            "Restauro de indumentárias de maracatu"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:film-conversation",
+      "type": "I",
+      "englishName": "Film discussion",
+      "canonicalDefinition": "Discussing films and exchanging interpretations with other viewers, whether in a recurring club or an informal conversation.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40060000000000000",
+        "oz:activity:watch-a-terrible-movie"
+      ],
+      "mappingReason": "Source-backed film discussion describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Film discussion",
+          "description": "Organize film screenings and discussion with fellow students.",
+          "aliases": [
+            "Student-led cineclubs"
+          ],
+          "searchKeywords": [
+            "Student-led cineclubs"
+          ]
+        },
+        "pt-br": {
+          "name": "Cineclubes organizados por estudantes",
+          "description": "Organizar sessões de cinema e conversas com outros estudantes.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cineclubes organizados por estudantes"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:media-literacy-community",
+      "type": "I",
+      "englishName": "Media literacy community",
+      "canonicalDefinition": "Media literacy community: Examine news, claims and online content together.",
+      "categoryId": "oz:l1:mainstream:technology",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20070000000000000",
+        "oz:activity:build-an-app-together"
+      ],
+      "mappingReason": "Source-backed media literacy community describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "localized": {
+        "en": {
+          "name": "Media literacy community",
+          "description": "Explore together how audiovisual messages are made and interpreted.",
+          "aliases": [],
+          "searchKeywords": [
+            "Media literacy community"
+          ]
+        },
+        "pt-br": {
+          "name": "Comunidade de educação midiática",
+          "description": "Investigar em grupo como mensagens audiovisuais são produzidas e interpretadas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Comunidade de educação midiática"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:make-a-short-film",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Make a Short Film — Arts & Culture → Film, Books & Stories → Make a Short Film",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-short-film"
+      ],
+      "mappingReason": "The verified short-film-making activity covers the documented collective youth production without a new national duplicate.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Make a Short Film",
+          "description": "Develop a short film with a group of fellow makers.",
+          "aliases": [
+            "Collaborative short filmmaking"
+          ],
+          "searchKeywords": [
+            "Collaborative short filmmaking"
+          ]
+        },
+        "pt-br": {
+          "name": "Fazer um curta-metragem",
+          "description": "Desenvolver um curta-metragem com um grupo de criadores.",
+          "aliases": [
+            "Criação coletiva de curtas-metragens"
+          ],
+          "searchKeywords": [
+            "Criação coletiva de curtas-metragens"
           ]
         }
       },

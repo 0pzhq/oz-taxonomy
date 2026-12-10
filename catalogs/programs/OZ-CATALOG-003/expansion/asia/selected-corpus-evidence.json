@@ -1,0 +1,441 @@
+{
+  "schema": "oz.catalog003.selected-corpus-evidence.v1",
+  "sourceId": "KR-E2-KNO-SELECTED",
+  "repository": "KorNEO/KNO",
+  "commit": "5c16989d1f7088e2437301e612afed4328a0d0e0",
+  "note": "Only selected factual record metadata. Definitions were inspected but are not copied. Frequencies refer to the research corpus and must never be treated as population popularity. Metadata parsing alone is not source examination.",
+  "records": [
+    {
+      "id": 63,
+      "term": "교토화법",
+      "firstCorpusOccurrence": "2025.11.07.",
+      "corpusFrequency": 200,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "교토 화법"
+    },
+    {
+      "id": 74,
+      "term": "그래놀라코어",
+      "firstCorpusOccurrence": "2025.11.16.",
+      "corpusFrequency": 1,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "그래놀라코어"
+    },
+    {
+      "id": 107,
+      "term": "나작스",
+      "firstCorpusOccurrence": "2025.12.05.",
+      "corpusFrequency": 57,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "나작스"
+    },
+    {
+      "id": 149,
+      "term": "누세미아",
+      "firstCorpusOccurrence": "2025.08.07.",
+      "corpusFrequency": 13,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "누세미아"
+    },
+    {
+      "id": 190,
+      "term": "도비짤",
+      "firstCorpusOccurrence": "2024.12.05.",
+      "corpusFrequency": 15,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "도비 짤"
+    },
+    {
+      "id": 194,
+      "term": "독파민",
+      "firstCorpusOccurrence": "2024.08.20.",
+      "corpusFrequency": 162,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "독파민"
+    },
+    {
+      "id": 196,
+      "term": "돌판문화",
+      "firstCorpusOccurrence": "2024.08.03.",
+      "corpusFrequency": 139,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "돌판 문화"
+    },
+    {
+      "id": 200,
+      "term": "두바이쫀득쿠키",
+      "firstCorpusOccurrence": "2025.10.27.",
+      "corpusFrequency": 512,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "두바이-쫀득쿠키"
+    },
+    {
+      "id": 224,
+      "term": "랜선강아지",
+      "firstCorpusOccurrence": "2025.10.22.",
+      "corpusFrequency": 13,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "랜선 강아지"
+    },
+    {
+      "id": 236,
+      "term": "레이지베이트",
+      "firstCorpusOccurrence": "2025.12.01.",
+      "corpusFrequency": 58,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "레이지^베이트"
+    },
+    {
+      "id": 240,
+      "term": "로맨타시",
+      "firstCorpusOccurrence": "2024.12.02.",
+      "corpusFrequency": 19,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "로맨타시"
+    },
+    {
+      "id": 244,
+      "term": "룩스맥싱",
+      "firstCorpusOccurrence": "2024.11.01.",
+      "corpusFrequency": 35,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "룩스 맥싱"
+    },
+    {
+      "id": 249,
+      "term": "릴스툰",
+      "firstCorpusOccurrence": "2024.11.12.",
+      "corpusFrequency": 45,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "릴스 툰"
+    },
+    {
+      "id": 287,
+      "term": "밈친자",
+      "firstCorpusOccurrence": "2025.02.06.",
+      "corpusFrequency": 20,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "밈친자"
+    },
+    {
+      "id": 294,
+      "term": "밖탠딩",
+      "firstCorpusOccurrence": "2025.10.22.",
+      "corpusFrequency": 21,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "밖탠딩"
+    },
+    {
+      "id": 353,
+      "term": "브레인롯",
+      "firstCorpusOccurrence": "2024.11.26.",
+      "corpusFrequency": 23814,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "브레인롯"
+    },
+    {
+      "id": 374,
+      "term": "빵부빵조",
+      "firstCorpusOccurrence": "2025.05.09.",
+      "corpusFrequency": 13,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "빵부-빵조"
+    },
+    {
+      "id": 378,
+      "term": "삐끼삐끼댄스",
+      "firstCorpusOccurrence": "2024.08.08.",
+      "corpusFrequency": 328,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "삐끼삐끼 댄스"
+    },
+    {
+      "id": 410,
+      "term": "선번메이크업",
+      "firstCorpusOccurrence": "2025.03.27.",
+      "corpusFrequency": 13,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "선번^메이크업"
+    },
+    {
+      "id": 439,
+      "term": "쇠크노",
+      "firstCorpusOccurrence": "2024.10.20.",
+      "corpusFrequency": 59,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "쇠크노"
+    },
+    {
+      "id": 443,
+      "term": "수건케이크",
+      "firstCorpusOccurrence": "2024.11.07.",
+      "corpusFrequency": 974,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "수건-케이크"
+    },
+    {
+      "id": 454,
+      "term": "술스라이팅",
+      "firstCorpusOccurrence": "2025.06.10.",
+      "corpusFrequency": 30,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "술스라이팅"
+    },
+    {
+      "id": 465,
+      "term": "스칸트",
+      "firstCorpusOccurrence": "2025.02.20.",
+      "corpusFrequency": 72,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "스칸트"
+    },
+    {
+      "id": 469,
+      "term": "스텔스페미니즘",
+      "firstCorpusOccurrence": "2025.04.24.",
+      "corpusFrequency": 16,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "스텔스^페미니즘"
+    },
+    {
+      "id": 512,
+      "term": "에겐남",
+      "firstCorpusOccurrence": "2025.03.24.",
+      "corpusFrequency": 8162,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "에겐-남"
+    },
+    {
+      "id": 513,
+      "term": "에겐녀",
+      "firstCorpusOccurrence": "2025.03.24.",
+      "corpusFrequency": 2114,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "에겐-녀"
+    },
+    {
+      "id": 521,
+      "term": "에이아이먹방",
+      "firstCorpusOccurrence": "2025.07.25.",
+      "corpusFrequency": 40,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "에이아이 먹방"
+    },
+    {
+      "id": 529,
+      "term": "에이아이크리틱",
+      "firstCorpusOccurrence": "2024.08.28.",
+      "corpusFrequency": 18,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "에이아이 크리틱"
+    },
+    {
+      "id": 547,
+      "term": "역플러팅",
+      "firstCorpusOccurrence": "2024.09.05.",
+      "corpusFrequency": 34,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "역-플러팅"
+    },
+    {
+      "id": 552,
+      "term": "오라파밍",
+      "firstCorpusOccurrence": "2025.07.18.",
+      "corpusFrequency": 12,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "오라 파밍"
+    },
+    {
+      "id": 559,
+      "term": "오피스피터팬",
+      "firstCorpusOccurrence": "2025.04.03.",
+      "corpusFrequency": 10,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "오피스 피터 팬"
+    },
+    {
+      "id": 568,
+      "term": "옴니패션",
+      "firstCorpusOccurrence": "2025.04.16.",
+      "corpusFrequency": 41,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "옴니^패션"
+    },
+    {
+      "id": 601,
+      "term": "이밍아웃",
+      "firstCorpusOccurrence": "2025.05.03.",
+      "corpusFrequency": 2,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "이밍아웃"
+    },
+    {
+      "id": 626,
+      "term": "잼얘",
+      "firstCorpusOccurrence": "2024.08.10.",
+      "corpusFrequency": 616,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "잼얘"
+    },
+    {
+      "id": 640,
+      "term": "젠지스테어",
+      "firstCorpusOccurrence": "2025.08.25.",
+      "corpusFrequency": 337,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "젠지 스테어"
+    },
+    {
+      "id": 643,
+      "term": "좀아포",
+      "firstCorpusOccurrence": "2024.11.28.",
+      "corpusFrequency": 324,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "좀아포"
+    },
+    {
+      "id": 652,
+      "term": "중고신입전략",
+      "firstCorpusOccurrence": "2025.02.28.",
+      "corpusFrequency": 35,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "중고 신입 전략"
+    },
+    {
+      "id": 660,
+      "term": "직관승요",
+      "firstCorpusOccurrence": "2025.09.26.",
+      "corpusFrequency": 183,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "직관 승요"
+    },
+    {
+      "id": 671,
+      "term": "청첩장투어",
+      "firstCorpusOccurrence": "2025.09.15.",
+      "corpusFrequency": 11,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "청첩장 투어"
+    },
+    {
+      "id": 676,
+      "term": "최애플리",
+      "firstCorpusOccurrence": "2025.07.11.",
+      "corpusFrequency": 95,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "최애 플리"
+    },
+    {
+      "id": 681,
+      "term": "친친폼",
+      "firstCorpusOccurrence": "2024.08.20.",
+      "corpusFrequency": 59,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "친친폼"
+    },
+    {
+      "id": 743,
+      "term": "테토남",
+      "firstCorpusOccurrence": "2025.03.24.",
+      "corpusFrequency": 9872,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "테토-남"
+    },
+    {
+      "id": 744,
+      "term": "테토녀",
+      "firstCorpusOccurrence": "2025.03.24.",
+      "corpusFrequency": 5573,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "테토-녀"
+    },
+    {
+      "id": 747,
+      "term": "토스트아웃",
+      "firstCorpusOccurrence": "2024.09.02.",
+      "corpusFrequency": 97,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "토스트아웃"
+    },
+    {
+      "id": 758,
+      "term": "트롯수저",
+      "firstCorpusOccurrence": "2025.01.23.",
+      "corpusFrequency": 11,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "트롯-수저"
+    },
+    {
+      "id": 770,
+      "term": "틱톡난민",
+      "firstCorpusOccurrence": "2025.01.14.",
+      "corpusFrequency": 164,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "틱톡 난민"
+    },
+    {
+      "id": 783,
+      "term": "패션야빠",
+      "firstCorpusOccurrence": "2024.09.25.",
+      "corpusFrequency": 264,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "패션 야빠"
+    },
+    {
+      "id": 786,
+      "term": "팬싸움회",
+      "firstCorpusOccurrence": "2025.02.24.",
+      "corpusFrequency": 430,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "팬 싸움회"
+    },
+    {
+      "id": 788,
+      "term": "팬트리뷰션",
+      "firstCorpusOccurrence": "2025.11.04.",
+      "corpusFrequency": 97,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "팬트리뷰션"
+    },
+    {
+      "id": 830,
+      "term": "한우카세",
+      "firstCorpusOccurrence": "2024.09.04.",
+      "corpusFrequency": 95,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "한우카세"
+    },
+    {
+      "id": 844,
+      "term": "햇살남주",
+      "firstCorpusOccurrence": "2024.09.24.",
+      "corpusFrequency": 25,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "햇살^남주"
+    },
+    {
+      "id": 857,
+      "term": "헬시드링킹족",
+      "firstCorpusOccurrence": "2025.07.08.",
+      "corpusFrequency": 10,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "헬시드링킹-족"
+    },
+    {
+      "id": 865,
+      "term": "호모브레인오프",
+      "firstCorpusOccurrence": "2025.10.10.",
+      "corpusFrequency": 13,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "호모 브레인오프"
+    },
+    {
+      "id": 870,
+      "term": "홈슨트",
+      "firstCorpusOccurrence": "2024.08.22.",
+      "corpusFrequency": 66,
+      "definitionExamined": true,
+      "sourceDefinitionKey": "홈슨트"
+    }
+  ]
+}

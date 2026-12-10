@@ -1,0 +1,1939 @@
+{
+  "schema": "oz.catalog003.research-ledger.v1",
+  "country": "AR",
+  "nativeLocale": "es",
+  "researchDate": "2026-12-10",
+  "masterRevision": "74f42ce2ff915eeffe782070abf348aedc0a596c",
+  "masterSourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+  "sources": [
+    {
+      "id": "AR-E2-ENTER-REL",
+      "country": "AR",
+      "title": "Jóvenes: relaciones y masculinidades",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-relaciones-y-masculinidades.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn101506358view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Primary researcher summary; full report is gated and was not accessed. No national-prevalence estimate or representative-sample claim is reproduced.",
+      "evidenceSummary": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "AR-E2-ENTER-WORK",
+      "country": "AR",
+      "title": "Jóvenes y trabajo: realidad, expectativas y desafíos en un contexto de incertidumbre",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-y-trabajo.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn909241316view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Sample size is absent from the public summary; no counts, causal effects or national prevalence inferred.",
+      "evidenceSummary": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-UADE-DATING",
+      "country": "AR",
+      "title": "Amor en la era digital — Informe CIS: citas y vínculos",
+      "url": "https://www.uade.edu.ar/media/pgqktchu/informe-cis-citas-y-v%C3%ADnculos-vf.pdf",
+      "publisher": "Universidad Argentina de la Empresa · Centro de Investigaciones Sociales",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn124946261view1",
+        "turn556577354view0",
+        "turn556577354view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "1,531 voluntary online respondents resident in Argentina aged 16+; September 2026 fieldwork. Descriptive perceptions, not proven causal effects or representative national estimates.",
+      "evidenceSummary": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "AR-E2-MICA-FOLK",
+      "country": "AR",
+      "title": "MÚSICA — Folklore en acción, MICA 2026",
+      "url": "https://casadelbicentenario.cultura.gob.ar/actividad/musica-folklore-en-accion-1/",
+      "publisher": "Casa Nacional del Bicentenario · Secretaría de Cultura",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents artists and a public listening opportunity, not audience demographics or universal regional practice.",
+      "evidenceSummary": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "AR-E2-ROSARIO-MURGA",
+      "country": "AR",
+      "title": "Aproximación a la Murga (La catarsis del Tango)",
+      "url": "https://www.rosario.gob.ar/inicio/aproximacion-la-murga-la-catarsis-del-tango",
+      "publisher": "Municipalidad de Rosario",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view0",
+        "turn625451887search7"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "21 November 2026 workshop; retrieval lines 109–111 on murga history, dance and instruments.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "A Rosario workshop explores murga argentina and its links to tango and milonga.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "AR-E2-ROJAS-MILONGA",
+      "country": "AR",
+      "title": "Milonga y tango",
+      "url": "https://www.rojas.uba.ar/cursos/milonga-y-tango/2235",
+      "publisher": "Universidad de Buenos Aires · Centro Cultural Rojas",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view3"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Older-adult program, not a youth sample. Instructor biographies are not treated as offered activities.",
+      "evidenceSummary": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-SALTA",
+      "country": "AR",
+      "title": "El Mercado Artesanal de Salta consolida su propuesta formativa con los talleres 2026",
+      "url": "https://culturasalta.gov.ar/inician-los-talleres-2026-en-el-mercado-artesanal-de-salta/",
+      "publisher": "Gobierno de Salta · Ministerio de Educación y Cultura",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-04-07",
+      "retrievalRefs": [
+        "turn947701495view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Public offerings for different ages; exact age eligibility is not inferred for individual courses.",
+      "evidenceSummary": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-ROSARIO-MUSTO",
+      "country": "AR",
+      "title": "Inscripciones 2026 — Segundo cuatrimestre, Escuela Musto",
+      "url": "https://www.rosario.gob.ar/inicio/node/19983",
+      "publisher": "Municipalidad de Rosario",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn124946261view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Methods are researched selectively; no full course catalog or instructional procedure is copied.",
+      "evidenceSummary": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "AR-E2-GODOY-LEATHER",
+      "country": "AR",
+      "title": "Nuevo taller gratuito de encuadernación en cuero artesanal",
+      "url": "https://www.godoycruz.gob.ar/nuevo-taller-gratuito-encuadernacion-cuero-artesanal/",
+      "publisher": "Municipalidad de Godoy Cruz",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-18",
+      "retrievalRefs": [
+        "turn133733236view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Adult resident workshop description, retrieval lines 15–21; four meetings beginning 28 September.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A local training offer; possible employment uses are not evidence of employment or income outcomes.",
+      "evidenceSummary": "Participants explore leather surface treatments, embroidery and bookbinding.",
+      "candidateConceptsDiscovered": 2
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "AR-E2-0001",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "relationship-fatigue",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Relationship fatigue",
+          "description": "Feeling worn down by the effort of relating.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cansancio vincular",
+          "description": "Sentirse desgastado por el esfuerzo de vincularse.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        6
+      ],
+      "usageContext": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A relational experience of effort and depletion, distinct from physical chronic fatigue or general emotional intensity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110000000000000",
+        "oz:mc:8edd17a97f462c47c730"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0002",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "romantic-provider-pressure",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Romantic provider pressure",
+          "description": "Feeling expected to prove romantic worth through economic stability.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Presión de ser proveedor en la pareja",
+          "description": "Sentir que la estabilidad económica determina el valor como pareja.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        4,
+        17
+      ],
+      "usageContext": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific gendered relationship expectation in the sampled survey; it is not an endorsement or a universal male trait.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110000000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0003",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "friendship-depth",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Friendship depth",
+          "description": "Reflect on closeness within a circle of friends.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Profundidad de las amistades",
+          "description": "Reflexionar sobre la cercanía dentro del grupo de amistades.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        4
+      ],
+      "usageContext": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:connections-friendship",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Friendship covers the documented quantity-versus-depth reflection; no new identity is required.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:75110300000000000"
+    },
+    {
+      "candidateId": "AR-E2-0004",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "male-emotional-vulnerability",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Male emotional vulnerability",
+          "description": "Discuss the difficulty of showing vulnerability as a man.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Vulnerabilidad emocional masculina",
+          "description": "Conversar sobre la dificultad de mostrar vulnerabilidad siendo hombre.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        4,
+        6
+      ],
+      "usageContext": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Gentle vulnerability covers willingness to show oneself; masculinity expectations remain a documented contextual placement.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:mc:5ed9ef7976fd59b075d5"
+    },
+    {
+      "candidateId": "AR-E2-0005",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "perceived-relationship-disposability",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Perceived relationship disposability",
+          "description": "Reflect on the feeling that relationships are easily replaced.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Sensación de vínculos descartables",
+          "description": "Reflexionar sobre la sensación de que los vínculos se reemplazan fácilmente.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        4
+      ],
+      "usageContext": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Keep a documented interpretation surrounding relationship fatigue, not an asserted fact about every relationship.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "AR-E2-0006",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "career-learning",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ENTER-WORK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Learning skills for work",
+          "description": "Explore learning as part of a working life.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Aprender para desarrollarse laboralmente",
+          "description": "Explorar el aprendizaje como parte de la vida laboral.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        7,
+        17
+      ],
+      "usageContext": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "proposedGroupId": "l2:work-money:careers-work-life",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Verified career-skills identity covers the documented aspiration without promising professional advancement.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:concept:career-skills-learning"
+    },
+    {
+      "candidateId": "AR-E2-0007",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "adapting-to-ai-at-work",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ENTER-WORK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Adapting to AI at work",
+          "description": "Explore changing work practices as AI becomes relevant.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Adaptarse a la IA en el trabajo",
+          "description": "Explorar cambios laborales ante la presencia de la IA.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        10,
+        17
+      ],
+      "usageContext": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "proposedGroupId": "l2:work-money:careers-work-life",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Use the existing artificial-intelligence subject with workplace adaptation context; source reports attitudes, not specific software adoption.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:60050303001000000"
+    },
+    {
+      "candidateId": "AR-E2-0008",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "economic-opportunity-frustration",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-ENTER-WORK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Economic opportunity frustration",
+          "description": "Feeling that available possibilities are constrained by economic conditions.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Frustración frente a las oportunidades económicas",
+          "description": "Sentir que las condiciones económicas limitan las posibilidades disponibles.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        6,
+        7,
+        17
+      ],
+      "usageContext": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A bounded contextual aspiration/tension in the public summary; insufficient specificity for another canonical emotion identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "AR-E2-0009",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "fear-of-romantic-misinterpretation",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Fear of romantic misinterpretation",
+          "description": "Worry that expressing romantic interest may be misunderstood.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Temor a ser malinterpretado al acercarse",
+          "description": "Temer que una muestra de interés romántico sea malinterpretada.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        4,
+        6
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Different from fear of authentic self-disclosure: the concern is how another person interprets an approach and their comfort.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110200000000000",
+        "oz:mc:438649de5d4d8f515ba5"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0010",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "appearance-pressure-in-dating",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Appearance pressure in dating",
+          "description": "Feeling evaluated against appearance expectations when approaching someone.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Presión estética al conocer a alguien",
+          "description": "Sentirse evaluado por expectativas de apariencia al acercarse a alguien.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        6,
+        11
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific perceived barrier to dating, rather than an aesthetic preference or a clinical body-image claim.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110200000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0011",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "emotional-availability-for-dating",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Emotional availability for dating",
+          "description": "Reflect on having room for a new romantic connection.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Disponibilidad emocional para vincularse",
+          "description": "Reflexionar sobre tener espacio emocional para un vínculo romántico nuevo.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        6
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:human-interaction-emotions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Capacity to sustain dating amid other concerns differs from the attitude of open-heartedness; no diagnosis is inferred.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110200000000000",
+        "oz:mc:2d740f2e4e494c62d125"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0012",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "hybrid-online-offline-dating",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Hybrid online/offline dating",
+          "description": "Develop romantic connections across digital and in-person interaction.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Vínculos entre lo presencial y lo digital",
+          "description": "Desarrollar vínculos románticos entre encuentros digitales y presenciales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        8
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:connections-friendship",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing Online Relationships subject receives this documented hybrid expression as a contextual placement.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:75110202000000000"
+    },
+    {
+      "candidateId": "AR-E2-0013",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "friend-introduced-romance",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Friend-introduced romance",
+          "description": "Meet potential partners through people already known.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Conocer a una pareja mediante amistades",
+          "description": "Conocer posibles parejas a través de personas conocidas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        2
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:connections-friendship",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "This is a documented route into dating; avoid conflation with the culturally specific Korean group-introduction identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:75110200000000000"
+    },
+    {
+      "candidateId": "AR-E2-0014",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "nonexclusive-relationship-agreements",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Nonexclusive relationship agreements",
+          "description": "Discuss clearly agreed possibilities beyond relationship exclusivity.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Acuerdos de pareja no exclusivos",
+          "description": "Conversar sobre posibilidades acordadas más allá de la exclusividad de pareja.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        2,
+        4
+      ],
+      "usageContext": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "proposedGroupId": "l2:people-relationships:connections-friendship",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Agreement-based nonexclusivity differs from undefined situationships or swinging; no particular sexual activity is asserted.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75110000000000000",
+        "oz:od:75110908000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0015",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "copla-music",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Copla music",
+          "description": "Explore copla singing and its everyday poetic expression.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Copla",
+          "description": "Explorar el canto de coplas y su expresión poética cotidiana.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        24
+      ],
+      "usageContext": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A named poetic-musical tradition with distinct form and contemporary performance evidence; not generic poetry alone.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50070700000000000",
+        "oz:od:40070806007002000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0016",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "baguala-music",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Baguala music",
+          "description": "Explore baguala as a sung regional tradition.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Baguala",
+          "description": "Explorar la baguala como tradición de canto regional.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        24
+      ],
+      "usageContext": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A distinct named musical form supported by the concert program, not a national copy of general music.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0017",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "vidala-music",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Vidala music",
+          "description": "Explore vidala singing and contemporary interpretations.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Vidala",
+          "description": "Explorar el canto de vidalas y sus interpretaciones contemporáneas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        24
+      ],
+      "usageContext": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Vidala is separately named in the source; related folk styles should not be collapsed merely because they share performers.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0018",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "chamame-music",
+      "conceptType": "I",
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "localized": {
+        "en": {
+          "name": "Chamamé music",
+          "description": "Share interest in chamamé and its current performers.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Chamamé",
+          "description": "Compartir interés por el chamamé y sus intérpretes actuales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        24
+      ],
+      "usageContext": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific littoral musical tradition, not equivalent to broad Latin music or a generic concert outing.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0019",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "murga-argentina",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MURGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Murga argentina",
+          "description": "Explore the dance, music and collective expression of murga.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Murga argentina",
+          "description": "Explorar el baile, la música y la expresión colectiva de la murga.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24,
+        21
+      ],
+      "usageContext": "A Rosario workshop explores murga argentina and its links to tango and milonga.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "21 November 2026 workshop; retrieval lines 109–111 on murga history, dance and instruments.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The documented Argentine murga tradition has its own social/performance scope beyond tango or general carnival.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080204000000000",
+        "oz:od:40070501000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0020",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "murga-drum-learning",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MURGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Murga drum learning",
+          "description": "Explore the drum’s role within murga practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Conocer el bombo de murga",
+          "description": "Explorar el papel del bombo en la práctica murguera.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        24
+      ],
+      "usageContext": "A Rosario workshop explores murga argentina and its links to tango and milonga.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "21 November 2026 workshop; retrieval lines 109–111 on murga history, dance and instruments.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The instrument is discussed as a component of murga; the source does not establish a separate practical drumming course.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "AR-E2-0021",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "tango-dancing",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Tango dancing",
+          "description": "Practice tango rhythm and connection with a partner.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Bailar tango",
+          "description": "Practicar el ritmo del tango y la conexión en pareja.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        19,
+        24
+      ],
+      "usageContext": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Verified Tango identity covers the local course; the older-adult cohort is retained in scope.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:50080202007000000"
+    },
+    {
+      "candidateId": "AR-E2-0022",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "milonga-dancing",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Milonga dancing",
+          "description": "Explore milonga’s rhythm through social dance practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Bailar milonga",
+          "description": "Explorar el ritmo de la milonga mediante el baile social.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        19,
+        24
+      ],
+      "usageContext": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The source explicitly distinguishes milonga’s rhythmic identity from tango and vals; Tango is related rather than exact.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080202007000000",
+        "oz:od:50080204000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0023",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "social-dance-floor-navigation",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Social dance floor navigation",
+          "description": "Practice moving considerately with others on a dance floor.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Circulación compartida en la pista",
+          "description": "Practicar una circulación cuidadosa con otras personas en la pista.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        4,
+        19
+      ],
+      "usageContext": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A documented social skill within tango/milonga practice, retained without splitting choreography into a separate canonical identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "AR-E2-0024",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "telar-maria-weaving",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Telar María weaving",
+          "description": "Explore weaving with a telar María loom.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Tejido en telar María",
+          "description": "Explorar el tejido con telar María.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24
+      ],
+      "usageContext": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific locally named loom practice; general textiles and knitting do not establish equivalence.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0025",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "puna-hand-spinning",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Puna hand-spinning",
+          "description": "Learn hand-spinning through Puna textile knowledge.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Hilado de la Puna",
+          "description": "Aprender hilado a partir de saberes textiles de la Puna.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18,
+        24
+      ],
+      "usageContext": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Spinning fiber into thread is distinct from knitting or weaving finished thread; regional knowledge is retained.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0026",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "glass-fusion-craft",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Glass fusion craft",
+          "description": "Explore crafted forms made through glass fusion.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Vitrofusión",
+          "description": "Explorar formas artesanales realizadas mediante vitrofusión.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified craft Glass identity covers the named local technique as a placement.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:90030801000000000"
+    },
+    {
+      "candidateId": "AR-E2-0027",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "paper-quilling",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Paper quilling",
+          "description": "Build raised compositions from shaped paper strips.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Filigrana de papel",
+          "description": "Crear composiciones con relieve a partir de tiras de papel.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A specific paper-shaping technique distinct from folding origami or general paper sculpture.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010904000000000",
+        "oz:od:90030804000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0028",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "shared-wood-fired-pottery",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Shared wood-fired pottery",
+          "description": "Join a shared firing of handmade clay pieces.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Quema colectiva de cerámica a leña",
+          "description": "Participar en una quema compartida de piezas de arcilla.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The existing pottery activity covers this locally documented collaborative firing method.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:try-pottery"
+    },
+    {
+      "candidateId": "AR-E2-0029",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "raku-pottery",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Raku pottery",
+          "description": "Explore ceramic finishes through raku practice.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Cerámica raku",
+          "description": "Explorar acabados cerámicos mediante la práctica de raku.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A recognizable named firing practice; source includes prerequisites, without copying technical procedures.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:activity:try-pottery",
+        "oz:od:50011002000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0030",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "anthotype-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Anthotype printing",
+          "description": "Create photographic experiments using plant-derived color.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Antotipía",
+          "description": "Crear experimentos fotográficos con pigmentos vegetales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Same plant-pigment photographic process proposed in Mexico; central governance should share one identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0031",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "soft-textile-sculpture",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Soft textile sculpture",
+          "description": "Build sculptural volume with flexible textile materials.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Escultura blanda textil",
+          "description": "Construir volumen escultórico con materiales textiles flexibles.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The sculptural use of flexible textile volume differs from sewing garments or functional basketry.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010900000000000",
+        "oz:od:50010307000000000"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0032",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "mail-art-exchange",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Mail-art exchange",
+          "description": "Create and circulate artworks through personal correspondence.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Arte correo",
+          "description": "Crear y hacer circular obras mediante correspondencia personal.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        1
+      ],
+      "usageContext": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Sending and circulating the artwork is intrinsic to the practice, beyond making an artist book or general correspondence.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010303000000000",
+        "oz:activity:exchange-books"
+      ]
+    },
+    {
+      "candidateId": "AR-E2-0033",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "leather-bookbinding",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-GODOY-LEATHER"
+      ],
+      "localized": {
+        "en": {
+          "name": "Leather bookbinding",
+          "description": "Explore leather as a handmade book-cover material.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Encuadernación en cuero",
+          "description": "Explorar el cuero como material para cubiertas artesanales.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        17
+      ],
+      "usageContext": "Participants explore leather surface treatments, embroidery and bookbinding.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Adult resident workshop description, retrieval lines 15–21; four meetings beginning 28 September.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Verified leatherwork activity covers this material-specific practice; existing Argentine bookbinding remains related context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:try-leatherwork"
+    },
+    {
+      "candidateId": "AR-E2-0034",
+      "country": "AR",
+      "nativeLocale": "es",
+      "semanticKey": "leather-surface-embellishment",
+      "conceptType": "A",
+      "sourceIds": [
+        "AR-E2-GODOY-LEATHER"
+      ],
+      "localized": {
+        "en": {
+          "name": "Leather surface embellishment",
+          "description": "Experiment with patterned and embroidered leather surfaces.",
+          "aliases": []
+        },
+        "es": {
+          "name": "Intervención y bordado sobre cuero",
+          "description": "Experimentar con diseños y bordados sobre superficies de cuero.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        17
+      ],
+      "usageContext": "Participants explore leather surface treatments, embroidery and bookbinding.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Adult resident workshop description, retrieval lines 15–21; four meetings beginning 28 September.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A documented component of leatherwork; avoid separate identities for every surface treatment.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "sourcesIdentified": 9,
+    "sourcesExamined": 9,
+    "candidates": 34,
+    "dimensionsWithContributions": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16,
+      17,
+      18,
+      19,
+      21,
+      24
+    ],
+    "baselineContributions": 95,
+    "combinedContributions": 129,
+    "gapTo500": 371,
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "Bounded verified expansion, with actual source and cultural scope retained. No claim of source exhaustion or national representativeness.",
+    "unexaminedMaterial": [
+      "Contemporary indigenous-led, Patagonian and interior-city research remains incomplete.",
+      "Rojas tango starter page now advertises February 2027; that future page was excluded as 2026 evidence.",
+      "Older Museo Terry/Palais diversity program lacks a confirmed current offering date and was not counted.",
+      "The Buenos Aires PCB 2026 ZIP could not be examined and contributes no counted inventory."
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not a production quota."
+  }
+}

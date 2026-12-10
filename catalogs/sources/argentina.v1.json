@@ -16,8 +16,8 @@
     "en",
     "es"
   ],
-  "release": "OZ-CATALOG-003-AR-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-AR-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -704,6 +704,252 @@
       "examinedUnitType": null,
       "candidateConceptsDiscovered": 3,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "AR-E2-ENTER-REL",
+      "country": "AR",
+      "title": "Jóvenes: relaciones y masculinidades",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-relaciones-y-masculinidades.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn101506358view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public findings and methods only, retrieval lines 18–24; June 2026 survey and digital listening, 643 respondents aged 18–35.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Primary researcher summary; full report is gated and was not accessed. No national-prevalence estimate or representative-sample claim is reproduced.",
+      "evidenceSummary": "The summary identifies relationship effort, provider expectations, friendship depth and difficulty showing vulnerability.",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "AR-E2-ENTER-WORK",
+      "country": "AR",
+      "title": "Jóvenes y trabajo: realidad, expectativas y desafíos en un contexto de incertidumbre",
+      "url": "https://entercomunicacion.com.ar/investigacion-jovenes-y-trabajo.html",
+      "publisher": "Enter Comunicación / ReyesFiladoro",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn909241316view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public findings/method summary, retrieval lines 10–19; September–November 2025 research with adults aged 18–35.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Sample size is absent from the public summary; no counts, causal effects or national prevalence inferred.",
+      "evidenceSummary": "Researchers report educational aspirations, adaptation to AI and tension between opportunity and economic conditions.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-UADE-DATING",
+      "country": "AR",
+      "title": "Amor en la era digital — Informe CIS: citas y vínculos",
+      "url": "https://www.uade.edu.ar/media/pgqktchu/informe-cis-citas-y-v%C3%ADnculos-vf.pdf",
+      "publisher": "Universidad Argentina de la Empresa · Centro de Investigaciones Sociales",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn124946261view1",
+        "turn556577354view0",
+        "turn556577354view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected findings on PDF pages 3–5, 12–19, 28–33, plus methods on page 34; six relationship meanings only.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "1,531 voluntary online respondents resident in Argentina aged 16+; September 2026 fieldwork. Descriptive perceptions, not proven causal effects or representative national estimates.",
+      "evidenceSummary": "The report addresses perceived dating barriers, mixed online/offline interaction and relationship agreements.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "AR-E2-MICA-FOLK",
+      "country": "AR",
+      "title": "MÚSICA — Folklore en acción, MICA 2026",
+      "url": "https://casadelbicentenario.cultura.gob.ar/actividad/musica-folklore-en-accion-1/",
+      "publisher": "Casa Nacional del Bicentenario · Secretaría de Cultura",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected named traditions in the September 2026 public concert program, retrieval lines 21–26.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents artists and a public listening opportunity, not audience demographics or universal regional practice.",
+      "evidenceSummary": "Contemporary performers present copla, baguala, vidala and chamamé.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "AR-E2-ROSARIO-MURGA",
+      "country": "AR",
+      "title": "Aproximación a la Murga (La catarsis del Tango)",
+      "url": "https://www.rosario.gob.ar/inicio/aproximacion-la-murga-la-catarsis-del-tango",
+      "publisher": "Municipalidad de Rosario",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view0",
+        "turn625451887search7"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "21 November 2026 workshop; retrieval lines 109–111 on murga history, dance and instruments.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "A Rosario workshop explores murga argentina and its links to tango and milonga.",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "AR-E2-ROJAS-MILONGA",
+      "country": "AR",
+      "title": "Milonga y tango",
+      "url": "https://www.rojas.uba.ar/cursos/milonga-y-tango/2235",
+      "publisher": "Universidad de Buenos Aires · Centro Cultural Rojas",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn829394678view3"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Course outline, retrieval lines 14–17; August 2026 eight-session program for adults aged 60+.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Older-adult program, not a youth sample. Instructor biographies are not treated as offered activities.",
+      "evidenceSummary": "Participants distinguish milonga from tango and practice social improvisation and floor circulation.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-SALTA",
+      "country": "AR",
+      "title": "El Mercado Artesanal de Salta consolida su propuesta formativa con los talleres 2026",
+      "url": "https://culturasalta.gov.ar/inician-los-talleres-2026-en-el-mercado-artesanal-de-salta/",
+      "publisher": "Gobierno de Salta · Ministerio de Educación y Cultura",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-04-07",
+      "retrievalRefs": [
+        "turn947701495view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Three selected culturally situated craft practices: telar María, glass fusion and Puna hand-spinning; full inventory not replicated.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Public offerings for different ages; exact age eligibility is not inferred for individual courses.",
+      "evidenceSummary": "Local artisans teach textile traditions alongside contemporary craft techniques.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "AR-E2-ROSARIO-MUSTO",
+      "country": "AR",
+      "title": "Inscripciones 2026 — Segundo cuatrimestre, Escuela Musto",
+      "url": "https://www.rosario.gob.ar/inicio/node/19983",
+      "publisher": "Municipalidad de Rosario",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn124946261view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Six selected workshop methods, retrieval lines 77–99; July–October 2026 young-adult/adult community offerings.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Methods are researched selectively; no full course catalog or instructional procedure is copied.",
+      "evidenceSummary": "Workshops cover paper relief, shared ceramic firing, raku, plant-image processes, soft sculpture and mail art.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "AR-E2-GODOY-LEATHER",
+      "country": "AR",
+      "title": "Nuevo taller gratuito de encuadernación en cuero artesanal",
+      "url": "https://www.godoycruz.gob.ar/nuevo-taller-gratuito-encuadernacion-cuero-artesanal/",
+      "publisher": "Municipalidad de Godoy Cruz",
+      "language": "es",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-09-18",
+      "retrievalRefs": [
+        "turn133733236view1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Adult resident workshop description, retrieval lines 15–21; four meetings beginning 28 September.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A local training offer; possible employment uses are not evidence of employment or income outcomes.",
+      "evidenceSummary": "Participants explore leather surface treatments, embroidery and bookbinding.",
+      "candidateConceptsDiscovered": 2
     }
   ],
   "items": [
@@ -2283,17 +2529,20 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "AR-TECNO26"
+        "AR-TECNO26",
+        "AR-E2-ENTER-WORK"
       ],
       "localized": {
         "en": {
           "name": "Artificial intelligence",
           "description": "Discuss and experiment with AI.",
           "aliases": [
-            "Exploring artificial intelligence"
+            "Exploring artificial intelligence",
+            "Adapting to AI at work"
           ],
           "searchKeywords": [
-            "Exploring artificial intelligence"
+            "Exploring artificial intelligence",
+            "Adapting to AI at work"
           ]
         },
         "es": {
@@ -2301,10 +2550,12 @@
           "description": "Conversar y experimentar con IA.",
           "aliases": [
             "Explorar inteligencia artificial",
-            "IA"
+            "IA",
+            "Adaptarse a la IA en el trabajo"
           ],
           "searchKeywords": [
             "Explorar inteligencia artificial",
+            "Adaptarse a la IA en el trabajo",
             "IA"
           ]
         }
@@ -4295,6 +4546,1273 @@
           "searchKeywords": [
             "Básquet 3x3",
             "básquet callejero"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:relationship-fatigue",
+      "type": "I",
+      "englishName": "Relationship fatigue",
+      "canonicalDefinition": "Feeling worn down by the effort of relating.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:mc:8edd17a97f462c47c730"
+      ],
+      "mappingReason": "A relational experience of effort and depletion, distinct from physical chronic fatigue or general emotional intensity.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Relationship fatigue",
+          "description": "Feeling worn down by the effort of relating.",
+          "aliases": [],
+          "searchKeywords": [
+            "Relationship fatigue"
+          ]
+        },
+        "es": {
+          "name": "Cansancio vincular",
+          "description": "Sentirse desgastado por el esfuerzo de vincularse.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cansancio vincular"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:romantic-provider-pressure",
+      "type": "I",
+      "englishName": "Romantic provider pressure",
+      "canonicalDefinition": "Feeling expected to prove romantic worth through economic stability.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ],
+      "mappingReason": "A specific gendered relationship expectation in the sampled survey; it is not an endorsement or a universal male trait.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Romantic provider pressure",
+          "description": "Feeling expected to prove romantic worth through economic stability.",
+          "aliases": [],
+          "searchKeywords": [
+            "Romantic provider pressure"
+          ]
+        },
+        "es": {
+          "name": "Presión de ser proveedor en la pareja",
+          "description": "Sentir que la estabilidad económica determina el valor como pareja.",
+          "aliases": [],
+          "searchKeywords": [
+            "Presión de ser proveedor en la pareja"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:mc:5ed9ef7976fd59b075d5",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Willingness to show a modest, sincere piece of oneself in a setting of potential trust.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:mc:5ed9ef7976fd59b075d5"
+      ],
+      "mappingReason": "Gentle vulnerability covers willingness to show oneself; masculinity expectations remain a documented contextual placement.",
+      "roleHints": [
+        "expressing",
+        "companionship",
+        "experiences",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ENTER-REL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Gentle vulnerability",
+          "description": "Discuss the difficulty of showing vulnerability as a man.",
+          "aliases": [
+            "Male emotional vulnerability"
+          ],
+          "searchKeywords": [
+            "Male emotional vulnerability"
+          ]
+        },
+        "es": {
+          "name": "Vulnerabilidad delicada",
+          "description": "Conversar sobre la dificultad de mostrar vulnerabilidad siendo hombre.",
+          "aliases": [
+            "Vulnerabilidad emocional masculina"
+          ],
+          "searchKeywords": [
+            "Vulnerabilidad emocional masculina"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:career-skills-learning",
+      "type": "I",
+      "englishName": "Learning skills for work",
+      "canonicalDefinition": "Learning and developing skills for work with peers, without promising employment or income outcomes.",
+      "categoryId": "oz:l1:mainstream:work-money",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:co-work-for-an-hour"
+      ],
+      "mappingReason": "Current native evidence establishes this meaningful practice, community or social expression. The listed MASTER comparisons are broader or differently scoped, rather than exact equivalents. Shared canonical governance does not imply global distribution.",
+      "roleHints": [
+        "networking",
+        "experiences",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ENTER-WORK"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 4,
+      "group": "Careers & Work Life",
+      "localized": {
+        "en": {
+          "name": "Learning skills for work",
+          "description": "Explore learning as part of a working life.",
+          "aliases": [],
+          "searchKeywords": [
+            "Learning skills for work"
+          ]
+        },
+        "es": {
+          "name": "Aprender para desarrollarse laboralmente",
+          "description": "Explorar el aprendizaje como parte de la vida laboral.",
+          "aliases": [],
+          "searchKeywords": [
+            "Aprender para desarrollarse laboralmente"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:fear-of-romantic-misinterpretation",
+      "type": "I",
+      "englishName": "Fear of romantic misinterpretation",
+      "canonicalDefinition": "Worry that expressing romantic interest may be misunderstood.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:438649de5d4d8f515ba5"
+      ],
+      "mappingReason": "Different from fear of authentic self-disclosure: the concern is how another person interprets an approach and their comfort.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Fear of romantic misinterpretation",
+          "description": "Worry that expressing romantic interest may be misunderstood.",
+          "aliases": [],
+          "searchKeywords": [
+            "Fear of romantic misinterpretation"
+          ]
+        },
+        "es": {
+          "name": "Temor a ser malinterpretado al acercarse",
+          "description": "Temer que una muestra de interés romántico sea malinterpretada.",
+          "aliases": [],
+          "searchKeywords": [
+            "Temor a ser malinterpretado al acercarse"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:appearance-pressure-in-dating",
+      "type": "I",
+      "englishName": "Appearance pressure in dating",
+      "canonicalDefinition": "Feeling evaluated against appearance expectations when approaching someone.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:0cffbb202aff8534f333"
+      ],
+      "mappingReason": "A specific perceived barrier to dating, rather than an aesthetic preference or a clinical body-image claim.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Appearance pressure in dating",
+          "description": "Feeling evaluated against appearance expectations when approaching someone.",
+          "aliases": [],
+          "searchKeywords": [
+            "Appearance pressure in dating"
+          ]
+        },
+        "es": {
+          "name": "Presión estética al conocer a alguien",
+          "description": "Sentirse evaluado por expectativas de apariencia al acercarse a alguien.",
+          "aliases": [],
+          "searchKeywords": [
+            "Presión estética al conocer a alguien"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:emotional-availability-for-dating",
+      "type": "I",
+      "englishName": "Emotional availability for dating",
+      "canonicalDefinition": "Reflect on having room for a new romantic connection.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:mc:2d740f2e4e494c62d125"
+      ],
+      "mappingReason": "Capacity to sustain dating amid other concerns differs from the attitude of open-heartedness; no diagnosis is inferred.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Emotional availability for dating",
+          "description": "Reflect on having room for a new romantic connection.",
+          "aliases": [],
+          "searchKeywords": [
+            "Emotional availability for dating"
+          ]
+        },
+        "es": {
+          "name": "Disponibilidad emocional para vincularse",
+          "description": "Reflexionar sobre tener espacio emocional para un vínculo romántico nuevo.",
+          "aliases": [],
+          "searchKeywords": [
+            "Disponibilidad emocional para vincularse"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:nonexclusive-relationship-agreements",
+      "type": "A",
+      "englishName": "Nonexclusive relationship agreements",
+      "canonicalDefinition": "Discuss clearly agreed possibilities beyond relationship exclusivity.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75110000000000000",
+        "oz:od:75110908000000000"
+      ],
+      "mappingReason": "Agreement-based nonexclusivity differs from undefined situationships or swinging; no particular sexual activity is asserted.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-UADE-DATING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Nonexclusive relationship agreements",
+          "description": "Discuss clearly agreed possibilities beyond relationship exclusivity.",
+          "aliases": [],
+          "searchKeywords": [
+            "Nonexclusive relationship agreements"
+          ]
+        },
+        "es": {
+          "name": "Acuerdos de pareja no exclusivos",
+          "description": "Conversar sobre posibilidades acordadas más allá de la exclusividad de pareja.",
+          "aliases": [],
+          "searchKeywords": [
+            "Acuerdos de pareja no exclusivos"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:copla-music",
+      "type": "I",
+      "englishName": "Copla music",
+      "canonicalDefinition": "Explore copla singing and its everyday poetic expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000",
+        "oz:od:40070806007002000"
+      ],
+      "mappingReason": "A named poetic-musical tradition with distinct form and contemporary performance evidence; not generic poetry alone.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Copla music",
+          "description": "Explore copla singing and its everyday poetic expression.",
+          "aliases": [],
+          "searchKeywords": [
+            "Copla music"
+          ]
+        },
+        "es": {
+          "name": "Copla",
+          "description": "Explorar el canto de coplas y su expresión poética cotidiana.",
+          "aliases": [],
+          "searchKeywords": [
+            "Copla"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:baguala-music",
+      "type": "I",
+      "englishName": "Baguala music",
+      "canonicalDefinition": "Explore baguala as a sung regional tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "mappingReason": "A distinct named musical form supported by the concert program, not a national copy of general music.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Baguala music",
+          "description": "Explore baguala as a sung regional tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Baguala music"
+          ]
+        },
+        "es": {
+          "name": "Baguala",
+          "description": "Explorar la baguala como tradición de canto regional.",
+          "aliases": [],
+          "searchKeywords": [
+            "Baguala"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:vidala-music",
+      "type": "I",
+      "englishName": "Vidala music",
+      "canonicalDefinition": "Explore vidala singing and contemporary interpretations.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "mappingReason": "Vidala is separately named in the source; related folk styles should not be collapsed merely because they share performers.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Vidala music",
+          "description": "Explore vidala singing and contemporary interpretations.",
+          "aliases": [],
+          "searchKeywords": [
+            "Vidala music"
+          ]
+        },
+        "es": {
+          "name": "Vidala",
+          "description": "Explorar el canto de vidalas y sus interpretaciones contemporáneas.",
+          "aliases": [],
+          "searchKeywords": [
+            "Vidala"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:chamame-music",
+      "type": "I",
+      "englishName": "Chamamé music",
+      "canonicalDefinition": "Share interest in chamamé and its current performers.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806007002000",
+        "oz:od:40070000000000000"
+      ],
+      "mappingReason": "A specific littoral musical tradition, not equivalent to broad Latin music or a generic concert outing.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-MICA-FOLK"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Chamamé music",
+          "description": "Share interest in chamamé and its current performers.",
+          "aliases": [],
+          "searchKeywords": [
+            "Chamamé music"
+          ]
+        },
+        "es": {
+          "name": "Chamamé",
+          "description": "Compartir interés por el chamamé y sus intérpretes actuales.",
+          "aliases": [],
+          "searchKeywords": [
+            "Chamamé"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:murga-argentina",
+      "type": "A",
+      "englishName": "Murga argentina",
+      "canonicalDefinition": "Explore the dance, music and collective expression of murga.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080204000000000",
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "The documented Argentine murga tradition has its own social/performance scope beyond tango or general carnival.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MURGA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Murga argentina",
+          "description": "Explore the dance, music and collective expression of murga.",
+          "aliases": [],
+          "searchKeywords": [
+            "Murga argentina"
+          ]
+        },
+        "es": {
+          "name": "Murga argentina",
+          "description": "Explorar el baile, la música y la expresión colectiva de la murga.",
+          "aliases": [],
+          "searchKeywords": [
+            "Murga argentina"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50080202007000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Tango — All topics > Arts and Humanities > Performing Arts > Dance > Ballroom > Tango",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202007000000"
+      ],
+      "mappingReason": "Verified Tango identity covers the local course; the older-adult cohort is retained in scope.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "learning",
+        "connecting",
+        "expertise",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Tango",
+          "description": "Practice tango rhythm and connection with a partner.",
+          "aliases": [
+            "Tango dancing"
+          ],
+          "searchKeywords": [
+            "Tango dancing"
+          ]
+        },
+        "es": {
+          "name": "Tango",
+          "description": "Practicar el ritmo del tango y la conexión en pareja.",
+          "aliases": [
+            "Bailar tango"
+          ],
+          "searchKeywords": [
+            "Bailar tango"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:milonga-dancing",
+      "type": "A",
+      "englishName": "Milonga dancing",
+      "canonicalDefinition": "Explore milonga’s rhythm through social dance practice.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080202007000000",
+        "oz:od:50080204000000000"
+      ],
+      "mappingReason": "The source explicitly distinguishes milonga’s rhythmic identity from tango and vals; Tango is related rather than exact.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROJAS-MILONGA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Milonga dancing",
+          "description": "Explore milonga’s rhythm through social dance practice.",
+          "aliases": [],
+          "searchKeywords": [
+            "Milonga dancing"
+          ]
+        },
+        "es": {
+          "name": "Bailar milonga",
+          "description": "Explorar el ritmo de la milonga mediante el baile social.",
+          "aliases": [],
+          "searchKeywords": [
+            "Bailar milonga"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:telar-maria-weaving",
+      "type": "A",
+      "englishName": "Telar María weaving",
+      "canonicalDefinition": "Explore weaving with a telar María loom.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ],
+      "mappingReason": "A specific locally named loom practice; general textiles and knitting do not establish equivalence.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Telar María weaving",
+          "description": "Explore weaving with a telar María loom.",
+          "aliases": [],
+          "searchKeywords": [
+            "Telar María weaving"
+          ]
+        },
+        "es": {
+          "name": "Tejido en telar María",
+          "description": "Explorar el tejido con telar María.",
+          "aliases": [],
+          "searchKeywords": [
+            "Tejido en telar María"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:puna-hand-spinning",
+      "type": "A",
+      "englishName": "Puna hand-spinning",
+      "canonicalDefinition": "Learn hand-spinning through Puna textile knowledge.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030700000000000"
+      ],
+      "mappingReason": "Spinning fiber into thread is distinct from knitting or weaving finished thread; regional knowledge is retained.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Puna hand-spinning",
+          "description": "Learn hand-spinning through Puna textile knowledge.",
+          "aliases": [],
+          "searchKeywords": [
+            "Puna hand-spinning"
+          ]
+        },
+        "es": {
+          "name": "Hilado de la Puna",
+          "description": "Aprender hilado a partir de saberes textiles de la Puna.",
+          "aliases": [],
+          "searchKeywords": [
+            "Hilado de la Puna"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030801000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Glass — All topics > Recreation and Travel > Crafts > Other Crafts > Glass",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:90030801000000000"
+      ],
+      "mappingReason": "The verified craft Glass identity covers the named local technique as a placement.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-SALTA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Glass",
+          "description": "Explore crafted forms made through glass fusion.",
+          "aliases": [
+            "Glass fusion craft"
+          ],
+          "searchKeywords": [
+            "Glass fusion craft"
+          ]
+        },
+        "es": {
+          "name": "Vidrio",
+          "description": "Explorar formas artesanales realizadas mediante vitrofusión.",
+          "aliases": [
+            "Vitrofusión"
+          ],
+          "searchKeywords": [
+            "Vitrofusión"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:paper-quilling",
+      "type": "A",
+      "englishName": "Paper quilling",
+      "canonicalDefinition": "Build raised compositions from shaped paper strips.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010904000000000",
+        "oz:od:90030804000000000"
+      ],
+      "mappingReason": "A specific paper-shaping technique distinct from folding origami or general paper sculpture.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Paper quilling",
+          "description": "Build raised compositions from shaped paper strips.",
+          "aliases": [],
+          "searchKeywords": [
+            "Paper quilling"
+          ]
+        },
+        "es": {
+          "name": "Filigrana de papel",
+          "description": "Crear composiciones con relieve a partir de tiras de papel.",
+          "aliases": [],
+          "searchKeywords": [
+            "Filigrana de papel"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-pottery",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Try Pottery — Arts & Culture → Visual Arts & Making → Try Pottery",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:try-pottery"
+      ],
+      "mappingReason": "The existing pottery activity covers this locally documented collaborative firing method.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "exploring",
+        "expertise",
+        "companionship"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "localized": {
+        "en": {
+          "name": "Try Pottery",
+          "description": "Join a shared firing of handmade clay pieces.",
+          "aliases": [
+            "Shared wood-fired pottery"
+          ],
+          "searchKeywords": [
+            "Shared wood-fired pottery"
+          ]
+        },
+        "es": {
+          "name": "Probar la alfarería",
+          "description": "Participar en una quema compartida de piezas de arcilla.",
+          "aliases": [
+            "Quema colectiva de cerámica a leña"
+          ],
+          "searchKeywords": [
+            "Quema colectiva de cerámica a leña"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:raku-pottery",
+      "type": "A",
+      "englishName": "Raku pottery",
+      "canonicalDefinition": "Explore ceramic finishes through raku practice.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:try-pottery",
+        "oz:od:50011002000000000"
+      ],
+      "mappingReason": "A recognizable named firing practice; source includes prerequisites, without copying technical procedures.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Raku pottery",
+          "description": "Explore ceramic finishes through raku practice.",
+          "aliases": [],
+          "searchKeywords": [
+            "Raku pottery"
+          ]
+        },
+        "es": {
+          "name": "Cerámica raku",
+          "description": "Explorar acabados cerámicos mediante la práctica de raku.",
+          "aliases": [],
+          "searchKeywords": [
+            "Cerámica raku"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anthotype-printing",
+      "type": "A",
+      "englishName": "Anthotype printing",
+      "canonicalDefinition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000",
+        "oz:od:50010709000000000"
+      ],
+      "mappingReason": "The source explicitly identifies a cameraless plant-pigment light process. Generic Photography is broader; this is distinct from botanical contact printing already recorded. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Anthotype printing",
+          "description": "Create photographic experiments using plant-derived color.",
+          "aliases": [],
+          "searchKeywords": [
+            "Anthotype printing"
+          ]
+        },
+        "es": {
+          "name": "Antotipía",
+          "description": "Crear experimentos fotográficos con pigmentos vegetales.",
+          "aliases": [],
+          "searchKeywords": [
+            "Antotipía"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:soft-textile-sculpture",
+      "type": "A",
+      "englishName": "Soft textile sculpture",
+      "canonicalDefinition": "Build sculptural volume with flexible textile materials.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000",
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The sculptural use of flexible textile volume differs from sewing garments or functional basketry.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Soft textile sculpture",
+          "description": "Build sculptural volume with flexible textile materials.",
+          "aliases": [],
+          "searchKeywords": [
+            "Soft textile sculpture"
+          ]
+        },
+        "es": {
+          "name": "Escultura blanda textil",
+          "description": "Construir volumen escultórico con materiales textiles flexibles.",
+          "aliases": [],
+          "searchKeywords": [
+            "Escultura blanda textil"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mail-art-exchange",
+      "type": "A",
+      "englishName": "Mail-art exchange",
+      "canonicalDefinition": "Create and circulate artworks through personal correspondence.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010303000000000",
+        "oz:activity:exchange-books"
+      ],
+      "mappingReason": "Sending and circulating the artwork is intrinsic to the practice, beyond making an artist book or general correspondence.",
+      "roleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-ROSARIO-MUSTO"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Mail-art exchange",
+          "description": "Create and circulate artworks through personal correspondence.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mail-art exchange"
+          ]
+        },
+        "es": {
+          "name": "Arte correo",
+          "description": "Crear y hacer circular obras mediante correspondencia personal.",
+          "aliases": [],
+          "searchKeywords": [
+            "Arte correo"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "AR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:try-leatherwork",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Try Leatherwork — Making & Repair → Make & Build → Try Leatherwork",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:activity:try-leatherwork"
+      ],
+      "mappingReason": "Verified leatherwork activity covers this material-specific practice; existing Argentine bookbinding remains related context.",
+      "roleHints": [
+        "exploring",
+        "learning",
+        "creating",
+        "expertise"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "AR-E2-GODOY-LEATHER"
+      ],
+      "localized": {
+        "en": {
+          "name": "Try Leatherwork",
+          "description": "Explore leather as a handmade book-cover material.",
+          "aliases": [
+            "Leather bookbinding"
+          ],
+          "searchKeywords": [
+            "Leather bookbinding"
+          ]
+        },
+        "es": {
+          "name": "Probar la marroquinería",
+          "description": "Explorar el cuero como material para cubiertas artesanales.",
+          "aliases": [
+            "Encuadernación en cuero"
+          ],
+          "searchKeywords": [
+            "Encuadernación en cuero"
           ]
         }
       },

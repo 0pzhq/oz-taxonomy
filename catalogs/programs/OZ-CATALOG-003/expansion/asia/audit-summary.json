@@ -1,0 +1,60 @@
+{
+  "schema": "oz.catalog003.expansion-audit.v1",
+  "status": "BOUNDED_RESEARCH_HANDOFF",
+  "nativeHumanReview": "NOT_PERFORMED",
+  "totalContributions": 236,
+  "sourcesExamined": 28,
+  "dispositionCounts": {
+    "REUSE": 47,
+    "PLACEMENT": 118,
+    "NEW": 39,
+    "RELATED": 28,
+    "DEFER": 4
+  },
+  "checks": [
+    {
+      "country": "KR",
+      "candidateCount": 68,
+      "sourcesExamined": 4,
+      "duplicateSemanticKeys": 0,
+      "exactBaselineKeyOrNameOrNativeAliasDuplicates": 0,
+      "invalidCanonicalReferences": 0,
+      "newProposalsWithFinalIds": 0,
+      "missingEvidenceOrBilingualContent": 0
+    },
+    {
+      "country": "JP",
+      "candidateCount": 114,
+      "sourcesExamined": 6,
+      "duplicateSemanticKeys": 0,
+      "exactBaselineKeyOrNameOrNativeAliasDuplicates": 0,
+      "invalidCanonicalReferences": 0,
+      "newProposalsWithFinalIds": 0,
+      "missingEvidenceOrBilingualContent": 0
+    },
+    {
+      "country": "IN",
+      "candidateCount": 54,
+      "sourcesExamined": 18,
+      "duplicateSemanticKeys": 0,
+      "exactBaselineKeyOrNameOrNativeAliasDuplicates": 0,
+      "invalidCanonicalReferences": 0,
+      "newProposalsWithFinalIds": 0,
+      "missingEvidenceOrBilingualContent": 0
+    }
+  ],
+  "pending": [
+    "Central cross-country identity reconciliation and assignment",
+    "Factory/schema qualification by root",
+    "Native human review",
+    "Publication rights qualification",
+    "Continued source research to reach country minimums"
+  ],
+  "notPerformed": [
+    "No deployment",
+    "No git commit",
+    "No modification outside expansion/asia",
+    "No private-profile or private-chat research",
+    "No raw licensed-source database redistribution"
+  ]
+}

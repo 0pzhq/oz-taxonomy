@@ -1,0 +1,57 @@
+{
+  "BR": {
+    "sources": 8,
+    "newContributions": 21,
+    "combinedContributions": 120,
+    "dispositions": {
+      "PLACEMENT": 4,
+      "RELATED": 3,
+      "NEW": 12,
+      "REUSE": 2
+    }
+  },
+  "AR": {
+    "sources": 9,
+    "newContributions": 34,
+    "combinedContributions": 129,
+    "dispositions": {
+      "NEW": 19,
+      "PLACEMENT": 9,
+      "RELATED": 5,
+      "REUSE": 1
+    }
+  },
+  "MX": {
+    "sources": 16,
+    "newContributions": 33,
+    "combinedContributions": 128,
+    "dispositions": {
+      "NEW": 19,
+      "RELATED": 4,
+      "REUSE": 2,
+      "PLACEMENT": 8
+    }
+  },
+  "CO": {
+    "sources": 6,
+    "newContributions": 29,
+    "combinedContributions": 130,
+    "dispositions": {
+      "PLACEMENT": 8,
+      "REUSE": 1,
+      "RELATED": 5,
+      "NEW": 15
+    }
+  },
+  "PE": {
+    "sources": 11,
+    "newContributions": 29,
+    "combinedContributions": 128,
+    "dispositions": {
+      "REUSE": 2,
+      "PLACEMENT": 15,
+      "RELATED": 4,
+      "NEW": 8
+    }
+  }
+}

@@ -1,0 +1,1284 @@
+{
+  "schema": "oz.catalog003.research-ledger.v1",
+  "country": "BR",
+  "nativeLocale": "pt-br",
+  "researchDate": "2026-12-10",
+  "masterRevision": "74f42ce2ff915eeffe782070abf348aedc0a596c",
+  "masterSourceRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+  "sources": [
+    {
+      "id": "BR-E2-AMIGURUMI",
+      "country": "BR",
+      "title": "Amigurumi – Trocas de experiências",
+      "url": "https://www.sescsp.org.br/programacao/amigurumi-trocas-de-experiencias/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete public course description retrieved in indexed primary-page extract; Santo Amaro, 4–25 August 2026.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Indexed source text examined; direct open failed. Documents this local offering only.",
+      "evidenceSummary": "A shared workshop teaches three-dimensional crochet figures.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-ORIXA",
+      "country": "BR",
+      "title": "Pontos com Asè: Orixá de crochê",
+      "url": "https://www.sescsp.org.br/programacao/pontos-com-ase-orixa-de-croche/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete public course description in indexed primary-page extract; Campinas, 8–17 December 2026, age 14+.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Partial future schedule; no attendance or participants’ religious identity inferred. Direct open failed.",
+      "evidenceSummary": "Participants use amigurumi to portray Orixás through crafted figures.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-CITYTEXTURE",
+      "country": "BR",
+      "title": "A cidade: paisagem e textura",
+      "url": "https://www.sescsp.org.br/programacao/a-cidade-paisagem-e-textura/",
+      "publisher": "Sesc São Paulo",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn939370435search0",
+        "turn939370435search1"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Indexed public description of Pompeia workshop; selected urban-image and collaborative methods only.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Direct open failed; selected source extract examined, not a complete inventory.",
+      "evidenceSummary": "The workshop uses urban texture rubbings, collective surrealist drawing and handmade image reproduction.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "BR-E2-FITOTIPIA",
+      "country": "BR",
+      "title": "Fitotipia: impressões sobre folhas",
+      "url": "https://www.casaguilhermedealmeida.org.br/programacao/ver-programacao.php?iddata=6109&idprogramacao=1758",
+      "publisher": "Casa Guilherme de Almeida",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn817773859search3"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Complete indexed primary workshop description; 19 September 2026, São Paulo museum garden.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "A group creates photographic images on leaves; instructor biography is excluded from current participation evidence.",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "BR-E2-UFRB-FUTURE",
+      "country": "BR",
+      "title": "UFRB celebra Novembro Negro com Fórum 2026 sobre ancestralidade e afrofuturismo",
+      "url": "https://ufrb.edu.br/portal/noticias/ufrb-celebra-novembro-negro-com-forum-2026-sobre-ancestralidade-e-afrofuturismo/",
+      "publisher": "Universidade Federal do Recôncavo da Bahia",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-11-03",
+      "retrievalRefs": [
+        "turn939370435view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Article and selected November 2026 campus program; racial/gender equity, Afrofuturism and representation discussions.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Documents this provider, community or cohort; does not establish nationwide prevalence or completed participation.",
+      "evidenceSummary": "The university convenes public learning around Black futures, ancestry and representation.",
+      "candidateConceptsDiscovered": 3
+    },
+    {
+      "id": "BR-E2-UFRB-PROGRAM",
+      "country": "BR",
+      "title": "20º Fórum Pró-Igualdade Racial e Inclusão Social no Recôncavo — programação CAHL",
+      "url": "https://www1.ufrb.edu.br/gestaopublica/images/phocadownload/programacao.pdf",
+      "publisher": "Universidade Federal do Recôncavo da Bahia",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "retrievalRefs": [
+        "turn939370435view1",
+        "turn212443649view0"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Women’s percussion workshop explicitly limited to women; no medical outcomes drawn from other program entries.",
+      "evidenceSummary": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "candidateConceptsDiscovered": 6
+    },
+    {
+      "id": "BR-E2-MARACATU",
+      "country": "BR",
+      "title": "Maracatu Infantil de Baque Solto Sonho de Criança inicia projeto de salvaguarda do patrimônio imaterial",
+      "url": "https://www.cultura.pe.gov.br/canal/funcultura/maracatu-infantil-de-baque-solto-sonho-de-crianca-inicia-projeto-de-salvaguarda-do-patrimonio-imaterial/",
+      "publisher": "Secretaria de Cultura de Pernambuco / Fundarpe",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2025-11-25",
+      "retrievalRefs": [
+        "turn347409111view4"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "A specific intergenerational project with child/adolescent performers; no adult or national prevalence inferred.",
+      "evidenceSummary": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "BR-E2-CINEICLUBE",
+      "country": "BR",
+      "title": "Práticas Cineclubistas na Escola das Infâncias e Juventudes — CINEICLUBE",
+      "url": "https://www.gov.br/secom/pt-br/assuntos/educacao-midiatica/mapa/todas-as-fichas/cineiclube",
+      "publisher": "Secretaria de Comunicação Social / UFRN",
+      "language": "pt-br",
+      "retrieved": "2026-12-10",
+      "publicationDate": "2026-07-01",
+      "retrievalRefs": [
+        "turn212443649view2"
+      ],
+      "activityStartDate": null,
+      "actualCoverage": "Public project profile, retrieval lines 213–216 and technical identification; Natal school/university outreach.",
+      "availableInventory": "Not exhaustively counted.",
+      "accessMethod": "Public primary-source page or explicitly identified search extract.",
+      "examined": true,
+      "researchStatus": "SELECTED_CONTENT_EXAMINED",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "reuseAssessment": "Original functional descriptions; factual practice names and source references only.",
+      "rightsQualification": "ORIGINAL_EDITORIAL_FACT_RESEARCH; final publication review pending",
+      "limitations": "Institutional self-report about one continuing youth project, not a national survey.",
+      "evidenceSummary": "Students organize screenings, discuss media critically and produce short films.",
+      "candidateConceptsDiscovered": 3
+    }
+  ],
+  "candidates": [
+    {
+      "candidateId": "BR-E2-0001",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "amigurumi-making",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-AMIGURUMI"
+      ],
+      "localized": {
+        "en": {
+          "name": "Amigurumi making",
+          "description": "Create small crochet figures and exchange shaping techniques.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Criação de amigurumis",
+          "description": "Criar pequenas figuras de crochê e trocar técnicas de modelagem.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "A shared workshop teaches three-dimensional crochet figures.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Complete public course description retrieved in indexed primary-page extract; Santo Amaro, 4–25 August 2026.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Amigurumi is a three-dimensional figure-making expression of the existing Crochet identity; retain local detail without a new identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:od:90030701000000000"
+    },
+    {
+      "candidateId": "BR-E2-0002",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "orixa-amigurumi",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-ORIXA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Orixá amigurumi",
+          "description": "Explore Orixá imagery through individually crafted crochet figures.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Orixás em amigurumi",
+          "description": "Explorar imagens dos Orixás em figuras artesanais de crochê.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        3,
+        24
+      ],
+      "usageContext": "Participants use amigurumi to portray Orixás through crafted figures.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Complete public course description in indexed primary-page extract; Campinas, 8–17 December 2026, age 14+.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Preserve a culturally meaningful thematic application of amigurumi without minting a separate identity or inferring religious affiliation.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "BR-E2-0003",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "urban-frottage",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Urban frottage",
+          "description": "Collect impressions of city surfaces through texture rubbings.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Decalque de texturas urbanas",
+          "description": "Registrar superfícies da cidade por meio de decalques de textura.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        13
+      ],
+      "usageContext": "The workshop uses urban texture rubbings, collective surrealist drawing and handmade image reproduction.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Indexed public description of Pompeia workshop; selected urban-image and collaborative methods only.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Frottage is a specific observational printmaking method, not a synonym for graffiti or urban photography.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50011004000000000",
+        "oz:od:50010904000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0004",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "collective-exquisite-corpse",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Collective exquisite corpse",
+          "description": "Build unpredictable images together through a shared surrealist game.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Cadáver esquisito coletivo",
+          "description": "Criar imagens inesperadas em conjunto com um jogo surrealista.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        1
+      ],
+      "usageContext": "The workshop uses urban texture rubbings, collective surrealist drawing and handmade image reproduction.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Indexed public description of Pompeia workshop; selected urban-image and collaborative methods only.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The structured collaborative drawing game is distinct from general drawing and source-supported as a method.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010204002000000",
+        "oz:od:50011004000000000",
+        "oz:activity:tell-a-story-one-line-at-a-time"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0005",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "handmade-stamp-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CITYTEXTURE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Handmade stamp printing",
+          "description": "Create handmade stamps and use them in visual compositions.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Impressão com carimbos artesanais",
+          "description": "Criar carimbos artesanais e usá-los em composições visuais.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "The workshop uses urban texture rubbings, collective surrealist drawing and handmade image reproduction.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Indexed public description of Pompeia workshop; selected urban-image and collaborative methods only.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A repeatable handmade stamping process differs from the already represented street-poster product.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010303000000000",
+        "oz:od:90030000000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0006",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "chlorophyll-printing",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-FITOTIPIA"
+      ],
+      "localized": {
+        "en": {
+          "name": "Chlorophyll printing",
+          "description": "Explore photographic images formed on plant leaves.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Fitotipia",
+          "description": "Explorar imagens fotográficas formadas sobre folhas vegetais.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "A group creates photographic images on leaves; instructor biography is excluded from current participation evidence.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Complete indexed primary workshop description; 19 September 2026, São Paulo museum garden.",
+      "proposedGroupId": "l2:arts-culture:visual-arts-making",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The Brazilian fitotipia practice matches the leaf-image process proposed as chlorophyll-printing in Mexico; central governance should share that identity.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50010700000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0007",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "afrofuturism-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Afrofuturism dialogue",
+          "description": "Discuss Black futures through imagination, ancestry and contemporary culture.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Diálogos sobre afrofuturismo",
+          "description": "Conversar sobre futuros negros a partir da imaginação, ancestralidade e cultura contemporânea.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        16,
+        21
+      ],
+      "usageContext": "The university convenes public learning around Black futures, ancestry and representation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article and selected November 2026 campus program; racial/gender equity, Afrofuturism and representation discussions.",
+      "proposedGroupId": "l2:learning-ideas:philosophy-big-questions",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Afrofuturism is a distinct cultural and intellectual focus, not equivalent to generic sociology or futurism.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75010207000000000",
+        "oz:od:60110603000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0008",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "racial-and-gender-equity-learning",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Racial and gender equity learning",
+          "description": "Explore how race and gender shape shared institutional life.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Aprendizagem sobre equidade racial e de gênero",
+          "description": "Explorar como raça e gênero atravessam a vida institucional compartilhada.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        20
+      ],
+      "usageContext": "The university convenes public learning around Black futures, ancestry and representation.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article and selected November 2026 campus program; racial/gender equity, Afrofuturism and representation discussions.",
+      "proposedGroupId": "l2:community-causes:causes-public-life",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A documented intersectional educational practice is more specific than the broad civil-rights or feminism subjects.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0009",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "black-media-representation",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-FUTURE",
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Black media representation",
+          "description": "Discuss Black visibility and narrative choices in communication.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Representatividade negra na comunicação",
+          "description": "Debater a presença negra e escolhas narrativas na comunicação.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        16,
+        20
+      ],
+      "usageContext": "The university convenes public learning around Black futures, ancestry and representation.; The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article and selected November 2026 campus program; racial/gender equity, Afrofuturism and representation discussions.; Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Representation is the substantive cultural question; broader media literacy does not capture its full subject.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:60110401000000000",
+        "oz:od:75070300000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0010",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "samba-reggae-practice",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Samba-reggae practice",
+          "description": "Learn samba-reggae rhythms in a shared percussion setting.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Vivências de samba-reggae",
+          "description": "Aprender ritmos de samba-reggae em uma vivência coletiva de percussão.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        18,
+        16
+      ],
+      "usageContext": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The source concerns Bahia-linked samba-reggae percussion; the MASTER ballroom Samba identity is not equivalent.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50080202005000000",
+        "oz:od:40070501000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0011",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "women-percussion-circles",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Women’s percussion circles",
+          "description": "Share rhythmic learning within a women-led percussion community.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Rodas de percussão de mulheres",
+          "description": "Compartilhar aprendizagem rítmica em uma comunidade percussiva de mulheres.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        1,
+        3,
+        18
+      ],
+      "usageContext": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "This is a meaningful documented participation context for samba-reggae; it does not require a gender-specific copy of percussion.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "BR-E2-0012",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "escrevivencia-writing",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Escrevivência writing",
+          "description": "Write from lived experience while connecting personal and collective memory.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Escrevivências",
+          "description": "Escrever a partir da experiência vivida, ligando memória pessoal e coletiva.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        3,
+        18,
+        24
+      ],
+      "usageContext": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The named culturally grounded writing practice warrants semantic review beyond a literal synonym for creative writing; the source is a Black women’s workshop.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:50070302000000000",
+        "oz:od:50070507000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0013",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "black-cinema-gatherings",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Black cinema gatherings",
+          "description": "Watch and discuss films within a Black cinema program.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Encontros de cinema negro",
+          "description": "Assistir e conversar sobre filmes em uma programação de cinema negro.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        9,
+        3,
+        16
+      ],
+      "usageContext": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Use the existing shared-screen identity while retaining the program’s Black cinema focus as local context.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:shared-screen-viewing"
+    },
+    {
+      "candidateId": "BR-E2-0014",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "anti-racist-education-dialogue",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-UFRB-PROGRAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Anti-racist education dialogue",
+          "description": "Exchange ideas about anti-racist education and new technologies.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Diálogos de educação antirracista",
+          "description": "Trocar ideias sobre educação antirracista e novas tecnologias.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        20
+      ],
+      "usageContext": "The program includes women’s samba-reggae, escrevivências, Black cinema, anti-racist education and media-representation workshops.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Selected activities on PDF pages 2–4, 9–17 November 2026; five distinctive practices, not full program replication.",
+      "proposedGroupId": "l2:community-causes:causes-public-life",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "This public educational practice addresses racism specifically and is not an alias of all civil-rights participation.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:75070300000000000",
+        "oz:od:75031003001000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0015",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "maracatu-baque-solto",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "localized": {
+        "en": {
+          "name": "Maracatu de baque solto",
+          "description": "Share the rhythms, performance and collective life of maracatu rural.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Maracatu de baque solto",
+          "description": "Compartilhar ritmos, apresentações e convivência do maracatu rural.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        21
+      ],
+      "usageContext": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Maracatu de baque solto is a specific Pernambuco tradition; generic percussion cannot preserve its cultural scope.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:40070501000000000",
+        "oz:od:50080204000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0016",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "maracatu-costume-restoration",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "localized": {
+        "en": {
+          "name": "Maracatu costume restoration",
+          "description": "Restore performance garments with local craft knowledge.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Restauro de indumentárias de maracatu",
+          "description": "Restaurar indumentárias de apresentação com saberes artesanais locais.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        24,
+        23
+      ],
+      "usageContext": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "proposedGroupId": "l2:making-repair:make-build",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The documented restoration practice sustains ceremonial performance objects; generic sewing omits the conservation function.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "NEW",
+      "proposedExistingId": null,
+      "relatedExistingIds": [
+        "oz:od:90030710000000000",
+        "oz:od:70080800000000000"
+      ]
+    },
+    {
+      "candidateId": "BR-E2-0017",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "maracatu-improvised-singing",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "localized": {
+        "en": {
+          "name": "Maracatu improvised singing",
+          "description": "Practice sung improvisation within maracatu performance.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Canto improvisado no maracatu",
+          "description": "Praticar o canto improvisado nas apresentações de maracatu.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        24,
+        18
+      ],
+      "usageContext": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "proposedGroupId": "l2:arts-culture:music-performance",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "A meaningful musical component of the maracatu identity; retain as related context rather than split every performance technique.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "RELATED",
+      "proposedExistingId": null
+    },
+    {
+      "candidateId": "BR-E2-0018",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "intergenerational-cultural-apprenticeship",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-MARACATU"
+      ],
+      "localized": {
+        "en": {
+          "name": "Intergenerational cultural apprenticeship",
+          "description": "Learn a cultural practice through relationships between generations.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Aprendizagem entre mestres e brincantes",
+          "description": "Aprender uma prática cultural nos vínculos entre gerações.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        24,
+        1
+      ],
+      "usageContext": "Maracatu transmission combines improvised singing, costume restoration and apprenticeship within a local group.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Article retrieval lines 95–109 and 2026 event dates; Nazaré da Mata group, ages 7–16, local artisans and mentors.",
+      "proposedGroupId": "l2:community-causes:community-belonging",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified cultural-tradition sharing activity covers this documented mentor/apprentice expression.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:activity:share-a-cultural-tradition"
+    },
+    {
+      "candidateId": "BR-E2-0019",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "student-led-cineclubs",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Student-led cineclubs",
+          "description": "Organize film screenings and discussion with fellow students.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Cineclubes organizados por estudantes",
+          "description": "Organizar sessões de cinema e conversas com outros estudantes.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        16,
+        18
+      ],
+      "usageContext": "Students organize screenings, discuss media critically and produce short films.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public project profile, retrieval lines 213–216 and technical identification; Natal school/university outreach.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The canonical film-conversation concept covers the club’s discussion purpose; student organization is the local contribution.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "PLACEMENT",
+      "proposedExistingId": "oz:concept:film-conversation"
+    },
+    {
+      "candidateId": "BR-E2-0020",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "media-literacy-community",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Media literacy community",
+          "description": "Explore together how audiovisual messages are made and interpreted.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Comunidade de educação midiática",
+          "description": "Investigar em grupo como mensagens audiovisuais são produzidas e interpretadas.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        8,
+        16
+      ],
+      "usageContext": "Students organize screenings, discuss media critically and produce short films.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public project profile, retrieval lines 213–216 and technical identification; Natal school/university outreach.",
+      "proposedGroupId": "l2:learning-ideas:languages-knowledge",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "Exact canonical reuse for collective critical engagement with media construction and interpretation.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:concept:media-literacy-community"
+    },
+    {
+      "candidateId": "BR-E2-0021",
+      "country": "BR",
+      "nativeLocale": "pt-br",
+      "semanticKey": "collaborative-short-filmmaking",
+      "conceptType": "A",
+      "sourceIds": [
+        "BR-E2-CINEICLUBE"
+      ],
+      "localized": {
+        "en": {
+          "name": "Collaborative short filmmaking",
+          "description": "Develop a short film with a group of fellow makers.",
+          "aliases": []
+        },
+        "pt-br": {
+          "name": "Criação coletiva de curtas-metragens",
+          "description": "Desenvolver um curta-metragem com um grupo de criadores.",
+          "aliases": []
+        }
+      },
+      "dimensions": [
+        18,
+        16
+      ],
+      "usageContext": "Students organize screenings, discuss media critically and produce short films.",
+      "register": "Contemporary public community/practice vocabulary; provider and cohort scope is retained.",
+      "geographicRelevance": [
+        "BR"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "editorialReview": "AI_ASSISTED_CANDIDATE",
+      "rightsDisposition": "ORIGINAL_COPY_FACT_RESEARCH",
+      "evidenceScope": "Public project profile, retrieval lines 213–216 and technical identification; Natal school/university outreach.",
+      "proposedGroupId": "l2:arts-culture:film-books-stories",
+      "groupReview": "Country researcher proposal for central governance.",
+      "proposedRoleHints": [
+        "connecting",
+        "learning",
+        "collaborating"
+      ],
+      "mappingRationale": "The verified short-film-making activity covers the documented collective youth production without a new national duplicate.",
+      "newIdentityApproved": false,
+      "proposedDisposition": "REUSE",
+      "proposedExistingId": "oz:activity:make-a-short-film"
+    }
+  ],
+  "rejectedDeferred": [],
+  "coverage": {
+    "sourcesIdentified": 8,
+    "sourcesExamined": 8,
+    "candidates": 21,
+    "dimensionsWithContributions": [
+      1,
+      3,
+      8,
+      9,
+      13,
+      16,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "baselineContributions": 99,
+    "combinedContributions": 120,
+    "gapTo500": 380,
+    "ambitionNotMet": true,
+    "nativeHumanReview": "NOT_PERFORMED",
+    "coverageQualification": "Bounded verified expansion, with actual source and cultural scope retained. No claim of source exhaustion or national representativeness.",
+    "unexaminedMaterial": [
+      "More contemporary relationship, work and regional-language evidence is still required.",
+      "Documented sources span São Paulo, Bahia, Pernambuco and Rio Grande do Norte; this does not imply national representativeness."
+    ],
+    "researchAmbition": "500–1,000 meaningful contributions per country; not a production quota."
+  }
+}

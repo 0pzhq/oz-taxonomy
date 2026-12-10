@@ -1,0 +1,90 @@
+{
+  "schema": "oz.catalog003.research-backlog.v1",
+  "countedAsContributions": false,
+  "researchDate": "2026-12-10",
+  "countryBacklogs": {
+    "IL": [
+      {
+        "url": "https://magazine.teenk.co.il/articles/31581",
+        "remaining": "Linked complete youth report and its relationship, emotional-life and language evidence. Only the first-edition public summary was assessed.",
+        "status": "UNEXAMINED_REMAINDER"
+      },
+      {
+        "url": "https://iconfestival.org.il/Program/icon2026/INDEX-7.HTM",
+        "remaining": "Many event descriptions remain unassessed. E2 records only individually identified genres, communities and participation formats; story-plot variants are not extra concepts.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://www.hms.org.il/",
+        "remaining": "Arabic and Russian program strands, additional Haifa neighbourhood and intergenerational contexts require deeper native-language review.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://wikislang.co.il/",
+        "remaining": "No bulk slang extraction. Definitions, context and reuse qualification remain unresolved; inventory totals are not evidence counts.",
+        "status": "DEFER_BULK_EXTRACTION"
+      }
+    ],
+    "DE": [
+      {
+        "url": "https://events.ccc.de/congress/2025/hub/de/tag/workshop",
+        "remaining": "The larger self-organised archive includes unexamined art, social and civic sessions; only the selected individual E2 pages contribute here.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://jugendkulturen.de/",
+        "remaining": "Current scene archive and community documentation beyond selected first-edition material. E2 landing-page reconnaissance did not establish additional concepts.",
+        "status": "UNASSESSED_LEADS"
+      },
+      {
+        "url": "https://www.langenscheidt.com/presse/jugendwort-des-jahres-2026-das-sind-die-top-10-von-langenscheidt",
+        "remaining": "Selected press descriptions were read but not promoted to candidates; conversational formulas, inside jokes and ambiguous labels need a separately scoped semantic decision.",
+        "status": "EXAMINED_NOT_PROMOTED"
+      },
+      {
+        "url": "https://www.owid.de/docs/neo/start.jsp",
+        "remaining": "Metadata/rights material only; no dictionary dump. Prior consent requirement and source-specific qualification remain material.",
+        "status": "DEFER_BULK_EXTRACTION"
+      }
+    ],
+    "FR": [
+      {
+        "url": "https://www.jeveuxaider.gouv.fr/",
+        "remaining": "Actual local missions can improve overseas, rural, access, regional-language and intergenerational coverage; catalog totals are not counted.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://paris.japan-expo.com/en",
+        "remaining": "Old festival pages now point to a 2027 site. Current and archived practices need individually dated evidence; do not treat old navigation as the 2026 complete program.",
+        "status": "UNASSESSED_LEADS"
+      },
+      {
+        "url": "https://injep.fr/wp-content/uploads/2025/09/Rapport-2025-15-Baro-jeunesse-2025_Cahier1.pdf",
+        "remaining": "Full report beyond previously assessed emotional vocabulary, including relationships, autonomy and regional inequalities.",
+        "status": "UNEXAMINED_REMAINDER"
+      }
+    ],
+    "IT": [
+      {
+        "url": "https://portale.arci.it/attivazioniculturali/",
+        "remaining": "Large changing local inventory remains mostly unexamined. Mixed archive pages contain old 2019 events alongside current programs; inspect individual dates.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://makerfairerome.eu/en/editions/edition-2026/events/",
+        "remaining": "Most event details remain unexamined; the index did not expose a usable full inventory. E2 uses individually read workshop pages only.",
+        "status": "SELECTED_CONTENT_ONLY"
+      },
+      {
+        "url": "https://rapporto2025.nomadidigitali.it/",
+        "remaining": "Full report and underlying conversation analysis remain unexamined beyond first-edition selected excerpts.",
+        "status": "UNEXAMINED_REMAINDER"
+      },
+      {
+        "url": "https://www.istat.it/comunicato-stampa/i-giovanissimi-nel-tempo-libero-anno-2023/",
+        "remaining": "Detailed report and tables remain potential evidence for social/digital and regional gaps; no new E2 contribution from summary reconnaissance.",
+        "status": "UNEXAMINED_REMAINDER"
+      }
+    ]
+  }
+}

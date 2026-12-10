@@ -1,0 +1,3413 @@
+{
+  "schema": "oz.catalog003.expansion-proposals.v1",
+  "candidates": {
+    "KR-E2-0001": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Watercolor painting subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010608000000000"
+      ],
+      "definition": "Paint with transparent water-based color.",
+      "englishName": "Watercolor painting",
+      "type": "I",
+      "semanticKey": "watercolor-painting",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50010608000000000"
+    },
+    "KR-E2-0002": {
+      "disposition": "PLACEMENT",
+      "reason": "Drawing plants is a documented local subject within Drawings; the course title alone does not establish a separate canonical identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "definition": "Observe plants through detailed drawing.",
+      "englishName": "Botanical drawing",
+      "type": "I",
+      "semanticKey": "botanical-drawing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50011004000000000"
+    },
+    "KR-E2-0003": {
+      "disposition": "PLACEMENT",
+      "reason": "The advertised pop-art painting session is a local painting context; no new identity is inferred from this course label.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000"
+      ],
+      "definition": "Create images using bold popular visual motifs.",
+      "englishName": "Pop art making",
+      "type": "I",
+      "semanticKey": "pop-art-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010600000000000"
+    },
+    "KR-E2-0004": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Calligraphy subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010001000000"
+      ],
+      "definition": "Explore expressive lettering by hand.",
+      "englishName": "Calligraphy",
+      "type": "I",
+      "semanticKey": "calligraphy",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50011010001000000"
+    },
+    "KR-E2-0005": {
+      "disposition": "PLACEMENT",
+      "reason": "This offered leathercraft course fits the existing leatherworking activity; the materials interest and the participation activity are not asserted to be exact lexical synonyms.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:activity:try-leatherwork"
+      ],
+      "definition": "Shape and stitch leather into useful objects.",
+      "englishName": "Leathercraft",
+      "type": "A",
+      "semanticKey": "leathercraft",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:try-leatherwork"
+    },
+    "KR-E2-0006": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Pottery subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70010105000000000"
+      ],
+      "definition": "Form clay into personal ceramic pieces.",
+      "englishName": "Pottery",
+      "type": "I",
+      "semanticKey": "pottery",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:70010105000000000"
+    },
+    "KR-E2-0007": {
+      "disposition": "PLACEMENT",
+      "reason": "Urban sketching is a location-based drawing practice. Preserve the local practice label under Drawings rather than minting a second drawing subject from one course.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "definition": "Draw streets and everyday city scenes on location.",
+      "englishName": "Urban sketching",
+      "type": "I",
+      "semanticKey": "urban-sketching",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50011004000000000"
+    },
+    "KR-E2-0008": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Photography subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "definition": "Explore framing and camera-based expression.",
+      "englishName": "Photography",
+      "type": "I",
+      "semanticKey": "photography",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50010700000000000"
+    },
+    "KR-E2-0009": {
+      "disposition": "NEW",
+      "reason": "A harmonica is a specific free-reed instrument; the reviewed Wind Instruments and Instruments identities are broader. No harmonica-specific pinned identity was found.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070507000000000",
+        "oz:od:40070500000000000"
+      ],
+      "definition": "Play melodies on the harmonica.",
+      "englishName": "Harmonica",
+      "type": "I",
+      "semanticKey": "harmonica",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0010": {
+      "disposition": "NEW",
+      "reason": "An ocarina is a vessel-flute instrument; the existing Flute and Wind Instruments subjects are broader. Central review may retain it as a subtype rather than mint a new ID.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070507003000000",
+        "oz:od:40070507000000000"
+      ],
+      "definition": "Share and practice ocarina melodies.",
+      "englishName": "Ocarina",
+      "type": "I",
+      "semanticKey": "ocarina",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0011": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Choral singing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806011002000"
+      ],
+      "definition": "Combine voices in a shared musical performance.",
+      "englishName": "Choral singing",
+      "type": "I",
+      "semanticKey": "choral-singing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40070806011002000"
+    },
+    "KR-E2-0012": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Orchestra playing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070209000000000"
+      ],
+      "definition": "Rehearse instrumental music as an ensemble.",
+      "englishName": "Orchestra playing",
+      "type": "I",
+      "semanticKey": "orchestra-playing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40070209000000000"
+    },
+    "KR-E2-0013": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Ballet subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080201000000000"
+      ],
+      "definition": "Practice ballet movement and expression.",
+      "englishName": "Ballet",
+      "type": "I",
+      "semanticKey": "ballet",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50080201000000000"
+    },
+    "KR-E2-0014": {
+      "disposition": "PLACEMENT",
+      "reason": "The source offers yoga movement practice; the existing Yoga identity has a broader historical/religious path. This is an explicit placement, not a claim that attendees share a religious identity.",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:75120303004000000"
+      ],
+      "definition": "Explore yoga movement and shared practice.",
+      "englishName": "Yoga",
+      "type": "I",
+      "semanticKey": "yoga",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75120303004000000"
+    },
+    "KR-E2-0015": {
+      "disposition": "RELATED",
+      "reason": "The expression draws on a regional stereotype. Preserve discussion of indirect speech without describing Kyoto residents as inherently indirect or creating a personality label.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000"
+      ],
+      "definition": "Discuss indirect refusals and polite-sounding criticism.",
+      "englishName": "Indirect politeness discussion",
+      "type": "I",
+      "semanticKey": "indirect-politeness-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0016": {
+      "disposition": "PLACEMENT",
+      "reason": "The term refers to audience attachment to a small streamer, not producing a livestream. Retain the local fan context under Fandom community.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:fandom-community",
+        "oz:concept:livestream-creation"
+      ],
+      "definition": "Follow and support a small-audience streamer.",
+      "englishName": "Small-streamer fandom",
+      "type": "I",
+      "semanticKey": "small-streamer-fandom",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:fandom-community"
+    },
+    "KR-E2-0017": {
+      "disposition": "PLACEMENT",
+      "reason": "The record supplies a contemporary experience discussed around AI. This does not establish machine consciousness or a clinical condition; keep it within the AI subject.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000"
+      ],
+      "definition": "Discuss feeling that an AI has human intentions.",
+      "englishName": "AI anthropomorphism discussion",
+      "type": "I",
+      "semanticKey": "ai-anthropomorphism-discussion",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:60050303001000000"
+    },
+    "KR-E2-0018": {
+      "disposition": "PLACEMENT",
+      "reason": "This is an internet-humor format about quitting, not career advice or a new Harry Potter fandom identity. Character references remain context.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000",
+        "oz:activity:explore-a-career-change"
+      ],
+      "definition": "Share humorous images about leaving a job.",
+      "englishName": "Job-quitting memes",
+      "type": "I",
+      "semanticKey": "job-quitting-memes",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040503003000000"
+    },
+    "KR-E2-0019": {
+      "disposition": "PLACEMENT",
+      "reason": "The corpus definition is idol-fan culture, including support and interaction. Preserve its broader practices without reducing it to one artist or another K-pop identity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:fandom-community",
+        "oz:concept:k-pop-fandom"
+      ],
+      "definition": "Explore customs shared by idol fans.",
+      "englishName": "Idol fan practices",
+      "type": "I",
+      "semanticKey": "idol-fan-practices",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:fandom-community"
+    },
+    "KR-E2-0020": {
+      "disposition": "PLACEMENT",
+      "reason": "The specific online affection context does not imply owning, contacting or tracking the animal’s owner. Place it under Dogs with the online-viewing qualifier.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:90080300000000000",
+        "oz:concept:fandom-community"
+      ],
+      "definition": "Enjoy publicly shared pet images without owning the pet.",
+      "englishName": "Online pet fandom",
+      "type": "I",
+      "semanticKey": "online-pet-fandom",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90080300000000000"
+    },
+    "KR-E2-0021": {
+      "disposition": "PLACEMENT",
+      "reason": "The definition identifies provocation-driven content; the editorial topic is interpreting it critically, not creating harassment or manipulative media.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:media-literacy-community"
+      ],
+      "definition": "Recognize content designed to provoke angry engagement.",
+      "englishName": "Ragebait literacy",
+      "type": "I",
+      "semanticKey": "ragebait-literacy",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:media-literacy-community"
+    },
+    "KR-E2-0022": {
+      "disposition": "PLACEMENT",
+      "reason": "The source documents a short-video comic format. Reuse Comic Creation as a format-specific placement instead of creating another broad comics identity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40030501000000000",
+        "oz:od:40030300000000000"
+      ],
+      "definition": "Make comics for short-video presentation.",
+      "englishName": "Reels comics",
+      "type": "I",
+      "semanticKey": "reels-comics",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40030501000000000"
+    },
+    "KR-E2-0023": {
+      "disposition": "PLACEMENT",
+      "reason": "The slang is hyperbole for a meme enthusiast. The normalized label keeps the interest and avoids treating the figurative suffix as a mental-health classification.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "definition": "Share enthusiasm for internet memes.",
+      "englishName": "Meme enthusiasm",
+      "type": "I",
+      "semanticKey": "meme-enthusiasm",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040503003000000"
+    },
+    "KR-E2-0024": {
+      "disposition": "RELATED",
+      "reason": "Brainrot is a colloquial metaphor here, not a diagnosis or a measured loss of cognition. Preserve it as discussion evidence without adding a system Mood.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:media-literacy-community",
+        "oz:od:40040503003000000"
+      ],
+      "definition": "Discuss feeling dulled by repetitive online content.",
+      "englishName": "Brainrot discussion",
+      "type": "I",
+      "semanticKey": "brainrot-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0025": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes a critique of repeated alcohol imagery. It neither promotes drinking nor establishes an individual viewer’s behavior.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:media-literacy-community"
+      ],
+      "definition": "Discuss how media makes drinking appear routine.",
+      "englishName": "Alcohol media critique",
+      "type": "I",
+      "semanticKey": "alcohol-media-critique",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:media-literacy-community"
+    },
+    "KR-E2-0026": {
+      "disposition": "RELATED",
+      "reason": "Four gendered labels belong to one informal typology conversation. Hormone-inspired wording is not biological evidence, a diagnosis, or permission to classify people.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000"
+      ],
+      "definition": "Discuss the playful Egen–Teto social labels.",
+      "englishName": "Egen–Teto personality discourse",
+      "type": "I",
+      "semanticKey": "egen-teto-discourse",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0027": {
+      "disposition": "PLACEMENT",
+      "reason": "This is a synthetic-video genre, not real consumption of inedible objects. Preserve the format under Content creation without encouraging imitation.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:content-creation",
+        "oz:od:60050303001000000"
+      ],
+      "definition": "Create clearly synthetic eating-scene videos.",
+      "englishName": "AI mukbang creation",
+      "type": "I",
+      "semanticKey": "ai-mukbang-creation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:content-creation"
+    },
+    "KR-E2-0028": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes active use plus evaluation. This is an AI-use context, not a new autonomous-agent capability or guaranteed accuracy.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000",
+        "oz:concept:media-literacy-community"
+      ],
+      "definition": "Use AI while questioning its output.",
+      "englishName": "Critical AI use",
+      "type": "I",
+      "semanticKey": "critical-ai-use",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:60050303001000000"
+    },
+    "KR-E2-0029": {
+      "disposition": "RELATED",
+      "reason": "The source describes repeated impression-building. Keep it as a social-expression discussion, not a numerical trait or recommendation to manipulate others.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000",
+        "oz:od:10100900000000000"
+      ],
+      "definition": "Discuss deliberate performances of social presence.",
+      "englishName": "Aura-farming discussion",
+      "type": "I",
+      "semanticKey": "aura-farming-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0030": {
+      "disposition": "RELATED",
+      "reason": "The term is generation-labelled but does not prove a generation-wide behavior. Preserve the interpersonal question without demographic profiling.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000"
+      ],
+      "definition": "Discuss silence and staring in everyday encounters.",
+      "englishName": "Silent-response discussion",
+      "type": "I",
+      "semanticKey": "silent-response-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0031": {
+      "disposition": "REUSE",
+      "reason": "The existing Close friends sharing definition exactly covers deliberately small-circle everyday sharing. A platform nickname does not create another identity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:close-friends-sharing"
+      ],
+      "definition": "Share everyday updates with a chosen small circle.",
+      "englishName": "Close-circle platform sharing",
+      "type": "I",
+      "semanticKey": "close-circle-platform-sharing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:close-friends-sharing"
+    },
+    "KR-E2-0032": {
+      "disposition": "PLACEMENT",
+      "reason": "The record concerns users changing platforms. It is broader than federation and does not describe refugee status; retain a neutral Internet participation context.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20050000000000000",
+        "oz:concept:fediverse-community"
+      ],
+      "definition": "Exchange experiences of moving between social platforms.",
+      "englishName": "Platform migration community",
+      "type": "I",
+      "semanticKey": "platform-migration-community",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:20050000000000000"
+    },
+    "KR-E2-0033": {
+      "disposition": "RELATED",
+      "reason": "The source flags the original expression as derogatory. Use it only as evidence of gatekeeping discourse, never as a selectable label applied to another person.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:fandom-community",
+        "oz:concept:team-fandom"
+      ],
+      "definition": "Discuss judgments about who counts as a real fan.",
+      "englishName": "Fandom gatekeeping discussion",
+      "type": "I",
+      "semanticKey": "fandom-gatekeeping-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0034": {
+      "disposition": "PLACEMENT",
+      "reason": "The corpus describes mock argument as an event interaction. It is not actual fighting and need not include the live performances required by Fan concerts.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:fandom-community",
+        "oz:concept:fan-concerts"
+      ],
+      "definition": "Enjoy consensual joking exchanges at fan events.",
+      "englishName": "Playful fan-event banter",
+      "type": "I",
+      "semanticKey": "playful-fan-event-banter",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:fandom-community"
+    },
+    "KR-E2-0035": {
+      "disposition": "PLACEMENT",
+      "reason": "Fandom is the organizing context for philanthropy, not a new kind of donation system. Existing Philanthropy preserves the human action.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:75010607000000000",
+        "oz:concept:fandom-community"
+      ],
+      "definition": "Join fans in voluntary giving for a shared cause.",
+      "englishName": "Fandom philanthropy",
+      "type": "I",
+      "semanticKey": "fandom-philanthropy",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75010607000000000"
+    },
+    "KR-E2-0036": {
+      "disposition": "RELATED",
+      "reason": "The original label is disparaging. Retain the critical question without labelling people as cognitively deficient or claiming AI causes a disorder.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000",
+        "oz:concept:media-literacy-community"
+      ],
+      "definition": "Reflect on accepting automated answers without judgment.",
+      "englishName": "AI overreliance discussion",
+      "type": "I",
+      "semanticKey": "ai-overreliance-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0037": {
+      "disposition": "NEW",
+      "reason": "The source identifies a literary hybrid combining romance and fantasy. Each reviewed existing genre alone is broader/differently bounded; central review can preserve the hybrid without duplicating all fantasy.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070509000000000",
+        "oz:od:50070510000000000"
+      ],
+      "definition": "Read stories combining romance and fantasy.",
+      "englishName": "Romantasy reading",
+      "type": "I",
+      "semanticKey": "romantasy-reading",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0038": {
+      "disposition": "PLACEMENT",
+      "reason": "The documented genre is a specific horror/speculative scenario; retain it under literary Horror, with cross-media evidence scope explicit.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070504000000000",
+        "oz:concept:science-fiction-fandom"
+      ],
+      "definition": "Explore fictional societies facing zombie collapse.",
+      "englishName": "Zombie-apocalypse fiction",
+      "type": "I",
+      "semanticKey": "zombie-apocalypse-fiction",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50070504000000000"
+    },
+    "KR-E2-0039": {
+      "disposition": "RELATED",
+      "reason": "The source names a fictional-character trope. It is not a personality classification for real men or an independent demographic identity.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070509000000000",
+        "oz:concept:film-conversation"
+      ],
+      "definition": "Discuss kind and upbeat protagonists in stories.",
+      "englishName": "Sunny lead characters",
+      "type": "I",
+      "semanticKey": "sunny-lead-characters",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0040": {
+      "disposition": "PLACEMENT",
+      "reason": "The source names a layering style and combined garment. Retain this fashion context under Fashion, without manufacturing separate skirt/pants combination identities.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000",
+        "oz:od:70030500000000000"
+      ],
+      "definition": "Explore skirts layered over trousers.",
+      "englishName": "Skirt-over-trousers style",
+      "type": "I",
+      "semanticKey": "skirt-over-trousers-style",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70030000000000000"
+    },
+    "KR-E2-0041": {
+      "disposition": "PLACEMENT",
+      "reason": "A multi-use clothing approach is a contemporary fashion context, not an evidence-backed sustainability claim or a new clothing taxonomy branch.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000"
+      ],
+      "definition": "Choose outfits for several seasons and settings.",
+      "englishName": "Versatile wardrobe style",
+      "type": "I",
+      "semanticKey": "versatile-wardrobe-style",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70030000000000000"
+    },
+    "KR-E2-0042": {
+      "disposition": "PLACEMENT",
+      "reason": "This is a cosmetic visual effect. It does not require actual UV exposure or imply that sunburn is desirable.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:concept:expressive-makeup",
+        "oz:od:70020300000000000"
+      ],
+      "definition": "Create a sun-kissed effect with blush.",
+      "englishName": "Sunburn-effect makeup",
+      "type": "I",
+      "semanticKey": "sunburn-effect-makeup",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:expressive-makeup"
+    },
+    "KR-E2-0043": {
+      "disposition": "RELATED",
+      "reason": "The term has appearance-optimization connotations. Record the discussion without attractiveness rankings, medical advice, or assigning worth to appearance.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70020000000000000",
+        "oz:od:60110508000000000"
+      ],
+      "definition": "Discuss appearance-focused self-presentation culture.",
+      "englishName": "Looksmaxxing discussion",
+      "type": "I",
+      "semanticKey": "looksmaxxing-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0044": {
+      "disposition": "PLACEMENT",
+      "reason": "The Korean term names a texture within Techno. The exact existing genre is retained; the timbral phrase is local discovery wording.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070803009000000"
+      ],
+      "definition": "Explore techno with sharp metallic textures.",
+      "englishName": "Metallic techno",
+      "type": "I",
+      "semanticKey": "metallic-techno",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070803009000000"
+    },
+    "KR-E2-0045": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes a particular cheer routine. Preserve it as a dance-learning context, without copying choreography instructions or adding a team/person identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:learn-a-dance",
+        "oz:concept:team-fandom"
+      ],
+      "definition": "Share a documented baseball cheer choreography.",
+      "englishName": "Baseball cheer dance",
+      "type": "A",
+      "semanticKey": "baseball-cheer-dance",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:learn-a-dance"
+    },
+    "KR-E2-0046": {
+      "disposition": "PLACEMENT",
+      "reason": "The source names a favorite-song collection. Sharing such selections fits the existing song-exchange activity; a playlist itself is not a new music genre.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:swap-favorite-songs",
+        "oz:od:90020802000000000"
+      ],
+      "definition": "Gather favorite songs into a personal sequence.",
+      "englishName": "Favorite-song playlists",
+      "type": "A",
+      "semanticKey": "favorite-song-playlists",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:swap-favorite-songs"
+    },
+    "KR-E2-0047": {
+      "disposition": "PLACEMENT",
+      "reason": "The food name and abbreviated alias denote the same dessert. Keep one local dessert placement without a commercial brand identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "definition": "Explore chewy cookies inspired by Dubai chocolate.",
+      "englishName": "Dubai-style chewy cookies",
+      "type": "I",
+      "semanticKey": "dubai-style-chewy-cookies",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040709000000000"
+    },
+    "KR-E2-0048": {
+      "disposition": "PLACEMENT",
+      "reason": "A named cake presentation is a narrower dessert practice, not an additional general baking identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "definition": "Explore rolled crêpe cakes shaped like towels.",
+      "englishName": "Towel crêpe cakes",
+      "type": "I",
+      "semanticKey": "towel-crepe-cakes",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040709000000000"
+    },
+    "KR-E2-0049": {
+      "disposition": "NEW",
+      "reason": "The source identifies a chef-curated Hanwoo course-meal format. Generic shared meals and cooking do not preserve this dining format; final identity remains centrally reviewed.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:od:70040700000000000"
+      ],
+      "definition": "Explore a chef-led sequence of Korean beef dishes.",
+      "englishName": "Hanwoo chef’s menu",
+      "type": "I",
+      "semanticKey": "hanwoo-chefs-menu",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0050": {
+      "disposition": "PLACEMENT",
+      "reason": "The meaning is reciprocal support among bakeries, not merely visiting bakeries. Existing peer sharing is the closer participation scope; this does not assert all bakeries cooperate.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:concept:peer-skill-sharing",
+        "oz:concept:local-art-community"
+      ],
+      "definition": "Explore mutual help among independent bakeries.",
+      "englishName": "Bakery mutual support",
+      "type": "I",
+      "semanticKey": "bakery-mutual-support",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:peer-skill-sharing"
+    },
+    "KR-E2-0051": {
+      "disposition": "RELATED",
+      "reason": "The original meaning is returning flirtation, not necessarily flirting with a stranger. Preserve that distinction without inventing an automatic relationship state.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75110204000000000",
+        "oz:activity:flirt-with-a-stranger"
+      ],
+      "definition": "Talk about responding to another person’s interest.",
+      "englishName": "Reciprocated flirting",
+      "type": "I",
+      "semanticKey": "reciprocated-flirting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0052": {
+      "disposition": "PLACEMENT",
+      "reason": "A specific pre-wedding invitation-and-meal ritual belongs within Weddings. It does not equal the wedding ceremony itself or require a new event identity.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75111000000000000",
+        "oz:activity:share-a-table"
+      ],
+      "definition": "Meet friends personally to share wedding invitations.",
+      "englishName": "Wedding-invitation visits",
+      "type": "I",
+      "semanticKey": "wedding-invitation-visits",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75111000000000000"
+    },
+    "KR-E2-0053": {
+      "disposition": "RELATED",
+      "reason": "The term concerns voluntary disclosure of divorce, not sexuality. Low-frequency corpus evidence is retained as discussion only; no disclosure is requested or inferred.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75030204000000000"
+      ],
+      "definition": "Discuss choosing when to share a divorce history.",
+      "englishName": "Divorce-disclosure conversation",
+      "type": "I",
+      "semanticKey": "divorce-disclosure-conversation",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0054": {
+      "disposition": "PLACEMENT",
+      "reason": "The source documents a privacy-related feminism context. Preserve voluntary self-expression without identifying or inferring anyone’s beliefs.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75031003001000000"
+      ],
+      "definition": "Discuss keeping feminist views private amid social pressure.",
+      "englishName": "Private feminism discussion",
+      "type": "I",
+      "semanticKey": "private-feminism-discussion",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75031003001000000"
+    },
+    "KR-E2-0055": {
+      "disposition": "PLACEMENT",
+      "reason": "The pejorative metaphor is normalized to the actual career choice. Existing Work–life balance covers the meaning without labelling a worker immature.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:concept:work-life-balance",
+        "oz:od:10050000000000000"
+      ],
+      "definition": "Discuss declining promotion to protect personal time.",
+      "englishName": "Promotion boundaries discussion",
+      "type": "I",
+      "semanticKey": "promotion-boundaries-discussion",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:work-life-balance"
+    },
+    "KR-E2-0056": {
+      "disposition": "PLACEMENT",
+      "reason": "The record describes a job-search path, not guaranteed hiring advice. Existing career-change exploration preserves the participation meaning.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-career-change",
+        "oz:od:10050500000000000"
+      ],
+      "definition": "Discuss applying for entry roles after prior employment.",
+      "englishName": "Experienced entry-level career change",
+      "type": "A",
+      "semanticKey": "experienced-entry-level-career",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:explore-a-career-change"
+    },
+    "KR-E2-0057": {
+      "disposition": "RELATED",
+      "reason": "The metaphor is not Chronic Fatigue Syndrome or a validated stage of burnout. Retain its expressive use without medical equivalence or a new Mood.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:concept:work-life-balance",
+        "oz:od:30030306000000000"
+      ],
+      "definition": "Discuss everyday tiredness described through toastout slang.",
+      "englishName": "Toastout expression",
+      "type": "I",
+      "semanticKey": "toastout-expression",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0058": {
+      "disposition": "PLACEMENT",
+      "reason": "Home/interior presentation is a creative context under Interior Design. Only consensually public home tours are intended; private residences are not researched.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:50010305000000000",
+        "oz:concept:content-creation"
+      ],
+      "definition": "Introduce a home through its spaces and daily routines.",
+      "englishName": "Home-tour storytelling",
+      "type": "I",
+      "semanticKey": "home-tour-storytelling",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010305000000000"
+    },
+    "KR-E2-0059": {
+      "disposition": "RELATED",
+      "reason": "The questionnaire treats contact methods and desired frequency as relationship questions. It does not prove one ideal frequency or justify separate identities for every channel.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:concept:voice-message-culture"
+      ],
+      "definition": "Discuss preferred ways and rhythms of keeping in touch.",
+      "englishName": "Romantic messaging preferences",
+      "type": "I",
+      "semanticKey": "romantic-messaging-preferences",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0060": {
+      "disposition": "PLACEMENT",
+      "reason": "The couple is a specific deliberately small audience. Preserve this placement under close-circle sharing rather than inventing a messaging product or assuming access to private accounts.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:concept:close-friends-sharing",
+        "oz:od:75110200000000000"
+      ],
+      "definition": "Explore private channels shared by a couple.",
+      "englishName": "Couple private channels",
+      "type": "I",
+      "semanticKey": "couple-private-channels",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:close-friends-sharing"
+    },
+    "KR-E2-0061": {
+      "disposition": "PLACEMENT",
+      "reason": "The source lists anniversary observance as a relationship practice but exposes no response options. No specific 100-day or commercial holiday is inferred.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000"
+      ],
+      "definition": "Discuss anniversaries partners choose to mark.",
+      "englishName": "Relationship anniversaries",
+      "type": "I",
+      "semanticKey": "relationship-anniversaries",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110200000000000"
+    },
+    "KR-E2-0062": {
+      "disposition": "PLACEMENT",
+      "reason": "The source explicitly asks about app-mediated dating and trust. This is a discussion context for Dating Advice, not a claim that a platform or person is trustworthy.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110201000000000",
+        "oz:od:20081005000000000"
+      ],
+      "definition": "Discuss trust and expectations when meeting through apps.",
+      "englishName": "Dating-app trust discussion",
+      "type": "I",
+      "semanticKey": "dating-app-trust-discussion",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110201000000000"
+    },
+    "KR-E2-0063": {
+      "disposition": "RELATED",
+      "reason": "The public result concerns acceptance of messenger breakups. Preserve the communication question without recommending abandonment or creating a new relationship state.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000"
+      ],
+      "definition": "Discuss expectations around ending relationships by message.",
+      "englishName": "Digital breakup conversation",
+      "type": "I",
+      "semanticKey": "digital-breakup-conversation",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "KR-E2-0064": {
+      "disposition": "PLACEMENT",
+      "reason": "The summary documents attitudes to a matchmaking route. A service route is a Marriage/Dating context, not proof of suitability or a provider recommendation.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110500000000000",
+        "oz:od:75110200000000000"
+      ],
+      "definition": "Discuss meeting potential partners through matchmaking services.",
+      "englishName": "Matchmaking-service conversation",
+      "type": "I",
+      "semanticKey": "matchmaking-service-conversation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110500000000000"
+    },
+    "KR-E2-0065": {
+      "disposition": "PLACEMENT",
+      "reason": "The source explicitly discusses perceived necessity of marriage. Existing Marriage covers the conversation without assigning a marital intention to users.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110500000000000"
+      ],
+      "definition": "Talk about whether marriage fits one’s life.",
+      "englishName": "Marriage-choice conversation",
+      "type": "I",
+      "semanticKey": "marriage-choice-conversation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110500000000000"
+    },
+    "KR-E2-0066": {
+      "disposition": "PLACEMENT",
+      "reason": "The public insight describes reduced drinking and fewer drinking occasions. The no-alcohol social portion fits the existing social-partying identity; reduction is not asserted to equal abstinence.",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:concept:alcohol-free-social-partying"
+      ],
+      "definition": "Explore social routines with less or no alcohol.",
+      "englishName": "Sober social life",
+      "type": "I",
+      "semanticKey": "sober-social-life",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:alcohol-free-social-partying"
+    },
+    "KR-E2-0067": {
+      "disposition": "PLACEMENT",
+      "reason": "The study concerns pet-friendly venues and clear access rules. Pets is the broader accurate subject; the dog-specific gathering identity is related but not universally equivalent.",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:od:90080000000000000",
+        "oz:concept:dog-owner-social-gathering"
+      ],
+      "definition": "Discuss shared outings with clear pet-access rules.",
+      "englishName": "Pet-friendly outings",
+      "type": "I",
+      "semanticKey": "pet-friendly-outings",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90080000000000000"
+    },
+    "KR-E2-0068": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes considering careers outside an employer. The existing career-change activity fits; it does not promise financial security or assume all such paths are freelancing.",
+      "groupId": "l2:work-money:careers-work-life",
+      "existingIdsReviewed": [
+        "oz:activity:explore-a-career-change",
+        "oz:concept:self-employment"
+      ],
+      "definition": "Explore work paths beyond a single employer.",
+      "englishName": "Independent career transition",
+      "type": "A",
+      "semanticKey": "independent-career-transition",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:explore-a-career-change"
+    },
+    "JP-E2-0001": {
+      "disposition": "REUSE",
+      "reason": "Japanese サッカー denotes association football. Reuse Sports > Soccer; the American Football, video-game Soccer, and trading-card meanings are not equivalent.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80110000000000000",
+        "oz:od:80030000000000000",
+        "oz:od:20020405022000000"
+      ],
+      "definition": "Find others to play association football.",
+      "englishName": "Football",
+      "type": "I",
+      "semanticKey": "football",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80110000000000000"
+    },
+    "JP-E2-0002": {
+      "disposition": "PLACEMENT",
+      "reason": "Futsal is the named small-court football format in the community taxonomy. Retain that format as a placement under association football (Soccer), not American football or its video-game homonym.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80110000000000000"
+      ],
+      "definition": "Play small-sided indoor football.",
+      "englishName": "Futsal",
+      "type": "I",
+      "semanticKey": "futsal",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:80110000000000000"
+    },
+    "JP-E2-0003": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Tennis subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80120000000000000"
+      ],
+      "definition": "Meet partners for tennis practice and games.",
+      "englishName": "Tennis",
+      "type": "I",
+      "semanticKey": "tennis",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80120000000000000"
+    },
+    "JP-E2-0004": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Squash subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703008000000"
+      ],
+      "definition": "Practice the wall-court racket game.",
+      "englishName": "Squash",
+      "type": "I",
+      "semanticKey": "squash",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090703008000000"
+    },
+    "JP-E2-0005": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Volleyball subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703012000000"
+      ],
+      "definition": "Play volleyball with teammates.",
+      "englishName": "Volleyball",
+      "type": "I",
+      "semanticKey": "volleyball",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090703012000000"
+    },
+    "JP-E2-0006": {
+      "disposition": "PLACEMENT",
+      "reason": "The source distinguishes soft volleyball from standard volleyball. Retain the variant as a narrower participation placement under Volleyball.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703012000000"
+      ],
+      "definition": "Play volleyball with a larger softer ball.",
+      "englishName": "Soft volleyball",
+      "type": "I",
+      "semanticKey": "soft-volleyball",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:80090703012000000"
+    },
+    "JP-E2-0007": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Basketball subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80020000000000000"
+      ],
+      "definition": "Join others for basketball games.",
+      "englishName": "Basketball",
+      "type": "I",
+      "semanticKey": "basketball",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80020000000000000"
+    },
+    "JP-E2-0008": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Bouldering subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:concept:bouldering"
+      ],
+      "definition": "Work on short climbing problems together.",
+      "englishName": "Bouldering",
+      "type": "I",
+      "semanticKey": "bouldering",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:bouldering"
+    },
+    "JP-E2-0009": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Baseball subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80010000000000000"
+      ],
+      "definition": "Practice and play baseball.",
+      "englishName": "Baseball",
+      "type": "I",
+      "semanticKey": "baseball",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80010000000000000"
+    },
+    "JP-E2-0010": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Softball subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703007000000"
+      ],
+      "definition": "Play softball with a group.",
+      "englishName": "Softball",
+      "type": "I",
+      "semanticKey": "softball",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090703007000000"
+    },
+    "JP-E2-0011": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Badminton subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090701003000000"
+      ],
+      "definition": "Meet partners for badminton rallies.",
+      "englishName": "Badminton",
+      "type": "I",
+      "semanticKey": "badminton",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090701003000000"
+    },
+    "JP-E2-0012": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Table tennis subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090703009000000"
+      ],
+      "definition": "Practice table tennis with others.",
+      "englishName": "Table tennis",
+      "type": "I",
+      "semanticKey": "table-tennis",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090703009000000"
+    },
+    "JP-E2-0013": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Golf subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80050000000000000"
+      ],
+      "definition": "Share golf practice and rounds.",
+      "englishName": "Golf",
+      "type": "I",
+      "semanticKey": "golf",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80050000000000000"
+    },
+    "JP-E2-0014": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Bowling subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090701006000000"
+      ],
+      "definition": "Enjoy bowling games with companions.",
+      "englishName": "Bowling",
+      "type": "I",
+      "semanticKey": "bowling",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090701006000000"
+    },
+    "JP-E2-0015": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Dodgeball subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:concept:dodgeball"
+      ],
+      "definition": "Play group dodgeball games.",
+      "englishName": "Dodgeball",
+      "type": "I",
+      "semanticKey": "dodgeball",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:dodgeball"
+    },
+    "JP-E2-0016": {
+      "disposition": "NEW",
+      "reason": "The platform names Dodgebee as a separate soft-disc team game. Dodgeball uses a ball and disc golf a target course; neither is an exact semantic match.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80090701013000000",
+        "oz:od:40040600000000000"
+      ],
+      "definition": "Play a soft-disc throwing game together.",
+      "englishName": "Dodgebee",
+      "type": "I",
+      "semanticKey": "dodgebee",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:dodgeball",
+        "oz:concept:disc-golf"
+      ]
+    },
+    "JP-E2-0017": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Running subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:80090900000000000"
+      ],
+      "definition": "Share running practice at a comfortable pace.",
+      "englishName": "Running",
+      "type": "I",
+      "semanticKey": "running",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090900000000000"
+    },
+    "JP-E2-0018": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Walking subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:30041000000000000"
+      ],
+      "definition": "Walk for movement and companionship.",
+      "englishName": "Walking",
+      "type": "I",
+      "semanticKey": "walking",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:30041000000000000"
+    },
+    "JP-E2-0019": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Cycling subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:80090300000000000"
+      ],
+      "definition": "Ride bicycles with companions.",
+      "englishName": "Cycling",
+      "type": "I",
+      "semanticKey": "social-cycling",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090300000000000"
+    },
+    "JP-E2-0020": {
+      "disposition": "PLACEMENT",
+      "reason": "The source offers yoga movement practice; the existing Yoga identity has a broader historical/religious path. This is an explicit placement, not a claim that attendees share a religious identity.",
+      "groupId": "l2:sports-fitness:training-competition",
+      "existingIdsReviewed": [
+        "oz:od:75120303004000000"
+      ],
+      "definition": "Practice yoga with fellow learners.",
+      "englishName": "Yoga",
+      "type": "I",
+      "semanticKey": "yoga",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75120303004000000"
+    },
+    "JP-E2-0021": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Film viewing and discussion subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:concept:film-conversation"
+      ],
+      "definition": "Watch films and exchange impressions.",
+      "englishName": "Film viewing and discussion",
+      "type": "I",
+      "semanticKey": "film-conversation",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:film-conversation"
+    },
+    "JP-E2-0022": {
+      "disposition": "PLACEMENT",
+      "reason": "The source offers viewing art; this is a participation context for Art, without requiring the participant to make it.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50010000000000000"
+      ],
+      "definition": "Spend time with artworks and shared impressions.",
+      "englishName": "Art viewing",
+      "type": "I",
+      "semanticKey": "art-viewing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010000000000000"
+    },
+    "JP-E2-0023": {
+      "disposition": "PLACEMENT",
+      "reason": "Spectatorship is a local participation context for Theater, distinct from acting; no additional theater identity is needed.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000"
+      ],
+      "definition": "See stage performances with companions.",
+      "englishName": "Theatre attendance",
+      "type": "I",
+      "semanticKey": "theatre-attendance",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50080800000000000"
+    },
+    "JP-E2-0024": {
+      "disposition": "PLACEMENT",
+      "reason": "The source category concerns seeing stage musicals. Reuse the stage Musicals identity, not the separate film-genre homonym.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50080400000000000"
+      ],
+      "definition": "Enjoy musical theatre performances.",
+      "englishName": "Musical theatre attendance",
+      "type": "I",
+      "semanticKey": "musical-theatre-attendance",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50080400000000000"
+    },
+    "JP-E2-0025": {
+      "disposition": "PLACEMENT",
+      "reason": "Attending comedy is a participation context within the existing Comedy subject.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:40040501000000000"
+      ],
+      "definition": "Enjoy comedy performances with others.",
+      "englishName": "Comedy attendance",
+      "type": "I",
+      "semanticKey": "comedy-attendance",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040501000000000"
+    },
+    "JP-E2-0026": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Anime viewing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:concept:anime-fandom"
+      ],
+      "definition": "Watch animation and share reactions.",
+      "englishName": "Anime viewing",
+      "type": "I",
+      "semanticKey": "anime-viewing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:anime-fandom"
+    },
+    "JP-E2-0027": {
+      "disposition": "PLACEMENT",
+      "reason": "The advertised spectator outing belongs under watching a match together; being physically at the venue remains a local qualifier.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:activity:watch-a-match-together"
+      ],
+      "definition": "Share the experience of watching sport.",
+      "englishName": "Live sports attendance",
+      "type": "A",
+      "semanticKey": "live-sports-attendance",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:watch-a-match-together"
+    },
+    "JP-E2-0028": {
+      "disposition": "PLACEMENT",
+      "reason": "Professional baseball support is a fan participation context for Baseball; the source does not require a separate professional-baseball identity.",
+      "groupId": "l2:sports-fitness:sports-teams",
+      "existingIdsReviewed": [
+        "oz:od:80010000000000000"
+      ],
+      "definition": "Follow professional baseball with fellow fans.",
+      "englishName": "Professional baseball fandom",
+      "type": "I",
+      "semanticKey": "professional-baseball-fandom",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:80010000000000000"
+    },
+    "JP-E2-0029": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Hiking subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:od:90070300000000000"
+      ],
+      "definition": "Explore walking routes in the hills.",
+      "englishName": "Hiking",
+      "type": "I",
+      "semanticKey": "group-hiking",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:90070300000000000"
+    },
+    "JP-E2-0030": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Picnics subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:activity:go-on-a-picnic"
+      ],
+      "definition": "Share outdoor time and a picnic.",
+      "englishName": "Picnics",
+      "type": "A",
+      "semanticKey": "picnics",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:activity:go-on-a-picnic"
+    },
+    "JP-E2-0031": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Camping subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:od:70110802000000000"
+      ],
+      "definition": "Spend time outdoors at a campsite.",
+      "englishName": "Camping",
+      "type": "I",
+      "semanticKey": "camping",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:70110802000000000"
+    },
+    "JP-E2-0032": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Neighborhood walks subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:activity:walk-the-neighborhood-together"
+      ],
+      "definition": "Explore a neighborhood on foot.",
+      "englishName": "Neighborhood walks",
+      "type": "A",
+      "semanticKey": "neighborhood-walks",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:activity:walk-the-neighborhood-together"
+    },
+    "JP-E2-0033": {
+      "disposition": "PLACEMENT",
+      "reason": "A photo outing is a social participation context for Photography, not specifically street photography.",
+      "groupId": "l2:nature-outdoors:outdoor-activities",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000"
+      ],
+      "definition": "Go out together to take photographs.",
+      "englishName": "Photography outings",
+      "type": "I",
+      "semanticKey": "photography-outings",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010700000000000"
+    },
+    "JP-E2-0034": {
+      "disposition": "NEW",
+      "reason": "Casual shrine/temple visiting does not entail a residential temple program or phone-free travel. A visiting practice is proposed, without an assumed belief.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:od:75120301000000000",
+        "oz:od:75120306000000000",
+        "oz:activity:visit-a-nature-reserve"
+      ],
+      "definition": "Visit shrines and temples with companions.",
+      "englishName": "Shrine and temple visits",
+      "type": "I",
+      "semanticKey": "shrine-temple-visits",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:activity:join-a-templestay",
+        "oz:concept:phone-free-travel"
+      ]
+    },
+    "JP-E2-0035": {
+      "disposition": "NEW",
+      "reason": "An onsen/hot-spring outing concerns bathing in a hot-spring setting; neither sauna heat nor a Korean jjimjilbang rest program is identical.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:od:70080702000000000",
+        "oz:od:70020200000000000"
+      ],
+      "definition": "Share outings to hot-spring baths.",
+      "englishName": "Hot spring visits",
+      "type": "I",
+      "semanticKey": "hot-spring-visits",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:sauna-leisure",
+        "oz:activity:unwind-at-a-jjimjilbang"
+      ]
+    },
+    "JP-E2-0036": {
+      "disposition": "NEW",
+      "reason": "An educational/recreational factory visit is a visitor practice, not tour-operator employment or factory automation engineering.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:od:90110900000000000",
+        "oz:od:10060400000000000"
+      ],
+      "definition": "Discover how things are made on factory visits.",
+      "englishName": "Factory visits",
+      "type": "I",
+      "semanticKey": "factory-visits",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0037": {
+      "disposition": "NEW",
+      "reason": "Watching an organized fireworks display is a spectator outing; it does not entail producing fireworks, buying explosives, or organizing the event.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:od:90070000000000000",
+        "oz:activity:watch-a-match-together"
+      ],
+      "definition": "Watch a fireworks display with companions.",
+      "englishName": "Fireworks outings",
+      "type": "I",
+      "semanticKey": "fireworks-outings",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:informal-hangouts",
+        "oz:concept:community-event-making"
+      ]
+    },
+    "JP-E2-0038": {
+      "disposition": "PLACEMENT",
+      "reason": "Touring with motorcycle companions belongs under Motorcycles and does not imply racing.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:od:90060900000000000"
+      ],
+      "definition": "Share journeys by motorcycle.",
+      "englishName": "Motorcycle group rides",
+      "type": "I",
+      "semanticKey": "motorcycle-group-ride",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90060900000000000"
+    },
+    "JP-E2-0039": {
+      "disposition": "PLACEMENT",
+      "reason": "The category describes taking a drive socially; retain the outing context under informal social time without inferring competitive motorsport.",
+      "groupId": "l2:travel-places:stay-explore",
+      "existingIdsReviewed": [
+        "oz:concept:informal-hangouts"
+      ],
+      "definition": "Go on a drive with companions.",
+      "englishName": "Social drives",
+      "type": "I",
+      "semanticKey": "social-drives",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:informal-hangouts"
+    },
+    "JP-E2-0040": {
+      "disposition": "PLACEMENT",
+      "reason": "The social meal category fits the shared-table activity; neither a special cuisine nor an adult-content homonym is intended.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table"
+      ],
+      "definition": "Gather for a meal and conversation.",
+      "englishName": "Shared meals",
+      "type": "A",
+      "semanticKey": "shared-meals",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:share-a-table"
+    },
+    "JP-E2-0041": {
+      "disposition": "PLACEMENT",
+      "reason": "Breakfast is the time and meal context for sharing a table. The unrelated midnight-breakfast activity is not an exact match.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table"
+      ],
+      "definition": "Meet over breakfast.",
+      "englishName": "Breakfast gatherings",
+      "type": "A",
+      "semanticKey": "breakfast-gatherings",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:share-a-table"
+    },
+    "JP-E2-0042": {
+      "disposition": "PLACEMENT",
+      "reason": "A shared barbecue outing is a local social context for the existing Barbecue subject.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040710003000000"
+      ],
+      "definition": "Cook and share food outdoors.",
+      "englishName": "Barbecue gatherings",
+      "type": "I",
+      "semanticKey": "barbecue-gatherings",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040710003000000"
+    },
+    "JP-E2-0043": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Food walks subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:take-a-local-food-walk"
+      ],
+      "definition": "Explore food stops with companions.",
+      "englishName": "Food walks",
+      "type": "A",
+      "semanticKey": "food-walks",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:activity:take-a-local-food-walk"
+    },
+    "JP-E2-0044": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Japanese cuisine subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040804000000000"
+      ],
+      "definition": "Share interest in Japanese cooking.",
+      "englishName": "Japanese cuisine",
+      "type": "I",
+      "semanticKey": "japanese-cuisine",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:70040804000000000"
+    },
+    "JP-E2-0045": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Italian cuisine subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040803000000000"
+      ],
+      "definition": "Explore Italian dishes together.",
+      "englishName": "Italian cuisine",
+      "type": "I",
+      "semanticKey": "italian-cuisine",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:70040803000000000"
+    },
+    "JP-E2-0046": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Chinese cuisine subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040801000000000"
+      ],
+      "definition": "Explore Chinese dishes together.",
+      "englishName": "Chinese cuisine",
+      "type": "I",
+      "semanticKey": "chinese-cuisine",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:70040801000000000"
+    },
+    "JP-E2-0047": {
+      "disposition": "NEW",
+      "reason": "Korean cuisine covers a culinary tradition broader than a single dish; the reviewed Japanese cuisine identity is a different tradition, not an equivalent.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040804000000000"
+      ],
+      "definition": "Share Korean dishes and food interests.",
+      "englishName": "Korean cuisine",
+      "type": "I",
+      "semanticKey": "korean-cuisine",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:kimchi",
+        "oz:concept:ramyeon"
+      ]
+    },
+    "JP-E2-0048": {
+      "disposition": "NEW",
+      "reason": "Curry appreciation is a named food-interest category spanning recipes and restaurants; generic cooking identities do not identify that subject.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040700000000000",
+        "oz:od:70040800000000000"
+      ],
+      "definition": "Explore curry styles and favorite places.",
+      "englishName": "Curry enthusiasts",
+      "type": "I",
+      "semanticKey": "curry-enthusiasts",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0049": {
+      "disposition": "NEW",
+      "reason": "Japanese ramen appreciation is not automatically the Korean ramyeon subject; the documented food category has its own cultural and culinary scope.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040804000000000"
+      ],
+      "definition": "Share interest in ramen styles and shops.",
+      "englishName": "Ramen enthusiasts",
+      "type": "I",
+      "semanticKey": "ramen-enthusiasts",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:ramyeon"
+      ]
+    },
+    "JP-E2-0050": {
+      "disposition": "PLACEMENT",
+      "reason": "The sweets category documents exploring desserts; preserve it as a local placement, without assuming participants cook them.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "definition": "Explore desserts with companions.",
+      "englishName": "Sweets exploring",
+      "type": "I",
+      "semanticKey": "sweets-exploring",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040709000000000"
+    },
+    "JP-E2-0051": {
+      "disposition": "NEW",
+      "reason": "Yakiniku is a named Japanese tabletop-grilling dining format. General barbecue and sharing a table are related but do not preserve this specific format.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040710003000000",
+        "oz:activity:share-a-table"
+      ],
+      "definition": "Gather around grilled meat and conversation.",
+      "englishName": "Yakiniku gatherings",
+      "type": "I",
+      "semanticKey": "yakiniku-gatherings",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0052": {
+      "disposition": "PLACEMENT",
+      "reason": "The source specifies 紅茶, black tea. Preserve the narrower beverage scope as a placement within Tea rather than claiming the source covers every tea tradition.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040207000000000"
+      ],
+      "definition": "Explore brewing and enjoying black tea.",
+      "englishName": "Black-tea enthusiasts",
+      "type": "I",
+      "semanticKey": "black-tea-enthusiasts",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040207000000000"
+    },
+    "JP-E2-0053": {
+      "disposition": "PLACEMENT",
+      "reason": "Making sweets is a preparation context within Desserts, not an additional canonical dessert identity.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "definition": "Make and share sweet treats.",
+      "englishName": "Sweets making",
+      "type": "I",
+      "semanticKey": "sweets-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040709000000000"
+    },
+    "JP-E2-0054": {
+      "disposition": "NEW",
+      "reason": "The named nabe gathering centres a shared simmering pot; broad cooking or shared-table concepts do not identify that meal format.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-table",
+        "oz:od:70040700000000000"
+      ],
+      "definition": "Share a hotpot meal.",
+      "englishName": "Hotpot gatherings",
+      "type": "I",
+      "semanticKey": "hotpot-gatherings",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0055": {
+      "disposition": "PLACEMENT",
+      "reason": "The existing outdoor/hiking Recipes and Cooking subject captures the setting; this is not generic indoor cooking.",
+      "groupId": "l2:food-drink:cooking-food",
+      "existingIdsReviewed": [
+        "oz:od:90070303000000000"
+      ],
+      "definition": "Prepare meals in outdoor settings.",
+      "englishName": "Outdoor cooking",
+      "type": "I",
+      "semanticKey": "outdoor-cooking",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90070303000000000"
+    },
+    "JP-E2-0056": {
+      "disposition": "REUSE",
+      "reason": "The source says 作曲, musical composition, not necessarily writing lyrics or songs. Reuse the general musical Composition identity rather than its classical-only parallel.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070709000000000",
+        "oz:od:40070203000000000"
+      ],
+      "definition": "Create original musical pieces.",
+      "englishName": "Music composition",
+      "type": "I",
+      "semanticKey": "music-composition",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40070709000000000"
+    },
+    "JP-E2-0057": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Choral singing subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806011002000"
+      ],
+      "definition": "Sing in a vocal ensemble.",
+      "englishName": "Choral singing",
+      "type": "I",
+      "semanticKey": "choral-singing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40070806011002000"
+    },
+    "JP-E2-0058": {
+      "disposition": "PLACEMENT",
+      "reason": "Playing together in an existing band is supported; starting a band is a stronger action not entailed by this source. Use a music-making activity placement.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together"
+      ],
+      "definition": "Rehearse and perform with bandmates.",
+      "englishName": "Playing in a band",
+      "type": "A",
+      "semanticKey": "playing-in-a-band",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:jam-together"
+    },
+    "JP-E2-0059": {
+      "disposition": "DEFER",
+      "reason": "The source says only guitar. Pinned Guitar subjects occur under classical performers and electronic instruments; neither subtype is entailed. Defer this ambiguous generic label instead of publishing it under Instruments. The independent classical-guitar row has explicit evidence and a separate valid placement.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070201003000000",
+        "oz:od:40070506007000000"
+      ],
+      "definition": "Play and practice guitar with others.",
+      "englishName": "Guitar",
+      "type": "I",
+      "semanticKey": "guitar",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0060": {
+      "disposition": "PLACEMENT",
+      "reason": "Community theatre participation is documented by the category; preserve that community performance context within the existing Community Theater subject.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080801002000000"
+      ],
+      "definition": "Create and rehearse stage performances.",
+      "englishName": "Theatre making",
+      "type": "I",
+      "semanticKey": "theatre-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50080801002000000"
+    },
+    "JP-E2-0061": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Musical theatre subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080400000000000"
+      ],
+      "definition": "Combine singing, acting and movement on stage.",
+      "englishName": "Musical theatre",
+      "type": "I",
+      "semanticKey": "musical-theatre",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50080400000000000"
+    },
+    "JP-E2-0062": {
+      "disposition": "PLACEMENT",
+      "reason": "The shared karaoke-room action has already been canonically defined independently of the Korean label. Japan karaoke supplies a regional placement, not a duplicate activity ID.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:sing-at-a-noraebang"
+      ],
+      "definition": "Enjoy singing songs with companions.",
+      "englishName": "Karaoke",
+      "type": "A",
+      "semanticKey": "karaoke",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:sing-at-a-noraebang"
+    },
+    "JP-E2-0063": {
+      "disposition": "PLACEMENT",
+      "reason": "Writing fiction is a local creative-writing practice; it does not imply fan fiction or exclusively literary-fiction reading.",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000"
+      ],
+      "definition": "Develop fictional stories and share writing.",
+      "englishName": "Fiction writing",
+      "type": "I",
+      "semanticKey": "fiction-writing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50070302000000000"
+    },
+    "JP-E2-0064": {
+      "disposition": "PLACEMENT",
+      "reason": "Japanese トランプ is standard playing-card play. Merge it with the same source’s card-games contribution as an alias instead of counting two broad card-game identities.",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040200000000000"
+      ],
+      "definition": "Play games using a standard card deck.",
+      "englishName": "Playing cards",
+      "type": "I",
+      "semanticKey": "card-games",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040200000000000"
+    },
+    "JP-E2-0065": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Billiards subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:80090703004000000"
+      ],
+      "definition": "Practice cue-sport games with partners.",
+      "englishName": "Billiards",
+      "type": "I",
+      "semanticKey": "billiards",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:80090703004000000"
+    },
+    "JP-E2-0066": {
+      "disposition": "PLACEMENT",
+      "reason": "The tag category documents a physical chasing game, a narrower form of live-action games; it is not assumed identical to the cops-and-robbers meetup format.",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:concept:live-action-games"
+      ],
+      "definition": "Play group chasing games.",
+      "englishName": "Tag games",
+      "type": "I",
+      "semanticKey": "tag-games",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:live-action-games"
+    },
+    "JP-E2-0067": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Board games subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:40040100000000000"
+      ],
+      "definition": "Gather around tabletop board games.",
+      "englishName": "Board games",
+      "type": "I",
+      "semanticKey": "board-games",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40040100000000000"
+    },
+    "JP-E2-0068": {
+      "disposition": "NEW",
+      "reason": "The platform’s survival-game category refers to organized airsoft play. Paintball uses a different projectile system; no weapon acquisition or tactical instruction is proposed.",
+      "groupId": "l2:games-hobbies:games-play",
+      "existingIdsReviewed": [
+        "oz:od:80090702009000000"
+      ],
+      "definition": "Join organized airsoft play.",
+      "englishName": "Airsoft games",
+      "type": "I",
+      "semanticKey": "airsoft-games",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:live-action-games"
+      ]
+    },
+    "JP-E2-0069": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Study circles subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:study-together"
+      ],
+      "definition": "Learn a subject with other participants.",
+      "englishName": "Study circles",
+      "type": "A",
+      "semanticKey": "study-circles",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:activity:study-together"
+    },
+    "JP-E2-0070": {
+      "disposition": "PLACEMENT",
+      "reason": "Conversation practice supplies a participation context for the English language, rather than a second English-language identity.",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50060605000000000"
+      ],
+      "definition": "Practice conversation in English.",
+      "englishName": "English conversation",
+      "type": "I",
+      "semanticKey": "english-conversation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50060605000000000"
+    },
+    "JP-E2-0071": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Learning Korean subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:od:50060611000000000"
+      ],
+      "definition": "Learn and practice Korean with others.",
+      "englishName": "Learning Korean",
+      "type": "I",
+      "semanticKey": "learning-korean",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50060611000000000"
+    },
+    "JP-E2-0072": {
+      "disposition": "REUSE",
+      "reason": "The inspected source-language label denotes the existing Informal conversation subject or activity. The pinned canonical definition/path was reviewed; country participation adds relevance without another identity.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:concept:informal-hangouts"
+      ],
+      "definition": "Enjoy open-ended conversation with companions.",
+      "englishName": "Informal conversation",
+      "type": "I",
+      "semanticKey": "informal-conversation",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:informal-hangouts"
+    },
+    "JP-E2-0073": {
+      "disposition": "PLACEMENT",
+      "reason": "The community category concerns parent-to-parent discussion within Parenting; it is not limited to new parents.",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:od:75030208000000000"
+      ],
+      "definition": "Exchange everyday parenting experiences.",
+      "englishName": "Parenting peer conversation",
+      "type": "I",
+      "semanticKey": "parenting-peer-conversation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75030208000000000"
+    },
+    "JP-E2-0074": {
+      "disposition": "RELATED",
+      "reason": "The source explains a self-deprecating expression. It is not an ADHD diagnosis, a biological dopamine measurement, or a new personality classification.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:media-literacy-community",
+        "oz:od:40040503003000000"
+      ],
+      "definition": "Talk about repeatedly seeking short-video stimulation.",
+      "englishName": "Short-video habit discussion",
+      "type": "I",
+      "semanticKey": "short-video-habit-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0075": {
+      "disposition": "RELATED",
+      "reason": "This is discussion of an interpersonal stance and its meme usage. It does not endorse ridicule or create an immutable user trait.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000",
+        "oz:concept:fandom-community"
+      ],
+      "definition": "Discuss mocking distance from another person’s enthusiasm.",
+      "englishName": "Ironic detachment discussion",
+      "type": "I",
+      "semanticKey": "ironic-detachment-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0076": {
+      "disposition": "RELATED",
+      "reason": "The term can concern a favorite performer or everyday kindness. Neither a romantic crush nor fandom alone is an exact equivalence; retain the expressive range.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:romantic-crush",
+        "oz:concept:supporting-a-favorite"
+      ],
+      "definition": "Share words for being captivated by someone’s charm.",
+      "englishName": "Smitten expression",
+      "type": "I",
+      "semanticKey": "smitten-expression",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0077": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes expressive text faces in chat. Existing Internet Etiquette is a broader communication placement; no single emoticon becomes a separate identity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20050606000000000",
+        "oz:od:40040503003000000"
+      ],
+      "definition": "Use text faces to convey tone in messages.",
+      "englishName": "Kaomoji expression",
+      "type": "I",
+      "semanticKey": "kaomoji-expression",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:20050606000000000"
+    },
+    "JP-E2-0078": {
+      "disposition": "PLACEMENT",
+      "reason": "Unboxing is a documented video format. Retain the format within Content creation; a named toy product is only its evidence context.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:content-creation",
+        "oz:od:40100800000000000"
+      ],
+      "definition": "Enjoy showing or watching the opening of objects.",
+      "englishName": "Unboxing videos",
+      "type": "I",
+      "semanticKey": "unboxing-videos",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:content-creation"
+    },
+    "JP-E2-0079": {
+      "disposition": "PLACEMENT",
+      "reason": "The evidence concerns viewers of gameplay commentary, not necessarily competitive esports or producing a livestream. Place the audience practice under Video Games.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040900000000000",
+        "oz:concept:livestream-creation"
+      ],
+      "definition": "Watch others narrate their play.",
+      "englishName": "Gameplay viewing",
+      "type": "I",
+      "semanticKey": "gameplay-viewing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040900000000000"
+    },
+    "JP-E2-0080": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes avatars resembling familiar people or favorites in a life-simulation game. Preserve a character-creation placement without adding a product ID or copying likenesses.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:activity:create-a-fantasy-character",
+        "oz:od:40040900000000000"
+      ],
+      "definition": "Make characters for imagined everyday lives.",
+      "englishName": "Life-simulation character making",
+      "type": "A",
+      "semanticKey": "life-simulation-character-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:create-a-fantasy-character"
+    },
+    "JP-E2-0081": {
+      "disposition": "PLACEMENT",
+      "reason": "The survey expressly names fandom information gathering as an AI use. This is not verification that model answers are correct or a new AI tool identity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000",
+        "oz:concept:fandom-community"
+      ],
+      "definition": "Discuss using AI to explore fandom information.",
+      "englishName": "AI for fandom information",
+      "type": "I",
+      "semanticKey": "ai-fandom-information",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:60050303001000000"
+    },
+    "JP-E2-0082": {
+      "disposition": "RELATED",
+      "reason": "The survey documents use for interpersonal questions. Keep the practice descriptive; it is not professional advice or the baseline topic of a relationship with an AI itself.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60050303001000000",
+        "oz:od:75110201000000000"
+      ],
+      "definition": "Discuss using AI to reflect on relationship questions.",
+      "englishName": "AI relationship reflection",
+      "type": "I",
+      "semanticKey": "ai-relationship-reflection",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0083": {
+      "disposition": "PLACEMENT",
+      "reason": "The report describes imitation of viral gestures and dances. One meme practice is preserved rather than minting IDs for each catchphrase or celebrity.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "definition": "Recreate familiar meme gestures with companions.",
+      "englishName": "Meme reenactment",
+      "type": "I",
+      "semanticKey": "meme-reenactment",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040503003000000"
+    },
+    "JP-E2-0084": {
+      "disposition": "RELATED",
+      "reason": "The source documents identifying character charms on belongings. Neither Beads nor the narrower designer-toy identity is an exact match; record the practice for later collectible-scope review.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:90030803001000000",
+        "oz:concept:designer-toy-collecting"
+      ],
+      "definition": "Collect small charms for personal belongings.",
+      "englishName": "Character-charm collecting",
+      "type": "I",
+      "semanticKey": "character-charm-collecting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0085": {
+      "disposition": "PLACEMENT",
+      "reason": "Trading is explicit in the source. It is a distinct participation contribution from the baseline sticker-album collecting entry, with the existing exchange activity retained.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:activity:trade-collectibles",
+        "oz:concept:sticker-albums"
+      ],
+      "definition": "Trade stickers and share discoveries with friends.",
+      "englishName": "Sticker exchange",
+      "type": "A",
+      "semanticKey": "sticker-exchange",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:trade-collectibles"
+    },
+    "JP-E2-0086": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes a specific Chinese-food outing and sharing combinations. Use the Chinese cuisine placement, without inferring a Japan-only origin or population-wide habit.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70040801000000000",
+        "oz:activity:share-a-table"
+      ],
+      "definition": "Share customized malatang meals with friends.",
+      "englishName": "Malatang outings",
+      "type": "I",
+      "semanticKey": "malatang-outings",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040801000000000"
+    },
+    "JP-E2-0087": {
+      "disposition": "PLACEMENT",
+      "reason": "This is a named dessert format; do not split each texture, filling or commercial variant into a new canonical identity.",
+      "groupId": "l2:games-hobbies:hobbies-collecting",
+      "existingIdsReviewed": [
+        "oz:od:70040709000000000"
+      ],
+      "definition": "Explore mochi desserts inspired by Dubai chocolate.",
+      "englishName": "Dubai chocolate mochi",
+      "type": "I",
+      "semanticKey": "dubai-chocolate-mochi",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040709000000000"
+    },
+    "JP-E2-0088": {
+      "disposition": "REUSE",
+      "reason": "The source explicitly offers origami. Existing Origami is the exact interest; the separate Fold Origami activity is reviewed but not a second contribution.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030804000000000",
+        "oz:activity:fold-origami"
+      ],
+      "definition": "Fold paper into expressive forms.",
+      "englishName": "Origami",
+      "type": "I",
+      "semanticKey": "origami",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:90030804000000000"
+    },
+    "JP-E2-0089": {
+      "disposition": "PLACEMENT",
+      "reason": "The source teaches decorative carving using fruit. Sculpture is the broader making placement; no food-preparation instruction is copied.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000",
+        "oz:od:70040700000000000"
+      ],
+      "definition": "Shape fruit into decorative designs.",
+      "englishName": "Fruit carving",
+      "type": "I",
+      "semanticKey": "fruit-carving",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010900000000000"
+    },
+    "JP-E2-0090": {
+      "disposition": "NEW",
+      "reason": "Embossed and perforated parchment-paper craft is a specific process. Origami folds paper and is not equivalent; general Crafts is broader.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000",
+        "oz:od:90030804000000000"
+      ],
+      "definition": "Make lace-like paper designs through embossing and perforation.",
+      "englishName": "Parchment craft",
+      "type": "I",
+      "semanticKey": "parchment-craft",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0091": {
+      "disposition": "PLACEMENT",
+      "reason": "The source specifically advertises tombodama making. Preserve it as a glass-craft placement, not mere bead collecting.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030801000000000",
+        "oz:od:90030803001000000"
+      ],
+      "definition": "Create decorated glass beads.",
+      "englishName": "Lampworked glass beads",
+      "type": "I",
+      "semanticKey": "lampworked-glass-beads",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90030801000000000"
+    },
+    "JP-E2-0092": {
+      "disposition": "PLACEMENT",
+      "reason": "The actual offered craft is soap making. The source’s handling cautions are not converted into chemistry instructions or a claim of product safety.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000"
+      ],
+      "definition": "Explore making decorative handmade soap.",
+      "englishName": "Soap making",
+      "type": "I",
+      "semanticKey": "soap-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90030000000000000"
+    },
+    "JP-E2-0093": {
+      "disposition": "PLACEMENT",
+      "reason": "The existing decorative-light concept covers the purpose; clay is a material-specific local participation context.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:concept:making-decorative-lights",
+        "oz:od:50011002000000000"
+      ],
+      "definition": "Form clay into decorative light objects.",
+      "englishName": "Clay-lamp making",
+      "type": "I",
+      "semanticKey": "clay-lamp-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:making-decorative-lights"
+    },
+    "JP-E2-0094": {
+      "disposition": "PLACEMENT",
+      "reason": "These objects imitate food and are not edible cakes. Sculpture is the closer existing subject; Cake decorating was rejected as non-equivalent.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000",
+        "oz:concept:cake-decorating"
+      ],
+      "definition": "Sculpt miniature sweets from clay.",
+      "englishName": "Clay sweets making",
+      "type": "I",
+      "semanticKey": "clay-sweets-making",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010900000000000"
+    },
+    "JP-E2-0095": {
+      "disposition": "PLACEMENT",
+      "reason": "The source makes a phone-case object with flowers and resin. Existing Resin art preserves the making process; each decorated object is not another identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:concept:resin-art",
+        "oz:od:70070100000000000"
+      ],
+      "definition": "Arrange pressed flowers in resin-decorated objects.",
+      "englishName": "Pressed-flower resin craft",
+      "type": "I",
+      "semanticKey": "pressed-flower-resin-craft",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:resin-art"
+    },
+    "JP-E2-0096": {
+      "disposition": "DEFER",
+      "reason": "The public directory names this decorative-bottle craft, and the inspected detail confirms its meaning. That detail is dated2018, so current participation evidence is insufficient for this edition. It is not a scientific specimen archive or living terrarium.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70070100000000000",
+        "oz:od:70050000000000000"
+      ],
+      "definition": "Arrange preserved plants in decorative bottles.",
+      "englishName": "Decorative bottle herbarium",
+      "type": "I",
+      "semanticKey": "decorative-bottle-herbarium",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0097": {
+      "disposition": "REUSE",
+      "reason": "The advertised dressmaking is sewing applied to clothing. Reuse Sewing; no separate identity is created for course level or garment type.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030710000000000",
+        "oz:activity:sew-something-wearable"
+      ],
+      "definition": "Sew garments and explore their shape.",
+      "englishName": "Clothing sewing",
+      "type": "I",
+      "semanticKey": "clothing-sewing",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:90030710000000000"
+    },
+    "JP-E2-0098": {
+      "disposition": "PLACEMENT",
+      "reason": "The source names ink-wash painting. It is a painting-medium placement, not an assertion that watercolor pigments and ink are identical.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010608000000000"
+      ],
+      "definition": "Explore tonal painting with ink and water.",
+      "englishName": "Ink-wash painting",
+      "type": "I",
+      "semanticKey": "ink-wash-painting",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010600000000000"
+    },
+    "JP-E2-0099": {
+      "disposition": "REUSE",
+      "reason": "The inspected class explicitly teaches calligraphy. The pinned Calligraphy subject preserves the human practice; regional brush tradition is its context.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010001000000"
+      ],
+      "definition": "Explore letter forms through brush and ink.",
+      "englishName": "Brush calligraphy",
+      "type": "I",
+      "semanticKey": "brush-calligraphy",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:50011010001000000"
+    },
+    "JP-E2-0100": {
+      "disposition": "PLACEMENT",
+      "reason": "The course specifically teaches wearing yukata. Keep a clothing practice placement; it is not a second identity for trying on Korean hanbok.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000",
+        "oz:od:70030500000000000"
+      ],
+      "definition": "Learn to wear yukata and understand its forms.",
+      "englishName": "Yukata dressing",
+      "type": "I",
+      "semanticKey": "yukata-dressing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70030000000000000"
+    },
+    "JP-E2-0101": {
+      "disposition": "PLACEMENT",
+      "reason": "Self dressing and dressing another person are taught contexts within kimono dressing. They are combined rather than multiplied into separate contribution counts.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70030000000000000",
+        "oz:od:70030500000000000"
+      ],
+      "definition": "Learn to arrange and wear kimono.",
+      "englishName": "Kimono dressing",
+      "type": "I",
+      "semanticKey": "kimono-dressing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70030000000000000"
+    },
+    "JP-E2-0102": {
+      "disposition": "PLACEMENT",
+      "reason": "The class adapts tea preparation to a table. Reuse Tea with this local practice; source health claims and named monthly subtopics are not imported.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:70040207000000000"
+      ],
+      "definition": "Share matcha preparation at a table.",
+      "englishName": "Tabletop matcha practice",
+      "type": "I",
+      "semanticKey": "tabletop-matcha-practice",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:70040207000000000"
+    },
+    "JP-E2-0103": {
+      "disposition": "PLACEMENT",
+      "reason": "The source teaches cultural history and research of an object tradition. It is not pet keeping, a supernatural guarantee, or a separate commercial product.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010201000000000",
+        "oz:od:90020000000000000"
+      ],
+      "definition": "Explore meanings and histories of beckoning-cat figures.",
+      "englishName": "Maneki-neko cultural history",
+      "type": "I",
+      "semanticKey": "maneki-neko-cultural-history",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010201000000000"
+    },
+    "JP-E2-0104": {
+      "disposition": "PLACEMENT",
+      "reason": "The named Japanese dance practice is documented by the provider. Use a dance placement rather than equating it to generic ballet or stage swordplay.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50080200000000000"
+      ],
+      "definition": "Practice Japanese dance expression and form.",
+      "englishName": "Nihon buyō",
+      "type": "I",
+      "semanticKey": "nihon-buyō",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50080200000000000"
+    },
+    "JP-E2-0105": {
+      "disposition": "NEW",
+      "reason": "The named practice joins poetry and stylized chant; neither poetry as a literary subject nor singers generally is an exact identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000",
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Explore the voiced chanting of poetry.",
+      "englishName": "Shigin",
+      "type": "I",
+      "semanticKey": "shigin",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0106": {
+      "disposition": "PLACEMENT",
+      "reason": "The offering concerns performance choreography, not weapons acquisition or real violence. Place it in Theater and preserve its staged nature.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50080800000000000",
+        "oz:od:50080100000000000"
+      ],
+      "definition": "Practice choreographed theatrical swordplay.",
+      "englishName": "Tate stage combat",
+      "type": "I",
+      "semanticKey": "tate-stage-combat",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50080800000000000"
+    },
+    "JP-E2-0107": {
+      "disposition": "PLACEMENT",
+      "reason": "The source offers singing and voice lessons. Use the existing Singers subject as a participation placement without promising vocal or health outcomes.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Explore singing voice and musical expression.",
+      "englishName": "Vocal practice",
+      "type": "I",
+      "semanticKey": "vocal-practice",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070211000000000"
+    },
+    "JP-E2-0108": {
+      "disposition": "PLACEMENT",
+      "reason": "The class does not state an electronic instrument. The classical-instrument performance path is the relevant violin placement; the electronic homonym is not selected.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070201007000000",
+        "oz:od:40070506011000000"
+      ],
+      "definition": "Practice acoustic violin music.",
+      "englishName": "Violin practice",
+      "type": "I",
+      "semanticKey": "violin-practice",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070201007000000"
+    },
+    "JP-E2-0109": {
+      "disposition": "REUSE",
+      "reason": "The source teaches the piano instrument. Reuse the instrument identity rather than the separate directory of classical pianists; age and skill levels are not split.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070504004000000",
+        "oz:od:40070201006000000"
+      ],
+      "definition": "Explore piano pieces and shared learning.",
+      "englishName": "Piano practice",
+      "type": "I",
+      "semanticKey": "piano-practice",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:od:40070504004000000"
+    },
+    "JP-E2-0110": {
+      "disposition": "NEW",
+      "reason": "The named vessel flute is distinct from broader Flute and Wind Instruments. This shares one semantic proposal with Korea ocarina, not a Japan-only identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070507003000000",
+        "oz:od:40070507000000000"
+      ],
+      "definition": "Play melodies on the vessel flute.",
+      "englishName": "Ocarina",
+      "type": "I",
+      "semanticKey": "ocarina",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0111": {
+      "disposition": "NEW",
+      "reason": "Nagauta shamisen is a named musical practice linked here to kabuki and dance. General string instruments and Music are broader; no shamisen-specific pinned identity was found.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:70010403003000000",
+        "oz:od:40070000000000000"
+      ],
+      "definition": "Explore shamisen music in the nagauta tradition.",
+      "englishName": "Nagauta shamisen",
+      "type": "I",
+      "semanticKey": "nagauta-shamisen",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "JP-E2-0112": {
+      "disposition": "PLACEMENT",
+      "reason": "This source explicitly specifies classical guitar, resolving the subtype. Use the classical guitar path, not electronic guitar or generic Instruments.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070201003000000",
+        "oz:od:40070506007000000"
+      ],
+      "definition": "Play guitar repertoire in the classical tradition.",
+      "englishName": "Classical guitar",
+      "type": "I",
+      "semanticKey": "classical-guitar",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070201003000000"
+    },
+    "JP-E2-0113": {
+      "disposition": "PLACEMENT",
+      "reason": "The source offers shared gospel singing. Choirs is a vocal-group placement; no religious belief is inferred from participation.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070806011002000",
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Sing gospel repertoire with fellow singers.",
+      "englishName": "Gospel singing",
+      "type": "I",
+      "semanticKey": "gospel-singing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070806011002000"
+    },
+    "JP-E2-0114": {
+      "disposition": "PLACEMENT",
+      "reason": "The source explicitly offers older Shōwa songs with piano accompaniment. Keep a cultural-memory placement instead of an ID for every song or era combination.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:concept:nostalgia-community",
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Revisit Shōwa-era songs through singing.",
+      "englishName": "Shōwa-song singing",
+      "type": "I",
+      "semanticKey": "showa-song-singing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:nostalgia-community"
+    },
+    "IN-E2-0001": {
+      "disposition": "NEW",
+      "reason": "IICD teaches the named Rajasthani narrative painting tradition. Broad Painting and Decorative Painting do not preserve its narrative-tradition meaning.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "definition": "Create narrative paintings in the Phad tradition.",
+      "englishName": "Phad painting",
+      "type": "I",
+      "semanticKey": "phad-painting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0002": {
+      "disposition": "NEW",
+      "reason": "IICD explicitly identifies the Mithila/Madhubani painting tradition. It is not a synonym for all decorative painting.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "definition": "Explore the painting traditions of Mithila.",
+      "englishName": "Madhubani painting",
+      "type": "I",
+      "semanticKey": "madhubani-painting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0003": {
+      "disposition": "NEW",
+      "reason": "The workshop identifies Bagru mud-resist textile printing. The resisting/dyeing process is distinct from screen printing and broader than a paper printmaking label.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "definition": "Make textile patterns through mud-resist printing.",
+      "englishName": "Dabu printing",
+      "type": "I",
+      "semanticKey": "dabu-printing",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:printmaking",
+        "oz:concept:screen-printing"
+      ]
+    },
+    "IN-E2-0004": {
+      "disposition": "NEW",
+      "reason": "The workshop identifies indigo dyeing as a technique. Textiles is broader and printmaking does not require dye baths.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "definition": "Explore indigo color on fabric.",
+      "englishName": "Indigo dyeing",
+      "type": "I",
+      "semanticKey": "indigo-dyeing",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:printmaking"
+      ]
+    },
+    "IN-E2-0005": {
+      "disposition": "NEW",
+      "reason": "Natural-source textile dyeing is the explicitly taught process. This is not a claim that natural dyes are inherently safe or sustainable.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "definition": "Experiment with plant-derived textile color.",
+      "englishName": "Natural dyeing",
+      "type": "I",
+      "semanticKey": "natural-dyeing",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:printmaking"
+      ]
+    },
+    "IN-E2-0006": {
+      "disposition": "NEW",
+      "reason": "The museum distinguishes wet felting from needle felting. Fibre matting with moisture and agitation is not sewing.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030710000000000"
+      ],
+      "definition": "Turn loose wool into fabric with moisture and friction.",
+      "englishName": "Wet felting",
+      "type": "I",
+      "semanticKey": "wet-felting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0007": {
+      "disposition": "NEW",
+      "reason": "The museum names a dry needle-based fibre-sculpting technique separately from wet felting. Neither broad Textiles nor Sewing is an exact process match.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030710000000000"
+      ],
+      "definition": "Shape wool using felting needles.",
+      "englishName": "Needle felting",
+      "type": "I",
+      "semanticKey": "needle-felting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0008": {
+      "disposition": "NEW",
+      "reason": "The workshop uses plant contact to create impressions on cloth. Preserve the actual botanical contact-printing process without inferring environmental benefit from its name.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "definition": "Create plant impressions on textiles.",
+      "englishName": "Botanical eco-printing",
+      "type": "I",
+      "semanticKey": "botanical-ecoprinting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "relatedRegionalIdsReviewed": [
+        "oz:concept:printmaking"
+      ]
+    },
+    "IN-E2-0009": {
+      "disposition": "NEW",
+      "reason": "The source teaches the South Indian clay-pot percussion instrument. The reviewed drum/percussion subjects are broader and do not identify this instrument.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "definition": "Explore percussion on a clay ghatam.",
+      "englishName": "Ghatam",
+      "type": "I",
+      "semanticKey": "ghatam",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0010": {
+      "disposition": "PLACEMENT",
+      "reason": "The ghatam workshop explicitly includes rhythmic improvisation; retain this cooperative music-making context under Jam Together.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together"
+      ],
+      "definition": "Create and exchange original rhythmic phrases.",
+      "englishName": "Rhythm improvisation",
+      "type": "A",
+      "semanticKey": "rhythm-improvisation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:jam-together"
+    },
+    "IN-E2-0011": {
+      "disposition": "PLACEMENT",
+      "reason": "Respondents explicitly mention this content format. Existing Content creation covers it; the getting-ready convention remains source-specific discovery wording.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:content-creation",
+        "oz:od:40100800000000000"
+      ],
+      "definition": "Share getting-ready routines alongside everyday talk.",
+      "englishName": "GRWM videos",
+      "type": "I",
+      "semanticKey": "grwm-videos",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:content-creation"
+    },
+    "IN-E2-0012": {
+      "disposition": "PLACEMENT",
+      "reason": "The report identifies POV among recognizable video conventions. This is a storytelling format, not a new camera technology or claim about every Indian creator.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:content-creation",
+        "oz:od:40100800000000000"
+      ],
+      "definition": "Tell short scenes through a chosen viewpoint.",
+      "englishName": "POV video storytelling",
+      "type": "I",
+      "semanticKey": "pov-video-storytelling",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:content-creation"
+    },
+    "IN-E2-0013": {
+      "disposition": "PLACEMENT",
+      "reason": "The example illustrates absurdist internet humor. Preserve the existing humor identity; one viral series or catchphrase does not become another concept.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "definition": "Enjoy deliberately nonsensical internet humor.",
+      "englishName": "Absurdist meme humor",
+      "type": "I",
+      "semanticKey": "absurdist-meme-humor",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40040503003000000"
+    },
+    "IN-E2-0014": {
+      "disposition": "PLACEMENT",
+      "reason": "This item appears in the report’s explanatory glossary, not a measured prevalence table. Its meaning matches close-circle sharing; no private account is accessed or profiled.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:close-friends-sharing",
+        "oz:od:20081005000000000"
+      ],
+      "definition": "Share selectively through a private alternate account.",
+      "englishName": "Private alternate-account sharing",
+      "type": "I",
+      "semanticKey": "private-alt-account-sharing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:close-friends-sharing"
+    },
+    "IN-E2-0015": {
+      "disposition": "RELATED",
+      "reason": "The colloquial term is self-aware hopeful fantasy in this source. It is not clinical delusion, a diagnosis, or a new system Mood.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:romantic-crush",
+        "oz:od:75110204000000000"
+      ],
+      "definition": "Discuss knowingly unrealistic romantic hopes.",
+      "englishName": "Playful romantic daydreaming",
+      "type": "I",
+      "semanticKey": "playful-romantic-daydreaming",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0016": {
+      "disposition": "RELATED",
+      "reason": "Rizz and aura overlap around perceived social charm but have different nuances. Keep one expression-discussion contribution instead of counting a score or character trait for each word.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000",
+        "oz:od:75110204000000000"
+      ],
+      "definition": "Discuss playful language for charm and presence.",
+      "englishName": "Charisma slang discussion",
+      "type": "I",
+      "semanticKey": "charisma-slang-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0017": {
+      "disposition": "RELATED",
+      "reason": "The reported word is an endearment, not necessarily a romance or relationship status. Preserve its flexible social meaning without assigning a label to another person.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:75110300000000000",
+        "oz:od:75110204000000000"
+      ],
+      "definition": "Explore affectionate ways of addressing close people.",
+      "englishName": "Affectionate nicknames",
+      "type": "I",
+      "semanticKey": "affectionate-nicknames",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0018": {
+      "disposition": "PLACEMENT",
+      "reason": "Several reported expressions are grouped into one gaming-communication context. Their presence does not endorse calling another player incompetent.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20050606000000000",
+        "oz:od:40040900000000000"
+      ],
+      "definition": "Discuss playful and hurtful language during games.",
+      "englishName": "Gaming chat etiquette",
+      "type": "I",
+      "semanticKey": "gaming-chat-etiquette",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:20050606000000000"
+    },
+    "IN-E2-0019": {
+      "disposition": "RELATED",
+      "reason": "This records an online archetype discussion rather than creating a real-person category or endorsing a hierarchy of men.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000",
+        "oz:concept:gender-conversations"
+      ],
+      "definition": "Discuss masculine archetypes circulating through memes.",
+      "englishName": "Masculinity meme discussion",
+      "type": "I",
+      "semanticKey": "masculinity-meme-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0020": {
+      "disposition": "RELATED",
+      "reason": "The report records a self-reported experience. It does not diagnose an individual or establish that social media has one effect on all users.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:60110508000000000",
+        "oz:concept:media-literacy-community"
+      ],
+      "definition": "Discuss comparing everyday life with online images.",
+      "englishName": "Online social comparison",
+      "type": "I",
+      "semanticKey": "online-social-comparison",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0021": {
+      "disposition": "PLACEMENT",
+      "reason": "The reported behavior is regretted sharing. Privacy is the relevant existing subject; no user’s private post or regret is inferred.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20081005000000000",
+        "oz:concept:digital-literacy"
+      ],
+      "definition": "Discuss choices about what to share online.",
+      "englishName": "Posting-regret conversation",
+      "type": "I",
+      "semanticKey": "posting-regret-conversation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:20081005000000000"
+    },
+    "IN-E2-0022": {
+      "disposition": "PLACEMENT",
+      "reason": "The authors propose peers as knowledgeable participants in digital-language conversation. Record the learning format without claiming a measured intervention effect.",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:concept:peer-skill-sharing",
+        "oz:concept:digital-literacy"
+      ],
+      "definition": "Explain online expressions to one another.",
+      "englishName": "Peer digital-language learning",
+      "type": "I",
+      "semanticKey": "peer-digital-language-learning",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:peer-skill-sharing"
+    },
+    "IN-E2-0023": {
+      "disposition": "REUSE",
+      "reason": "The guide describes an unlabeled couple-like connection. Reuse Situationship; do not collapse it into the specifically pre-relationship Korean 썸 concept.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:concept:situationship",
+        "oz:concept:pre-relationship-romantic-ambiguity"
+      ],
+      "definition": "Discuss a connection whose status remains undefined.",
+      "englishName": "Situationship",
+      "type": "I",
+      "semanticKey": "situationship",
+      "comparisonStatus": "VERIFIED_EXACT",
+      "id": "oz:concept:situationship"
+    },
+    "IN-E2-0024": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes the explicit what-are-we conversation. It is a relationship-communication practice, not proof of a commitment or a new relationship state.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110201000000000",
+        "oz:concept:situationship"
+      ],
+      "definition": "Talk together about what a relationship means.",
+      "englishName": "Defining the relationship",
+      "type": "I",
+      "semanticKey": "defining-the-relationship",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110201000000000"
+    },
+    "IN-E2-0025": {
+      "disposition": "RELATED",
+      "reason": "The guide defines disappearing without explanation. Preserve the experience for discussion without promoting the behavior or treating every delayed reply as ghosting.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110200000000000",
+        "oz:od:75110300000000000"
+      ],
+      "definition": "Discuss unexplained withdrawal from an ongoing connection.",
+      "englishName": "Ghosting discussion",
+      "type": "I",
+      "semanticKey": "ghosting-discussion",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0026": {
+      "disposition": "RELATED",
+      "reason": "The guide’s label concerns unreciprocated romantic interest. Normalize the topic to differing wishes; friendship does not create a debt of romantic attention.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:concept:romantic-crush",
+        "oz:od:75110300000000000"
+      ],
+      "definition": "Discuss differing hopes for romance and friendship.",
+      "englishName": "Unreciprocated romantic interest",
+      "type": "I",
+      "semanticKey": "unreciprocated-romantic-interest",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0027": {
+      "disposition": "RELATED",
+      "reason": "The phrase denotes flirting generally; the existing stranger-specific activity is narrower. Keep a language/relationship contribution rather than imposing that setting.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110204000000000",
+        "oz:activity:flirt-with-a-stranger"
+      ],
+      "definition": "Explore playful expressions of romantic interest.",
+      "englishName": "Flirting in Hinglish",
+      "type": "I",
+      "semanticKey": "flirting-in-hinglish",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0028": {
+      "disposition": "RELATED",
+      "reason": "Bhaav dena concerns giving importance or attention and is not automatically romantic consent. Preserve the phrase’s contextual meaning without a selectable emotional trait.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110204000000000"
+      ],
+      "definition": "Discuss language for attention and interest.",
+      "englishName": "Romantic attention language",
+      "type": "I",
+      "semanticKey": "romantic-attention-language",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0029": {
+      "disposition": "PLACEMENT",
+      "reason": "The guide contrasts passing time with seeking a marriage match. Existing Dating Advice covers expectations; do not label a person timepass or infer intentions.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110201000000000",
+        "oz:od:75110500000000000"
+      ],
+      "definition": "Discuss whether people want casual or committed dating.",
+      "englishName": "Casual dating expectations",
+      "type": "I",
+      "semanticKey": "casual-dating-expectations",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:75110201000000000"
+    },
+    "IN-E2-0030": {
+      "disposition": "PLACEMENT",
+      "reason": "The guide explicitly uses tea as a low-pressure date invitation. This is a date-setting placement, not an assertion that every tea gathering is romantic.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date",
+        "oz:od:70040207000000000"
+      ],
+      "definition": "Get to know someone over tea.",
+      "englishName": "Tea dates",
+      "type": "A",
+      "semanticKey": "tea-dates",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:have-a-first-date"
+    },
+    "IN-E2-0031": {
+      "disposition": "DEFER",
+      "reason": "The source concerns adult intimacy. Keep the terminology as non-graphic research; final mapping must preserve the existing adult classification and cannot be invented here.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110901000000000",
+        "oz:od:75110300000000000"
+      ],
+      "definition": "Discuss adult friendship with agreed physical intimacy.",
+      "englishName": "FWB terminology",
+      "type": "I",
+      "semanticKey": "fwb-terminology",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "eligibilityReview": "PRESERVE_EXISTING_ADULT_CLASSIFICATION_PENDING_CENTRAL_REVIEW"
+    },
+    "IN-E2-0032": {
+      "disposition": "DEFER",
+      "reason": "The guide’s closely related adult terms are grouped rather than multiplied. Publication awaits authoritative adult-eligibility mapping; no new canonical ID is proposed.",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:od:75110901000000000",
+        "oz:od:75110906000000000"
+      ],
+      "definition": "Discuss adult intimacy without a continuing relationship.",
+      "englishName": "Casual-intimacy terminology",
+      "type": "I",
+      "semanticKey": "casual-intimacy-terminology",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED",
+      "eligibilityReview": "PRESERVE_EXISTING_ADULT_CLASSIFICATION_PENDING_CENTRAL_REVIEW"
+    },
+    "IN-E2-0033": {
+      "disposition": "PLACEMENT",
+      "reason": "The workshop joins a named poet’s verse, singing and reflection. Poetry is the broader subject; no spiritual belief or promised wellbeing effect is inferred.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50070700000000000",
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Explore Kabir’s poetry through shared singing.",
+      "englishName": "Kabir song circles",
+      "type": "I",
+      "semanticKey": "kabir-song-circles",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50070700000000000"
+    },
+    "IN-E2-0034": {
+      "disposition": "NEW",
+      "reason": "The source explicitly identifies a cameraless plant-pigment light process. Generic Photography is broader; this is distinct from botanical contact printing already recorded.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000",
+        "oz:od:50010709000000000"
+      ],
+      "definition": "Make camera-free images using plant pigments and light.",
+      "englishName": "Anthotype photography",
+      "type": "I",
+      "semanticKey": "anthotype-photography",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0035": {
+      "disposition": "PLACEMENT",
+      "reason": "The source describes subtracting threads, not stitching new embroidery. Textiles is the accurate broader placement; the technique remains explicit.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030710000000000"
+      ],
+      "definition": "Create patterns by removing selected threads from cloth.",
+      "englishName": "Drawn-thread textile art",
+      "type": "I",
+      "semanticKey": "drawn-thread-textile-art",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010307000000000"
+    },
+    "IN-E2-0036": {
+      "disposition": "PLACEMENT",
+      "reason": "The workshop explicitly interlaces strips; origami folds sheets. General Crafts is retained as placement without falsely equating the two techniques.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000",
+        "oz:od:90030804000000000"
+      ],
+      "definition": "Interlace paper strips into visual patterns.",
+      "englishName": "Paper weaving",
+      "type": "I",
+      "semanticKey": "paper-weaving",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:90030000000000000"
+    },
+    "IN-E2-0037": {
+      "disposition": "PLACEMENT",
+      "reason": "The source is explicit about moving paper sculpture. The existing Sculpture identity is retained; nature-inspired shapes are context, not separate combinations.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000"
+      ],
+      "definition": "Make sculptural forms that move and balance.",
+      "englishName": "Kinetic sculpture",
+      "type": "I",
+      "semanticKey": "kinetic-sculpture",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50010900000000000"
+    },
+    "IN-E2-0038": {
+      "disposition": "PLACEMENT",
+      "reason": "Plant observation is the explicitly taught drawing subject. Reuse Drawings as the same broad placement used for the independently sourced Korean practice.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "definition": "Draw plants through careful observation.",
+      "englishName": "Botanical drawing",
+      "type": "I",
+      "semanticKey": "botanical-drawing",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50011004000000000"
+    },
+    "IN-E2-0039": {
+      "disposition": "NEW",
+      "reason": "The residency explicitly teaches tabla. General percussion identities are broader; no tabla-specific pinned identity was found.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "definition": "Explore tabla rhythms and dance accompaniment.",
+      "englishName": "Tabla",
+      "type": "I",
+      "semanticKey": "tabla",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0040": {
+      "disposition": "NEW",
+      "reason": "The source names the South Indian percussion instrument. It is not the ghatam clay-pot instrument already proposed; generic drums do not preserve that identity.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "definition": "Explore mridangam rhythm in performance.",
+      "englishName": "Mridangam",
+      "type": "I",
+      "semanticKey": "mridangam",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0041": {
+      "disposition": "NEW",
+      "reason": "The source names mardala separately from tabla and mridangam. Preserve the instrument distinction rather than treating regional drums as aliases.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "definition": "Explore percussion accompanying Odissi dance.",
+      "englishName": "Mardala",
+      "type": "I",
+      "semanticKey": "mardala",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0042": {
+      "disposition": "PLACEMENT",
+      "reason": "The workshop explicitly examines responsive rhythm and movement. Existing Jam Together is a cooperative performance placement, not merely listening to percussion.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together",
+        "oz:od:50080200000000000"
+      ],
+      "definition": "Explore how dancers and percussionists respond together.",
+      "englishName": "Dance–percussion dialogue",
+      "type": "A",
+      "semanticKey": "dance-percussion-dialogue",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:jam-together"
+    },
+    "IN-E2-0043": {
+      "disposition": "NEW",
+      "reason": "A named Indian dance tradition is explicitly programmed; general Dance or learning any dance does not preserve its artistic identity. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "definition": "Explore Odissi dance and its expressive repertoire.",
+      "englishName": "Odissi",
+      "type": "I",
+      "semanticKey": "odissi",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0044": {
+      "disposition": "NEW",
+      "reason": "Kathak is programmed separately from Odissi. A broad dance placement must not erase their different traditions; final shared identity is centrally assigned. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "definition": "Explore Kathak rhythm and storytelling.",
+      "englishName": "Kathak",
+      "type": "I",
+      "semanticKey": "kathak",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0045": {
+      "disposition": "NEW",
+      "reason": "The program names this dance tradition. General Dance is broader; the name is not interchangeable with Kathak, Odissi or Kathakali. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "definition": "Explore Bharatanatyam movement and expression.",
+      "englishName": "Bharatanatyam",
+      "type": "I",
+      "semanticKey": "bharatanatyam",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0046": {
+      "disposition": "NEW",
+      "reason": "The institution teaches a specific vocal tradition. General Music and Singers do not preserve the Carnatic repertoire and performance context.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070000000000000",
+        "oz:od:40070211000000000"
+      ],
+      "definition": "Explore vocal music in the Carnatic tradition.",
+      "englishName": "Carnatic vocal music",
+      "type": "I",
+      "semanticKey": "carnatic-vocal",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0047": {
+      "disposition": "NEW",
+      "reason": "The syllabus explicitly includes Kathakali. It is a distinct dance-theatre tradition, not an alias of Kathak or general acting. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:od:50080800000000000"
+      ],
+      "definition": "Explore Kathakali as a theatrical dance tradition.",
+      "englishName": "Kathakali",
+      "type": "I",
+      "semanticKey": "kathakali",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0048": {
+      "disposition": "PLACEMENT",
+      "reason": "Kalakshetra teaches the named subject; the public dance-community explanation confirms rhythmic recital direction. Preserve a dance/percussion placement, not a new title for a person or a generic instrumental jam.",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:50080200000000000"
+      ],
+      "definition": "Explore rhythmic direction for Bharatanatyam performance.",
+      "englishName": "Nattuvangam",
+      "type": "I",
+      "semanticKey": "nattuvangam",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:40070501000000000"
+    },
+    "IN-E2-0049": {
+      "disposition": "PLACEMENT",
+      "reason": "The workshop names a script-specific calligraphy practice. Reuse Calligraphy; a writing script does not automatically create a separate canonical art identity.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010001000000"
+      ],
+      "definition": "Explore expressive lettering in Devanagari.",
+      "englishName": "Devanagari calligraphy",
+      "type": "I",
+      "semanticKey": "devanagari-calligraphy",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:od:50011010001000000"
+    },
+    "IN-E2-0050": {
+      "disposition": "NEW",
+      "reason": "The source names a specific painting tradition taught in a workshop. Painting and Textiles are broader; no iconography or ritual rule is invented from the name.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010307000000000"
+      ],
+      "definition": "Explore the Mata ni Pachedi painting tradition.",
+      "englishName": "Mata ni Pachedi painting",
+      "type": "I",
+      "semanticKey": "mata-ni-pachedi-painting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0051": {
+      "disposition": "NEW",
+      "reason": "The source names a distinct workshop tradition. It is not a generic decorative-painting synonym; fuller local review remains required.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "definition": "Explore the Kalighat painting tradition.",
+      "englishName": "Kalighat painting",
+      "type": "I",
+      "semanticKey": "kalighat-painting",
+      "comparisonStatus": "CENTRAL_REVIEW_REQUIRED"
+    },
+    "IN-E2-0052": {
+      "disposition": "PLACEMENT",
+      "reason": "The program explicitly involves public groups in documentation. Existing Community memory projects captures the participatory practice; no right to record private rituals is assumed.",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:concept:community-memory-projects",
+        "oz:od:50050000000000000"
+      ],
+      "definition": "Document cultural knowledge with community participation.",
+      "englishName": "Heritage documentation",
+      "type": "I",
+      "semanticKey": "heritage-documentation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:community-memory-projects"
+    },
+    "IN-E2-0053": {
+      "disposition": "PLACEMENT",
+      "reason": "The source explicitly describes heritage experiences and neighborhood/bazaar themes. Preserve a history-oriented walking context rather than another generic travel identity.",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:walk-the-neighborhood-together",
+        "oz:od:50050000000000000"
+      ],
+      "definition": "Explore local history through guided neighborhood walks.",
+      "englishName": "Heritage walks",
+      "type": "A",
+      "semanticKey": "heritage-walks",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:activity:walk-the-neighborhood-together"
+    },
+    "IN-E2-0054": {
+      "disposition": "PLACEMENT",
+      "reason": "The organization explicitly develops accessible experiences with participants and experts. This is an inclusive event-making context, not a disability classification or an unverified venue-access guarantee.",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:concept:community-event-making",
+        "oz:od:75010100000000000"
+      ],
+      "definition": "Explore ways to make cultural visits more accessible.",
+      "englishName": "Accessible heritage participation",
+      "type": "I",
+      "semanticKey": "accessible-heritage-participation",
+      "comparisonStatus": "VERIFIED_BROADER_PLACEMENT",
+      "id": "oz:concept:community-event-making"
+    }
+  }
+}

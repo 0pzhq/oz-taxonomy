@@ -16,8 +16,8 @@
     "en",
     "hi"
   ],
-  "release": "OZ-CATALOG-003-IN-v1",
-  "publishedAt": "2026-12-10T18:00:00Z",
+  "release": "OZ-CATALOG-003-IN-v2",
+  "publishedAt": "2026-12-10T20:39:02Z",
   "releaseStatus": "SOURCE_QUALIFIED_CANDIDATE",
   "masterBaseline": {
     "repository": "0pzhq/oz-taxonomy",
@@ -1519,6 +1519,617 @@
       "examinedUnitType": "public page or described page section; linked reports not implied",
       "candidateConceptsDiscovered": 2,
       "rejectedOrDeferredTerms": 0
+    },
+    {
+      "id": "IN-E2-IICD-WORKSHOPS",
+      "country": "IN",
+      "url": "https://www.iicd.ac.in/freeworkshop2026/",
+      "title": "Short Workshops — Summer 2026",
+      "publisher": "Indian Institute of Crafts and Design",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": "Only the inspected public page sections; linked items are not automatically included.",
+      "actualCoverage": "Four workshop descriptions and their named techniques, lines 9–114. Materials lists were not mined as additional topics.",
+      "accessMethod": "Public web text retrieved through search service",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Short factual labels and original editorial descriptions. No article, image, course instructions or proprietary database redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn698516904view0"
+      ],
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "public page sections stated in actualCoverage",
+      "limitations": [
+        "Jaipur design-institute public workshops; regional traditions remain identified, and Hindi labels are editorial translations, not claimed local slang.",
+        "Current offering or categorization is evidence of practice, not national popularity or actual attendance."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "accessedDate": "2026-12-10",
+      "candidateConceptsDiscovered": 5
+    },
+    {
+      "id": "IN-E2-KNMA-FELTING",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/felting-impressions/",
+      "title": "Felting Impressions",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": "Only the inspected public page sections; linked items are not automatically included.",
+      "actualCoverage": "Workshop purpose and wet/needle-felting techniques, lines 33–39; event dates 27–28 November 2026.",
+      "accessMethod": "Public web text retrieved through search service",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Short factual labels and original editorial descriptions. No article, image, course instructions or proprietary database redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn234951904view0"
+      ],
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "public page sections stated in actualCoverage",
+      "limitations": [
+        "New Delhi museum workshop. The two named techniques are distinct making practices; no therapeutic benefit or attendance claim.",
+        "Current offering or categorization is evidence of practice, not national popularity or actual attendance."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "accessedDate": "2026-12-10",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IN-E2-KNMA-ECOPRINT",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/experimental-eco-printing-methods-whats-on-at-knma/",
+      "title": "Experimental Eco-printing",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": "Only the inspected public page sections; linked items are not automatically included.",
+      "actualCoverage": "Workshop explanation, takeaways and two-day process outline, lines 33–60.",
+      "accessMethod": "Public web text retrieved through search service",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Short factual labels and original editorial descriptions. No article, image, course instructions or proprietary database redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn234951904view1"
+      ],
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "public page sections stated in actualCoverage",
+      "limitations": [
+        "New Delhi museum workshop held in July 2026; nature-related material exploration is documented within textile making, not as general edible foraging.",
+        "Current offering or categorization is evidence of practice, not national popularity or actual attendance."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "accessedDate": "2026-12-10",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-GHATAM",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/clay-in-resonance-a-ghatam-workshop/",
+      "title": "Clay in Resonance: A Ghatam Workshop",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "publicationDate": null,
+      "availableInventory": "Only the inspected public page sections; linked items are not automatically included.",
+      "actualCoverage": "Workshop learning content, lines 33–43. Artist biography instruments were not treated as workshop offerings.",
+      "accessMethod": "Public web text retrieved through search service",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Short factual labels and original editorial descriptions. No article, image, course instructions or proprietary database redistributed.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn234951904view2"
+      ],
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "public page sections stated in actualCoverage",
+      "limitations": [
+        "New Delhi workshop exploring a South Indian clay percussion instrument; this does not establish national prevalence.",
+        "Current offering or categorization is evidence of practice, not national popularity or actual attendance."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "accessedDate": "2026-12-10",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IN-E2-SCREEN-2026",
+      "country": "IN",
+      "url": "https://www.britishasiantrust.org/media/lgvn0rhx/screen-survey-2026.pdf",
+      "title": "How Young Indians Navigate Digital Life: SCREEN Survey 2026",
+      "publisher": "YLAC and Youth Ki Awaaz; supported by British Asian Trust and BT",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Front matter and license; chapter12 slang sections and glossary pp86–90; chapter10 pp70–71; methodology pp98–100 inspected. Other report chapters and underlying microdata are not counted as examined.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "CC_BY_4_0_FACTS_AND_ORIGINAL_ADAPTATION",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "CC_BY_4_0_WITH_ATTRIBUTION",
+      "retrievalRefs": [
+        "turn845491374view0",
+        "turn683626298view0",
+        "turn683626298view1",
+        "turn683626298view2"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Online voluntary survey during2025 with3907 valid responses aged11–30. Recruitment through digital-safety-program networks; Rajasthan is heavily represented. Hindi labels below are original editorial localization, not proof of universal Hindi usage.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "publicationDate": "2026-01",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Source: YLAC and Youth Ki Awaaz, SCREEN Survey2026. Original editorial summaries and Hindi localization by OZ; no endorsement implied.",
+      "candidateConceptsDiscovered": 12
+    },
+    {
+      "id": "IN-E2-FLAVA-HINGLISH",
+      "country": "IN",
+      "url": "https://flava.app/blog/dating-slang-hindi",
+      "title": "Dating Slang in Hindi: Situationship, FWB, Hookup & More Explained",
+      "publisher": "Flava Editorial Team",
+      "language": [
+        "en",
+        "hi"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public bilingual guide sections Situationship through Ghosting/Friendzone, lines31–125, inspected. App profiles, downloads, user chats and linked glossaries were not accessed.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn725093937view3",
+        "turn845491374view3",
+        "turn912975007view2"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "An adult dating platform’s Hindi/Hinglish editorial guide, published8December2026. This is attestation of editorial vocabulary, not a representative survey of India or advice to contact anyone.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "publicationDate": "2026-12-08",
+      "candidateConceptsDiscovered": 10
+    },
+    {
+      "id": "IN-E2-KNMA-KABIR",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/singing-oneness-singing-kabir/",
+      "title": "Singing Oneness, Singing Kabir",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Workshop content lines33–35 and15November2026 date inspected. Artist biography not mined.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view0"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-ANTHOTYPE",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/anthotype-printmaking-workshop/",
+      "title": "Anthotype Printmaking Workshop",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Workshop technique lines35–38 and13–14November2026 date inspected.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view1"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-CLOTH",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/space-in-between/",
+      "title": "Space in Between: An Exploration Through Cloth",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Technique lines35–38 and24October2026 date inspected.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view2"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-PAPER-WEAVING",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/weaving-geometry/",
+      "title": "Weaving Geometry",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Paper-weaving technique and jaali reference lines33–38;17October2026 date inspected.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view3"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-KINETIC",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/kinetic-forms/",
+      "title": "Kinetic Forms",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Paper kinetic-sculpture process lines36–40;10October2026 date inspected.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view4"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-KNMA-BOTANICAL",
+      "country": "IN",
+      "url": "https://www.knma.org/whats-on/workshops/botanical-drawing/",
+      "title": "Botanical Drawing",
+      "publisher": "Kiran Nadar Museum of Art",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Observation and rice-paper botanical-study process lines35–41;19September2026 date inspected.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn553253189view5"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Publicly described2026 museum workshop in New Delhi; it attests a local cultural offering, not universal participation. Hindi text is original editorial localization.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
+    },
+    {
+      "id": "IN-E2-NCPA-RHYTHM",
+      "country": "IN",
+      "url": "https://www.ncpamumbai.com/event/ncpa-residency-on-dance-music-creation-rhythm/",
+      "title": "NCPA Residency on Dance Music Creation — RHYTHM",
+      "publisher": "National Centre for the Performing Arts, Mumbai",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Event dates and three instrument sessions lines68–102 inspected. Footer genre list and artist biographies not used as extra evidence.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn265701203view0"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "September2026 Mumbai residency linking percussion, dance and improvisation. Participation and audience appreciation are both offered; no proficiency or national prevalence inferred.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "IN-E2-NCPA-NAKSHATRA",
+      "country": "IN",
+      "url": "https://www.ncpamumbai.com/event/nakshatra-dance-festival-day-2/",
+      "title": "Nakshatra Dance Festival2026 — Day2",
+      "publisher": "National Centre for the Performing Arts, Mumbai",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "3October2026 program and descriptions lines68–94 inspected; performer biographies not converted to person topics.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn265701203view5"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Contemporary public ensemble performances of Odissi and Kathak at NCPA in Mumbai.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IN-E2-KALAKSHETRA",
+      "country": "IN",
+      "url": "https://kalakshetra.in/college/courses/bharatnatyam/syllabus/",
+      "title": "Kalakshetra Foundation: courses and Bharatanatyam syllabus",
+      "publisher": "Kalakshetra Foundation",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public course headings and syllabus rows43–60 inspected. No claims about admissions, current fees or outcomes imported.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn265701203view1",
+        "turn265701203view2"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Chennai institution’s publicly available arts teaching program; access date establishes current page availability, not a new2026 launch.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "IN-E2-SAHAPEDIA-WORKSHOPS",
+      "country": "IN",
+      "url": "https://www.sahapedia.org/workshops",
+      "title": "Sahapedia workshops",
+      "publisher": "Sahapedia",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public program description and three named past-workshop examples lines12–19 inspected. No dates for those examples are asserted.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "FACT_RESEARCH_ONLY_NOT_COMMERCIAL_REUSE_OF_SOURCE_TEXT",
+      "retrievalRefs": [
+        "turn265701203view4"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Heritage organization describes its own workshop formats and previous examples. This supports contemporary heritage participation, not2026 attendance.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "candidateConceptsDiscovered": 4
+    },
+    {
+      "id": "IN-E2-SAHAPEDIA-EXPERIENCES",
+      "country": "IN",
+      "url": "https://www.sahapedia.org/sahapedia-experiences",
+      "title": "Sahapedia Experiences and Anubhuti",
+      "publisher": "Sahapedia",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Program purposes, themes and accessibility initiative lines11–30 inspected. Individual walks and their attendance not examined.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "FACT_RESEARCH_ONLY_NOT_COMMERCIAL_REUSE_OF_SOURCE_TEXT",
+      "retrievalRefs": [
+        "turn265701203view3"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Organization-wide heritage-engagement program across several Indian cities; one national program description does not establish universal local availability.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "candidateConceptsDiscovered": 2
+    },
+    {
+      "id": "IN-E2-NATYA-NATTUVANGAM",
+      "country": "IN",
+      "url": "https://natyanetwork.com/knowledge/nattuvangam",
+      "title": "Nattuvangam — public community knowledge entry",
+      "publisher": "NatyaNetwork",
+      "language": [
+        "en"
+      ],
+      "retrieved": "2026-12-10",
+      "accessedDate": "2026-12-10",
+      "actualCoverage": "Public explanatory entry lines37–58 inspected. No artist profiles, private forums or contact data used.",
+      "availableInventory": "Only the explicitly inspected sections or records. Linked materials are not included unless stated.",
+      "accessMethod": "Public source inspection",
+      "reuseMode": "FACT_RESEARCH_ONLY",
+      "reuseAssessment": "Factual labels and original bilingual editorial descriptions; no copied definitions, images or full database.",
+      "copiedSourceText": false,
+      "copiedMedia": false,
+      "rightsQualification": "ORIGINAL_EDITORIAL_CANDIDATE_NO_BULK_REUSE_GRANT",
+      "retrievalRefs": [
+        "turn956437044view0"
+      ],
+      "examined": true,
+      "examinedUnits": 1,
+      "examinedUnitType": "stated public sections",
+      "accessStatus": "PUBLIC_TEXT_EXAMINED",
+      "limitations": [
+        "Indian classical-dance community’s public definition, used only to clarify the named subject in Kalakshetra’s current syllabus. Traditions may vary.",
+        "No nationwide prevalence, typicality or human-native approval is inferred."
+      ],
+      "nativeHumanReview": "NOT_PERFORMED",
+      "candidateConceptsDiscovered": 1
     }
   ],
   "items": [
@@ -3935,23 +4546,30 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "IN-TINDER-INTERESTS2026"
+        "IN-TINDER-INTERESTS2026",
+        "IN-E2-KNMA-KABIR"
       ],
       "localized": {
         "en": {
           "name": "Poetry",
           "description": "Read and share poetry.",
-          "aliases": [],
+          "aliases": [
+            "Kabir song circles"
+          ],
           "searchKeywords": [
-            "Poetry"
+            "Poetry",
+            "Kabir song circles"
           ]
         },
         "hi": {
           "name": "कविता",
           "description": "कविताएँ पढ़ें और साझा करें।",
-          "aliases": [],
+          "aliases": [
+            "कबीर के पद साथ गाना"
+          ],
           "searchKeywords": [
-            "कविता"
+            "कविता",
+            "कबीर के पद साथ गाना"
           ]
         }
       },
@@ -5524,7 +6142,8 @@
         "reasonCodes": []
       },
       "sourceIds": [
-        "IN-TV9-SIDEHUSTLE2026"
+        "IN-TV9-SIDEHUSTLE2026",
+        "IN-E2-SCREEN-2026"
       ],
       "canonicalStatus": "NEW_REGIONAL_CANONICAL",
       "categoryIndex": 12,
@@ -5533,9 +6152,14 @@
         "en": {
           "name": "Content creation",
           "description": "Connect through making original content.",
-          "aliases": [],
+          "aliases": [
+            "GRWM videos",
+            "POV video storytelling"
+          ],
           "searchKeywords": [
-            "Content creation"
+            "Content creation",
+            "GRWM videos",
+            "POV video storytelling"
           ]
         },
         "hi": {
@@ -5543,10 +6167,14 @@
           "description": "अपने विचारों से नई सामग्री बनाएँ।",
           "aliases": [
             "कंटेंट क्रिएशन",
-            "content creation"
+            "content creation",
+            "तैयार होते हुए वीडियो",
+            "पीओवी वीडियो कहानी"
           ],
           "searchKeywords": [
             "कंटेंट बनाना",
+            "तैयार होते हुए वीडियो",
+            "पीओवी वीडियो कहानी",
             "कंटेंट क्रिएशन",
             "content creation"
           ]
@@ -6442,6 +7070,1922 @@
             "पुराने गानों की नई खोज",
             "தமிழ் சினிமா இசை",
             "पुराने गाने"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:phad-painting",
+      "type": "I",
+      "englishName": "Phad painting",
+      "canonicalDefinition": "Create narrative paintings in the Phad tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "mappingReason": "IICD teaches the named Rajasthani narrative painting tradition. Broad Painting and Decorative Painting do not preserve its narrative-tradition meaning.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-IICD-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Phad painting",
+          "description": "Create narrative paintings in the Phad tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Phad painting"
+          ]
+        },
+        "hi": {
+          "name": "फड़ चित्रकला",
+          "description": "फड़ परंपरा में कथात्मक चित्र बनाएँ।",
+          "aliases": [],
+          "searchKeywords": [
+            "फड़ चित्रकला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:madhubani-painting",
+      "type": "I",
+      "englishName": "Madhubani painting",
+      "canonicalDefinition": "Explore the painting traditions of Mithila.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "mappingReason": "IICD explicitly identifies the Mithila/Madhubani painting tradition. It is not a synonym for all decorative painting.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-IICD-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Madhubani painting",
+          "description": "Explore the painting traditions of Mithila.",
+          "aliases": [],
+          "searchKeywords": [
+            "Madhubani painting"
+          ]
+        },
+        "hi": {
+          "name": "मधुबनी चित्रकला",
+          "description": "मिथिला की चित्र परंपरा से जुड़ें।",
+          "aliases": [],
+          "searchKeywords": [
+            "मधुबनी चित्रकला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:dabu-printing",
+      "type": "I",
+      "englishName": "Dabu printing",
+      "canonicalDefinition": "Make textile patterns through mud-resist printing.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The workshop identifies Bagru mud-resist textile printing. The resisting/dyeing process is distinct from screen printing and broader than a paper printmaking label.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-IICD-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Dabu printing",
+          "description": "Make textile patterns through mud-resist printing.",
+          "aliases": [],
+          "searchKeywords": [
+            "Dabu printing"
+          ]
+        },
+        "hi": {
+          "name": "दाबू छपाई",
+          "description": "मिट्टी के प्रतिरोध से कपड़े पर छपाई करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "दाबू छपाई"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:indigo-dyeing",
+      "type": "I",
+      "englishName": "Indigo dyeing",
+      "canonicalDefinition": "Explore indigo color on fabric.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The workshop identifies indigo dyeing as a technique. Textiles is broader and printmaking does not require dye baths.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-IICD-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Indigo dyeing",
+          "description": "Explore indigo color on fabric.",
+          "aliases": [],
+          "searchKeywords": [
+            "Indigo dyeing"
+          ]
+        },
+        "hi": {
+          "name": "नील रंगाई",
+          "description": "कपड़े पर नील की रंगाई सीखें।",
+          "aliases": [],
+          "searchKeywords": [
+            "नील रंगाई"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:natural-dyeing",
+      "type": "I",
+      "englishName": "Natural dyeing",
+      "canonicalDefinition": "Experiment with plant-derived textile color.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "Natural-source textile dyeing is the explicitly taught process. This is not a claim that natural dyes are inherently safe or sustainable.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-IICD-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Natural dyeing",
+          "description": "Experiment with plant-derived textile color.",
+          "aliases": [],
+          "searchKeywords": [
+            "Natural dyeing"
+          ]
+        },
+        "hi": {
+          "name": "प्राकृतिक रंगाई",
+          "description": "कपड़े पर प्राकृतिक रंगों से प्रयोग करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "प्राकृतिक रंगाई"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:wet-felting",
+      "type": "I",
+      "englishName": "Wet felting",
+      "canonicalDefinition": "Making felt fabric or objects by working wool fibres with moisture and friction.",
+      "categoryId": "oz:l1:mainstream:making-repair",
+      "groupId": "l2:making-repair:make-build",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030710000000000",
+        "oz:od:90030000000000000",
+        "oz:od:90030706000000000"
+      ],
+      "mappingReason": "The museum distinguishes wet felting from needle felting. Fibre matting with moisture and agitation is not sewing. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-FELTING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 13,
+      "group": "Make & Build",
+      "localized": {
+        "en": {
+          "name": "Wet felting",
+          "description": "Turn loose wool into fabric with moisture and friction.",
+          "aliases": [],
+          "searchKeywords": [
+            "Wet felting"
+          ]
+        },
+        "hi": {
+          "name": "गीली फेल्ट कला",
+          "description": "पानी और रगड़ से ऊन को कपड़े का रूप दें।",
+          "aliases": [],
+          "searchKeywords": [
+            "गीली फेल्ट कला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:needle-felting",
+      "type": "I",
+      "englishName": "Needle felting",
+      "canonicalDefinition": "Shape wool using felting needles.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000",
+        "oz:od:90030710000000000"
+      ],
+      "mappingReason": "The museum names a dry needle-based fibre-sculpting technique separately from wet felting. Neither broad Textiles nor Sewing is an exact process match.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-FELTING"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Needle felting",
+          "description": "Shape wool using felting needles.",
+          "aliases": [],
+          "searchKeywords": [
+            "Needle felting"
+          ]
+        },
+        "hi": {
+          "name": "सुई से फेल्ट कला",
+          "description": "खास सुई से ऊन को आकार दें।",
+          "aliases": [],
+          "searchKeywords": [
+            "सुई से फेल्ट कला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:botanical-ecoprinting",
+      "type": "I",
+      "englishName": "Botanical eco-printing",
+      "canonicalDefinition": "Create plant impressions on textiles.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The workshop uses plant contact to create impressions on cloth. Preserve the actual botanical contact-printing process without inferring environmental benefit from its name.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-ECOPRINT"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Botanical eco-printing",
+          "description": "Create plant impressions on textiles.",
+          "aliases": [],
+          "searchKeywords": [
+            "Botanical eco-printing"
+          ]
+        },
+        "hi": {
+          "name": "वनस्पति छाप कला",
+          "description": "कपड़े पर पौधों की छाप बनाएँ।",
+          "aliases": [],
+          "searchKeywords": [
+            "वनस्पति छाप कला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:ghatam",
+      "type": "I",
+      "englishName": "Ghatam",
+      "canonicalDefinition": "Explore percussion on a clay ghatam.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "mappingReason": "The source teaches the South Indian clay-pot percussion instrument. The reviewed drum/percussion subjects are broader and do not identify this instrument.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-GHATAM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Ghatam",
+          "description": "Explore percussion on a clay ghatam.",
+          "aliases": [],
+          "searchKeywords": [
+            "Ghatam"
+          ]
+        },
+        "hi": {
+          "name": "घटम",
+          "description": "मिट्टी के घटम पर ताल का अभ्यास करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "घटम"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:jam-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Jam Together — Arts & Culture → Music & Performance → Jam Together",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:activity:jam-together"
+      ],
+      "mappingReason": "The ghatam workshop explicitly includes rhythmic improvisation; retain this cooperative music-making context under Jam Together.",
+      "roleHints": [
+        "creating",
+        "collaborating",
+        "looking-for",
+        "companionship",
+        "expressing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-GHATAM",
+        "IN-E2-NCPA-RHYTHM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Jam Together",
+          "description": "Create and exchange original rhythmic phrases.",
+          "aliases": [
+            "Rhythm improvisation",
+            "Dance–percussion dialogue"
+          ],
+          "searchKeywords": [
+            "Rhythm improvisation",
+            "Dance–percussion dialogue"
+          ]
+        },
+        "hi": {
+          "name": "साथ संगीत बजाएँ",
+          "description": "ताल की अपनी रचनाएँ बनाकर साझा करें।",
+          "aliases": [
+            "ताल की तात्कालिक रचना",
+            "नृत्य और ताल का संवाद"
+          ],
+          "searchKeywords": [
+            "ताल की तात्कालिक रचना",
+            "नृत्य और ताल का संवाद"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40040503003000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet Humor — All topics > Media and Entertainment > Games and Humor > Humor > Computers > Internet Humor",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:40040503003000000"
+      ],
+      "mappingReason": "The example illustrates absurdist internet humor. Preserve the existing humor identity; one viral series or catchphrase does not become another concept.",
+      "roleHints": [
+        "expressing",
+        "creating",
+        "connecting",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SCREEN-2026"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet Humor",
+          "description": "Enjoy deliberately nonsensical internet humor.",
+          "aliases": [
+            "Absurdist meme humor"
+          ],
+          "searchKeywords": [
+            "Absurdist meme humor"
+          ]
+        },
+        "hi": {
+          "name": "इंटरनेट हास्य",
+          "description": "जानबूझकर बेतुके इंटरनेट हास्य का आनंद लें।",
+          "aliases": [
+            "बेतुके मीम का हास्य"
+          ],
+          "searchKeywords": [
+            "बेतुके मीम का हास्य"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:close-friends-sharing",
+      "type": "I",
+      "englishName": "Close friends sharing",
+      "canonicalDefinition": "Close friends sharing: Everyday sharing with a deliberately small circle.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:connections-friendship",
+      "existingIdsReviewed": [
+        "oz:activity:make-a-new-friend"
+      ],
+      "mappingReason": "Source-backed close friends sharing describes a distinct participation format or cultural community. Reviewed against the listed broader or differently scoped MASTER identities; no equivalent canonical meaning was found. Shared identity does not imply global distribution.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "organizing"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SCREEN-2026"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Connections & Friendship",
+      "localized": {
+        "en": {
+          "name": "Close friends sharing",
+          "description": "Share selectively through a private alternate account.",
+          "aliases": [
+            "Private alternate-account sharing"
+          ],
+          "searchKeywords": [
+            "Private alternate-account sharing"
+          ]
+        },
+        "hi": {
+          "name": "करीबी दोस्तों वाला अलग अकाउंट",
+          "description": "अलग निजी अकाउंट से चुने हुए दोस्तों से बातें बाँटें।",
+          "aliases": [],
+          "searchKeywords": [
+            "करीबी दोस्तों वाला अलग अकाउंट"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20050606000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Internet Etiquette — All topics > Computers and Internet > Internet > Resources > Internet Etiquette",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20050606000000000"
+      ],
+      "mappingReason": "Several reported expressions are grouped into one gaming-communication context. Their presence does not endorse calling another player incompetent.",
+      "roleHints": [
+        "opinions",
+        "debating",
+        "experiences",
+        "answers",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SCREEN-2026"
+      ],
+      "localized": {
+        "en": {
+          "name": "Internet Etiquette",
+          "description": "Discuss playful and hurtful language during games.",
+          "aliases": [
+            "Gaming chat etiquette"
+          ],
+          "searchKeywords": [
+            "Gaming chat etiquette"
+          ]
+        },
+        "hi": {
+          "name": "इंटरनेट शिष्टाचार",
+          "description": "खेल की चैट में मज़ाक और चोट पहुँचाने वाली भाषा पर बात करें।",
+          "aliases": [
+            "गेमिंग चैट का व्यवहार"
+          ],
+          "searchKeywords": [
+            "गेमिंग चैट का व्यवहार"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:20081005000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Privacy — All topics > Computers and Internet > Security > Resources > Privacy",
+      "categoryId": "oz:l1:mainstream:technology",
+      "categoryIndex": 12,
+      "group": "Software & Internet",
+      "groupId": "l2:technology:software-internet",
+      "existingIdsReviewed": [
+        "oz:od:20081005000000000"
+      ],
+      "mappingReason": "The reported behavior is regretted sharing. Privacy is the relevant existing subject; no user’s private post or regret is inferred.",
+      "roleHints": [
+        "opinions",
+        "debating",
+        "expertise",
+        "seek-help",
+        "answers",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SCREEN-2026"
+      ],
+      "localized": {
+        "en": {
+          "name": "Privacy",
+          "description": "Discuss choices about what to share online.",
+          "aliases": [
+            "Posting-regret conversation"
+          ],
+          "searchKeywords": [
+            "Posting-regret conversation"
+          ]
+        },
+        "hi": {
+          "name": "निजता",
+          "description": "ऑनलाइन क्या साझा करें, इस पर सोचें और बात करें।",
+          "aliases": [
+            "पोस्ट करने के बाद पछतावा"
+          ],
+          "searchKeywords": [
+            "पोस्ट करने के बाद पछतावा"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:peer-skill-sharing",
+      "type": "I",
+      "englishName": "Peer skill sharing",
+      "canonicalDefinition": "People exchange practical knowledge and skills reciprocally; the practice need not be career training, equipment sharing or a timed lesson.",
+      "categoryId": "oz:l1:mainstream:learning-ideas",
+      "groupId": "l2:learning-ideas:languages-knowledge",
+      "existingIdsReviewed": [
+        "oz:activity:share-a-workshop",
+        "oz:activity:teach-me-something-in-ten-minutes"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SCREEN-2026"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 14,
+      "group": "Languages & Knowledge",
+      "localized": {
+        "en": {
+          "name": "Peer skill sharing",
+          "description": "Explain online expressions to one another.",
+          "aliases": [
+            "Peer digital-language learning"
+          ],
+          "searchKeywords": [
+            "Peer digital-language learning"
+          ]
+        },
+        "hi": {
+          "name": "साथियों से इंटरनेट भाषा सीखना",
+          "description": "इंटरनेट के नए शब्द एक-दूसरे को समझाएँ।",
+          "aliases": [],
+          "searchKeywords": [
+            "साथियों से इंटरनेट भाषा सीखना"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:situationship",
+      "type": "I",
+      "englishName": "Situationship",
+      "canonicalDefinition": "A romantic or emotionally intimate connection with couple-like expectations whose relationship status or commitments have not been jointly defined.",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "The source describes an undefined romantic connection. Cross-country native evidence supports a shared canonical meaning, with casi algo retained as Mexican wording and context; ficante fixo remains separately governed because recurring informal involvement need not be undefined.",
+      "roleHints": [
+        "connecting",
+        "experiences",
+        "opinions"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-FLAVA-HINGLISH"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "localized": {
+        "en": {
+          "name": "Situationship",
+          "description": "Discuss a connection whose status remains undefined.",
+          "aliases": [],
+          "searchKeywords": [
+            "Situationship"
+          ]
+        },
+        "hi": {
+          "name": "सिचुएशनशिप",
+          "description": "ऐसे जुड़ाव पर बात करें जिसका रिश्ता तय नहीं हुआ।",
+          "aliases": [],
+          "searchKeywords": [
+            "सिचुएशनशिप"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:have-a-first-date",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Have a First Date — People & Relationships → Connections & Friendship → Have a First Date",
+      "categoryId": "oz:l1:mainstream:people-relationships",
+      "categoryIndex": 0,
+      "group": "Human Interaction & Emotions",
+      "groupId": "l2:people-relationships:human-interaction-emotions",
+      "existingIdsReviewed": [
+        "oz:activity:have-a-first-date"
+      ],
+      "mappingReason": "The guide explicitly uses tea as a low-pressure date invitation. This is a date-setting placement, not an assertion that every tea gathering is romantic.",
+      "roleHints": [
+        "looking-for",
+        "companionship",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-FLAVA-HINGLISH"
+      ],
+      "localized": {
+        "en": {
+          "name": "Have a First Date",
+          "description": "Get to know someone over tea.",
+          "aliases": [
+            "Tea dates"
+          ],
+          "searchKeywords": [
+            "Tea dates"
+          ]
+        },
+        "hi": {
+          "name": "पहली डेट पर जाएँ",
+          "description": "चाय के साथ एक-दूसरे को जानें।",
+          "aliases": [
+            "चाय पर मुलाक़ात"
+          ],
+          "searchKeywords": [
+            "चाय पर मुलाक़ात"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:anthotype-printing",
+      "type": "A",
+      "englishName": "Anthotype printing",
+      "canonicalDefinition": "Creating photographic images by exposing plant-pigment-coated surfaces to light.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010700000000000",
+        "oz:od:50010709000000000"
+      ],
+      "mappingReason": "The source explicitly identifies a cameraless plant-pigment light process. Generic Photography is broader; this is distinct from botanical contact printing already recorded. Central cross-country review assigns one shared identity to the equivalent documented practice; each country keeps its own evidence and localized copy.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-ANTHOTYPE"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Anthotype printing",
+          "description": "Make camera-free images using plant pigments and light.",
+          "aliases": [
+            "Anthotype photography"
+          ],
+          "searchKeywords": [
+            "Anthotype photography"
+          ]
+        },
+        "hi": {
+          "name": "पौधों के रंग से एन्थोटाइप",
+          "description": "पौधों के रंग और रोशनी से बिना कैमरे की छवियाँ बनाएँ।",
+          "aliases": [],
+          "searchKeywords": [
+            "पौधों के रंग से एन्थोटाइप"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010307000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Textiles — All topics > Arts and Humanities > Art > Design > Textiles",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The source describes subtracting threads, not stitching new embroidery. Textiles is the accurate broader placement; the technique remains explicit.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-CLOTH"
+      ],
+      "localized": {
+        "en": {
+          "name": "Textiles",
+          "description": "Create patterns by removing selected threads from cloth.",
+          "aliases": [
+            "Drawn-thread textile art"
+          ],
+          "searchKeywords": [
+            "Drawn-thread textile art"
+          ]
+        },
+        "hi": {
+          "name": "वस्त्र",
+          "description": "कपड़े के चुने हुए धागे हटाकर आकृतियाँ बनाएँ।",
+          "aliases": [
+            "धागे हटाकर कपड़े में कला"
+          ],
+          "searchKeywords": [
+            "धागे हटाकर कपड़े में कला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:90030000000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Crafts — All topics > Recreation and Travel > Crafts",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:90030000000000000"
+      ],
+      "mappingReason": "The workshop explicitly interlaces strips; origami folds sheets. General Crafts is retained as placement without falsely equating the two techniques.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "collaborating"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-PAPER-WEAVING"
+      ],
+      "localized": {
+        "en": {
+          "name": "Crafts",
+          "description": "Interlace paper strips into visual patterns.",
+          "aliases": [
+            "Paper weaving"
+          ],
+          "searchKeywords": [
+            "Paper weaving"
+          ]
+        },
+        "hi": {
+          "name": "हस्तशिल्प",
+          "description": "कागज़ की पट्टियाँ बुनकर पैटर्न बनाएँ।",
+          "aliases": [
+            "कागज़ की बुनाई"
+          ],
+          "searchKeywords": [
+            "कागज़ की बुनाई"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50010900000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Sculpture — All topics > Arts and Humanities > Art > Sculpture",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010900000000000"
+      ],
+      "mappingReason": "The source is explicit about moving paper sculpture. The existing Sculpture identity is retained; nature-inspired shapes are context, not separate combinations.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "collaborating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-KINETIC"
+      ],
+      "localized": {
+        "en": {
+          "name": "Sculpture",
+          "description": "Make sculptural forms that move and balance.",
+          "aliases": [
+            "Kinetic sculpture"
+          ],
+          "searchKeywords": [
+            "Kinetic sculpture"
+          ]
+        },
+        "hi": {
+          "name": "मूर्तिकला",
+          "description": "हिलने और संतुलित रहने वाली आकृतियाँ बनाएँ।",
+          "aliases": [
+            "गतिशील मूर्तिकला"
+          ],
+          "searchKeywords": [
+            "गतिशील मूर्तिकला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011004000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drawings — All topics > Arts and Humanities > Art > Visual Arts > Drawings",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011004000000000"
+      ],
+      "mappingReason": "Plant observation is the explicitly taught drawing subject. Reuse Drawings as the same broad placement used for the independently sourced Korean practice.",
+      "roleHints": [
+        "creating",
+        "expressing",
+        "learning",
+        "expertise",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KNMA-BOTANICAL"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drawings",
+          "description": "Draw plants through careful observation.",
+          "aliases": [
+            "Botanical drawing"
+          ],
+          "searchKeywords": [
+            "Botanical drawing"
+          ]
+        },
+        "hi": {
+          "name": "रेखाचित्र",
+          "description": "पौधों को ध्यान से देखकर चित्र बनाएँ।",
+          "aliases": [
+            "वनस्पति चित्रांकन"
+          ],
+          "searchKeywords": [
+            "वनस्पति चित्रांकन"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:tabla",
+      "type": "I",
+      "englishName": "Tabla",
+      "canonicalDefinition": "Explore tabla rhythms and dance accompaniment.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "mappingReason": "The residency explicitly teaches tabla. General percussion identities are broader; no tabla-specific pinned identity was found.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-NCPA-RHYTHM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Tabla",
+          "description": "Explore tabla rhythms and dance accompaniment.",
+          "aliases": [],
+          "searchKeywords": [
+            "Tabla"
+          ]
+        },
+        "hi": {
+          "name": "तबला",
+          "description": "तबले की लय और नृत्य संगत समझें।",
+          "aliases": [],
+          "searchKeywords": [
+            "तबला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mridangam",
+      "type": "I",
+      "englishName": "Mridangam",
+      "canonicalDefinition": "Explore mridangam rhythm in performance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "mappingReason": "The source names the South Indian percussion instrument. It is not the ghatam clay-pot instrument already proposed; generic drums do not preserve that identity.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-NCPA-RHYTHM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Mridangam",
+          "description": "Explore mridangam rhythm in performance.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mridangam"
+          ]
+        },
+        "hi": {
+          "name": "मृदंगम",
+          "description": "प्रस्तुति में मृदंगम की लय का अनुभव करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "मृदंगम"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mardala",
+      "type": "I",
+      "englishName": "Mardala",
+      "canonicalDefinition": "Explore percussion accompanying Odissi dance.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000",
+        "oz:od:70010403001000000"
+      ],
+      "mappingReason": "The source names mardala separately from tabla and mridangam. Preserve the instrument distinction rather than treating regional drums as aliases.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-NCPA-RHYTHM"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Mardala",
+          "description": "Explore percussion accompanying Odissi dance.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mardala"
+          ]
+        },
+        "hi": {
+          "name": "मर्दल",
+          "description": "ओडिसी नृत्य के साथ मर्दल की लय समझें।",
+          "aliases": [],
+          "searchKeywords": [
+            "मर्दल"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:odissi",
+      "type": "I",
+      "englishName": "Odissi",
+      "canonicalDefinition": "Explore Odissi dance and its expressive repertoire.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "A named Indian dance tradition is explicitly programmed; general Dance or learning any dance does not preserve its artistic identity. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-NCPA-NAKSHATRA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Odissi",
+          "description": "Explore Odissi dance and its expressive repertoire.",
+          "aliases": [],
+          "searchKeywords": [
+            "Odissi"
+          ]
+        },
+        "hi": {
+          "name": "ओडिसी",
+          "description": "ओडिसी नृत्य और उसकी अभिव्यक्ति को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "ओडिसी"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:kathak",
+      "type": "I",
+      "englishName": "Kathak",
+      "canonicalDefinition": "Explore Kathak rhythm and storytelling.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "Kathak is programmed separately from Odissi. A broad dance placement must not erase their different traditions; final shared identity is centrally assigned. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-NCPA-NAKSHATRA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Kathak",
+          "description": "Explore Kathak rhythm and storytelling.",
+          "aliases": [],
+          "searchKeywords": [
+            "Kathak"
+          ]
+        },
+        "hi": {
+          "name": "कथक",
+          "description": "कथक की लय और कथात्मक अभिव्यक्ति को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "कथक"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:bharatanatyam",
+      "type": "I",
+      "englishName": "Bharatanatyam",
+      "canonicalDefinition": "Explore Bharatanatyam movement and expression.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:activity:learn-a-dance"
+      ],
+      "mappingReason": "The program names this dance tradition. General Dance is broader; the name is not interchangeable with Kathak, Odissi or Kathakali. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KALAKSHETRA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Bharatanatyam",
+          "description": "Explore Bharatanatyam movement and expression.",
+          "aliases": [],
+          "searchKeywords": [
+            "Bharatanatyam"
+          ]
+        },
+        "hi": {
+          "name": "भरतनाट्यम",
+          "description": "भरतनाट्यम की गति और अभिव्यक्ति सीखें।",
+          "aliases": [],
+          "searchKeywords": [
+            "भरतनाट्यम"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:carnatic-vocal",
+      "type": "I",
+      "englishName": "Carnatic vocal music",
+      "canonicalDefinition": "Explore vocal music in the Carnatic tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070000000000000",
+        "oz:od:40070211000000000"
+      ],
+      "mappingReason": "The institution teaches a specific vocal tradition. General Music and Singers do not preserve the Carnatic repertoire and performance context.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KALAKSHETRA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Carnatic vocal music",
+          "description": "Explore vocal music in the Carnatic tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Carnatic vocal music"
+          ]
+        },
+        "hi": {
+          "name": "कर्नाटक गायन",
+          "description": "कर्नाटक संगीत की गायन परंपरा को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "कर्नाटक गायन"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:kathakali",
+      "type": "I",
+      "englishName": "Kathakali",
+      "canonicalDefinition": "Explore Kathakali as a theatrical dance tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:50080203000000000",
+        "oz:od:50080200000000000",
+        "oz:od:50080800000000000"
+      ],
+      "mappingReason": "The syllabus explicitly includes Kathakali. It is a distinct dance-theatre tradition, not an alias of Kathak or general acting. The specifically reviewed Indian Classical dance identity is still broader than this named tradition.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KALAKSHETRA"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "localized": {
+        "en": {
+          "name": "Kathakali",
+          "description": "Explore Kathakali as a theatrical dance tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Kathakali"
+          ]
+        },
+        "hi": {
+          "name": "कथकली",
+          "description": "कथकली की नाट्य और नृत्य परंपरा को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "कथकली"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:40070501000000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Drums and Percussion — All topics > Media and Entertainment > Music > Instruments > Drums and Percussion",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Music & Performance",
+      "groupId": "l2:arts-culture:music-performance",
+      "existingIdsReviewed": [
+        "oz:od:40070501000000000"
+      ],
+      "mappingReason": "Kalakshetra teaches the named subject; the public dance-community explanation confirms rhythmic recital direction. Preserve a dance/percussion placement, not a new title for a person or a generic instrumental jam.",
+      "roleHints": [
+        "learning",
+        "expertise",
+        "creating",
+        "collaborating",
+        "looking-for",
+        "offering"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-KALAKSHETRA",
+        "IN-E2-NATYA-NATTUVANGAM"
+      ],
+      "localized": {
+        "en": {
+          "name": "Drums and Percussion",
+          "description": "Explore rhythmic direction for Bharatanatyam performance.",
+          "aliases": [
+            "Nattuvangam"
+          ],
+          "searchKeywords": [
+            "Nattuvangam"
+          ]
+        },
+        "hi": {
+          "name": "ड्रम और तालवाद्य",
+          "description": "भरतनाट्यम प्रस्तुति के लय निर्देशन को समझें।",
+          "aliases": [
+            "नट्टुवांगम"
+          ],
+          "searchKeywords": [
+            "नट्टुवांगम"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:od:50011010001000000",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "I",
+      "canonicalDefinition": "Calligraphy — All topics > Arts and Humanities > Art > Visual Arts > Other Visual Arts > Calligraphy",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50011010001000000"
+      ],
+      "mappingReason": "The workshop names a script-specific calligraphy practice. Reuse Calligraphy; a writing script does not automatically create a separate canonical art identity.",
+      "roleHints": [
+        "creating",
+        "learning",
+        "expertise",
+        "expressing",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-WORKSHOPS"
+      ],
+      "localized": {
+        "en": {
+          "name": "Calligraphy",
+          "description": "Explore expressive lettering in Devanagari.",
+          "aliases": [
+            "Devanagari calligraphy"
+          ],
+          "searchKeywords": [
+            "Devanagari calligraphy"
+          ]
+        },
+        "hi": {
+          "name": "सुलेख",
+          "description": "देवनागरी अक्षरों को कलात्मक रूप दें।",
+          "aliases": [
+            "देवनागरी सुलेख"
+          ],
+          "searchKeywords": [
+            "देवनागरी सुलेख"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:mata-ni-pachedi-painting",
+      "type": "I",
+      "englishName": "Mata ni Pachedi painting",
+      "canonicalDefinition": "Explore the Mata ni Pachedi painting tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010307000000000"
+      ],
+      "mappingReason": "The source names a specific painting tradition taught in a workshop. Painting and Textiles are broader; no iconography or ritual rule is invented from the name.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Mata ni Pachedi painting",
+          "description": "Explore the Mata ni Pachedi painting tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Mata ni Pachedi painting"
+          ]
+        },
+        "hi": {
+          "name": "माता नी पछेड़ी चित्रकला",
+          "description": "माता नी पछेड़ी की चित्र परंपरा को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "माता नी पछेड़ी चित्रकला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:kalighat-painting",
+      "type": "I",
+      "englishName": "Kalighat painting",
+      "canonicalDefinition": "Explore the Kalighat painting tradition.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:visual-arts-making",
+      "existingIdsReviewed": [
+        "oz:od:50010600000000000",
+        "oz:od:50010602000000000"
+      ],
+      "mappingReason": "The source names a distinct workshop tradition. It is not a generic decorative-painting synonym; fuller local review remains required.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Visual Arts & Making",
+      "localized": {
+        "en": {
+          "name": "Kalighat painting",
+          "description": "Explore the Kalighat painting tradition.",
+          "aliases": [],
+          "searchKeywords": [
+            "Kalighat painting"
+          ]
+        },
+        "hi": {
+          "name": "कालीघाट चित्रकला",
+          "description": "कालीघाट चित्रकला की परंपरा को जानें।",
+          "aliases": [],
+          "searchKeywords": [
+            "कालीघाट चित्रकला"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-memory-projects",
+      "type": "I",
+      "englishName": "Community memory projects",
+      "canonicalDefinition": "Creating and sharing accounts of lived community experience through collective art, stories and reflection.",
+      "categoryId": "oz:l1:mainstream:arts-culture",
+      "groupId": "l2:arts-culture:film-books-stories",
+      "existingIdsReviewed": [
+        "oz:od:50070302000000000",
+        "oz:od:50050000000000000"
+      ],
+      "mappingReason": "Source-backed distinct meaning after reviewing the listed nearby MASTER scopes. Regional source evidence supports participation; no country-specific system Role, Mood, Intention or Persona mechanic is introduced.",
+      "roleHints": [
+        "connecting",
+        "companionship",
+        "experiences",
+        "learning"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-WORKSHOPS"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 8,
+      "group": "Film, Books & Stories",
+      "localized": {
+        "en": {
+          "name": "Community memory projects",
+          "description": "Document cultural knowledge with community participation.",
+          "aliases": [
+            "Heritage documentation"
+          ],
+          "searchKeywords": [
+            "Heritage documentation"
+          ]
+        },
+        "hi": {
+          "name": "विरासत का दस्तावेज़ीकरण",
+          "description": "समुदाय के साथ सांस्कृतिक विरासत दर्ज करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "विरासत का दस्तावेज़ीकरण"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:activity:walk-the-neighborhood-together",
+      "canonicalStatus": "EXISTING_MASTER",
+      "type": "A",
+      "canonicalDefinition": "Walk the Neighborhood Together — Community & Causes → Community & Belonging → Walk the Neighborhood Together",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:walk-the-neighborhood-together"
+      ],
+      "mappingReason": "The source explicitly describes heritage experiences and neighborhood/bazaar themes. Preserve a history-oriented walking context rather than another generic travel identity.",
+      "roleHints": [
+        "companionship",
+        "connecting",
+        "exploring",
+        "experiences"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-EXPERIENCES"
+      ],
+      "localized": {
+        "en": {
+          "name": "Walk the Neighborhood Together",
+          "description": "Explore local history through guided neighborhood walks.",
+          "aliases": [
+            "Heritage walks"
+          ],
+          "searchKeywords": [
+            "Heritage walks"
+          ]
+        },
+        "hi": {
+          "name": "साथ पड़ोस में टहलें",
+          "description": "मोहल्लों में घूमकर स्थानीय इतिहास जानें।",
+          "aliases": [
+            "विरासत की सैर"
+          ],
+          "searchKeywords": [
+            "विरासत की सैर"
+          ]
+        }
+      },
+      "geographicRelevance": [
+        "IN"
+      ],
+      "nativeHumanReview": "NOT_PERFORMED"
+    },
+    {
+      "id": "oz:concept:community-event-making",
+      "type": "I",
+      "englishName": "Community event creation",
+      "canonicalDefinition": "Planning, producing, hosting or proposing shared cultural and social events, whether one-off or recurring.",
+      "categoryId": "oz:l1:mainstream:community-causes",
+      "groupId": "l2:community-causes:community-belonging",
+      "existingIdsReviewed": [
+        "oz:activity:start-a-local-club",
+        "oz:activity:organize-a-block-party"
+      ],
+      "mappingReason": "Making or hosting an event does not require founding a club or using the specific block-party format.",
+      "roleHints": [
+        "organizing",
+        "collaborating",
+        "creating",
+        "connecting"
+      ],
+      "eligibility": {
+        "adultRequired": false,
+        "reasonCodes": []
+      },
+      "sourceIds": [
+        "IN-E2-SAHAPEDIA-EXPERIENCES"
+      ],
+      "canonicalStatus": "NEW_REGIONAL_CANONICAL",
+      "categoryIndex": 16,
+      "group": "Community & Belonging",
+      "localized": {
+        "en": {
+          "name": "Community event creation",
+          "description": "Explore ways to make cultural visits more accessible.",
+          "aliases": [
+            "Accessible heritage participation"
+          ],
+          "searchKeywords": [
+            "Accessible heritage participation"
+          ]
+        },
+        "hi": {
+          "name": "सुलभ विरासत अनुभव",
+          "description": "सांस्कृतिक अनुभव सबके लिए सुलभ बनाने पर काम करें।",
+          "aliases": [],
+          "searchKeywords": [
+            "सुलभ विरासत अनुभव"
           ]
         }
       },
