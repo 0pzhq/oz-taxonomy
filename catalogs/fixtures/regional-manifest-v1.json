@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "oz.catalog.region.kr",
+  "type": "regional",
+  "release": "OZ-CATALOG-002",
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "publisherId": "0pzhq",
+  "compatibility": {
+    "minCatalogApi": 1,
+    "maxCatalogApi": 1,
+    "payloadSchema": "oz.navigator.v4.expanded-review"
+  },
+  "fallbackLanguage": "en",
+  "dependencies": [],
+  "eligibilityPolicyId": "oz.catalog.public.regional.v1",
+  "source": {
+    "revision": "OZ-CATALOG-002-KR",
+    "sha256": "18dba2f3a7cdbfa37bebac611b023070f57b222474d6ed5f8ad47a421e65d923",
+    "taxonomyRevision": "b0565c10c6e01b90f489562c39e9084b6e61ee2b",
+    "provenance": "https://github.com/0pzhq/oz-taxonomy/blob/main/catalogs/sources/korea.v1.json"
+  },
+  "selectableCount": 24,
+  "selectableIdsSha256": "66c42f3382f1aa1c5ce0507652e0ce8cc8adbdcf6ef1e32ddc4549a40cc6657a",
+  "locales": {
+    "en": {
+      "mediaType": "application/json",
+      "decodedBytes": 47574,
+      "decodedSha256": "3b10164b99c03fa857a5a156785d7b56de16fbdcae0c52ae40bc2ee147d828d3",
+      "representations": {
+        "gzip": {
+          "encoding": "gzip",
+          "path": "/catalogs/countries/kr/objects/en.3b10164b99c03fa857a5a156785d7b56de16fbdcae0c52ae40bc2ee147d828d3.json.gz",
+          "bytes": 8006,
+          "sha256": "b4fdea431046a499b4f012d797fdf4dce38b38c803ac4cc135cb4bae2adaaeef"
+        }
+      }
+    },
+    "ko": {
+      "mediaType": "application/json",
+      "decodedBytes": 48482,
+      "decodedSha256": "6548dec2bbf44b6aa4165cdda1b244c54e9762b0baefdb1910c6ee14d77e7f79",
+      "representations": {
+        "gzip": {
+          "encoding": "gzip",
+          "path": "/catalogs/countries/kr/objects/ko.6548dec2bbf44b6aa4165cdda1b244c54e9762b0baefdb1910c6ee14d77e7f79.json.gz",
+          "bytes": 8990,
+          "sha256": "e6f312b1a1ad4e35563d251b4f7e487c4bb99d17fca07e3ae9ad3a20a160f7de"
+        }
+      }
+    }
+  }
+}

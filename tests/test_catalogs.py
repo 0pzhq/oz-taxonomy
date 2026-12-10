@@ -1,0 +1,160 @@
+"""Release-level invariants and negative probes for catalog manufacturing."""
+import copy
+import gzip
+import json
+import os
+from pathlib import Path
+import shutil
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from manufacture_catalogs import manufacture, strict_json, selectable, deterministic_gzip
+from validate_catalogs import inspect_publication, resource, parse
+
+
+class CatalogReleaseTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.temp = tempfile.TemporaryDirectory()
+        cls.config = strict_json((ROOT / "catalogs/release.json").read_bytes())
+        external = os.environ.get("OZ_CATALOG_TEST_RELEASE")
+        cls.release = Path(external) if external else Path(cls.temp.name) / "release"
+        if not external:
+            manufacture(ROOT, cls.release, cls.config)
+        candidate = os.environ.get("OZ_CATALOG_TEST_CANDIDATE")
+        cls.candidate = Path(candidate) if candidate else Path(cls.temp.name) / "candidate"
+        if not candidate:
+            manufacture(ROOT, cls.candidate, cls.config, include_candidates=True)
+        cls.registry = parse((cls.release / "public/catalogs/catalogs.json").read_bytes())
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.temp.cleanup()
+
+    def isolated(self):
+        root = Path(tempfile.mkdtemp(dir=self.temp.name))
+        shutil.copytree(self.release / "public", root / "public")
+        shutil.copyfile(self.release / "PUBLICATION.json", root / "PUBLICATION.json")
+        return root
+
+    def test_independent_full_acceptance(self):
+        report = inspect_publication(self.release, ROOT)
+        self.assertEqual(report["status"], "PASS")
+        self.assertEqual(report["publicationKind"], "production")
+        self.assertEqual(report["localizedPayloads"], 36)
+        self.assertEqual(report["partition"], {"master": 5093, "mainstream": 4578,
+                                              "anything": 515, "disjoint": True, "complete": True})
+        self.assertNotIn("KOREA", report["catalogs"])
+        self.assertFalse((self.release / "public/catalogs/countries/kr").exists())
+
+    def test_candidate_needs_explicit_review_validation(self):
+        with self.assertRaisesRegex(ValueError, "Review-candidate publication requires"):
+            inspect_publication(self.candidate, ROOT)
+        report = inspect_publication(self.candidate, ROOT, allow_candidates=True)
+        self.assertEqual(report["publicationKind"], "review-candidate")
+        self.assertEqual(report["localizedPayloads"], 38)
+        self.assertEqual(report["catalogs"]["KOREA"]["selectableCount"], 24)
+
+    def test_production_and_candidate_directories_cannot_be_mixed(self):
+        with self.assertRaisesRegex(ValueError, "separate output directories"):
+            manufacture(ROOT, self.candidate, self.config)
+        with self.assertRaisesRegex(ValueError, "separate output directories"):
+            manufacture(ROOT, self.release, self.config, include_candidates=True)
+
+    def test_candidate_cannot_be_relabelled_as_production(self):
+        target = Path(tempfile.mkdtemp(dir=self.temp.name))
+        shutil.copytree(self.candidate / "public", target / "public")
+        publication = parse((self.candidate / "PUBLICATION.json").read_bytes())
+        publication["publicationKind"] = "production"
+        (target / "PUBLICATION.json").write_text(json.dumps(publication))
+        with self.assertRaisesRegex(ValueError, "Regional candidate has not completed"):
+            inspect_publication(target, ROOT)
+
+    def test_reproducible_publication_and_full_json(self):
+        second = Path(self.temp.name) / "second"
+        manufacture(ROOT, second, self.config)
+        for subdir in ("public", "full"):
+            expected = {f.relative_to(self.release / subdir): f.read_bytes()
+                        for f in (self.release / subdir).rglob("*") if f.is_file()}
+            actual = {f.relative_to(second / subdir): f.read_bytes()
+                      for f in (second / subdir).rglob("*") if f.is_file()}
+            self.assertEqual(actual, expected)
+        self.assertEqual((second / "PUBLICATION.json").read_bytes(), (self.release / "PUBLICATION.json").read_bytes())
+
+    def test_corrupt_payload_rejected(self):
+        target = self.isolated()
+        path = next((target / "public/catalogs/global/mainstream/objects").glob("en.*.gz"))
+        raw = path.read_bytes()
+        path.write_bytes(raw[:-1] + bytes([raw[-1] ^ 1]))
+        with self.assertRaisesRegex(ValueError, "Transfer integrity"):
+            inspect_publication(target, ROOT)
+
+    def test_changed_manifest_rejected(self):
+        target = self.isolated()
+        pointer = self.registry["catalogs"][0]["manifest"]["path"]
+        path = resource(target / "public", pointer)
+        path.write_bytes(path.read_bytes() + b" ")
+        with self.assertRaisesRegex(ValueError, "Manifest integrity"):
+            inspect_publication(target, ROOT)
+
+    def test_duplicate_catalog_rejected(self):
+        target = self.isolated()
+        registry = copy.deepcopy(self.registry)
+        registry["catalogs"].append(copy.deepcopy(registry["catalogs"][0]))
+        (target / "public/catalogs/catalogs.json").write_text(json.dumps(registry))
+        with self.assertRaisesRegex(ValueError, "Duplicate catalog"):
+            inspect_publication(target, ROOT)
+
+    def test_foreign_and_traversal_paths_rejected(self):
+        for value in ("https://other.example/catalogs/a.json", "/catalogs/../secrets", "/app/catalog/a.json",
+                      "/catalogs/%2e%2e/secrets", "/catalogs/a?secret=1"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                resource(self.release / "public", value)
+
+    def test_duplicate_json_key_rejected(self):
+        for reader in (parse, strict_json):
+            with self.assertRaisesRegex(ValueError, "Duplicate"):
+                reader(b'{"schemaVersion":1,"schemaVersion":2}')
+
+    def test_nonselectable_ancestors_and_retirement(self):
+        self.assertFalse(selectable({"disposition": "STRUCTURE"}))
+        self.assertFalse(selectable({"disposition": "CONTEXT"}))
+        self.assertFalse(selectable({"disposition": "BROWSE", "retiredEditorial": True}))
+        self.assertTrue(selectable({"disposition": "REFERENCE"}))
+        self.assertTrue(selectable({"disposition": "SPECIALIST_REFERENCE"}))
+        entry = next(e for e in self.registry["catalogs"] if e["type"] == "anything")
+        manifest = parse(resource(self.release / "public", entry["manifest"]["path"]).read_bytes())
+        path = manifest["locales"]["en"]["representations"]["gzip"]["path"]
+        payload = parse(gzip.decompress(resource(self.release / "public", path).read_bytes()))
+        self.assertEqual(len(payload["items"]), 638)
+        self.assertEqual(len(payload["selectableTopicIds"]), 515)
+        self.assertNotIn("oz:root", payload["selectableTopicIds"])
+
+    def test_gzip_has_no_time_or_filename(self):
+        first, second = deterministic_gzip(b"catalog"), deterministic_gzip(b"catalog")
+        self.assertEqual(first, second)
+        self.assertEqual(first[3], 0)
+        self.assertEqual(first[4:8], b"\0\0\0\0")
+
+    def test_restricted_channels_have_only_mainstream(self):
+        for channel in ("chrome-store", "google-play", "extension", "agent"):
+            for action in ("advertise", "acquire", "activate"):
+                allowed = [e["type"] for e in self.registry["catalogs"] if channel in e["eligibility"][action]]
+                self.assertEqual(allowed, ["mainstream"])
+
+    def test_korea_governed_reuse_and_native_review_truth(self):
+        source = parse((ROOT / "catalogs/sources/korea.v1.json").read_bytes())
+        ledger = parse((ROOT / "catalogs/governance/canonical-additions.json").read_bytes())
+        self.assertEqual(sum(i["canonicalStatus"] == "EXISTING_MASTER" for i in source["items"]), 12)
+        self.assertEqual({i["id"] for i in source["items"] if i["canonicalStatus"] == "NEW_REGIONAL_CANONICAL"},
+                         {i["id"] for i in ledger["concepts"]})
+        self.assertEqual(source["review"]["nativeHumanReview"], "NOT_PERFORMED")
+        self.assertEqual(source["languages"], ["en", "ko"])
+        self.assertFalse(any(s["copiedSourceText"] or s["copiedMedia"] for s in source["sources"]))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "registryId": "oz.catalogs.public",
+  "generation": 2026121001,
+  "publishedAt": "2026-12-10T00:00:00Z",
+  "trust": {
+    "mode": "same-origin-https",
+    "description": "Registry authority uses the approved HTTPS origin; immutable manifest and payload bytes are SHA-256 verified."
+  },
+  "catalogs": [
+    {
+      "id": "oz.catalog.navigator.mainstream",
+      "displayName": "MAINSTREAM",
+      "localized": {
+        "en": {
+          "name": "MAINSTREAM",
+          "description": "The approved global discovery vocabulary."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "mainstream",
+      "defaultEnabled": true,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002",
+      "manifest": {
+        "path": "/catalogs/global/mainstream/releases/OZ-CATALOG-002/manifest.2aca5381563ec5945658e22add0ead713e020bdbb4a38f252b3421bf0816197a.json",
+        "sha256": "2aca5381563ec5945658e22add0ead713e020bdbb4a38f252b3421bf0816197a",
+        "bytes": 10311,
+        "currentPath": "/catalogs/global/mainstream/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.mainstream.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    },
+    {
+      "id": "oz.catalog.global.anything",
+      "displayName": "ANYTHING",
+      "localized": {
+        "en": {
+          "name": "ANYTHING",
+          "description": "Additional Topics from MASTER beyond MAINSTREAM."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "anything",
+      "defaultEnabled": false,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002",
+      "manifest": {
+        "path": "/catalogs/global/anything/releases/OZ-CATALOG-002/manifest.69f2f206abe51dbf1dea5a528a52f1338fe517552919253984c60816d3c588e4.json",
+        "sha256": "69f2f206abe51dbf1dea5a528a52f1338fe517552919253984c60816d3c588e4",
+        "bytes": 10231,
+        "currentPath": "/catalogs/global/anything/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.anything.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    },
+    {
+      "id": "oz.catalog.region.kr",
+      "displayName": "KOREA",
+      "localized": {
+        "en": {
+          "name": "KOREA",
+          "description": "A first catalog of Korean cultural and everyday activities."
+        },
+        "ko": {
+          "name": "한국",
+          "description": "한국의 문화와 일상에서 함께할 수 있는 활동을 담은 첫 카탈로그입니다."
+        }
+      },
+      "scope": "country",
+      "countries": [
+        "KR"
+      ],
+      "type": "regional",
+      "defaultEnabled": false,
+      "autoEnableForCountry": true,
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002",
+      "manifest": {
+        "path": "/catalogs/countries/kr/releases/OZ-CATALOG-002/manifest.603a16163be0e7526cf2faaa3730fad7371d6e54b335c20db1ab0bf1cc5c3599.json",
+        "sha256": "603a16163be0e7526cf2faaa3730fad7371d6e54b335c20db1ab0bf1cc5c3599",
+        "bytes": 1884,
+        "currentPath": "/catalogs/countries/kr/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.regional.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+name: Catalog manufacturing and qualification
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'index.json'
+      - 'master-index.json'
+      - 'releases/OZ-ROLE-HINTS-*/**'
+      - 'catalogs/**'
+      - 'tools/*catalog*'
+      - 'tools/manufacture_regions.py'
+      - 'tests/test_catalogs.py'
+      - '.github/workflows/catalogs.yml'
+  pull_request:
+    paths:
+      - 'index.json'
+      - 'master-index.json'
+      - 'releases/OZ-ROLE-HINTS-*/**'
+      - 'catalogs/**'
+      - 'tools/*catalog*'
+      - 'tools/manufacture_regions.py'
+      - 'tests/test_catalogs.py'
+
+permissions:
+  contents: read
+
+jobs:
+  manufacture:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install jsonschema==4.26.0
+      - run: python tools/manufacture_catalogs.py --output-dir dist/catalog-release
+      - run: python tools/validate_catalogs.py dist/catalog-release --report dist/catalog-release/reports/validation.json
+      - run: python tools/manufacture_catalogs.py --include-candidates --output-dir dist/catalog-review-candidate
+      - run: python tools/validate_catalogs.py dist/catalog-review-candidate --allow-candidates --report dist/catalog-review-candidate/reports/validation.json
+      - run: python -m unittest discover -s tests -p test_catalogs.py -v
+        env:
+          OZ_CATALOG_TEST_RELEASE: dist/catalog-release
+          OZ_CATALOG_TEST_CANDIDATE: dist/catalog-review-candidate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-release
+          path: dist/catalog-release/
+          compression-level: 9
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-review-candidate
+          path: dist/catalog-review-candidate/
+          compression-level: 9
+          retention-days: 7
+
+# Manufacturing creates reviewable artifacts only. Founder-controlled production
+# publication remains in the WWW release workflow; this workflow never deploys.
