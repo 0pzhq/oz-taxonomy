@@ -229,24 +229,24 @@ def overlay_package(candidate, baseline):
             require(entries[entry["id"]] == entry, "Existing global registry entry changed")
     package = Package(PROGRAM + "-catalogs-only-overlay.zip", "catalogs-only-deployment-overlay")
     for name, value in old.items():
-        package.add("public/" + name, value)
+        package.add(name, value)
     changed_aliases, retained = [], []
     for name, value in current.items():
         if name in old and old[name].digest != value.digest:
             mutable = name == "catalogs/catalogs.json" or (name.endswith("/manifest.json") and "/releases/" not in name)
             require(mutable and "/objects/" not in name, "Immutable catalog collision: " + name)
             changed_aliases.append(name)
-        package.add("public/" + name, value, replace=True)
+        package.add(name, value, replace=True)
     for name, value in old.items():
         if "/objects/" in name or "/releases/" in name:
-            require(package.files["public/" + name].digest == value.digest, "Baseline immutable resource changed")
+            require(package.files[name].digest == value.digest, "Baseline immutable resource changed")
             retained.append(name)
     evidence = {"baselineRelease": old_receipt["release"], "candidateRelease": current_receipt["release"],
                 "baselineCatalogIds": sorted(x["id"] for x in old_registry["catalogs"]),
                 "candidateCatalogIds": sorted(entries), "baselineImmutableFilesPreserved": len(retained),
                 "baselineFilesAddedToCandidateOverlay": sorted(set(old) - set(current)),
                 "updatedMutablePointers": sorted(changed_aliases),
-                "overlayScope": "public/catalogs/** only; no unrelated website files",
+                "overlayScope": "catalogs/** relative to the website output root; no unrelated website files",
                 "deployment": "Candidate overlay; production deployment remains founder-owned"}
     return package, entries, evidence
 
@@ -373,10 +373,11 @@ No Client deployment overlay is required by this catalog delivery.
 
 ## Deployment and independent country bundles
 
-The separate `{PROGRAM}-catalogs-only-overlay.zip` contains only `public/catalogs/**`.
+The separate `{PROGRAM}-catalogs-only-overlay.zip` contains only `catalogs/**`,
+relative to the existing website output root, with no `public/` wrapper.
 It preserves {preservation['baselineImmutableFilesPreserved']} earlier immutable resource files
 and all prior catalog identities. It updates the combined registry and current pointers to the
-candidate resources. Apply it as an additive file overlay within the existing website staging
+candidate resources. Merge it additively into the existing website output root within the staging
 workflow. Do not replace or delete the website directory with this small archive, and do not
 publish a single-country `registry-entry.json` as the combined registry. Unrelated website files
 are absent from the overlay and must remain present in the founder's deployment workspace.
@@ -561,7 +562,7 @@ def write_release(packages, output, packaging):
         (staging / "PACKAGING.json").write_bytes(pretty(packaging))
         (staging / "README.md").write_text(
             "# OZ-CATALOG-003 delivery\n\nAll archives are review candidates. Open the shared offline archive's index.html.\n\n"
-            "The catalogs-only overlay contains only public/catalogs files and must be applied additively in the existing website workflow.\n"
+            "The catalogs-only overlay contains only catalogs/ files, with no public/ wrapper; merge it additively into the existing website output root.\n"
             "Small country bundles require the matching shared offline archive for factory reproduction.\n"
             "Production deployment remains founder-owned. See each archive's README and the recorded qualification reports.\n\n"
             "SHA256SUMS.txt covers the exact delivered files except itself. FILE-INVENTORY.csv enumerates all ZIP members.\n",

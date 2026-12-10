@@ -17,7 +17,9 @@ import {validateGraph} from '/client/src/navigator/graph.ts';
 window.createFixture=async(name,locale='en')=>{
  const store=await new IndexedFixtureStore(name).open();
  const storage=catalogPersistence(store);
- const engine=new CatalogEngine({storage,origin:location.origin,locale,validateGraph});
+ const engine=new CatalogEngine({storage,origin:location.origin,locale,validateGraph,
+  // Match registry-runtime.js: asynchronous preference edits must be serialized.
+  lock:(name,action)=>navigator.locks.request(name,action)});
  return {engine,store,storage};
 };
 window.harnessReady=true;
@@ -73,6 +75,12 @@ try{
    await engine.setCountry(entry.countries[0]);await engine.setPersona('persona-'+entry.countries[0]);
    const regional=engine.activeRecords().filter(r=>r.entry.type==='regional');
    const selected=engine.selectedRecord(entry);
+   if(!selected)throw Error('Regional acquisition did not activate '+entry.id+': '+JSON.stringify({
+    country:engine.country,locale:engine.locale,state:engine.state,registryError:engine.registryError,
+    selections:engine.preferences.selections,catalogStates:Object.fromEntries(engine.states),
+    activeCatalogIds:engine.activeRecords().map(record=>record.entry.id),
+    installed: [...engine.records.values()].map(record=>({id:record.entry.id,locale:record.locale,hash:record.hash}))
+   }));
    const before=engine.graph.concepts.map(c=>c.conceptId);
    await engine.setEnabled(entry.id,false);
    await engine.setEnabled('oz.catalog.navigator.mainstream',false);
