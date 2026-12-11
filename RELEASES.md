@@ -2,6 +2,15 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## OZ-EDITORIAL-002 — 11 December 2026
+
+This language-quality correction improves the wording of existing catalog descriptions in all 18 languages. Catalog membership, canonical IDs, names, hierarchy, classifications, Role hints, record order, locale coverage and eligibility are unchanged. Only the text of existing description fields changed.
+
+- The 36 MAINSTREAM and MASTER editions of `OZ-ROLE-HINTS-001` were re-released as new content-addressed files with new SHA-256 digests. [MASTER](master-index.json), [MAINSTREAM](index.json) and the [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) point to the corrected files. The previous files stay at their original URLs, byte for byte.
+- `mainstream.json` serves the corrected MAINSTREAM English edition. The original source provenance, `masterSha256`, is unchanged.
+- Country sources, global registry descriptions and the preserved first-edition receipts carry the same approved corrections. Registry generation is `2026121101`; release identifiers are unchanged.
+- The enrichment tools rebuild the original uncorrected bytes from the baselines. The corrected editions are the published files above.
+
 ## OZ-ROLE-HINTS-001 — 9 December 2026
 
 This additive data release supplies optional `roleHints` for individual entries. It includes **OZ-MAINSTREAM-004** and **OZ-MASTER-ROLES-001**, each in all 18 existing languages.
