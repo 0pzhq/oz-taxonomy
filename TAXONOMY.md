@@ -38,6 +38,12 @@ Navigation identifiers and canonical item identifiers serve different purposes: 
 
 The graph is richer than a flat list of keywords: it retains ancestry, paths, aliases, related source records and, where supplied, facets and interest keywords. A geographic facet or a place record is not a live geographic discovery route.
 
+## Which records can I choose?
+
+A source catalog preserves the graph. Web discovery provides a separate list of selectable IDs. MAINSTREAM includes 4,578 selectable Topics. ANYTHING adds 515, giving the same 5,093 selectable IDs as MASTER. Supporting rows may occur in both catalogs. A keyword locates possible records. A breadcrumb describes their path. Only the exact canonical ID identifies the Topic.
+
+For the web, check `selectableTopicIds` in the appropriate verified locale and apply channel eligibility. For an installed Agent, use the [operating guide](AGENTS.md) and its own catalog. See the [publication contract](catalogs/CONTRACT.md) for the two global catalogs and the [regional review program](catalogs/programs/OZ-CATALOG-003/README.md) for separately versioned candidates.
+
 ## Canonical identity
 
 Each item has a case-sensitive canonical identifier in `items[].id`. All eighteen language editions share the same identifier set.

@@ -6,15 +6,15 @@ OZ-CATALOG-002 implements the locked OZ-CATALOG-001 product decisions. Catalog s
 
 `/catalogs/catalogs.json` is the only inventory entry point. Its v1 schema is `schema/registry-v1.schema.json`; each immutable manifest follows `schema/manifest-v1.schema.json`. Clients use the registry origin's existing HTTPS trust and constrain every path and redirect to that origin and `/catalogs/`. Development permits loopback HTTP only. Mutable pointers use revalidation; immutable content uses a one-year cache. The registry does not claim a signature. Ed25519 publisher signing, key rotation and entitlement-backed private publication remain future work; they are not prerequisites for this authorized public release.
 
-Registry display metadata can use a declared language fallback. Listing never fetches manifests or payloads. A new compatible published entry requires no client release. Host-channel allowlists remain independent of advertised eligibility. MAINSTREAM is the sole initial store/extension/Agent offering. Public WWW, web/PWA and standalone hosts may offer the authorized public ANYTHING complement and KOREA candidate. No user-gated resources are relabeled public by this contract.
+Registry display metadata may use a declared fallback. Both global catalogs publish display metadata in every supported language. Listing needs only the registry. Compatible clients apply their own channel allowlists in addition to the advertised eligibility. Only MAINSTREAM is eligible for the Agent, extension and store channels. A channel being allowed does not imply that its software consumes the registry.
 
 ## Stable identities and resources
 
-| Catalog | ID | Path | Default |
+| Catalog | ID | Path | Web behavior |
 | --- | --- | --- | --- |
-| MAINSTREAM | `oz.catalog.navigator.mainstream` | `/catalogs/global/mainstream/` | Enabled on fresh eligible Personas |
-| ANYTHING | `oz.catalog.global.anything` | `/catalogs/global/anything/` | Explicit opt-in |
-| KOREA | `oz.catalog.region.kr` | `/catalogs/countries/kr/` | Initial KR GeoIP, unless manually overridden |
+| MAINSTREAM | `oz.catalog.navigator.mainstream` | `/catalogs/global/mainstream/` | Installed and included in search by default |
+| ANYTHING | `oz.catalog.global.anything` | `/catalogs/global/anything/` | Installed on eligible web devices. Search starts on and honors a saved choice |
+| Regional example, KOREA | `oz.catalog.region.kr` | `/catalogs/countries/kr/` | Review candidate. A country Pin can bring an eligible edition once published |
 
 A catalog directory contains `manifest.json`, `releases/<release>/manifest.<sha256>.json`, and `objects/<locale>.<decoded-sha256>.json.gz`. The registry pins immutable manifest bytes and SHA-256. Each locale manifest pins both opaque gzip transfer bytes and decoded UTF-8 JSON bytes. Serve `.json.gz` as `application/gzip` without `Content-Encoding`; clients hash before decompressing, then hash decoded bytes before parsing. No new network matching identity is introduced. KOREA's row describes the explicit staged candidate; the default production registry omits it until the recorded native review is accepted.
 
@@ -26,7 +26,9 @@ MAINSTREAM and ANYTHING share one release-set identifier and source revision. Se
 
 ## Lifecycle
 
-Installation is shared and verified, keyed by catalog ID, release and locale. Activation is Persona-owned and atomic. Only enabled or explicitly requested resources are acquired. Explicit ON and OFF survive restart, locale change, travel and registry refresh. Bootstrap begins with MAINSTREAM while the existing server GeoIP query runs; a matching eligible regional pack can finish afterward. A country code is not a language, Pin or Persona identity.
+The current web client shares installed catalogs and selection across Personas on one device. Persona identity, disclosure and participation remain separate. Both globals stay installed on eligible web devices even when excluded from search. The switch for unsolicited adult ANYTHING results in AROUND YOU starts off. A joined, saved or currently open Topic has its own visibility context. A country-aware Pin can add a published eligible regional catalog. Removing the Pin alone does not remove that catalog. A country code does not determine language or Persona identity.
+
+The client may reuse a verified composition while checking the registry in the background. Track the generation and immutable manifest identities as well as the release label. A description-only change can advance the registry without changing any payload. The Agent currently verifies its own English MAINSTREAM-003 snapshot independently.
 
 Composition deduplicates canonical IDs deterministically. Locale-specific regional presentation may augment labels and aliases but may not redefine the canonical meaning. A failed update retains the last usable verified composition. Disabling all catalogs still retains joined Topics, subscriptions, saved interests, Spots, INTROs, Chats, private messages, Peers and Pins. Mandatory distribution/admission policy applies independently.
 
@@ -34,4 +36,4 @@ Composition deduplicates canonical IDs deterministically. Locale-specific region
 
 `python3 tools/manufacture_catalogs.py --output-dir <release-dir>` resolves the current committed MASTER/MAINSTREAM indexes, validates all input hashes and regenerates both globals. Add a release-qualified country source to `catalogs/sources/` and rerun the same command. `python3 tools/validate_catalogs.py <release-dir>` independently checks publication bytes and partition evidence. The deployable subtree is `<release-dir>/public/catalogs`; full JSON and provenance stay in the release archive. WWW stages that subtree without rebuilding or modifying legacy endpoints.
 
-Use `--include-candidates` with a separate output directory for the authorized staged KOREA review bundle. Its receipt declares `publicationKind: review-candidate` and independent validation requires `--allow-candidates`. Default manufacture declares `publicationKind: production` and includes only release-qualified regions. Review status is taken from recorded source evidence; an engineering validation result does not substitute for native review. Production promotion requires the accepted native review and a new release/generation, followed by normal manufacturing and qualification.
+Use `--include-candidates` with a separate output directory for the twelve-country E2 review bundle. Its receipt declares `publicationKind: review-candidate` and independent validation requires `--allow-candidates`. Default manufacture declares `publicationKind: production` and includes only release-qualified regions. Review status is taken from recorded source evidence; an engineering validation result does not substitute for native review. Production promotion requires completed native, rights and editorial reviews, a new release and registry generation, then manufacture and validation. Files present outside the advertised registry grant no activation authority.

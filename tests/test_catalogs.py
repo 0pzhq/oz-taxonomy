@@ -103,6 +103,20 @@ class CatalogReleaseTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Manifest integrity"):
             inspect_publication(target, ROOT)
 
+    def test_registry_descriptions_match_source_even_with_valid_payloads(self):
+        for kind, locale in (("mainstream", "ja"), ("anything", "ko")):
+            with self.subTest(kind=kind, locale=locale):
+                target = self.isolated()
+                registry = copy.deepcopy(self.registry)
+                entry = next(row for row in registry["catalogs"] if row["type"] == kind)
+                if kind == "mainstream":
+                    entry["localized"].pop(locale)
+                else:
+                    entry["localized"][locale]["description"] = entry["localized"]["en"]["description"]
+                (target / "public/catalogs/catalogs.json").write_text(json.dumps(registry))
+                with self.assertRaisesRegex(ValueError, "Global registry translations"):
+                    inspect_publication(target, ROOT)
+
     def test_duplicate_catalog_rejected(self):
         target = self.isolated()
         registry = copy.deepcopy(self.registry)

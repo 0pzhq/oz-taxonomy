@@ -1,6 +1,6 @@
 # Independent catalog manufacture
 
-The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and Persona activation. The default production release manufactures two global catalogs in 18 languages. An explicit review build now contains twelve country candidates in English and each country’s initial native publication language. The current program is [OZ-CATALOG-003](programs/OZ-CATALOG-003/README.md).
+The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and host eligibility. Web catalog choices are shared across Personas on a device. Each Persona retains its own participation and disclosure. The default production release manufactures two global catalogs in 18 languages. An explicit review build now contains twelve country candidates in English and each country’s initial native publication language. The current program is [OZ-CATALOG-003](programs/OZ-CATALOG-003/README.md).
 
 | Catalog | Selectable Topics | Retained records | Languages |
 | --- | ---: | ---: | ---: |
@@ -9,7 +9,11 @@ The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectab
 
 The global pair partitions the 5,093 selectable Topics in the pinned MASTER source. Record counts include retained structure and supporting references. The original KOREA candidate’s 24 Topics, including its 12 governed regional identities, are preserved. OZ-CATALOG-003 expands regional evidence and shared governance without changing either global catalog. Exact country counts, reuse, new identities and unresolved review items are recorded in [the program dashboard](programs/OZ-CATALOG-003/reports/dashboard.json).
 
+The [release configuration](release.json) names the build program separately from the global release. [Generation 2026121201](../releases/OZ-CATALOG-002/2026121201/catalogs.json) supplies both sets of [registry descriptions](governance/catalog-descriptions.json). Compare the served [registry](https://0pz.me/catalogs/catalogs.json) and both immutable manifest hashes before reporting a deployment. A working locale download does not establish that the menu description is localized.
+
 ## Reproduce and qualify
+
+Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml).
 
 ```sh
 python3 tools/manufacture_catalogs.py --output-dir dist/catalog-release
@@ -25,13 +29,15 @@ The compiler resolves the current committed `master-index.json` and `index.json`
 
 The production receipt declares `publicationKind: production`. It contains 36 payloads and omits the twelve regional candidates until their release review is complete. `reports/manufacturing.json` records the hold and outstanding items. The separate review bundle declares `publicationKind: review-candidate`, contains 60 current payloads (36 global and 24 country locale editions), and is suitable for the authorized staged country integration and browser qualification. Previous immutable payloads retained in a seeded output are additional inventory files, not additional current locale editions. Its validator requires `--allow-candidates`; an engineering PASS does not claim native review or production approval. Always use separate output directories. WWW staging must explicitly accept candidate publications when preparing that staged overlay.
 
+For a registry-only update, advance `generation` and `publishedAt`. Keep `globalRelease`, `globalPublishedAt` and the manifest sources pinned if payloads are unchanged. Compare public paths and hashes with the previous release. The validator checks every global registry translation against its governed source. The public website deployment must preserve earlier immutable files.
+
 ## A future country release
 
 1. Research native use and record source URLs, factual support, rights and actual review status. Author original copy. Record each mapping to an existing canonical ID; register genuinely distinct concepts in the shared governance ledger.
 2. Add a source under `catalogs/sources/` with its country, real supported locales, canonical definitions, metadata, source references, exact existing mappings and reviewed new IDs. Copy the KOREA schema as an example; do not copy its content or claim its review for another culture.
 3. Complete the source's actual native review, record the reviewer/date/findings, and set `review.nativeHumanReview` to `COMPLETED` and `releaseStatus` to `RELEASE_QUALIFIED` only when that review is accepted. Advance the country source’s own `release` and `publishedAt`, and advance `catalogs/release.json` with a strictly higher registry generation. The global pair’s `globalRelease` and `globalPublishedAt` stay pinned when global content has not changed. Keep the exact reviewed source revision. The compiler resolves every source in that directory and creates resources and registry entries for qualified countries; `--include-candidates` includes source-qualified candidates only in a review bundle.
 4. Run manufacturing and independent qualification. Add channel eligibility only when that distribution is qualified. Optional regional catalogs currently target the public website, web/PWA, standalone and public-data channels; store/extension and Agent releases remain MAINSTREAM-only.
-5. Stage only verified `public/catalogs/` files using WWW's catalog intake. An atomic full-directory Pages upload publishes resources and registry together. Founder-controlled deployment is separate from manufacture. Compatible clients discover the new entry without a rebuild; only enabled or explicitly requested packages are downloaded.
+5. Stage only verified `public/catalogs/` files using WWW's catalog intake. An atomic full-directory Pages upload publishes resources and registry together. Founder-controlled deployment is separate from manufacture. Compatible clients discover the new entry without a rebuild; the consuming host decides installation and search defaults within its channel policy.
 
 Update the current MASTER and MAINSTREAM repository indexes together to adopt a newer approved source. The workflow automatically regenerates both global outputs. A changed source revision requires regional mapping reconciliation before publication, and the compiler rejects a stale regional baseline. Keep retained legacy objects until their consuming clients no longer need the old hashes.
 

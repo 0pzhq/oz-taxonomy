@@ -225,7 +225,7 @@
   "releaseManifest": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json",
   "validationReport": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json",
   "productionDistributionIndex": "https://0pzhq.github.io/taxonomy/index.json",
-  "productionDistributionNote": "This index publishes the current catalog data. Existing client and Agent releases retain their exact prior catalog pins; adoption requires a compatible consumer release. The legacy runtime distribution remains MAINSTREAM-003.",
+  "productionDistributionNote": "This index describes source records. Web discovery uses selectableTopicIds from https://0pz.me/catalogs/catalogs.json and its manifests. The separate legacy distribution retains the pinned English MAINSTREAM-003 snapshot for OZ Agent.",
   "legacyRuntime": {
     "release": "OZ-MAINSTREAM-003",
     "englishUrl": "https://0pzhq.github.io/taxonomy/mainstream.json",

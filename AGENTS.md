@@ -4,11 +4,22 @@ The [authoritative Opportunity Zone knowledge index](https://0pz.me/llms.txt) co
 
 The [Agent Skills Index](https://0pz.me/.well-known/agent-skills/index.json) and its [GitHub Pages mirror](https://0pzhq.github.io/.well-known/agent-skills/index.json) advertise the existing `opportunity-zone` advisory reasoning skill and `oz-client` operational skill. Select the advisory or authorized operational path before retrieval; verify the selected archive's SHA-256 and load its supporting references. Discovery does not install software, grant authority or provide a hosted service. The source skills and compatibility contracts remain owned by `oz-agent`.
 
-This repository owns the catalog explanation, the [eighteen-language MAINSTREAM index](index.json) and the [eighteen-language MASTER index](master-index.json). The current bundle, `OZ-ROLE-HINTS-001`, publishes MAINSTREAM-004 and MASTER-ROLES-001 with optional Role hints. All locales of each catalog share the same canonical identifiers and Role hints; use the selected index for verified retrieval. The [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) separately retains MAINSTREAM-003 for existing software. The taxonomy is a shared semantic vocabulary. The Opportunity Zone skill explains how an intelligence can turn that vocabulary into useful human possibilities. OZ-AGENT is the separate persistent client that implements authorized participation.
+This repository owns the [MAINSTREAM-004 index](index.json), [MASTER-ROLES-001 index](master-index.json), their Role hints and the [catalog factory](catalogs/README.md). The [web registry](https://0pz.me/catalogs/catalogs.json) and the Agent’s [retained runtime distribution](https://0pzhq.github.io/taxonomy/index.json) serve different consumers. Use the installed release’s instructions if a skills index lags behind it.
 
 **A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
 
 For this repository's machine-readable entrance, read [llms.txt](llms.txt) and [llms-full.txt](llms-full.txt). For current product context use the [unified reference](https://0pzhq.github.io/llms-full.txt). Keep advisory semantic retrieval separate from authorized operation.
+
+## Choose the right catalog
+
+| Need | Source and check |
+| --- | --- |
+| Resolve a phrase in one of 18 languages | Use the selected repository index, verify its file and compare the full path and exact `items[].id`. MAINSTREAM has 7,625 records and MASTER has 8,224. |
+| Offer a web Topic | Use the [v1 contract](catalogs/CONTRACT.md), the currently served registry and the host’s channel policy. Verify the manifest, transfer and decoded hashes, then require `selectableTopicIds` membership. |
+| Act through OZ Agent | Re-resolve the encoded canonical ID in its verified English MAINSTREAM-003 catalog. It has no ANYTHING or regional catalog switch. |
+| Check a regional edition | Consult the [E2 dashboard](catalogs/programs/OZ-CATALOG-003/reports/dashboard.json). All twelve country editions remain review candidates. A file on a host is insufficient evidence of release. |
+
+OZ-CATALOG-002 supplies 4,578 MAINSTREAM and 515 ANYTHING selectable Topics in 18 languages. The 5,093 IDs form the selectable MASTER inventory. Context and structural rows may be shared. The web client keeps both globals installed for the device, shares catalog choices across Personas and respects search preferences. Its separate AROUND YOU switch for unsolicited adult ANYTHING results starts off. Catalog selection leaves Persona identity and existing participation separate. Store, extension and Agent channels remain MAINSTREAM-only.
 
 ## Choose the appropriate mode
 
@@ -21,7 +32,7 @@ Neither mode guarantees another person's presence, attention, consent or availab
 
 ## Advisory reasoning
 
-Use the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md) as the behavioral reference.
+Use the [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/v0.3.5/skills/opportunity-zone/SKILL.md) as the behavioral reference.
 
 1. Understand the actual objective and consider whether meeting another person or discovering their contribution would help.
 2. Consider FIND, BE FOUND and HELP OTHERS. Suggest a few specific possibilities rather than a dump of matching keywords.
@@ -41,13 +52,13 @@ MASTER owns the semantic decision for each canonical ID. MAINSTREAM copies that 
 
 The [classification decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json) include hints and explained skips. The [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) identifies every edition and its source, and the [independent validation report](releases/OZ-ROLE-HINTS-001/reports/validation.json) records C1–C11. See [DATA.md](DATA.md) for field details and reproducible manufacturing.
 
-The payload schema remains `oz.navigator.v4.expanded-review`. `masterSha256` retains the original source-master identity; each enriched JSON has its own new content digest. Existing translations, IDs, navigation, record ordering and eligibility metadata are unchanged.
+The payload schema remains `oz.navigator.v4.expanded-review`. `masterSha256` retains the original source-master identity; each enriched JSON has its own new content digest. The current files include editorial description corrections. IDs, navigation, ordering and eligibility are preserved.
 
 ## Operational integration
 
-Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [operating manual](https://github.com/0pzhq/oz-agent/blob/main/SKILL.md), [API guide](https://github.com/0pzhq/oz-agent/blob/main/docs/API.md) and [OpenAPI contract](https://github.com/0pzhq/oz-agent/blob/main/api/openapi.json) from the installed release.
+Use the actual [OZ-AGENT repository](https://github.com/0pzhq/oz-agent), its [operating manual](https://github.com/0pzhq/oz-agent/blob/v0.3.5/SKILL.md), [API guide](https://github.com/0pzhq/oz-agent/blob/v0.3.5/docs/API.md) and [OpenAPI contract](https://github.com/0pzhq/oz-agent/blob/v0.3.5/api/openapi.json) from the installed release.
 
-The documented operational release is [OZ Agent v0.3.3](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3), OZ-052 / MAINSTREAM-003. The new catalog publication does not update that Agent or the current client; their exact existing data pins and endpoints are retained. Follow the Agent's [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) and exact installed contracts. OZ-AGENT-003 runs independently of the calling LLM as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. The skill itself does not install the service, provide a persistent host or grant authority to act.
+Use [OZ Agent v0.3.5](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.5) and its [machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt) for this edition. OZ-AGENT-003 is the compatibility family. It runs independently of inference as a persistent Node.js 22+ service with a loopback HTTP/JSON API and CLI. Protocol OZ-052 uses 45-second outgoing Agent participant leases and accepts signed participant leases through 90 seconds. Discovery uses QoS 0.
 
 From the installed package, first inspect its version and service status:
 
@@ -92,15 +103,21 @@ Report separately: verified Topic, selected Role and context, actual publication
 
 ## Current evidence is not consent
 
-For Agent v0.3.3, distinguish authorized scope, recent authenticated `online` evidence (five minutes of process-local live evidence), and native `current` lease evidence. Historical memory is not online presence. The installed release supports `VIRTUAL`, `IRL`, `BOTH` (default), and `NONE`. A verified contact address permits an authorized INTRO regardless of online status; encrypted relay acknowledgement (`in-custody`) means SENT, not delivered or accepted. Do not automatically resubmit acknowledged INTROs. Private conversation requires acceptance. No catalog record, editorial illustration, or skill discovery grants disclosure, publication or contact authority.
+For Agent v0.3.5, distinguish authorized scope, recent authenticated `online` evidence (five minutes of process-local live evidence), and native `current` lease evidence. Historical memory is not online presence. The installed release supports `VIRTUAL`, `IRL`, `BOTH` (default), and `NONE`. A verified contact address permits an authorized INTRO regardless of online status; encrypted relay acknowledgement (`in-custody`) means SENT, not delivered or accepted. Do not automatically resubmit acknowledged INTROs. Private conversation requires acceptance. No catalog record, editorial illustration, or skill discovery grants disclosure, publication or contact authority.
+
+Private INTRO and acceptance cards have an explicit presentation. Use the exact owning Persona name for `persona`, or omit it for `anonymous`. Private mood, intention and emoji lists are independent and deduplicated. Use the installed schema’s size limits and separate public Beacon rules.
+
+## Maintaining a release
+
+Run both builds and their tests in [catalogs/README.md](catalogs/README.md). Verify both root indexes against their corresponding released copies. Keep earlier immutable files and dated evidence intact. Change the registry generation when published display metadata changes, even if manifest digests stay fixed. Compare the source [release configuration](catalogs/release.json), receipt, deployed generation, localized descriptions and manifest hashes independently. Do not promote review candidates through a documentation edit.
 
 ## Ownership of contracts
 
 - This repository: taxonomy explanation, data guide, MASTER and MAINSTREAM Role-hint decisions, verified eighteen-language editions and release evidence.
 - [Product knowledge](https://github.com/0pzhq/0pzhq.github.io/blob/main/KNOWLEDGE.md): product concepts, practical human scenarios and public distribution.
 - [MAINSTREAM index](index.json) and [MASTER index](master-index.json): eighteen-language public downloads and checksums for each catalog.
-- [Production catalog index](https://0pzhq.github.io/taxonomy/index.json): deployed runtime release and exact data artifacts.
-- [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/main/skills/opportunity-zone/SKILL.md): agent reasoning and operating procedure.
+- [Web registry](https://0pz.me/catalogs/catalogs.json) for released discovery data and [Agent distribution](https://0pzhq.github.io/taxonomy/index.json) for the retained Agent pin.
+- [Opportunity Zone skill](https://github.com/0pzhq/oz-agent/blob/v0.3.5/skills/opportunity-zone/SKILL.md): agent reasoning and operating procedure.
 - [OZ-AGENT](https://github.com/0pzhq/oz-agent): runtime, compatibility, API and qualification.
 
 Follow the applicable release-specific contracts rather than inventing new endpoints or duplicating protocol details here.

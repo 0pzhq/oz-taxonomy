@@ -1,5 +1,7 @@
 # OZ Catalog Role Hints — Release Report
 
+> Historical qualification for the 9 December enrichment. The checks below describe that input. For the corrected descriptions and current download digests, use the [release history](../../../RELEASES.md) and [catalog manifest](../MANIFEST.json).
+
 9 December 2026
 
 **OZ-ROLE-HINTS-001 publishes MASTER and MAINSTREAM in all 18 existing locales.** All 5,276 eligible MASTER entries were individually reviewed, including the 110 optional references. MAINSTREAM and every translation inherit the ordered arrays by canonical ID.
@@ -79,6 +81,6 @@ A [controlled corruption probe](validator-negative-probe.json) changed one origi
 
 The current [MAINSTREAM index](../../../index.json) selects `OZ-MAINSTREAM-004`; the [MASTER index](../../../master-index.json) selects `OZ-MASTER-ROLES-001`. Every locale has content-addressed full JSON and gzip downloads through the existing taxonomy publication channel.
 
-Existing client and Agent software still use their approved prior catalog pins. The legacy runtime English endpoint and previously published immutable artifacts are preserved. No client, extension, website interface or network behavior was changed in this data release.
+At qualification time consumers retained their previous pins. Web discovery now follows the [catalog registry](https://0pz.me/catalogs/catalogs.json). The legacy runtime English endpoint and previously published immutable artifacts are preserved. No client, extension, website interface or network behavior was changed in this data release.
 
 Hints guide presentation only. Every Role remains allowed on every Topic, and absence means no hint.

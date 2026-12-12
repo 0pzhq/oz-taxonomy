@@ -110,9 +110,9 @@ def package(repo, release_dir, decisions_path, baseline_manifest_path, validatio
         index["validationReport"] = public_base + "reports/validation.json"
         index["productionDistributionIndex"] = "https://0pzhq.github.io/taxonomy/index.json"
         index["productionDistributionNote"] = (
-            "This index publishes the current catalog data. Existing client and Agent "
-            "releases retain their exact prior catalog pins; adoption requires a compatible "
-            "consumer release. The legacy runtime distribution remains MAINSTREAM-003."
+            "This index describes source records. Web discovery uses selectableTopicIds "
+            "from https://0pz.me/catalogs/catalogs.json and its manifests. The separate "
+            "legacy distribution retains the pinned English MAINSTREAM-003 snapshot for OZ Agent."
         )
         index["legacyRuntime"] = {
             "release": "OZ-MAINSTREAM-003",
@@ -208,7 +208,7 @@ def package(repo, release_dir, decisions_path, baseline_manifest_path, validatio
         "The current [MAINSTREAM index](../../../index.json) selects `OZ-MAINSTREAM-004`; "
         "the [MASTER index](../../../master-index.json) selects `OZ-MASTER-ROLES-001`. "
         "Every locale has content-addressed full JSON and gzip downloads through the existing taxonomy publication channel.", "",
-        "Existing client and Agent software still use their approved prior catalog pins. "
+        "Web discovery follows the [catalog registry](https://0pz.me/catalogs/catalogs.json). "
         "The legacy runtime English endpoint and previously published immutable artifacts are preserved. "
         "No client, extension, website interface or network behavior was changed in this data release.", "",
         "Hints guide presentation only. Every Role remains allowed on every Topic, and absence means no hint.", "",

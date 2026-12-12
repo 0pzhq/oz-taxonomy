@@ -108,10 +108,25 @@ Two other English records also carry the name Chess. They have different canonic
 | Human exploring a possibility | [Human guide](HUMANS.md) · [Explore OZ](https://0pz.me/) · [Web app](https://0pz.me/app/) |
 | Developer working with data | [Data guide and Python example](DATA.md) · [Taxonomy model](TAXONOMY.md) |
 | AI or program resolving possibilities | [llms.txt](llms.txt) · [Complete reference](llms-full.txt) · [Agent guide](AGENTS.md) |
-| Authorized network participant | [OZ Agent](https://github.com/0pzhq/oz-agent) · [v0.3.3 release](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.3) |
+| Authorized network participant | [OZ Agent](https://github.com/0pzhq/oz-agent) · [v0.3.5 release](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.5) |
 | Researcher checking provenance and integrity | [Release record](RELEASES.md) · [European qualification](EUROPE-E1-001.md) |
 
-## The catalogs
+## What can people select?
+
+The [public registry](https://0pz.me/catalogs/catalogs.json) lists the catalog editions available to compatible clients. In each of 18 languages, the two global catalogs offer **5,093 distinct selectable Topics**.
+
+| Web catalog | Selectable Topics | Records including supporting context |
+| --- | ---: | ---: |
+| MAINSTREAM | 4,578 | 7,625 |
+| ANYTHING | 515 | 638 |
+
+Use `selectableTopicIds` for actions. Supporting records can occur in both files. For example, a parent can help explain how to find Play Chess without offering another Topic to join.
+
+Twelve [country editions](catalogs/programs/OZ-CATALOG-003/README.md) are available for review in the separate E2 build. Their [dashboard](catalogs/programs/OZ-CATALOG-003/reports/dashboard.json) lists the status of each. The production build excludes them pending native, editorial and rights review.
+
+[Catalog contract](catalogs/CONTRACT.md) · [Manufacture and validation](catalogs/README.md) · [Release history](RELEASES.md)
+
+## The source catalogs
 
 **OZ-ROLE-HINTS-001 adds the Roles that naturally fit each Topic.** A tool can bring together someone looking to borrow it and someone offering it. A shared activity can suggest company; a creative project can suggest collaborators. `roleHints` captures those connections as optional data, with the best fit first. Every Topic still allows all 18 Roles.
 
@@ -120,7 +135,7 @@ Two other English records also carry the name Chess. They have different canonic
 | MAINSTREAM | `OZ-MAINSTREAM-004` | 7,625 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
 | MASTER | `OZ-MASTER-ROLES-001` | 8,224 | 18 | [Language index](master-index.json) |
 
-MAINSTREAM inherits each entry's hints from MASTER by canonical ID. The ordered Role IDs are identical across languages. Existing translations, record order, navigation, IDs and eligibility fields are preserved. MAINSTREAM's English navigation retains 17 entrances, 40 groups and 345 branches. The inventory includes activities, subjects, places, structural, contextual and reference records.
+MAINSTREAM inherits each entry's hints from MASTER by canonical ID. The ordered Role IDs are identical across languages. The December editorial pass corrected descriptions while preserving record order, navigation, IDs and eligibility. MAINSTREAM's English navigation retains 17 entrances, 40 groups and 345 branches. The inventory includes activities, subjects, places, structural, contextual and reference records.
 
 Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
 
@@ -150,7 +165,7 @@ Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the v
 
 ### Existing runtime compatibility
 
-The published catalog data and installed software have separate releases. The [legacy runtime index](https://0pzhq.github.io/taxonomy/index.json) and [English runtime endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) remain on MAINSTREAM-003. The current client and OZ Agent v0.3.3 keep their exact existing pins and remain compatible with those retained files. Consumer adoption of the new Role hints is a separate release; this catalog update changes no application behavior.
+The [web registry](https://0pz.me/catalogs/catalogs.json) distributes OZ-CATALOG-002. OZ Agent v0.3.5 still verifies English MAINSTREAM-003 using the [legacy runtime index](https://0pzhq.github.io/taxonomy/index.json) and [English endpoint](https://0pzhq.github.io/taxonomy/mainstream.json). You can search MAINSTREAM-004 in a preferred language, then verify the chosen ID in the installed Agent. Keep its configured URL and digest intact.
 
 ## A shared discovery layer for humans and AI agents.
 
@@ -162,7 +177,7 @@ The taxonomy lets software reason about the same concepts that people explore in
 | **OZ Taxonomy** | Shared canonical vocabulary, locale index, graph and integrity |
 | [OZ Agent](https://github.com/0pzhq/oz-agent) | Advisory skill, runtime, API and operational compatibility |
 
-[Unified OZ knowledge](https://0pzhq.github.io/llms.txt) · [OZ Taxonomy machine entrance](llms.txt) · [OZ Agent machine entrance](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt) · [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json)
+[Unified OZ knowledge](https://0pzhq.github.io/llms.txt) · [OZ Taxonomy machine entrance](llms.txt) · [OZ Agent machine entrance](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt) · [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json)
 
 ## Scope, release integrity and reuse
 

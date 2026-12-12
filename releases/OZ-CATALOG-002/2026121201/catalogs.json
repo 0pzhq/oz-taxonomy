@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "registryId": "oz.catalogs.public",
+  "generation": 2026121201,
+  "publishedAt": "2026-12-12T13:40:00Z",
+  "trust": {
+    "mode": "same-origin-https",
+    "description": "Registry authority uses the approved HTTPS origin; immutable manifest and payload bytes are SHA-256 verified."
+  },
+  "catalogs": [
+    {
+      "id": "oz.catalog.navigator.mainstream",
+      "displayName": "MAINSTREAM",
+      "localized": {
+        "en": {
+          "name": "MAINSTREAM",
+          "description": "The approved global discovery vocabulary."
+        },
+        "he": {
+          "name": "MAINSTREAM",
+          "description": "אוצר המילים הגלובלי המאושר לגילוי."
+        },
+        "ru": {
+          "name": "MAINSTREAM",
+          "description": "Утверждённый глобальный словарь для поиска."
+        },
+        "ja": {
+          "name": "MAINSTREAM",
+          "description": "承認済みのグローバルな発見用語彙です。"
+        },
+        "zh-hans": {
+          "name": "MAINSTREAM",
+          "description": "经批准的全球发现词汇表。"
+        },
+        "ko": {
+          "name": "MAINSTREAM",
+          "description": "발견에 쓰는 승인된 글로벌 어휘입니다."
+        },
+        "es": {
+          "name": "MAINSTREAM",
+          "description": "El vocabulario global de descubrimiento aprobado."
+        },
+        "pt-br": {
+          "name": "MAINSTREAM",
+          "description": "O vocabulário global de descoberta aprovado."
+        },
+        "hi": {
+          "name": "MAINSTREAM",
+          "description": "स्वीकृत वैश्विक खोज शब्दावली।"
+        },
+        "de": {
+          "name": "MAINSTREAM",
+          "description": "Das freigegebene globale Vokabular zum Entdecken."
+        },
+        "fr": {
+          "name": "MAINSTREAM",
+          "description": "Le vocabulaire mondial de découverte approuvé."
+        },
+        "it": {
+          "name": "MAINSTREAM",
+          "description": "Il vocabolario globale approvato per la scoperta."
+        },
+        "pl": {
+          "name": "MAINSTREAM",
+          "description": "Zatwierdzone globalne słownictwo do odkrywania."
+        },
+        "uk": {
+          "name": "MAINSTREAM",
+          "description": "Затверджений глобальний словник для пошуку."
+        },
+        "nl": {
+          "name": "MAINSTREAM",
+          "description": "De goedgekeurde wereldwijde woordenschat om te ontdekken."
+        },
+        "el": {
+          "name": "MAINSTREAM",
+          "description": "Το εγκεκριμένο παγκόσμιο λεξιλόγιο ανακάλυψης."
+        },
+        "cs": {
+          "name": "MAINSTREAM",
+          "description": "Schválený globální slovník pro objevování."
+        },
+        "sv": {
+          "name": "MAINSTREAM",
+          "description": "Den godkända globala vokabulären för upptäckt."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "mainstream",
+      "defaultEnabled": true,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002",
+      "manifest": {
+        "path": "/catalogs/global/mainstream/releases/OZ-CATALOG-002/manifest.402be599004d422276eec53649fa110eb9e3c892a069047c454fa989b83fe032.json",
+        "sha256": "402be599004d422276eec53649fa110eb9e3c892a069047c454fa989b83fe032",
+        "bytes": 10311,
+        "currentPath": "/catalogs/global/mainstream/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.mainstream.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    },
+    {
+      "id": "oz.catalog.global.anything",
+      "displayName": "ANYTHING",
+      "localized": {
+        "en": {
+          "name": "ANYTHING",
+          "description": "Additional Topics from MASTER beyond MAINSTREAM."
+        },
+        "he": {
+          "name": "ANYTHING",
+          "description": "נושאים נוספים מתוך MASTER, מעבר ל-MAINSTREAM."
+        },
+        "ru": {
+          "name": "ANYTHING",
+          "description": "Дополнительные Темы из MASTER, не входящие в MAINSTREAM."
+        },
+        "ja": {
+          "name": "ANYTHING",
+          "description": "MAINSTREAM に含まれない、MASTER の追加トピックです。"
+        },
+        "zh-hans": {
+          "name": "ANYTHING",
+          "description": "MASTER 中未纳入 MAINSTREAM 的其他话题。"
+        },
+        "ko": {
+          "name": "ANYTHING",
+          "description": "MAINSTREAM에 없는 MASTER의 추가 주제입니다."
+        },
+        "es": {
+          "name": "ANYTHING",
+          "description": "Temas adicionales de MASTER más allá de MAINSTREAM."
+        },
+        "pt-br": {
+          "name": "ANYTHING",
+          "description": "Tópicos adicionais do MASTER além do MAINSTREAM."
+        },
+        "hi": {
+          "name": "ANYTHING",
+          "description": "MASTER के वे अतिरिक्त विषय जो MAINSTREAM में शामिल नहीं हैं।"
+        },
+        "de": {
+          "name": "ANYTHING",
+          "description": "Weitere Themen aus MASTER, die nicht in MAINSTREAM enthalten sind."
+        },
+        "fr": {
+          "name": "ANYTHING",
+          "description": "Sujets supplémentaires de MASTER au-delà de MAINSTREAM."
+        },
+        "it": {
+          "name": "ANYTHING",
+          "description": "Altri argomenti di MASTER che non sono inclusi in MAINSTREAM."
+        },
+        "pl": {
+          "name": "ANYTHING",
+          "description": "Dodatkowe Tematy z MASTER wykraczające poza MAINSTREAM."
+        },
+        "uk": {
+          "name": "ANYTHING",
+          "description": "Додаткові Теми з MASTER, які не входять до MAINSTREAM."
+        },
+        "nl": {
+          "name": "ANYTHING",
+          "description": "Extra Onderwerpen uit MASTER, buiten MAINSTREAM."
+        },
+        "el": {
+          "name": "ANYTHING",
+          "description": "Επιπλέον Θέματα από το MASTER, πέρα από το MAINSTREAM."
+        },
+        "cs": {
+          "name": "ANYTHING",
+          "description": "Další Témata z MASTER nad rámec MAINSTREAM."
+        },
+        "sv": {
+          "name": "ANYTHING",
+          "description": "Ytterligare Ämnen från MASTER utöver MAINSTREAM."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "anything",
+      "defaultEnabled": false,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002",
+      "manifest": {
+        "path": "/catalogs/global/anything/releases/OZ-CATALOG-002/manifest.d34adee2d54b5639ae6f2a002b9f262fac1ff2ff8f533c2bf48251f838002ebe.json",
+        "sha256": "d34adee2d54b5639ae6f2a002b9f262fac1ff2ff8f533c2bf48251f838002ebe",
+        "bytes": 10231,
+        "currentPath": "/catalogs/global/anything/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.anything.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    }
+  ]
+}

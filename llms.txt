@@ -4,19 +4,21 @@
 
 Base URL: https://github.com/0pzhq/oz-taxonomy
 
-Data release: 2026-12-09, OZ-ROLE-HINTS-001. Catalog publication and runtime adoption are independently versioned.
+Updated 12 December 2026. OZ-ROLE-HINTS-001 identifies the source graphs. OZ-CATALOG-002 identifies the global web release. The [release record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md) tracks editorial changes, registry generations and compatibility.
 
 OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
 
-A reason to meet. A reason to connect. Not another profile: a reason. FIND people, BE FOUND around chosen participation, HELP OTHERS discover a possibility. Start with what someone wants to do, not what category describes them.
+Start with what someone wants to do. Help them FIND a person, BE FOUND through participation or HELP OTHERS discover a possibility.
 
 The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
 
-OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. Each catalog keeps its existing IDs, translations, record order and navigation.
+OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. The December editorial pass corrected descriptions while preserving canonical IDs, Role hints, order, navigation and eligibility.
 
-The current public data indexes describe the new catalog releases. The separate runtime index and English endpoint at https://0pzhq.github.io/taxonomy/ remain on MAINSTREAM-003. That runtime index lists nine locales; the current client and Agent v0.3.3 (OZ-052) retain their exact existing catalog pins. Adopting Role hints in those consumers requires a separate compatible software release.
+The [web registry](https://0pz.me/catalogs/catalogs.json) lists available catalogs. OZ-CATALOG-002 provides two global catalogs in 18 languages. MAINSTREAM has 4,578 selectable Topics in 7,625 records. ANYTHING adds 515 selectable Topics in 638 records. Their 5,093 selectable IDs are disjoint across the pair and reconstruct selectable MASTER. Ancestors and other supporting records may overlap. For a web action require the verified locale’s `selectableTopicIds` and respect host eligibility. A keyword, branch, related ID or Role hint is insufficient.
 
-The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
+OZ Agent v0.3.5 (OZ-052) uses the retained English MAINSTREAM-003 file even though the [legacy distribution index](https://0pzhq.github.io/taxonomy/index.json) lists nine locales. Verify the exact ID in the installed service. It has no registry switch, ANYTHING or country catalog API. Never repoint it to the newer source data.
+
+The [Visual Atlas](https://0pz.me/visual/en/) illustrates reasons to meet. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
 
 ### Resolve a concept
 
@@ -31,6 +33,8 @@ The optional items[].roleHints array contains 1–6 unique canonical Role IDs, b
 The IDs remain language-neutral: looking-for, seek-help, answers; offering, offer-help, expertise; expressing, opinions, experiences; exploring, learning, debating; connecting, companionship, networking; creating, collaborating, organizing. The payload masterSha256 remains the original source-master identity; the enriched files have new content digests recorded in their indexes. Existing eligibility and adult flags are unchanged.
 
 ### Advisory and operational paths
+
+Agent v0.3.5 sends 45-second participant leases at discovery QoS 0 and accepts signed leases up to 90 seconds. Five-minute authenticated online evidence, an unexpired current route and authorization have different meanings. INTRO requires an authorized peer and verified address. Relay custody means SENT. Wait for the recipient’s decision before private conversation. Never automatically resubmit an acknowledged INTRO.
 
 Advisory reasoning requires no service. Use the Opportunity Zone skill when another person's contribution or company could help the user's objective; offer a few concrete possibilities and verified human links. If retrieval fails, label suggestions conceptual and do not invent IDs or peers.
 
@@ -47,6 +51,11 @@ Authorized live participation requires a compatible installed OZ Agent service, 
 
 ## Retrieve verified data
 
+- [Global catalog registry](https://0pz.me/catalogs/catalogs.json) for currently advertised web releases and immutable manifests.
+- [Registry contract](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/CONTRACT.md) for integrity checks, selectable sets and channel eligibility.
+- [Source configuration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/release.json) and [production validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-CATALOG-002/2026121201/validation.json) for the 18-language registry refresh. Verify deployment separately.
+- [Regional dashboard](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/programs/OZ-CATALOG-003/reports/dashboard.json) for the twelve country review candidates excluded from production.
+
 - [18-language MAINSTREAM index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): current OZ-MAINSTREAM-004 URLs, sizes, digests, release and schema.
 - [18-language MASTER index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json): current OZ-MASTER-ROLES-001, including all MASTER-only records.
 - [Role-hints release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json): all 36 full/gzip editions and source identities.
@@ -61,9 +70,10 @@ Authorized live participation requires a compatible installed OZ Agent service, 
 ## Reason or participate with OZ
 
 - [Taxonomy agent guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/AGENTS.md): advisory resolution and authorized operations.
-- [Opportunity Zone skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/skills/opportunity-zone/SKILL.md): release-pinned reasoning guidance.
-- [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json): verified advisory and operational skill archives.
-- [Agent release machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt): matching local service contracts and release guidance.
+- [Opportunity Zone skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/skills/opportunity-zone/SKILL.md): release-pinned reasoning guidance.
+- [Agent operating skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/SKILL.md) for authorized service operation and presence, INTRO and receipt semantics.
+- [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json) and [GitHub Pages distribution](https://0pzhq.github.io/.well-known/agent-skills/index.json) for archives. Verify the SHA-256 and packaged version against the service before use.
+- [Agent release machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt): matching local service contracts and release guidance.
 - [Human website](https://0pz.me/): public possibilities.
 - [Human browser client](https://0pz.me/app/): human participation.
 

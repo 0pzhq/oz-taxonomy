@@ -1,8 +1,8 @@
 # Data access and schema
 
-The current release bundle, **OZ-ROLE-HINTS-001**, publishes MAINSTREAM (`OZ-MAINSTREAM-004`, 7,625 records) and MASTER (`OZ-MASTER-ROLES-001`, 8,224 records), each in 18 languages. Both catalogs add optional `roleHints` that identify natural ways to participate in a Topic. Existing names, translations, IDs, record order, navigation and eligibility metadata are preserved.
+The current release bundle, **OZ-ROLE-HINTS-001**, publishes MAINSTREAM (`OZ-MAINSTREAM-004`, 7,625 records) and MASTER (`OZ-MASTER-ROLES-001`, 8,224 records), each in 18 languages. Both catalogs add optional `roleHints` that identify natural ways to participate in a Topic. Description corrections are included in the current indexed files. IDs, record order, navigation, Role hints and eligibility are preserved.
 
-Use the [MAINSTREAM index](index.json) or [MASTER index](master-index.json) to choose an edition and retrieve its exact files. The existing [runtime distribution](https://0pzhq.github.io/taxonomy/index.json) remains on MAINSTREAM-003, with nine locales in that index. Current client and Agent releases keep their existing exact catalog pins; adopting the new data is a separate consumer release.
+Choose a source edition in the [MAINSTREAM index](index.json) or [MASTER index](master-index.json). The separate [runtime distribution](https://0pzhq.github.io/taxonomy/index.json) lists nine MAINSTREAM-003 locales. OZ Agent v0.3.5 uses only the pinned English file. Web clients consume the [registry](https://0pz.me/catalogs/catalogs.json) and catalog manifests.
 
 ## Start with a reason, resolve an exact concept
 
@@ -14,11 +14,19 @@ Human-facing examples and the [Visual Atlas](https://0pz.me/visual/en/) explain 
 - [18-language MAINSTREAM index](index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)): locale codes, versioned download URLs, exact byte sizes and SHA-256 digests.
 - [18-language MASTER index](master-index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)): the full 8,224-record editions, including all MASTER-only records.
 - [Release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json): identities of all 36 JSON editions, deterministic gzip downloads and their verified source baselines.
-- [Legacy runtime English JSON](https://0pzhq.github.io/taxonomy/mainstream.json): unchanged MAINSTREAM-003, retained for OZ Agent v0.3.3.
+- [Legacy runtime English JSON](https://0pzhq.github.io/taxonomy/mainstream.json): unchanged MAINSTREAM-003, retained for OZ Agent v0.3.5.
 - [Runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): unchanged runtime release and supported locales.
 - [Published schema documentation](https://0pzhq.github.io/taxonomy/README.md)
 
 The repository's English download now contains MAINSTREAM-004; the legacy runtime English endpoint still contains MAINSTREAM-003. Verify each file against the index for its intended release. Full downloads are compact UTF-8 JSON; the release also supplies deterministic gzip copies. For reproducible retrieval, use the versioned locale URL in the selected index and retain its verified bytes, release and digest.
+
+## Verify a web catalog
+
+1. Fetch [catalogs.json](https://0pz.me/catalogs/catalogs.json) and apply the host channel policy. Select an available entry by `id`. For the target language, resolve `localized` display text with `fallbackLanguage`. A registry label and a translated payload have independent checks.
+2. Resolve `manifest.path` on the registry origin under `/catalogs/`. Check the byte count and SHA-256 against the registry, then match `catalogId`, `release` and language inventory. Keep the last verified copy if the new one fails.
+3. Read `manifest.locales[locale].representations.gzip`. Verify raw `bytes` and `sha256`, then decompress with bounds and verify the locale's `decodedBytes` and `decodedSha256`. Check schema and locale before indexing. See the [contract](catalogs/CONTRACT.md).
+4. Resolve the exact ID and check `selectableTopicIds`. MAINSTREAM and ANYTHING have 4,578 and 515 selectable IDs respectively, with zero overlap. Their 7,625 and 638 retained rows can overlap. The website’s combined view uses the union. An ANYTHING file contains only the complement and its supporting records.
+5. Use the [current registry](https://0pz.me/catalogs/catalogs.json) to establish publication. The [source snapshot](releases/OZ-CATALOG-002/2026121201/catalogs.json) and [receipt](releases/OZ-CATALOG-002/2026121201/PUBLICATION.json) describe a specific build. Treat relative paths in that snapshot as paths on the production origin. A source file, a review artifact or a directly accessible object cannot establish availability.
 
 ## Graph shape
 
@@ -149,6 +157,8 @@ for item in search("chess"):  # use search terms appropriate to LOCALE
 For repeated queries, keep the verified snapshot in a local cache rather than repeatedly downloading it or feeding the full multi-megabyte payload into an LLM context. This example is intentionally simple substring search over the documented schema, not the runtime's ranked search. It returns matching items, not canonical alias resolution, semantic ranking or participation decisions. It rejects a future incompatible schema rather than silently interpreting it.
 
 ## Reproduce the enrichment
+
+These steps reproduce the original 9 December Role-hint insertion. Later editorial corrections changed descriptions and their hashes. Use the indexed editions above for current bytes. To reproduce the global web outputs from those editions, run the [catalog factory](catalogs/README.md). Keep original qualification outputs separate from a corrected release.
 
 The [baseline manifest](role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) pins source commits, source URLs, decoded sizes and SHA-256 digests. The restoration tool verifies both compressed transport bytes and decoded JSON when a source uses gzip. Run these commands from the repository root, choosing a fresh output directory:
 

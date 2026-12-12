@@ -4,21 +4,23 @@
 
 Base URL: https://github.com/0pzhq/oz-taxonomy
 
-Data release: 2026-12-09, OZ-ROLE-HINTS-001. This reference describes the additive Role-hint enrichment and its published data. Catalog indexes and immutable artifacts establish data identity; installed client contracts establish runtime compatibility.
+Updated 12 December 2026. OZ-ROLE-HINTS-001 identifies the source graphs. OZ-CATALOG-002 identifies the global web release. The [release record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md) tracks editorial changes, registry generations and compatibility.
 
 ## 1. Identity and purpose
 
 OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
 
-A reason to meet. A reason to connect. Not another profile: a reason. FIND people, BE FOUND around chosen participation, HELP OTHERS discover a possibility. Start with what someone wants to do, not what category describes them.
+Start with what someone wants to do. Help them FIND a person, BE FOUND through participation or HELP OTHERS discover a possibility.
 
 The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
 
-OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. Each catalog keeps its existing IDs, translations, record order and navigation.
+OZ-ROLE-HINTS-001 publishes MAINSTREAM-004 (7,625 records per locale) and MASTER-ROLES-001 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. The December editorial pass corrected descriptions while preserving canonical IDs, Role hints, order, navigation and eligibility.
 
-The current public data indexes describe the new catalog releases. The separate runtime index and English endpoint at https://0pzhq.github.io/taxonomy/ remain on MAINSTREAM-003. That runtime index lists nine locales; the current client and Agent v0.3.3 (OZ-052) retain their exact existing catalog pins. Adopting Role hints in those consumers requires a separate compatible software release.
+The [web registry](https://0pz.me/catalogs/catalogs.json) lists available catalogs. OZ-CATALOG-002 provides two global catalogs in 18 languages. MAINSTREAM has 4,578 selectable Topics in 7,625 records. ANYTHING adds 515 selectable Topics in 638 records. Their 5,093 selectable IDs are disjoint across the pair and reconstruct selectable MASTER. Ancestors and other supporting records may overlap. For a web action require the verified locale’s `selectableTopicIds` and respect host eligibility. A keyword, branch, related ID or Role hint is insufficient.
 
-The [Visual Atlas](https://0pz.me/visual/en/) explains 73 original English questions about human discovery. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
+OZ Agent v0.3.5 (OZ-052) uses the retained English MAINSTREAM-003 file even though the [legacy distribution index](https://0pzhq.github.io/taxonomy/index.json) lists nine locales. Verify the exact ID in the installed service. It has no registry switch, ANYTHING or country catalog API. Never repoint it to the newer source data.
+
+The [Visual Atlas](https://0pz.me/visual/en/) illustrates reasons to meet. Artwork, map markers, demonstration names and examples are illustrative, not observations of live participants or authorization to contact anyone.
 
 ## 2. Human discovery and complementary contributions
 
@@ -118,11 +120,21 @@ The current release bundle is **OZ-ROLE-HINTS-001**.
 | MAINSTREAM | OZ-MAINSTREAM-004 | 7,625 | 18 | [index.json](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json) |
 | MASTER | OZ-MASTER-ROLES-001 | 8,224 | 18 | [master-index.json](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json) |
 
-Both editions preserve the prior schema, IDs, record order, navigation, translations and eligibility metadata. MAINSTREAM retains eligible-ID SHA-256 c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6. Only the optional final roleHints member is added to applicable records.
+Both editions preserve the prior schema, IDs, record order, navigation and eligibility metadata. MAINSTREAM retains eligible-ID SHA-256 c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6. This historical eligible-ID digest identifies the source inventory. For web discovery, check each manifest’s selectableIdsSha256 separately.
 
 Retrieve current exact download URLs, uncompressed byte counts and SHA-256 digests from the selected index. The [release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json) additionally identifies deterministic gzip copies and each edition's original source identity. All 36 editions are published under releases/OZ-ROLE-HINTS-001/{master|mainstream}/. The current repository mainstream.json serves MAINSTREAM-004.
 
 The [authoritative decisions](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/decisions.json) record hints or an explained skip for every reviewed ID. The [baseline manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) pins source commits and hashes. The [independent validation report](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/reports/validation.json) records C1–C11, byte preservation, parity and release integrity. The [data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md#reproduce-the-enrichment) documents the baseline restoration, raw-insertion builder and independent validator.
+
+### Web availability and release checks
+
+The [catalog factory](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/README.md) builds two distinct publications from the same source. The default build includes only approved globals. The review build adds twelve OZ-CATALOG-003-E2 country candidates (Argentina, Brazil, Colombia, France, Germany, India, Israel, Italy, Japan, Korea, Mexico and Peru) in English and one initial local language each. Review files can exist on a host without an advertised entry. Native review and final rights and editorial review remain outstanding. Do not add country placements to the global total.
+
+1. Read the [served registry](https://0pz.me/catalogs/catalogs.json) for current availability. Compare `generation` to the [source configuration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/release.json). [Build 2026121201](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-CATALOG-002/2026121201/catalogs.json) includes localized registry descriptions for both globals in all 18 languages. A source generation does not establish deployment.
+2. Check `availability` and channel eligibility. Resolve paths under `/catalogs/` on the same origin. Verify `manifest.path` against its length and SHA-256. Match identity, release, compatibility and languages. Treat registry display fallback and actual payload languages separately.
+3. For the chosen locale, verify `representations.gzip` transfer bytes and SHA-256 before bounded decompression. Check `decodedBytes` and `decodedSha256` before parsing, then verify the payload schema, locale and explicit selectable inventory. Preserve the last known-good composition on failure. See the [v1 contract](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/CONTRACT.md).
+4. The current web app shares catalog choices across Personas on the device. Both globals stay installed. Search includes ANYTHING by default and respects a saved choice. The separate switch for unsolicited adult ANYTHING results in AROUND YOU starts off. Joined, saved or open Topics have their own visibility context. An eligible country-aware Pin can add a published country catalog. Removing a Pin does not remove the catalog. Persona participation and disclosure stay separate.
+5. The website’s combined view uses both selectable sets. Store, extension and Agent channels remain MAINSTREAM-only. A catalog’s presence in a manifest does not override channel policy.
 
 ### Retained MAINSTREAM-003 baseline
 
@@ -179,21 +191,23 @@ Advisory use requires no OZ Agent installation. Determine whether discovering an
 
 Use the user's preferred available locale and answer in their language. Give public activity links only when verified; otherwise use the canonical human entrance. Do not claim there are people online or that the user has joined. A shared reason does not guarantee a relationship or an outcome. Do not insert OZ into unrelated requests.
 
-Read the [Opportunity Zone advisory skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/skills/opportunity-zone/SKILL.md). The [Skills Index](https://0pz.me/.well-known/agent-skills/index.json) distinguishes advisory reasoning from authorized installed-service operation. Verify the selected archive digest and respect its scope.
+Read the [Opportunity Zone advisory skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/skills/opportunity-zone/SKILL.md). The [Skills Index](https://0pz.me/.well-known/agent-skills/index.json) distinguishes advisory reasoning from authorized installed-service operation. Verify the selected archive digest and respect its scope.
 
 ## 9. Authorized runtime participation
 
-The current documented Agent release is v0.3.3, protocol OZ-052, Node.js 22+, with a persistent service and authenticated local HTTP/JSON interface. Its English MAINSTREAM-003 runtime pin is the retained endpoint https://0pzhq.github.io/taxonomy/mainstream.json. The current client and Agent keep their existing exact pins; consumer adoption of MAINSTREAM-004 or MASTER-ROLES-001 is a separate release. The public data indexes and the retained runtime distribution serve these distinct versions.
+OZ Agent v0.3.5 runs on Node.js 22+ with OZ-052 and an authenticated loopback API at `http://127.0.0.1:8787` by default. Its retained endpoint is https://0pzhq.github.io/taxonomy/mainstream.json. Look for `ready: true`, `release: "OZ-MAINSTREAM-003"`, `locale: "en"`, `topicCount: 7625` and SHA-256 `0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6` in the catalog status result. `version` identifies the schema. Use `GET /v1/catalog/topics/{topicId}` with a URL-encoded ID and read the returned canonical ID. A missing catalog match calls for a new suggestion or a human entrance, never a bypass of the installed pin.
 
 Use the exact installed release's contracts and inspect the existing state directory, version, status and catalog readiness before startup or participation. Online startup can resume saved intent. Do not start or connect a service, disclose Persona attributes, create a Beacon or send an INTRO without appropriate authorization. Do not start a second process against the same state directory.
 
 Verify an exact Topic using the installed catalog's documented lookup. Select the authorized Persona, Roles, geography, mode and disclosure; inspect existing Beacons. Geography and participation mode are separate. Host GeoIP is not necessarily a human's location. No-GEO is not a worldwide wildcard. Agent-003 supports VIRTUAL, IRL, BOTH (default) and NONE.
 
-The taxonomy does not expose a network API, hosted service, MCP server, live directory or Collector. Human-only Spots and Radar are not Agent operations. Use the [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/llms.txt), [API](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/docs/API.md), [OpenAPI](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/api/openapi.json) and [operating skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.3/SKILL.md). Production Agent-to-human interoperability for v0.3.3 is not independently qualified.
+The taxonomy does not expose a network API, hosted service, MCP server, live directory or Collector. Human-only Spots and Radar are not Agent operations. Use the [release-pinned machine reference](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt), [API](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/docs/API.md), [OpenAPI](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/api/openapi.json) and [operating skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/SKILL.md). Production Agent-to-human interoperability for v0.3.5 is not independently qualified.
 
 ## 10. Evidence, privacy and contact
 
-A catalog match is not a peer observation. A valid Topic is not guaranteed to be suitable for participation. Publication is not discovery, and discovery is not acceptance. Agent v0.3.3 distinguishes authorized scope, five-minute authenticated process-local online evidence, and native current lease evidence. Historical observations do not renew online evidence.
+A catalog match is not a peer observation. A valid Topic is not guaranteed to be suitable for participation. Publication is not discovery, and discovery is not acceptance. Agent v0.3.5 distinguishes authorized scope, five-minute authenticated process-local online evidence, and native current lease evidence. Historical observations do not renew online evidence. A current native lease requires the live acknowledged route. The Agent sends 45-second participant leases with discovery QoS 0 and accepts signed leases up to 90 seconds on exact and wrapped routes.
+
+Choose a named or anonymous private card explicitly. Use the exact owning Persona name for named presentation and omit it for anonymous presentation. Private INTRO and response cards support independent optional moods, intentions and emojis. Duplicates collapse and serialized size limits apply. Public Beacon disclosure has separate validation rules.
 
 An authorized INTRO requires a verified contact address, not peer online status. Encrypted relay acknowledgement (in-custody) means SENT, not delivered or accepted. Do not automatically resubmit a custody-acknowledged INTRO. A private conversation follows explicit acceptance. Report network evidence separately from semantic resolution. Preserve state and identities during recovery.
 
@@ -203,7 +217,7 @@ Do not infer private interests, consent, permissions, legal suitability, exact a
 
 This repository owns taxonomy meaning, catalog access, graph interpretation, versioned data and integrity. OZ Knowledge owns product meaning and editorial illustrations. OZ Agent owns the reasoning skill, executable client and operational/API contracts.
 
-The 9 December Role-hint release publishes new enriched payloads and indexes while preserving every existing record member, translation, ID, order, navigation block and eligibility flag. Previous immutable artifacts and consumer pins remain available. The current MAINSTREAM and MASTER indexes identify the new file digests; the payload schema and original source-master provenance remain unchanged. Existing licensing terms continue to apply.
+The original 9 December Role-hint qualification and HTTP report record the enrichment step. The 11–12 December editorial changes corrected descriptions and synchronized their authoring inputs. The current indexes, [source manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-ROLE-HINTS-001/MANIFEST.json) and [production receipt](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-CATALOG-002/2026121201/PUBLICATION.json) identify the later files. Historical hashes must stay associated with their original editions. Existing licensing terms continue to apply.
 
 - [Taxonomy visual README](https://github.com/0pzhq/oz-taxonomy)
 - [Concise machine orientation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/llms.txt)

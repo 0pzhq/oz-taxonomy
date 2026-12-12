@@ -89,6 +89,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
     need(registry["trust"]["mode"] == "same-origin-https", "Unsupported trust contract")
     need(len(registry["catalogs"]) == len({e["id"] for e in registry["catalogs"]}), "Duplicate catalog ID")
     entries = {e["id"]: e for e in registry["catalogs"]}
+    descriptions = parse((repo / "catalogs/governance/catalog-descriptions.json").read_bytes())
     sources = source_editions(repo)
     regional_sources = {parse(p.read_bytes())["catalogId"]: parse(p.read_bytes())
                         for p in (repo / "catalogs/sources").glob("*.json")}
@@ -131,6 +132,12 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
         kind = entry["type"]
         if kind in ("mainstream", "anything"):
             need(set(entry["languages"]) == LOCALES, "Globals must have all 18 locales")
+            # The locale payloads can all be correct even when the registry
+            # displays English-only or obsolete descriptions to every user.
+            expected = {locale: {"name": entry["displayName"], "description": value}
+                        for locale, value in descriptions[kind].items()}
+            need(set(expected) == LOCALES and entry.get("localized") == expected,
+                 f"Global registry translations differ from source: {kind}")
         elif kind == "regional":
             need(entry["id"] in regional_sources, "Regional publication has no reviewed source")
             regional = regional_sources[entry["id"]]
@@ -262,7 +269,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
             "publicFiles": len(actual), "publicBytes": publication["bytes"],
             "checks": ["registry-schema", "manifest-schema", "same-origin-paths", "unique-catalog-ids",
                        "manifest-integrity", "wire-integrity", "decoded-integrity", "bounded-decompression",
-                       "locale-parity", "role-hint-parity", "source-field-preservation", "canonical-ancestry",
+                       "locale-parity", "registry-translations", "role-hint-parity", "source-field-preservation", "canonical-ancestry",
                        "navigation-indices", "selectable-identity", "global-partition", "release-pair",
                        "channel-eligibility", "regional-review-status", "publication-purpose",
                        "dependency-graph", "delivered-publication-inventory"]}

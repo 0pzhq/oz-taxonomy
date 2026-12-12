@@ -2,6 +2,20 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2026121201 · 12 December 2026
+
+The production build includes both global catalogs with their names and descriptions in all 18 locales. Generation `2026121101` observed on the public site on 12 December had the current manifests and only English registry display metadata. The new generation allows cached clients to distinguish the corrected registry. All 36 global locale payloads and both immutable manifests are unchanged. The [live registry](https://0pz.me/catalogs/catalogs.json) determines which generation is served.
+
+- [Registry snapshot](releases/OZ-CATALOG-002/2026121201/catalogs.json) · [clean production receipt](releases/OZ-CATALOG-002/2026121201/PUBLICATION.json) · [validation](releases/OZ-CATALOG-002/2026121201/validation.json). A seeded deployment can retain additional historical files.
+- OZ-CATALOG-002 publishes MAINSTREAM with 4,578 selectable Topics and ANYTHING with 515, in 18 locales. The disjoint union matches the 5,093 selectable IDs of MASTER. Use the explicit selectable inventory for web discovery.
+- OZ-CATALOG-003-E2 identifies the factory program and [twelve country candidates](catalogs/programs/OZ-CATALOG-003/reports/dashboard.json). The separate review build contains 36 global and 24 country payloads. Native, rights and final editorial reviews remain open. Only the two globals enter the production registry.
+- The catalog index compatibility note now distinguishes the web registry from the retained Agent endpoint. Only those four index metadata digests were refreshed in the regional preservation ledger. Every source payload, the Role-hint mapping and all earlier country records are unchanged by this update.
+- [OZ Agent v0.3.5](https://github.com/0pzhq/oz-agent/releases/tag/v0.3.5) retains the English MAINSTREAM-003 pin and OZ-052. The [operating skill](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/SKILL.md) documents its runtime limits.
+
+## OZ-EDITORIAL-003 · 12 December 2026
+
+The [authoring synchronization](https://github.com/0pzhq/oz-taxonomy/commit/5d5a35b8c67f25a22168b891739b190e83c64315) carried approved descriptions into the regional research and expansion sources. It preserved the existing global partition and country review status.
+
 ## OZ-EDITORIAL-002 — 11 December 2026
 
 This language-quality correction improves the wording of existing catalog descriptions in all 18 languages. Catalog membership, canonical IDs, names, hierarchy, classifications, Role hints, record order, locale coverage and eligibility are unchanged. Only the text of existing description fields changed.
@@ -26,7 +40,7 @@ This additive data release supplies optional `roleHints` for individual entries.
 
 `roleHints` contains 1–6 unique canonical Role IDs in order of fit. MASTER owns each decision; MAINSTREAM and every locale inherit the identical value by canonical ID. A missing field means no hint. All 18 Roles remain available. `STRUCTURE` and `CONTEXT` records have no hints.
 
-Existing record bytes, order, IDs, translations, `l1`, adult flags and eligibility metadata are preserved. Only a final `roleHints` member is inserted where assigned. The original source provenance remains `masterSha256 = 72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`; each enriched payload receives a new content hash and filename. The MAINSTREAM eligible-ID digest remains `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`.
+At the original enrichment step only the final `roleHints` member was inserted where assigned. Subsequent editorial releases corrected descriptions. The original source provenance remains `masterSha256 = 72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`; each enriched payload receives a new content hash and filename. The MAINSTREAM eligible-ID digest remains `c7e603042b4a13b75074dde84e62a51ad00e4d855fbff5cb59ecfba33b9518e6`.
 
 ### Artifacts and verification
 
@@ -40,7 +54,7 @@ The complete release lives under `releases/OZ-ROLE-HINTS-001/`. Use the current 
 
 ### Compatibility
 
-The existing [English runtime endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) and [runtime index](https://0pzhq.github.io/taxonomy/index.json) remain on MAINSTREAM-003. The current client and OZ Agent v0.3.3 retain their exact catalog pins. Publishing these new files does not change those consumers; adoption belongs to a compatible consumer release. The repository's current `mainstream.json` serves MAINSTREAM-004 for indexed data retrieval.
+The [English Agent endpoint](https://0pzhq.github.io/taxonomy/mainstream.json) and [runtime index](https://0pzhq.github.io/taxonomy/index.json) remain on MAINSTREAM-003. The current repository `mainstream.json` serves MAINSTREAM-004 for indexed retrieval. The web distribution projects both source catalogs through OZ-CATALOG-002. The original C1–C11 checks and 9 December HTTP checks are historical. Read the current indexes and the production validation above for the corrected files.
 
 ## OZ-MAINSTREAM-003 — retained baseline
 

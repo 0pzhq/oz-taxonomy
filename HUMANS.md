@@ -34,6 +34,12 @@ Explore the vocabulary in the [Opportunity Zone website](https://0pz.me/) or [we
 
 A private interest is not automatically permission to announce participation. Share only the details you intend to disclose; an introduction remains a voluntary decision.
 
+## Finding a Topic in the web app
+
+Try searching for chess. **Play Chess** describes an activity. Two other entries called Chess refer to board games and computer games. Check the path before choosing one. Someone looking for a patient teacher might choose Learning while a volunteer teacher chooses Expertise on the same Topic.
+
+The web app keeps MAINSTREAM and ANYTHING on the device. Search includes both by default unless you have switched one off. Those catalog choices apply across your Personas. Each Persona still has its own participation and disclosures. The separate AROUND YOU switch for adult Topics in ANYTHING starts off. Choosing a language or saving an interest does not send an introduction.
+
 ## What you can do, what you want, how you feel
 
 Someone who enjoys music might seek a teacher, offer expertise or look for collaborators. They might want to go down a rabbit hole or simply share a quiet evening. The Topic can remain the same while Roles, Intentions, Moods and Persona context change. Choose expressions voluntarily; a privately saved interest is not authorization to announce it.
@@ -42,7 +48,7 @@ Someone who enjoys music might seek a teacher, offer expertise or look for colla
 
 ## Language
 
-The current MAINSTREAM and MASTER catalogs each provide eighteen language editions. Their new Role hints express natural ways to participate in a Topic and remain identical across languages. Every Topic still allows all 18 Roles. See the [language downloads](README.md#download-by-language) for the catalog files. Choose the language you prefer without creating a separate discovery vocabulary: labels, search words and descriptions may vary, while the same canonical ID identifies the corresponding record. Existing applications keep their compatible catalog version until their own software release adopts the new data.
+The current MAINSTREAM and MASTER catalogs each provide eighteen language editions. Their optional Role hints express natural ways to participate in a Topic and remain identical across languages. Every Topic still allows all 18 Roles. See the [language downloads](README.md#download-by-language) for the catalog files. Choose the language you prefer without creating a separate discovery vocabulary: labels, search words and descriptions may vary, while the same canonical ID identifies the corresponding record. Existing applications keep their compatible catalog version until their own software release adopts the new data.
 
 ## What the taxonomy is not
 
