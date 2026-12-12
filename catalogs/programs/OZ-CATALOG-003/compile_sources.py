@@ -22,10 +22,10 @@ EDITION_PATH = HERE / 'edition.json'
 EDITION = json.loads(EDITION_PATH.read_text()) if EDITION_PATH.exists() else {}
 PUBLISHED = EDITION.get('publishedAt', '2026-12-10T18:00:00Z')
 COUNTRY_COPY = {
- 'KR':'한국의 오늘을 살아가는 관심사, 관계와 함께하는 경험을 발견해 보세요.',
+ 'KR':'오늘날 한국의 관심사와 관계, 함께하는 경험을 발견해 보세요.',
  'IL':'תחומי עניין, קשרים וחוויות משותפות בחיי היום־יום בישראל.',
- 'JP':'日本の今を生きる関心、つながり、共に楽しむ体験を見つけましょう。',
- 'IN':'भारत के आज के जीवन में रुचियाँ, रिश्ते और साथ अनुभव करने के अवसर खोजें।',
+ 'JP':'今の日本の関心事やつながり、共に楽しむ体験を見つけましょう。',
+ 'IN':'आज के भारत में रुचियाँ, रिश्ते और साझा अनुभव खोजें।',
  'DE':'Interessen, Beziehungen und gemeinsame Erlebnisse im heutigen Alltag in Deutschland.',
  'FR':'Des centres d’intérêt, des liens et des expériences à partager dans la France d’aujourd’hui.',
  'BR':'Interesses, relações e experiências para compartilhar na vida contemporânea do Brasil.',
