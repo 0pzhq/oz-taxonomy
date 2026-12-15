@@ -93,6 +93,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
     entries = {e["id"]: e for e in registry["catalogs"]}
     descriptions = parse((repo / "catalogs/governance/catalog-descriptions.json").read_bytes())
     sources = source_editions(repo)
+    blocked_ids = excluded_ids(repo)
     regional_sources = {parse(p.read_bytes())["catalogId"]: parse(p.read_bytes())
                         for p in (repo / "catalogs/sources").glob("*.json")}
     governance = parse((repo / "catalogs/governance/canonical-additions.json").read_bytes())
@@ -170,6 +171,10 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                 need(decoded is None or value == decoded, "Representations differ")
                 decoded = value
             payload = parse(decoded)
+            # Check every delivered edition, including supporting records, references,
+            # and regional candidates; never rely only on the selectable partition.
+            need(not any(key.encode("utf-8") in decoded for key in blocked_ids),
+                 f"Excluded canonical ID in {entry['id']}/{locale}")
             need(payload["version"] == "oz.navigator.v4.expanded-review" and payload["locale"] == locale,
                  "Payload schema/locale mismatch")
             rows = payload["items"]
@@ -274,7 +279,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                        "locale-parity", "registry-translations", "role-hint-parity", "source-field-preservation", "canonical-ancestry",
                        "navigation-indices", "selectable-identity", "global-partition", "release-pair",
                        "channel-eligibility", "regional-review-status", "publication-purpose",
-                       "dependency-graph", "delivered-publication-inventory"]}
+                       "dependency-graph", "excluded-canonical-ids", "delivered-publication-inventory"]}
 
 
 def main():
