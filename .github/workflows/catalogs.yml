@@ -38,6 +38,7 @@ jobs:
       - run: python tools/validate_catalogs.py dist/catalog-release --report dist/catalog-release/reports/validation.json
       - run: python tools/manufacture_catalogs.py --include-candidates --output-dir dist/catalog-review-candidate
       - run: python tools/validate_catalogs.py dist/catalog-review-candidate --allow-candidates --report dist/catalog-review-candidate/reports/validation.json
+      - run: python -m unittest discover -s tests -p test_catalog_exclusions.py -v
       - run: python -m unittest discover -s tests -p test_catalogs.py -v
         env:
           OZ_CATALOG_TEST_RELEASE: dist/catalog-release

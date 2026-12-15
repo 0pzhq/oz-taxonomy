@@ -45,8 +45,8 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["status"], "PASS")
         self.assertEqual(report["publicationKind"], "production")
         self.assertEqual(report["localizedPayloads"], 36)
-        self.assertEqual(report["partition"], {"master": 5093, "mainstream": 4578,
-                                              "anything": 515, "disjoint": True, "complete": True})
+        self.assertEqual(report["partition"], {"master": 5077, "mainstream": 4578,
+                                              "anything": 499, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
         self.assertFalse((self.release / "public/catalogs/countries/kr").exists())
 
@@ -146,8 +146,8 @@ class CatalogReleaseTests(unittest.TestCase):
         manifest = parse(resource(self.release / "public", entry["manifest"]["path"]).read_bytes())
         path = manifest["locales"]["en"]["representations"]["gzip"]["path"]
         payload = parse(gzip.decompress(resource(self.release / "public", path).read_bytes()))
-        self.assertEqual(len(payload["items"]), 638)
-        self.assertEqual(len(payload["selectableTopicIds"]), 515)
+        self.assertEqual(len(payload["items"]), 619)
+        self.assertEqual(len(payload["selectableTopicIds"]), 499)
         self.assertNotIn("oz:root", payload["selectableTopicIds"])
 
     def test_gzip_has_no_time_or_filename(self):
@@ -199,8 +199,8 @@ class CatalogReleaseTests(unittest.TestCase):
                 self.assertEqual(set(entry["localized"]), set(source["languages"]))
                 releases.add(entry["release"])
             else:
-                self.assertEqual(entry["release"], "OZ-CATALOG-002")
-                self.assertEqual(manifest["publishedAt"], "2026-12-10T00:00:00Z")
+                self.assertEqual(entry["release"], "OZ-CATALOG-002-R3")
+                self.assertEqual(manifest["publishedAt"], "2026-12-15T11:18:00Z")
         self.assertEqual(len(releases), 12)
 
 
