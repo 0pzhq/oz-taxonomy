@@ -1,0 +1,95 @@
+{
+  "schema": "oz.catalog.exclusions.v1",
+  "entries": [
+    {
+      "id": "oz:od:60110501002000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030100000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030101000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030102000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030103000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030105000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030106000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030106003000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030107000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030109000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030900000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030901000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030902000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030904000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030906000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030906003000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75030907000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    },
+    {
+      "id": "oz:od:75070401000000000",
+      "disposition": "EXCLUDED",
+      "reasonCode": "PEER_DISCOVERY_SAFETY"
+    }
+  ]
+}

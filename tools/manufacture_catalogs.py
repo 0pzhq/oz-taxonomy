@@ -16,6 +16,7 @@ import io
 import json
 from pathlib import Path
 from urllib.parse import urlparse
+from catalog_exclusions import governed_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = "en he ru ja zh-hans ko es pt-br hi de fr it pl uk nl el cs sv".split()
@@ -140,6 +141,9 @@ def read_sources(repo):
         require(left == right, f"MAINSTREAM changes canonical fields: {key}")
     require(digest(compact(sorted(approved))) == indexes["MAINSTREAM"]["eligibleIdsSha256"],
             "Approved MAINSTREAM eligibility inventory differs")
+    sources["MASTER"] = governed_sources(repo, sources["MASTER"], sources["MAINSTREAM"])
+    for data in sources["MASTER"].values():
+        validate_payload(data, explicit=False)
     return sources, indexes, manifest, digest(raw_manifest)
 
 

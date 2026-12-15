@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import urlparse
+from catalog_exclusions import governed_sources, excluded_ids
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = set("en he ru ja zh-hans ko es pt-br hi de fr it pl uk nl el cs sv".split())
@@ -66,6 +67,7 @@ def source_editions(repo):
             raw = (repo / path[len(prefix):]).read_bytes()
             need(sha(raw) == desc["sha256"] and len(raw) == desc["bytes"], "Source edition digest differs")
             result[name][locale] = parse(raw)
+    result["anything"] = governed_sources(repo, result["anything"], result["mainstream"])
     return result
 
 
