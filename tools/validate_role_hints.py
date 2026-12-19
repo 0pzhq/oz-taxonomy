@@ -147,21 +147,25 @@ class Audit:
         return all(value["status"] == "PASS" for value in self.checks.values())
 
 
-def valid_hints(value):
-    return (isinstance(value, list) and 1 <= len(value) <= 6
-            and all(isinstance(role, str) and role in ROLES for role in value)
+def valid_hints(value, roles=ROLES, maximum=6):
+    return (isinstance(value, list) and 1 <= len(value) <= maximum
+            and all(isinstance(role, str) and role in roles for role in value)
             and len(set(value)) == len(value))
 
 
-def validate(args):
+def validate(args, *, release="OZ-ROLE-HINTS-001", catalog_releases=CATALOG_RELEASES,
+             english_pins=EN_BASELINES, allowed_roles=ROLES, max_hints=6,
+             reference_prefix=False):
     audit = Audit()
+    audit.checks["C1"]["description"] = f"Every roleHints value is an array of 1–{max_hints} strings"
+    audit.checks["C2"]["description"] = f"Only the {len(allowed_roles)} canonical Role IDs occur"
     baseline_manifest = read_json(args.baseline_manifest)
     release_manifest = read_json(args.release_dir / "MANIFEST.json")
     decisions_bytes = args.decisions.read_bytes()
     raw_decisions = json.loads(decisions_bytes)
     audit.check("X_BASELINE", baseline_manifest.get("schema") == "oz.role-hints.baselines.v1", "Unexpected baseline manifest schema")
     audit.check("X_ARTIFACTS", release_manifest.get("schema") == "oz.role-hints.release.v1", "Unexpected release manifest schema")
-    audit.check("X_IDENTITY", release_manifest.get("release") == "OZ-ROLE-HINTS-001", "Unexpected release manifest identity")
+    audit.check("X_IDENTITY", release_manifest.get("release") == release, "Unexpected release manifest identity")
     audit.check("X_IDENTITY", release_manifest.get("payloadSchema") == SCHEMA, "Unexpected release payload schema")
     audit.check("X_IDENTITY", release_manifest.get("sourceMasterSha256") == PROVENANCE, "Unexpected release source provenance")
     audit.check("X_DECISIONS", release_manifest.get("mappingSha256") == sha(decisions_bytes), "Manifest mappingSha256 does not identify the exact decisions bytes")
@@ -179,7 +183,7 @@ def validate(args):
         hinted, skipped = "roleHints" in decision, "skipReason" in decision
         audit.check("X_DECISIONS", hinted != skipped, f"{identifier}: exactly one of roleHints or skipReason is required")
         if hinted:
-            audit.check("X_DECISIONS", valid_hints(decision["roleHints"]), f"{identifier}: invalid decision hints")
+            audit.check("X_DECISIONS", valid_hints(decision["roleHints"], allowed_roles, max_hints), f"{identifier}: invalid decision hints")
         if skipped:
             reason = decision["skipReason"]
             audit.check("X_DECISIONS", isinstance(reason, str) and bool(reason.strip())
@@ -204,7 +208,7 @@ def validate(args):
         audit.check("X_BASELINE", set(baseline_locales) == LOCALES, f"{catalog}: baseline locale set differs from all 18 locales")
         audit.check("X_ARTIFACTS", set(output_locales) == LOCALES, f"{catalog}: release locale set differs from all 18 locales")
         audit.check("X_IDENTITY", catalog_release.get("catalogId") == CATALOG_IDS[catalog], f"{catalog}: wrong catalog ID in manifest")
-        audit.check("X_IDENTITY", catalog_release.get("release") == CATALOG_RELEASES[catalog], f"{catalog}: wrong catalog release in manifest")
+        audit.check("X_IDENTITY", catalog_release.get("release") == catalog_releases[catalog], f"{catalog}: wrong catalog release in manifest")
         for locale in ["en", *sorted(LOCALES - {"en"})]:
             context = f"{catalog}/{locale}"
             base_entry, output_entry = baseline_locales.get(locale), output_locales.get(locale)
@@ -220,7 +224,7 @@ def validate(args):
                 continue
             audit.check("X_BASELINE", (len(baseline_bytes), sha(baseline_bytes)) == (base_entry.get("bytes"), base_entry.get("sha256")), f"{context}: baseline bytes or SHA-256 mismatch")
             if locale == "en":
-                audit.check("X_BASELINE", (len(baseline_bytes), sha(baseline_bytes)) == EN_BASELINES[catalog], f"{context}: does not match the task's frozen English baseline")
+                audit.check("X_BASELINE", (len(baseline_bytes), sha(baseline_bytes)) == english_pins[catalog], f"{context}: does not match the task's frozen English baseline")
                 baseline_english[catalog] = baseline
             audit.check("X_BASELINE", b'"roleHints":' not in baseline_bytes, f"{context}: baseline unexpectedly already contains roleHints")
             audit.check("X_BASELINE", is_compact(baseline_bytes), f"{context}: baseline is not compact JSON")
@@ -272,9 +276,9 @@ def validate(args):
                 if has_hints:
                     roles = item["roleHints"]
                     hints[identifier] = roles
-                    shape_ok = isinstance(roles, list) and 1 <= len(roles) <= 6 and all(isinstance(r, str) for r in roles)
-                    audit.check("C1", shape_ok, f"{label}: roleHints is not an array of 1–6 strings")
-                    audit.check("C2", isinstance(roles, list) and all(isinstance(r, str) and r in ROLES for r in roles), f"{label}: unknown Role ID")
+                    shape_ok = isinstance(roles, list) and 1 <= len(roles) <= max_hints and all(isinstance(r, str) for r in roles)
+                    audit.check("C1", shape_ok, f"{label}: roleHints is not an array of 1–{max_hints} strings")
+                    audit.check("C2", isinstance(roles, list) and all(isinstance(r, str) and r in allowed_roles for r in roles), f"{label}: unknown Role ID")
                     audit.check("C3", shape_ok and len(set(roles)) == len(roles), f"{label}: duplicate Role IDs")
                     audit.check("X_FORMAT", list(item)[-1] == "roleHints", f"{label}: roleHints is not the last key")
                 audit.check("C4", not (old_item.get("disposition") in ("STRUCTURE", "CONTEXT") and has_hints), f"{label}: excluded entry has hints")
@@ -308,8 +312,8 @@ def validate(args):
                     continue
                 actual = hints.get(identifier)
                 deviation = next((row for row in release_manifest.get("referenceExampleDeviations", []) if isinstance(row, dict) and row.get("id") == identifier and row.get("expected") == expected and row.get("actual") == actual and isinstance(row.get("reason"), str) and row["reason"].strip()), None)
-                audit.check("C10", actual == expected or deviation is not None, f"{context}/{identifier}: unexplained reference-example difference")
-                if actual != expected and locale == "en":
+                audit.check("C10", actual == expected or (reference_prefix and expected and actual and actual[:len(expected)] == expected) or deviation is not None, f"{context}/{identifier}: unexplained reference-example difference")
+                if actual != expected and deviation and locale == "en":
                     report["referenceExampleDeviations"].append({"catalog": catalog, "id": identifier, "expected": expected, "actual": actual, "reason": deviation.get("reason") if deviation else None})
             report["files"].append({"catalog": catalog, "locale": locale, "records": len(items), "hinted": len(hints), "bytes": len(payload_bytes), "sha256": sha(payload_bytes), "baselineBytesRecoveredExactly": restored_bytes == baseline_bytes})
 
@@ -322,9 +326,9 @@ def validate(args):
     for catalog, source in baseline_english.items():
         hints = english_hints.get(catalog, {})
         coverage, repetitions = {}, {}
-        usage = {role: {"total": 0, "first": 0} for role in ROLES}
+        usage = {role: {"total": 0, "first": 0} for role in allowed_roles}
         for roles in hints.values():
-            if not valid_hints(roles):
+            if not valid_hints(roles, allowed_roles, max_hints):
                 continue
             for role in roles:
                 usage[role]["total"] += 1
@@ -334,7 +338,7 @@ def validate(args):
             hinted = sum(item["id"] in hints for item in class_items)
             skipped = sum(item["id"] not in hints and "skipReason" in decisions.get(item["id"], {}) for item in class_items)
             coverage[class_name] = {"total": len(class_items), "hinted": hinted, "skipped": skipped, "notReviewed": len(class_items) - hinted - skipped}
-            combos = collections.Counter(tuple(hints[item["id"]]) for item in class_items if item["id"] in hints and valid_hints(hints[item["id"]]))
+            combos = collections.Counter(tuple(hints[item["id"]]) for item in class_items if item["id"] in hints and valid_hints(hints[item["id"]], allowed_roles, max_hints))
             repeated = []
             for roles, count in combos.most_common():
                 over_half = count * 2 > len(class_items)

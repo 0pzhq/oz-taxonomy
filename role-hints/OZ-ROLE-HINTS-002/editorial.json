@@ -1,0 +1,752 @@
+{
+  "preferences": {
+    "worksAndGenres": [
+      "Media and Entertainment > Movies > Movie Titles",
+      "Media and Entertainment > Movies > Movie Genres",
+      "Media and Entertainment > Television > TV Shows",
+      "Media and Entertainment > Music > Music Styles",
+      "Media and Entertainment > Music > Classical Music",
+      "Arts and Humanities > Literature > Genres",
+      "Computers and Internet > Computer and Online Games > Computer and Online Game Titles",
+      "Computers and Internet > Computer and Online Games > Genres",
+      "Media and Entertainment > Games and Humor > Board Games",
+      "Media and Entertainment > Games and Humor > Card Games",
+      "Media and Entertainment > Games and Humor > Video Games"
+    ],
+    "fandom": [
+      "Media and Entertainment > Music > Bands and Artists",
+      "Sports > Soccer > Leagues and Teams",
+      "Sports > American Football > NFL",
+      "Sports > Basketball > NBA",
+      "Sports > Baseball > Major Leagues",
+      "Sports > Hockey > NHL"
+    ],
+    "voluntaryPractices": [
+      "Arts and Humanities > Performing Arts > Dance",
+      "Recreation and Travel > Outdoors",
+      "Sports > Other Sports > Martial Arts",
+      "Sports > Other Sports > Cycling",
+      "Sports > Other Sports > Water Sports",
+      "Recreation and Travel > Crafts",
+      "Shopping and Lifestyle > Food and Drink > Cooking and Recipes",
+      "Shopping and Lifestyle > Food and Drink > Beverages",
+      "Nature & Outdoors > Outdoor Activities",
+      "Food & Drink > Cooking & Food",
+      "Food & Drink > Dining & Drinks"
+    ]
+  },
+  "transactions": [
+    "Business > Services",
+    "Business > Finance and Investing > Financial Services",
+    "Shopping and Lifestyle > Office Equipment",
+    "Shopping and Lifestyle > More Shopping",
+    "Shopping and Lifestyle > Fashion > Accessories",
+    "Shopping and Lifestyle > Fashion > Clothing",
+    "Shopping and Lifestyle > Arts and Entertainment",
+    "Health > Services and Equipment",
+    "Buy, Sell & Share > Find & Exchange Things",
+    "Buy, Sell & Share > Goods & Creative Items"
+  ],
+  "practicalSupport": [
+    "Help & Services > Practical & Local Help",
+    "Help & Services > Professional Help",
+    "Making & Repair > Fix & Restore",
+    "Family & Care > Caregiving & Support",
+    "Business > Services > Accounting",
+    "Business > Services > Consulting",
+    "Business > Services > Marketing"
+  ],
+  "knowledge": [
+    "Computers and Internet > Programming",
+    "Computers and Internet > Software",
+    "Computers and Internet > Hardware",
+    "Computers and Internet > Communications and Networking",
+    "Science and Education > Exact Sciences",
+    "Science and Education > Earth Sciences",
+    "Science and Education > Biological Sciences",
+    "Science and Education > Engineering",
+    "Arts and Humanities > Language and Linguistics",
+    "Business > Finance and Investing"
+  ],
+  "explicit": {
+    "oz:od:30090201000000000": {
+      "exclude": [
+        "offering"
+      ],
+      "reason": "Emergency or institutional care is not a personal offer."
+    },
+    "oz:od:30090303002000000": {
+      "exclude": [
+        "offering"
+      ],
+      "reason": "Emergency or institutional care is not a personal offer."
+    },
+    "oz:od:30090300000000000": {
+      "exclude": [
+        "offering"
+      ],
+      "reason": "Emergency or institutional care is not a personal offer."
+    },
+    "oz:od:20010403000000000": {
+      "exclude": [
+        "expertise"
+      ],
+      "reason": "This entry concerns a directory, profession or umbrella rather than a concrete taste or exchange."
+    },
+    "oz:od:50070501001000000": {
+      "exclude": [
+        "disliking"
+      ],
+      "reason": "This entry concerns a directory, profession or umbrella rather than a concrete taste or exchange."
+    },
+    "oz:od:50070510006000000": {
+      "exclude": [
+        "enjoying",
+        "disliking"
+      ],
+      "reason": "This entry concerns a directory, profession or umbrella rather than a concrete taste or exchange."
+    },
+    "oz:od:40070204000000000": {
+      "exclude": [
+        "enjoying",
+        "disliking"
+      ],
+      "reason": "This entry concerns a directory, profession or umbrella rather than a concrete taste or exchange."
+    },
+    "oz:od:50070500000000000": {
+      "exclude": [
+        "disliking"
+      ],
+      "reason": "This entry concerns a directory, profession or umbrella rather than a concrete taste or exchange."
+    },
+    "oz:activity:move-a-sofa": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:find-a-lost-item": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:lend-a-hand": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:translate-a-conversation": {
+      "add": [
+        "offering",
+        "answers"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:get-help-with-paperwork": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:get-a-document-translated": {
+      "add": [
+        "offering",
+        "answers"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:accompany-an-appointment": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:help-with-a-daily-routine": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:reunite-a-lost-pet": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:shadow-someone-at-work": {
+      "add": [
+        "offering",
+        "answers"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:find-a-finance-mentor": {
+      "add": [
+        "offering",
+        "answers"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:build-a-3d-printed-part": {
+      "add": [
+        "offering",
+        "offer-help",
+        "answers"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it. Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:repair-a-car": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:repair-a-broken-appliance": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:bring-a-broken-thing": {
+      "add": [
+        "offering"
+      ],
+      "reason": "A concrete service or resource can be provided to the person seeking it."
+    },
+    "oz:activity:cook-for-a-recovering-neighbor": {
+      "add": [
+        "looking-for"
+      ],
+      "reason": "A recipient can seek this concrete service, opportunity or support."
+    },
+    "oz:activity:host-a-blind-tasting": {
+      "add": [
+        "looking-for"
+      ],
+      "reason": "A recipient can seek this concrete service, opportunity or support."
+    },
+    "oz:activity:play-a-tiny-living-room-concert": {
+      "add": [
+        "looking-for"
+      ],
+      "reason": "A recipient can seek this concrete service, opportunity or support."
+    },
+    "oz:activity:host-a-wellbeing-workshop": {
+      "add": [
+        "looking-for"
+      ],
+      "reason": "A recipient can seek this concrete service, opportunity or support."
+    },
+    "oz:activity:adopt-an-animal": {
+      "add": [
+        "offer-help",
+        "expertise"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:design-a-tiny-space": {
+      "add": [
+        "offer-help",
+        "answers"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:refresh-a-balcony": {
+      "add": [
+        "offer-help",
+        "answers"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:plan-a-kitchen": {
+      "add": [
+        "offer-help",
+        "answers"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:make-a-room-cozy": {
+      "add": [
+        "offer-help"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution."
+    },
+    "oz:activity:start-a-balcony-garden": {
+      "add": [
+        "offer-help",
+        "answers"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:learn-to-read-a-new-script": {
+      "add": [
+        "offer-help"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution."
+    },
+    "oz:activity:build-a-sleep-routine": {
+      "add": [
+        "offer-help"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution."
+    },
+    "oz:activity:practice-asking-a-doctor-questions": {
+      "add": [
+        "offer-help"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution."
+    },
+    "oz:activity:compare-accessible-services": {
+      "add": [
+        "offer-help"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution."
+    },
+    "oz:activity:make-a-website": {
+      "add": [
+        "offer-help",
+        "answers"
+      ],
+      "reason": "Practical assistance or mentorship is a natural reciprocal contribution. Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:start-a-toy-library": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:build-a-citizen-science-project": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:build-a-community-noticeboard": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:plant-a-community-garden": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:organize-a-fundraiser": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:teach-me-your-favorite-tool": {
+      "add": [
+        "seek-help"
+      ],
+      "reason": "There is a concrete task where a participant would naturally ask for assistance."
+    },
+    "oz:activity:hire-a-photographer": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:hire-a-local-guide": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:teach-a-dog-a-trick": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:rehearse-an-interview": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:rewrite-a-cv": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:practice-negotiating-a-job-offer": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:make-a-budget-together": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:practice-negotiating-a-bill": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:brew-coffee-together": {
+      "add": [
+        "answers",
+        "enjoying"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here. Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:make-mocktails": {
+      "add": [
+        "answers",
+        "enjoying"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here. Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:learn-a-dance": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:try-pottery": {
+      "add": [
+        "answers",
+        "enjoying"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here. Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:learn-a-magic-trick": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:fold-origami": {
+      "add": [
+        "answers",
+        "enjoying"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here. Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:try-a-new-sport": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:practice-a-sport-skill": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:photograph-wildlife": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:go-kayaking": {
+      "add": [
+        "answers",
+        "enjoying"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here. Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:build-an-app-together": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:fix-a-bug-together": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:pair-program-an-hour": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:automate-a-boring-task": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:build-a-home-lab": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:build-a-robot": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:set-up-a-smart-home": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:revive-an-old-computer": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:make-a-piece-of-furniture": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:sew-something-wearable": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:make-jewelry": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:mend-a-favorite-garment": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:restore-old-furniture": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:sharpen-tools-together": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:swap-languages": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:practice-a-conversation": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:make-something-more-accessible": {
+      "add": [
+        "answers"
+      ],
+      "reason": "Concrete technique, process or decision questions are natural here."
+    },
+    "oz:activity:try-before-buying": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:find-a-vintage-piece": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:stay-with-a-host": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:swap-homes": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:try-van-life": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:try-a-new-gadget": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:solve-a-neighborhood-problem": {
+      "add": [
+        "expertise"
+      ],
+      "reason": "Practical experience in the exact activity can directly answer questions."
+    },
+    "oz:activity:go-dancing": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:jam-together": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:sing-a-duet": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:try-open-mic-night": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:photograph-each-other": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:play-chess": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:join-a-tabletop-campaign": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:play-a-co-op-game": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:solve-an-escape-room": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:play-twenty-questions": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:join-a-gaming-party": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:build-a-model": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:go-treasure-hunting": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:play-pickup-basketball": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:go-bowling": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:go-for-a-slow-run": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:hike-a-new-trail": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:swim-in-open-water": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:explore-a-cave": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:spend-a-night-under-the-stars": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:ride-a-night-train": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:go-island-hopping": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:activity:take-a-local-food-walk": {
+      "add": [
+        "enjoying"
+      ],
+      "reason": "Ongoing enjoyment of this named leisure activity is itself a reason to join."
+    },
+    "oz:od:75070302000000000": {
+      "add": [
+        "disliking"
+      ],
+      "reason": "A concrete practice or experienced nuisance can motivate opting out or expressing aversion."
+    }
+  }
+}

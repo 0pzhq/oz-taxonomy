@@ -1,0 +1,194 @@
+{
+  "editorial": {
+    "originalPairAsymmetries": 3715,
+    "eligibleTopics": 5276,
+    "uniqueTopicsChanged": 793,
+    "recommendationsAdded": 1049,
+    "priorSkipsPreserved": 15,
+    "maximumHints": 8
+  },
+  "MASTER": {
+    "before": {
+      "roleCounts": {
+        "answers": 2107,
+        "collaborating": 723,
+        "companionship": 1078,
+        "connecting": 2269,
+        "creating": 1030,
+        "debating": 858,
+        "disliking": 0,
+        "enjoying": 0,
+        "experiences": 2644,
+        "expertise": 3020,
+        "exploring": 1393,
+        "expressing": 1006,
+        "learning": 2433,
+        "looking-for": 1387,
+        "networking": 299,
+        "offer-help": 657,
+        "offering": 747,
+        "opinions": 1869,
+        "organizing": 470,
+        "seek-help": 1129
+      },
+      "pairs": {
+        "looking-for/offering": {
+          "demandOnly": 680,
+          "supplyOnly": 40,
+          "shared": 707,
+          "union": 1427
+        },
+        "seek-help/offer-help": {
+          "demandOnly": 661,
+          "supplyOnly": 189,
+          "shared": 468,
+          "union": 1318
+        },
+        "answers/expertise": {
+          "demandOnly": 616,
+          "supplyOnly": 1529,
+          "shared": 1491,
+          "union": 3636
+        }
+      },
+      "bothPreferences": 0
+    },
+    "after": {
+      "roleCounts": {
+        "answers": 2211,
+        "collaborating": 723,
+        "companionship": 1078,
+        "connecting": 2269,
+        "creating": 1030,
+        "debating": 858,
+        "disliking": 239,
+        "enjoying": 637,
+        "experiences": 2644,
+        "expertise": 3028,
+        "exploring": 1393,
+        "expressing": 1006,
+        "learning": 2433,
+        "looking-for": 1392,
+        "networking": 299,
+        "offer-help": 686,
+        "offering": 765,
+        "opinions": 1869,
+        "organizing": 470,
+        "seek-help": 1138
+      },
+      "pairs": {
+        "looking-for/offering": {
+          "demandOnly": 662,
+          "supplyOnly": 35,
+          "shared": 730,
+          "union": 1427
+        },
+        "seek-help/offer-help": {
+          "demandOnly": 632,
+          "supplyOnly": 180,
+          "shared": 506,
+          "union": 1318
+        },
+        "answers/expertise": {
+          "demandOnly": 608,
+          "supplyOnly": 1425,
+          "shared": 1603,
+          "union": 3636
+        }
+      },
+      "bothPreferences": 238
+    }
+  },
+  "MAINSTREAM": {
+    "before": {
+      "roleCounts": {
+        "answers": 1918,
+        "collaborating": 705,
+        "companionship": 941,
+        "connecting": 2068,
+        "creating": 982,
+        "debating": 730,
+        "disliking": 0,
+        "enjoying": 0,
+        "experiences": 2231,
+        "expertise": 2882,
+        "exploring": 1238,
+        "expressing": 730,
+        "learning": 2333,
+        "looking-for": 1282,
+        "networking": 294,
+        "offer-help": 545,
+        "offering": 708,
+        "opinions": 1611,
+        "organizing": 438,
+        "seek-help": 976
+      },
+      "pairs": {
+        "looking-for/offering": {
+          "demandOnly": 612,
+          "supplyOnly": 38,
+          "shared": 670,
+          "union": 1320
+        },
+        "seek-help/offer-help": {
+          "demandOnly": 602,
+          "supplyOnly": 171,
+          "shared": 374,
+          "union": 1147
+        },
+        "answers/expertise": {
+          "demandOnly": 504,
+          "supplyOnly": 1468,
+          "shared": 1414,
+          "union": 3386
+        }
+      },
+      "bothPreferences": 0
+    },
+    "after": {
+      "roleCounts": {
+        "answers": 2022,
+        "collaborating": 705,
+        "companionship": 941,
+        "connecting": 2068,
+        "creating": 982,
+        "debating": 730,
+        "disliking": 228,
+        "enjoying": 624,
+        "experiences": 2231,
+        "expertise": 2890,
+        "exploring": 1238,
+        "expressing": 730,
+        "learning": 2333,
+        "looking-for": 1287,
+        "networking": 294,
+        "offer-help": 574,
+        "offering": 726,
+        "opinions": 1611,
+        "organizing": 438,
+        "seek-help": 985
+      },
+      "pairs": {
+        "looking-for/offering": {
+          "demandOnly": 594,
+          "supplyOnly": 33,
+          "shared": 693,
+          "union": 1320
+        },
+        "seek-help/offer-help": {
+          "demandOnly": 573,
+          "supplyOnly": 162,
+          "shared": 412,
+          "union": 1147
+        },
+        "answers/expertise": {
+          "demandOnly": 496,
+          "supplyOnly": 1364,
+          "shared": 1526,
+          "union": 3386
+        }
+      },
+      "bothPreferences": 227
+    }
+  }
+}

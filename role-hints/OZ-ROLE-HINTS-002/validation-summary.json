@@ -1,0 +1,667 @@
+{
+  "schema": "oz.catalog.role-hints.validation.v1",
+  "status": "PASS",
+  "files": [
+    {
+      "catalog": "MASTER",
+      "locale": "en",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5414232,
+      "sha256": "652c51207574ee4c81facb186c586da59efe6df3f480e3cb55ff5534e9263ee8",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "cs",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6701498,
+      "sha256": "02dd5948c786058271d828400d052ddb93cb03539c895263025e97546c4d51c7",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "de",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6700028,
+      "sha256": "6e66b075a3e003955e08c5cc7cd738fa028cd87a87bbfe9cb08fd135f6e9e9ba",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "el",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 8197103,
+      "sha256": "87000d4b249f4625a3e3e84dd319b57819b9feccf4f104dc5ad29981f59868d5",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "es",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5542406,
+      "sha256": "d56718a9b61783963750030733fb90ba267796e3dce4a3f42904733eaea5eaf7",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "fr",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6779314,
+      "sha256": "69e9ca48fe77ce29219a7748b2dab8ad4ddc870ef3bd7d9e50baa420f53dde64",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "he",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5913543,
+      "sha256": "ecc2ac99850c95fdc9010ddff026e0a38dc9ddab4ceed8e6a99d61bde56bbc1b",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "hi",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6803244,
+      "sha256": "f682d13268fdaf46724991c76a6b2a5997d772b1c4a1468347bebee10df776a5",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "it",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6698217,
+      "sha256": "692516e9006c665ccb1ea40ce443e3be56f28bc831d7a948500e4a8cec40fe14",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ja",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 7560080,
+      "sha256": "7e9411bbbb7890ce2c9d87b275018855a8e1e63aee2dfa8c6c50dec306c3eb41",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ko",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5482362,
+      "sha256": "1125ebfefcc09fe65860b081b48de80e3479f8281c97406ec17d622aef9dd2fe",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "nl",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6698530,
+      "sha256": "b5e4a07c4dd44c6f92d71cba9b9cf022821487429cfd0a82818467592424e879",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pl",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6733780,
+      "sha256": "796c0599bfdac6f8eaeeb32ca505d8523000301c96c5d89e011f5f5c2915a550",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5558362,
+      "sha256": "14222214d7242a01b32e100676388726eb2f7b0f0e5dde4a552333a1963e7f2a",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ru",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 8578048,
+      "sha256": "6946e2c47c50f91bab82c460eeb889709d2600097606c0aa1927692132af39fa",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "sv",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 6561747,
+      "sha256": "e85a0e81be71c494583256acb9ca3f90c49b8aebc30b7c495da9a17cc4138757",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "uk",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 7936166,
+      "sha256": "010342e4b40e538f36541da89b0791043262fbc3c8d50fd1bb37afdabd179f58",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "records": 8224,
+      "hinted": 5261,
+      "bytes": 5341746,
+      "sha256": "b2204367cd5bc725e81597ce82567e3cc464bd777d0d0c7c1f862cf8b8fa7e17",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 4986112,
+      "sha256": "c27bd8a332d3040f1ef5a35f44e3c70490bc9abb006086540c562602dc85d355",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6171974,
+      "sha256": "60aecb472a68ce3effbb0edff8920e3c2956c16346c3b038a26afe0ff7c45fb1",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6163455,
+      "sha256": "c8a65c5976ede96c5ea394ce3d985dee6cf6d8d6f82ee4a585428e98e6e06f9a",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 7523052,
+      "sha256": "cc1a35a089fa399f82eb6b6dcc68c8d2b7bd3d689708b9c459254ab8c0fb4db0",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 5104073,
+      "sha256": "29a7a387b840add299907c57c3c4ad01e827b38ed8e75d0e83879fa65f892a0e",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6241274,
+      "sha256": "adbfbb65c1e3ad37971ade54f05e59f6e546149b4706389b920f9a98b77e6024",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 5440327,
+      "sha256": "51b4b7286091002b7d48d0ba563a2b5695c32e572f3e6fd9adcdfc6cf802cb90",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6242453,
+      "sha256": "7aaae1281956d03d9f6bbfd262bafa0e16299116f6e024f3ece52d5aeab4f9fc",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6167150,
+      "sha256": "434b865b49f704a11192528d6c31c6da3b6ab0f73730e77fbfc073e03edd4b29",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6977727,
+      "sha256": "e2a0628c069d580671a62642b1c51113ca93e2150e842c76a0c2ce52e21d3afb",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 5049214,
+      "sha256": "c0765e8051122fd85c693ac9611f23872e1b35bf82229bed829fd3a877190b20",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6164604,
+      "sha256": "5b843fcbe86e1aa1c83a7ec139bb109ee10eeb940e2b762da29813d192faeab1",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6198440,
+      "sha256": "acce8552738c307277f631be2cd2cfe4a6fdcb0144011f229988236ed1f60995",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 5116501,
+      "sha256": "ba545a45f07076bee77986426c82e40d479b2eaf736fdd7e884da59302f4fc4c",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 7890593,
+      "sha256": "eab826eed1e26a89a104971841553a223fe549ed284f68cf1dfab9eabbbe61d1",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 6042159,
+      "sha256": "75f07235c2f094075e312816422b76353fd2b0b8151c0601211aea1f4d900fb7",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 7289643,
+      "sha256": "43da2a567da5f878bcadd1570a2d2ae67c2d853867dccca7af6a80773c312057",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "records": 7625,
+      "hinted": 4730,
+      "bytes": 4922785,
+      "sha256": "06a7eb61540a9033befc600da1c78456f18f802cc0e9d0899ba1d0fcefb3f972",
+      "baselineBytesRecoveredExactly": true
+    }
+  ],
+  "coverage": {
+    "MASTER": {
+      "BROWSE": {
+        "total": 4791,
+        "hinted": 4776,
+        "skipped": 15,
+        "notReviewed": 0
+      },
+      "ACTIVITY_WITHOUT_DISPOSITION": {
+        "total": 375,
+        "hinted": 375,
+        "skipped": 0,
+        "notReviewed": 0
+      },
+      "REFERENCE_OR_SPECIALIST_REFERENCE": {
+        "total": 110,
+        "hinted": 110,
+        "skipped": 0,
+        "notReviewed": 0
+      },
+      "STRUCTURE_OR_CONTEXT": {
+        "total": 2948,
+        "hinted": 0,
+        "skipped": 0,
+        "notReviewed": 2948
+      }
+    },
+    "MAINSTREAM": {
+      "BROWSE": {
+        "total": 4301,
+        "hinted": 4288,
+        "skipped": 13,
+        "notReviewed": 0
+      },
+      "ACTIVITY_WITHOUT_DISPOSITION": {
+        "total": 333,
+        "hinted": 333,
+        "skipped": 0,
+        "notReviewed": 0
+      },
+      "REFERENCE_OR_SPECIALIST_REFERENCE": {
+        "total": 109,
+        "hinted": 109,
+        "skipped": 0,
+        "notReviewed": 0
+      },
+      "STRUCTURE_OR_CONTEXT": {
+        "total": 2882,
+        "hinted": 0,
+        "skipped": 0,
+        "notReviewed": 2882
+      }
+    }
+  },
+  "roleUsage": {
+    "MASTER": {
+      "looking-for": {
+        "total": 1392,
+        "first": 747
+      },
+      "seek-help": {
+        "total": 1138,
+        "first": 115
+      },
+      "answers": {
+        "total": 2211,
+        "first": 232
+      },
+      "offering": {
+        "total": 765,
+        "first": 12
+      },
+      "offer-help": {
+        "total": 686,
+        "first": 35
+      },
+      "expertise": {
+        "total": 3028,
+        "first": 117
+      },
+      "expressing": {
+        "total": 1006,
+        "first": 170
+      },
+      "opinions": {
+        "total": 1869,
+        "first": 856
+      },
+      "experiences": {
+        "total": 2644,
+        "first": 769
+      },
+      "exploring": {
+        "total": 1393,
+        "first": 424
+      },
+      "learning": {
+        "total": 2433,
+        "first": 761
+      },
+      "debating": {
+        "total": 858,
+        "first": 80
+      },
+      "connecting": {
+        "total": 2269,
+        "first": 162
+      },
+      "companionship": {
+        "total": 1078,
+        "first": 190
+      },
+      "networking": {
+        "total": 299,
+        "first": 29
+      },
+      "creating": {
+        "total": 1030,
+        "first": 407
+      },
+      "collaborating": {
+        "total": 723,
+        "first": 36
+      },
+      "organizing": {
+        "total": 470,
+        "first": 119
+      },
+      "enjoying": {
+        "total": 637,
+        "first": 0
+      },
+      "disliking": {
+        "total": 239,
+        "first": 0
+      }
+    },
+    "MAINSTREAM": {
+      "looking-for": {
+        "total": 1287,
+        "first": 681
+      },
+      "seek-help": {
+        "total": 985,
+        "first": 100
+      },
+      "answers": {
+        "total": 2022,
+        "first": 217
+      },
+      "offering": {
+        "total": 726,
+        "first": 12
+      },
+      "offer-help": {
+        "total": 574,
+        "first": 31
+      },
+      "expertise": {
+        "total": 2890,
+        "first": 114
+      },
+      "expressing": {
+        "total": 730,
+        "first": 118
+      },
+      "opinions": {
+        "total": 1611,
+        "first": 822
+      },
+      "experiences": {
+        "total": 2231,
+        "first": 559
+      },
+      "exploring": {
+        "total": 1238,
+        "first": 400
+      },
+      "learning": {
+        "total": 2333,
+        "first": 730
+      },
+      "debating": {
+        "total": 730,
+        "first": 74
+      },
+      "connecting": {
+        "total": 2068,
+        "first": 142
+      },
+      "companionship": {
+        "total": 941,
+        "first": 168
+      },
+      "networking": {
+        "total": 294,
+        "first": 28
+      },
+      "creating": {
+        "total": 982,
+        "first": 386
+      },
+      "collaborating": {
+        "total": 705,
+        "first": 36
+      },
+      "organizing": {
+        "total": 438,
+        "first": 112
+      },
+      "enjoying": {
+        "total": 624,
+        "first": 0
+      },
+      "disliking": {
+        "total": 228,
+        "first": 0
+      }
+    }
+  },
+  "referenceExampleDeviations": [],
+  "decisionCount": 5276,
+  "checks": {
+    "C1": {
+      "description": "Every roleHints value is an array of 1\u20138 strings",
+      "tested": 179838,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C2": {
+      "description": "Only the 20 canonical Role IDs occur",
+      "tested": 179838,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C3": {
+      "description": "Hint arrays have no duplicate Roles",
+      "tested": 179838,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C4": {
+      "description": "STRUCTURE and CONTEXT records have no hints",
+      "tested": 285282,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C5": {
+      "description": "Every required entry has hints or an explicit skip reason",
+      "tested": 176400,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C6": {
+      "description": "Original records, order and exact source bytes are preserved",
+      "tested": 285426,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C7": {
+      "description": "The complete l1 navigation block is unchanged",
+      "tested": 36,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C8": {
+      "description": "MAINSTREAM inherits MASTER hints, including order and absence",
+      "tested": 137269,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C9": {
+      "description": "All locale editions have identical hints for identical IDs",
+      "tested": 36,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C10": {
+      "description": "All reference examples are present and match or have documented deviations",
+      "tested": 1008,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "C11": {
+      "description": "Any list shared by more than half a class is reported and explained",
+      "tested": 8,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "X_BASELINE": {
+      "description": "All 36 baseline files match their identities and frozen English pins",
+      "tested": 117,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "X_ARTIFACTS": {
+      "description": "Payload and gzip files match manifest bytes, hashes and file names",
+      "tested": 257,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "X_FORMAT": {
+      "description": "Hints are the last record key and the payload remains compact JSON",
+      "tested": 179874,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "X_IDENTITY": {
+      "description": "Schema, provenance, top-level metadata, ID sets and locale order are preserved",
+      "tested": 313,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    },
+    "X_DECISIONS": {
+      "description": "All 5,276 eligible entries have exactly one valid authoritative decision",
+      "tested": 381791,
+      "failures": 0,
+      "errors": [],
+      "status": "PASS"
+    }
+  },
+  "errorCount": 0
+}

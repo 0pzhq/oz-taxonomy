@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "topics": 5077,
+  "changedTopics": 785,
+  "adultFlagBit": 6,
+  "mainstreamFlagBit": 7,
+  "roleBits": {
+    "looking-for": 0,
+    "seek-help": 1,
+    "answers": 2,
+    "offering": 3,
+    "offer-help": 4,
+    "expertise": 5,
+    "expressing": 8,
+    "opinions": 9,
+    "experiences": 10,
+    "exploring": 11,
+    "learning": 12,
+    "debating": 13,
+    "connecting": 14,
+    "companionship": 15,
+    "networking": 16,
+    "creating": 17,
+    "collaborating": 18,
+    "organizing": 19,
+    "enjoying": 20,
+    "disliking": 21
+  }
+}
