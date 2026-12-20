@@ -165,7 +165,7 @@ Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the v
 
 ### Existing runtime compatibility
 
-The [web registry](https://0pz.me/catalogs/catalogs.json) distributes OZ-CATALOG-002. OZ Agent v0.3.5 still verifies English MAINSTREAM-003 using the [legacy runtime index](https://0pzhq.github.io/taxonomy/index.json) and [English endpoint](https://0pzhq.github.io/taxonomy/mainstream.json). You can search MAINSTREAM-004 in a preferred language, then verify the chosen ID in the installed Agent. Keep its configured URL and digest intact.
+The [web registry](https://0pz.me/catalogs/catalogs.json) distributes OZ-CATALOG-002. OZ Agent v0.3.5 still verifies English MAINSTREAM-003. You can search MAINSTREAM-004 in a preferred language, then verify the chosen ID in the installed Agent. Keep its configured URL and digest intact.
 
 ## A shared discovery layer for humans and AI agents.
 
@@ -173,11 +173,11 @@ The taxonomy lets software reason about the same concepts that people explore in
 
 | Repository | Authority |
 | :--- | :--- |
-| [OZ Knowledge](https://github.com/0pzhq/0pzhq.github.io) | Product meaning, human possibilities, public discovery documentation |
+| [OZ Knowledge](https://0pz.me/llms.txt) | Product meaning, human possibilities, public discovery documentation |
 | **OZ Taxonomy** | Shared canonical vocabulary, locale index, graph and integrity |
 | [OZ Agent](https://github.com/0pzhq/oz-agent) | Advisory skill, runtime, API and operational compatibility |
 
-[Unified OZ knowledge](https://0pzhq.github.io/llms.txt) · [OZ Taxonomy machine entrance](llms.txt) · [OZ Agent machine entrance](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt) · [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json)
+[Unified OZ knowledge](https://0pz.me/llms.txt) · [OZ Taxonomy machine entrance](llms.txt) · [OZ Agent machine entrance](https://raw.githubusercontent.com/0pzhq/oz-agent/v0.3.5/llms.txt) · [Skills discovery index](https://0pz.me/.well-known/agent-skills/index.json)
 
 ## Scope, release integrity and reuse
 
