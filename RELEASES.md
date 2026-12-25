@@ -2,6 +2,12 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2026122501 · 25 December 2026
+
+[OZ-TAXONOMY-LANGUAGE-001](releases/OZ-TAXONOMY-LANGUAGE-001/MANIFEST.json) updates all 18 language editions of MAINSTREAM and MASTER. The [Client bundle](releases/OZ-TAXONOMY-LANGUAGE-001-CLIENT/MANIFEST.json) keeps its separate Role hints. OZ Agent v0.3.5 retains English MAINSTREAM-003.
+
+The [OZ-CATALOG-002-R4 registry](releases/OZ-CATALOG-002/2026122501/catalogs.json) contains 4,578 selectable MAINSTREAM Topics and 499 ANYTHING Topics after the existing safety exclusions. See the [production receipt](releases/OZ-CATALOG-002/2026122501/PUBLICATION.json) and [validation](releases/OZ-CATALOG-002/2026122501/validation.json). Check the [live registry](https://0pz.me/catalogs/catalogs.json) for deployment status.
+
 ## Catalog registry generation 2026121201 · 12 December 2026
 
 The production build includes both global catalogs with their names and descriptions in all 18 locales. Generation `2026121101` observed on the public site on 12 December had the current manifests and only English registry display metadata. The new generation allows cached clients to distinguish the corrected registry. All 36 global locale payloads and both immutable manifests are unchanged. The [live registry](https://0pz.me/catalogs/catalogs.json) determines which generation is served.

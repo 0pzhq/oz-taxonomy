@@ -10,7 +10,7 @@ OZ Taxonomy is a vocabulary of human interests, activities, subjects, needs and 
 
 ## Structure
 
-MAINSTREAM-004 contains 7,625 canonical records. MASTER-ROLES-001 contains the full 8,224-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
+MAINSTREAM-004-L1 contains 7,625 canonical records. MASTER-ROLES-001-L1 contains the full 8,224-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
 
 | Entrance | Groups |
 | --- | ---: |
@@ -40,7 +40,7 @@ The graph is richer than a flat list of keywords: it retains ancestry, paths, al
 
 ## Which records can I choose?
 
-A source catalog preserves the graph. Web discovery provides a separate list of selectable IDs. MAINSTREAM includes 4,578 selectable Topics. ANYTHING adds 515, giving the same 5,093 selectable IDs as MASTER. Supporting rows may occur in both catalogs. A keyword locates possible records. A breadcrumb describes their path. Only the exact canonical ID identifies the Topic.
+A source catalog preserves the graph. Web discovery provides a separate list of selectable IDs. MAINSTREAM includes 4,578 selectable Topics. ANYTHING adds 499, giving the same 5,077 selectable IDs as MASTER after [safety exclusions](catalogs/governance/excluded-topic-ids.json). Supporting rows may occur in both catalogs. A keyword locates possible records. A breadcrumb describes their path. Only the exact canonical ID identifies the Topic.
 
 For the web, check `selectableTopicIds` in the appropriate verified locale and apply channel eligibility. For an installed Agent, use the [operating guide](AGENTS.md) and its own catalog. See the [publication contract](catalogs/CONTRACT.md) for the two global catalogs and the [regional review program](catalogs/programs/OZ-CATALOG-003/README.md) for separately versioned candidates.
 

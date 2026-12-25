@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "publicationKind": "production",
+  "catalogs": {
+    "MAINSTREAM": {
+      "id": "oz.catalog.navigator.mainstream",
+      "selectableCount": 4578,
+      "localeCount": 18,
+      "recordCount": 7625,
+      "manifestSha256": "dff9893cf2642b891e5fce7d66a72bce419719ca73ff5ac186214ccab6d3702a"
+    },
+    "ANYTHING": {
+      "id": "oz.catalog.global.anything",
+      "selectableCount": 499,
+      "localeCount": 18,
+      "recordCount": 619,
+      "manifestSha256": "d6e14e888ab6bc1d5b2a058a8c82248b087d8eeee22cc011507bb2fad7b9dd5d"
+    }
+  },
+  "localizedPayloads": 36,
+  "partition": {
+    "master": 5077,
+    "mainstream": 4578,
+    "anything": 499,
+    "disjoint": true,
+    "complete": true
+  },
+  "publicFiles": 43,
+  "publicBytes": 12070986,
+  "checks": [
+    "registry-schema",
+    "manifest-schema",
+    "same-origin-paths",
+    "unique-catalog-ids",
+    "manifest-integrity",
+    "wire-integrity",
+    "decoded-integrity",
+    "bounded-decompression",
+    "locale-parity",
+    "registry-translations",
+    "role-hint-parity",
+    "source-field-preservation",
+    "canonical-ancestry",
+    "navigation-indices",
+    "selectable-identity",
+    "global-partition",
+    "release-pair",
+    "channel-eligibility",
+    "regional-review-status",
+    "publication-purpose",
+    "dependency-graph",
+    "excluded-canonical-ids",
+    "delivered-publication-inventory"
+  ]
+}

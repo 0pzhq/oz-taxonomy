@@ -195,12 +195,15 @@ class CatalogReleaseTests(unittest.TestCase):
             if entry["type"] == "regional":
                 source = sources[entry["id"]]
                 self.assertEqual(entry["release"], source["release"])
+                self.assertEqual(manifest["source"]["taxonomyRevision"], source["masterBaseline"]["commit"])
                 self.assertEqual(manifest["publishedAt"], source["publishedAt"])
                 self.assertEqual(set(entry["localized"]), set(source["languages"]))
                 releases.add(entry["release"])
             else:
-                self.assertEqual(entry["release"], "OZ-CATALOG-002-R3")
-                self.assertEqual(manifest["publishedAt"], "2026-12-15T11:18:00Z")
+                self.assertEqual(entry["release"], "OZ-CATALOG-002-R4")
+                self.assertEqual(manifest["source"]["taxonomyRevision"], self.config["globalSourceRevision"])
+                self.assertEqual(entry, next(e for e in self.registry["catalogs"] if e["id"] == entry["id"]))
+                self.assertEqual(manifest["publishedAt"], "2026-12-25T01:25:00Z")
         self.assertEqual(len(releases), 12)
 
 

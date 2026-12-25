@@ -4,7 +4,7 @@ The [authoritative Opportunity Zone knowledge index](https://0pz.me/llms.txt) co
 
 The [Agent Skills Index](https://0pz.me/.well-known/agent-skills/index.json) and its [GitHub Pages mirror](https://0pzhq.github.io/.well-known/agent-skills/index.json) advertise the existing `opportunity-zone` advisory reasoning skill and `oz-client` operational skill. Select the advisory or authorized operational path before retrieval; verify the selected archive's SHA-256 and load its supporting references. Discovery does not install software, grant authority or provide a hosted service. The source skills and compatibility contracts remain owned by `oz-agent`.
 
-This repository owns the [MAINSTREAM-004 index](index.json), [MASTER-ROLES-001 index](master-index.json), their Role hints and the [catalog factory](catalogs/README.md). The [web registry](https://0pz.me/catalogs/catalogs.json) and the Agent’s [retained runtime distribution](https://0pzhq.github.io/taxonomy/index.json) serve different consumers. Use the installed release’s instructions if a skills index lags behind it.
+This repository owns the [MAINSTREAM-004-L1 index](index.json), [MASTER-ROLES-001-L1 index](master-index.json), their Role hints and the [catalog factory](catalogs/README.md). The [web registry](https://0pz.me/catalogs/catalogs.json) and the Agent’s [retained runtime distribution](https://0pzhq.github.io/taxonomy/index.json) serve different consumers. Use the installed release’s instructions if a skills index lags behind it.
 
 **A reason to meet. A reason to connect.** Not another profile: a reason. OZ Taxonomy supplies the shared subject and activity vocabulary behind human discovery, not a classification of people. The public expression families are [YOU CAN: Roles](https://0pz.me/roles/) (18), [YOU WANT: Intentions](https://0pz.me/intentions/) (24), and [YOU FEEL: Moods](https://0pz.me/moods/) (24). These are separate voluntary choices; they do not create or modify canonical Topic IDs. The [Visual Atlas](https://0pz.me/visual/en/) illustrates practical possibilities, never live network observations.
 
@@ -19,7 +19,7 @@ For this repository's machine-readable entrance, read [llms.txt](llms.txt) and [
 | Act through OZ Agent | Re-resolve the encoded canonical ID in its verified English MAINSTREAM-003 catalog. It has no ANYTHING or regional catalog switch. |
 | Check a regional edition | Consult the [E2 dashboard](catalogs/programs/OZ-CATALOG-003/reports/dashboard.json). All twelve country editions remain review candidates. A file on a host is insufficient evidence of release. |
 
-OZ-CATALOG-002 supplies 4,578 MAINSTREAM and 515 ANYTHING selectable Topics in 18 languages. The 5,093 IDs form the selectable MASTER inventory. Context and structural rows may be shared. The web client keeps both globals installed for the device, shares catalog choices across Personas and respects search preferences. Its separate AROUND YOU switch for unsolicited adult ANYTHING results starts off. Catalog selection leaves Persona identity and existing participation separate. Store, extension and Agent channels remain MAINSTREAM-only.
+OZ-CATALOG-002-R4 supplies 4,578 MAINSTREAM and 499 ANYTHING selectable Topics in 18 languages. The 5,077 IDs form the selectable MASTER inventory after safety exclusions. Context and structural rows may be shared. The web client keeps both globals installed for the device, shares catalog choices across Personas and respects search preferences. Its separate AROUND YOU switch for unsolicited adult ANYTHING results starts off. Catalog selection leaves Persona identity and existing participation separate. Store, extension and Agent channels remain MAINSTREAM-only.
 
 ## Choose the appropriate mode
 
@@ -50,7 +50,7 @@ The optional `items[].roleHints` field contains 1–6 unique canonical Role IDs,
 
 MASTER owns the semantic decision for each canonical ID. MAINSTREAM copies that exact ordered list, and every language carries the same values. Names can repeat in different paths, so resolve the specific ID before using its hints. Do not translate Role IDs or derive permissions from their presence or absence.
 
-The [classification decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json) include hints and explained skips. The [release manifest](releases/OZ-ROLE-HINTS-001/MANIFEST.json) identifies every edition and its source, and the [independent validation report](releases/OZ-ROLE-HINTS-001/reports/validation.json) records C1–C11. See [DATA.md](DATA.md) for field details and reproducible manufacturing.
+The [classification decisions](role-hints/OZ-ROLE-HINTS-001/decisions.json) include hints and explained skips. The [release manifest](releases/OZ-TAXONOMY-LANGUAGE-001/MANIFEST.json) identifies every edition and its source, and the [independent validation report](releases/OZ-TAXONOMY-LANGUAGE-001/reports/validation.json) records C1–C11. See [DATA.md](DATA.md) for field details and reproducible manufacturing.
 
 The payload schema remains `oz.navigator.v4.expanded-review`. `masterSha256` retains the original source-master identity; each enriched JSON has its own new content digest. The current files include editorial description corrections. IDs, navigation, ordering and eligibility are preserved.
 

@@ -5,11 +5,11 @@ The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectab
 | Catalog | Selectable Topics | Retained records | Languages |
 | --- | ---: | ---: | ---: |
 | MAINSTREAM | 4,578 | 7,625 | 18 |
-| ANYTHING | 515 | 638 | 18 |
+| ANYTHING | 499 | 619 | 18 |
 
-The global pair partitions the 5,093 selectable Topics in the pinned MASTER source. Record counts include retained structure and supporting references. The original KOREA candidate’s 24 Topics, including its 12 governed regional identities, are preserved. OZ-CATALOG-003 expands regional evidence and shared governance without changing either global catalog. Exact country counts, reuse, new identities and unresolved review items are recorded in [the program dashboard](programs/OZ-CATALOG-003/reports/dashboard.json).
+The global pair partitions the 5,077 selectable Topics in MASTER after applying the [safety exclusions](governance/excluded-topic-ids.json). Record counts include retained structure and supporting references. The original KOREA candidate’s 24 Topics, including its 12 governed regional identities, are preserved. OZ-CATALOG-003 expands regional evidence and shared governance without changing either global catalog. Exact country counts, reuse, new identities and unresolved review items are recorded in [the program dashboard](programs/OZ-CATALOG-003/reports/dashboard.json).
 
-The [release configuration](release.json) names the build program separately from the global release. [Generation 2026121201](../releases/OZ-CATALOG-002/2026121201/catalogs.json) supplies both sets of [registry descriptions](governance/catalog-descriptions.json). Compare the served [registry](https://0pz.me/catalogs/catalogs.json) and both immutable manifest hashes before reporting a deployment. A working locale download does not establish that the menu description is localized.
+The [release configuration](release.json) names the build program separately from the global release `OZ-CATALOG-002-R4`. [Generation 2026122501](../releases/OZ-CATALOG-002/2026122501/catalogs.json) supplies both sets of [registry descriptions](governance/catalog-descriptions.json). Compare the served [registry](https://0pz.me/catalogs/catalogs.json) and both immutable manifest hashes before reporting a deployment. A working locale download does not establish that the menu description is localized.
 
 ## Reproduce and qualify
 

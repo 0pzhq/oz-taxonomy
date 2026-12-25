@@ -85,8 +85,13 @@ def main():
             check(digest({k:v for k,v in row.items() if k != 'sourceIds'}) == old['protectedSha256'],
                   f'Changed regional canonical meaning {cid}')
             check(set(old['sourceIds']) <= set(row['sourceIds']), f'Removed canonical provenance {cid}')
+    # The top-level indexes advance with each global release. Their original,
+    # byte-identical copies belong to the immutable source used by edition 1.
+    pinned = root/'releases/OZ-ROLE-HINTS-001'
+    indexes = {'index.json': pinned/'mainstream/index.json',
+               'master-index.json': pinned/'master/index.json'}
     for rel, sha in baseline['globalInputs'].items():
-        path = root/rel
+        path = indexes.get(rel, root/rel)
         check(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest() == sha,
               f'Changed pinned global input {rel}')
     report = {'schema':'oz.catalog003.previous-edition-check.v1',

@@ -91,12 +91,20 @@ def canonical_fields(item):
     return {k: item[k] for k in keys if k in item}
 
 
-def read_sources(repo):
-    indexes = {name: strict_json((repo / file).read_bytes())
-               for name, file in (("MASTER", "master-index.json"), ("MAINSTREAM", "index.json"))}
+def read_sources(repo, pinned_release=None):
+    if pinned_release is not None:
+        require(pinned_release and Path(pinned_release).name == pinned_release and pinned_release != "..",
+                "Invalid regional source release")
+    indexes = {}
+    for name, file in (("MASTER", "master-index.json"), ("MAINSTREAM", "index.json")):
+        path = repo / "releases" / pinned_release / name.lower() / "index.json" if pinned_release else repo / file
+        indexes[name] = strict_json(path.read_bytes())
     require(indexes["MASTER"]["releaseManifest"] == indexes["MAINSTREAM"]["releaseManifest"],
             "MASTER and MAINSTREAM must use the same approved source release")
     manifest_path = local_url(repo, indexes["MASTER"]["releaseManifest"])
+    if pinned_release:
+        require(manifest_path == repo / "releases" / pinned_release / "MANIFEST.json",
+                "Regional source indexes must reference the pinned release")
     raw_manifest = manifest_path.read_bytes()
     manifest = strict_json(raw_manifest)
     require(manifest.get("schema") == "oz.role-hints.release.v1", "Unsupported source release")
@@ -303,14 +311,14 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
                 "trust": {"mode": "same-origin-https", "description": "Registry authority uses the approved HTTPS origin; immutable manifest and payload bytes are SHA-256 verified."},
                 "catalogs": []}
     reports = {"schema": "oz.catalog.manufacturing-report.v1", "release": config["release"],
-               "sourceCommit": config["sourceRevision"], "sourceManifestSha256": manifest_digest,
+               "sourceCommit": config.get("globalSourceRevision", config["sourceRevision"]), "sourceManifestSha256": manifest_digest,
                "sourceRelease": source_manifest["release"], "selectablePredicate": "disposition not in STRUCTURE/CONTEXT and retiredEditorial is not true",
                "catalogs": {}, "languages": LOCALES, "publicationKind": publication_kind,
                "heldRegionalCatalogs": [],
                "partition": {"master": len(master_selected), "mainstream": len(mainstream_selected),
                              "anything": len(anything_selected), "intersection": 0,
                              "unionEqualsMaster": True},
-               "translationReview": "Existing qualified editions preserved; no new global translation or native review claimed."}
+               "translationReview": config.get("translationReview", "Existing qualified editions preserved; no new global translation or native review claimed.")}
     for name, kind, selected in (("MAINSTREAM", "mainstream", mainstream_selected),
                                  ("ANYTHING", "anything", anything_selected)):
         src_catalog = "MAINSTREAM" if kind == "mainstream" else "MASTER"
@@ -318,7 +326,7 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
                     for locale in LOCALES}
         source = {"revision": source_manifest["catalogs"][src_catalog]["release"],
                   "sha256": source_manifest["catalogs"][src_catalog]["locales"]["en"]["fullSha256"],
-                  "taxonomyRevision": config["sourceRevision"],
+                  "taxonomyRevision": config.get("globalSourceRevision", config["sourceRevision"]),
                   "provenance": indexes[src_catalog]["releaseManifest"]}
         global_config = {**config,
                          "release": config.get("globalRelease", config["release"]),
@@ -340,6 +348,23 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
                                      "localeCount": len(editions)}
     if include_regions:
         from manufacture_regions import manufacture_regions
+        # Independently qualified regional editions retain their original labels and
+        # ancestors when global catalog language changes. Validate the full pinned
+        # source (including the current exclusion ledger) before using it.
+        pins = set()
+        for path in (repo / "catalogs/sources").glob("*.json"):
+            source = strict_json(path.read_bytes())
+            if include_candidates or source["releaseStatus"] == "RELEASE_QUALIFIED":
+                pin = source["masterBaseline"]
+                pins.add((pin["release"], pin["masterSha256"]))
+        require(len(pins) <= 1, "Regional catalogs require a common MASTER baseline")
+        if pins:
+            release, master_hash = pins.pop()
+            if release != source_manifest["release"]:
+                del sources
+                sources, _, source_manifest, _ = read_sources(repo, release)
+            require((source_manifest["release"], source_manifest["sourceMasterSha256"]) == (release, master_hash),
+                    "Regional MASTER baseline mismatch")
         for entry, report in manufacture_regions(repo, output, config, sources["MASTER"], include_candidates):
             if entry is None:
                 reports["heldRegionalCatalogs"].append(report)

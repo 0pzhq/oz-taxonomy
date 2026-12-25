@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Materialize the 002 candidate against the currently indexed 001 catalog bytes."""
+"""Materialize the 002 candidate against the immutable 001 catalog bytes."""
 
 import argparse
 from pathlib import Path
@@ -37,8 +37,8 @@ def editions(output, baseline_dir, previous, decisions):
                 'payloadSchema': PAYLOAD_SCHEMA, 'sourceMasterSha256': SOURCE_MASTER_SHA256,
                 'mappingSha256': sha256((OUTPUT / 'decisions.json').read_bytes()), 'catalogs': {}}
     pins = {}
-    for catalog, name in (('MASTER', 'master-index.json'), ('MAINSTREAM', 'index.json')):
-        index = read(ROOT / name)
+    for catalog in ('MASTER', 'MAINSTREAM'):
+        index = read(ROOT / 'releases/OZ-ROLE-HINTS-001' / catalog.lower() / 'index.json')
         require(index['distributionRevision'] == 'OZ-ROLE-HINTS-001', 'Candidate build requires 001 indexes')
         directory = catalog.lower()
         published = {}
@@ -88,8 +88,8 @@ def write_indexes(output, manifest, report, raw_base):
               'catalogs': {}, 'manifestUrl': raw_base + 'MANIFEST.json',
               'mappingSha256': manifest['mappingSha256'],
               'validationUrl': raw_base + 'reports/validation.json'}
-    for catalog, previous_index in (('MASTER', 'master-index.json'), ('MAINSTREAM', 'index.json')):
-        index = read(ROOT / previous_index)
+    for catalog in ('MASTER', 'MAINSTREAM'):
+        index = read(ROOT / 'releases/OZ-ROLE-HINTS-001' / catalog.lower() / 'index.json')
         directory = catalog.lower()
         index.update(release=RELEASES[catalog], distributionRevision=RELEASE, status='CANDIDATE',
                      releaseManifest=nested_base + 'MANIFEST.json',
