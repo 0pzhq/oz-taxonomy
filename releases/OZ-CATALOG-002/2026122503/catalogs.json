@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "registryId": "oz.catalogs.public",
+  "generation": 2026122503,
+  "publishedAt": "2026-12-25T07:43:00Z",
+  "trust": {
+    "mode": "same-origin-https",
+    "description": "Registry authority uses the approved HTTPS origin; immutable manifest and payload bytes are SHA-256 verified."
+  },
+  "catalogs": [
+    {
+      "id": "oz.catalog.navigator.mainstream",
+      "displayName": "MAINSTREAM",
+      "localized": {
+        "en": {
+          "name": "MAINSTREAM",
+          "description": "Everyday interests and activities, from meeting for coffee to learning a language."
+        },
+        "he": {
+          "name": "MAINSTREAM",
+          "description": "נושאים ופעילויות שמחברים בין אנשים ברחבי העולם."
+        },
+        "ru": {
+          "name": "MAINSTREAM",
+          "description": "Популярные темы и занятия, которые объединяют людей по всему миру."
+        },
+        "ja": {
+          "name": "MAINSTREAM",
+          "description": "世界中で親しまれている趣味や活動、暮らしの話題が集まっています。"
+        },
+        "zh-hans": {
+          "name": "MAINSTREAM",
+          "description": "世界各地的人都感兴趣的日常话题和活动。"
+        },
+        "ko": {
+          "name": "MAINSTREAM",
+          "description": "세계 곳곳에서 사람들이 즐기는 취미와 활동, 일상 속 이야기를 모았어요."
+        },
+        "es": {
+          "name": "MAINSTREAM",
+          "description": "Intereses y actividades que la gente comparte en todo el mundo."
+        },
+        "pt-br": {
+          "name": "MAINSTREAM",
+          "description": "Interesses e atividades que pessoas do mundo todo têm em comum."
+        },
+        "hi": {
+          "name": "MAINSTREAM",
+          "description": "दुनिया भर में लोगों की पसंद के शौक, गतिविधियाँ और रोज़मर्रा के विषय।"
+        },
+        "de": {
+          "name": "MAINSTREAM",
+          "description": "Interessen und Aktivitäten, die Menschen weltweit verbinden."
+        },
+        "fr": {
+          "name": "MAINSTREAM",
+          "description": "Des centres d’intérêt et des activités qu’on partage partout dans le monde."
+        },
+        "it": {
+          "name": "MAINSTREAM",
+          "description": "Interessi e attività che accomunano persone di tutto il mondo."
+        },
+        "pl": {
+          "name": "MAINSTREAM",
+          "description": "Popularne tematy i zajęcia, które łączą ludzi na całym świecie."
+        },
+        "uk": {
+          "name": "MAINSTREAM",
+          "description": "Популярні теми й заняття, що об’єднують людей у всьому світі."
+        },
+        "nl": {
+          "name": "MAINSTREAM",
+          "description": "Interesses en activiteiten die mensen over de hele wereld delen."
+        },
+        "el": {
+          "name": "MAINSTREAM",
+          "description": "Δημοφιλή θέματα και δραστηριότητες που φέρνουν κοντά ανθρώπους από όλο τον κόσμο."
+        },
+        "cs": {
+          "name": "MAINSTREAM",
+          "description": "Oblíbená témata a aktivity, které spojují lidi po celém světě."
+        },
+        "sv": {
+          "name": "MAINSTREAM",
+          "description": "Intressen och aktiviteter som förenar människor världen över."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "mainstream",
+      "defaultEnabled": true,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002-R6",
+      "manifest": {
+        "path": "/catalogs/global/mainstream/releases/OZ-CATALOG-002-R6/manifest.67d8cdb55062d9f21d90ef078d695e0d8606d1a32e65c6f73543e25fd4cc7c95.json",
+        "sha256": "67d8cdb55062d9f21d90ef078d695e0d8606d1a32e65c6f73543e25fd4cc7c95",
+        "bytes": 10329,
+        "currentPath": "/catalogs/global/mainstream/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.mainstream.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    },
+    {
+      "id": "oz.catalog.global.anything",
+      "displayName": "ANYTHING",
+      "localized": {
+        "en": {
+          "name": "ANYTHING",
+          "description": "More topics to explore, including adult interests."
+        },
+        "he": {
+          "name": "ANYTHING",
+          "description": "עוד נושאים שאפשר לגלות, כולל תכנים למבוגרים."
+        },
+        "ru": {
+          "name": "ANYTHING",
+          "description": "Ещё больше тем, в том числе для взрослых."
+        },
+        "ja": {
+          "name": "ANYTHING",
+          "description": "大人向けの話題を含め、さらに幅広いテーマを探せます。"
+        },
+        "zh-hans": {
+          "name": "ANYTHING",
+          "description": "探索更多话题，包括成人话题。"
+        },
+        "ko": {
+          "name": "ANYTHING",
+          "description": "성인용 주제를 비롯해 더 다양한 이야깃거리를 찾아보세요."
+        },
+        "es": {
+          "name": "ANYTHING",
+          "description": "Más temas por descubrir, incluidos los de contenido para adultos."
+        },
+        "pt-br": {
+          "name": "ANYTHING",
+          "description": "Mais assuntos para explorar, inclusive temas para adultos."
+        },
+        "hi": {
+          "name": "ANYTHING",
+          "description": "यहाँ और भी विषय मिलेंगे, जिनमें वयस्कों के लिए भी कुछ विषय हैं।"
+        },
+        "de": {
+          "name": "ANYTHING",
+          "description": "Hier findest du weitere Themen, auch für Erwachsene."
+        },
+        "fr": {
+          "name": "ANYTHING",
+          "description": "Encore plus de sujets à découvrir, dont certains sont réservés aux adultes."
+        },
+        "it": {
+          "name": "ANYTHING",
+          "description": "Altri argomenti da scoprire, compresi quelli per adulti."
+        },
+        "pl": {
+          "name": "ANYTHING",
+          "description": "Więcej tematów do odkrycia, w tym treści dla dorosłych."
+        },
+        "uk": {
+          "name": "ANYTHING",
+          "description": "Ще більше тем, зокрема й для дорослих."
+        },
+        "nl": {
+          "name": "ANYTHING",
+          "description": "Ontdek meer onderwerpen, ook voor volwassenen."
+        },
+        "el": {
+          "name": "ANYTHING",
+          "description": "Ανακάλυψε περισσότερα θέματα, ανάμεσά τους και θέματα για ενήλικες."
+        },
+        "cs": {
+          "name": "ANYTHING",
+          "description": "Další témata k objevování, včetně těch pro dospělé."
+        },
+        "sv": {
+          "name": "ANYTHING",
+          "description": "Här hittar du fler ämnen, även sådana som riktar sig till vuxna."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "anything",
+      "defaultEnabled": false,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en",
+        "he",
+        "ru",
+        "ja",
+        "zh-hans",
+        "ko",
+        "es",
+        "pt-br",
+        "hi",
+        "de",
+        "fr",
+        "it",
+        "pl",
+        "uk",
+        "nl",
+        "el",
+        "cs",
+        "sv"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "OZ-CATALOG-002-R6",
+      "manifest": {
+        "path": "/catalogs/global/anything/releases/OZ-CATALOG-002-R6/manifest.2d609779944c8576c20a1cb3aeac3b3f7d33c668443ebc6f7f8954a9ee4bea63.json",
+        "sha256": "2d609779944c8576c20a1cb3aeac3b3f7d33c668443ebc6f7f8954a9ee4bea63",
+        "bytes": 10267,
+        "currentPath": "/catalogs/global/anything/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.anything.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    }
+  ]
+}

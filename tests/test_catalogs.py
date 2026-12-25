@@ -40,6 +40,39 @@ class CatalogReleaseTests(unittest.TestCase):
         shutil.copyfile(self.release / "PUBLICATION.json", root / "PUBLICATION.json")
         return root
 
+    def test_navigation_visuals(self):
+        import base64
+        decisions = parse((ROOT / "catalogs/navigation-visuals.json").read_bytes())
+        self.assertEqual(len(decisions), 425)
+        images = {key: "data:image/webp;base64," + base64.b64encode(
+            (ROOT / choice["avatar"][1:]).read_bytes()).decode("ascii")
+            for key, choice in decisions.items() if "avatar" in choice}
+        self.assertEqual(len(set(images.values())), 17)
+        public = self.release / "public"
+        for entry in self.registry["catalogs"]:
+            if entry["scope"] != "global":
+                continue
+            manifest = parse(resource(public, entry["manifest"]["path"]).read_bytes())
+            reference = None
+            for desc in manifest["locales"].values():
+                path = desc["representations"]["gzip"]["path"]
+                payload = parse(gzip.decompress(resource(public, path).read_bytes()))
+                areas = payload["l1"]
+                self.assertEqual({area["id"] for area in areas}, set(images))
+                groups = [g for a in areas for g in a["groups"]]
+                branches = [b for g in groups for b in g["branches"]]
+                current = []
+                for node in areas + groups + branches:
+                    key = node["id"]
+                    self.assertEqual(node["symbol"], decisions[key]["symbol"])
+                    self.assertEqual(node.get("avatar"), images.get(key))
+                    current.append(key)
+                self.assertEqual(len(current), len(set(current)))
+                if reference is None:
+                    reference = current
+                self.assertEqual(reference, current)
+                self.assertFalse(any("symbol" in row or "avatar" in row for row in payload["items"]))
+
     def test_independent_full_acceptance(self):
         report = inspect_publication(self.release, ROOT)
         self.assertEqual(report["status"], "PASS")
@@ -200,10 +233,10 @@ class CatalogReleaseTests(unittest.TestCase):
                 self.assertEqual(set(entry["localized"]), set(source["languages"]))
                 releases.add(entry["release"])
             else:
-                self.assertEqual(entry["release"], "OZ-CATALOG-002-R5")
+                self.assertEqual(entry["release"], self.config["globalRelease"])
                 self.assertEqual(manifest["source"]["taxonomyRevision"], self.config["globalSourceRevision"])
                 self.assertEqual(entry, next(e for e in self.registry["catalogs"] if e["id"] == entry["id"]))
-                self.assertEqual(manifest["publishedAt"], "2026-12-25T04:00:00Z")
+                self.assertEqual(manifest["publishedAt"], self.config["globalPublishedAt"])
         self.assertEqual(len(releases), 12)
 
 

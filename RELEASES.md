@@ -2,6 +2,10 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2026122503 · 25 December 2026
+
+[Navigation visuals](releases/OZ-TAXONOMY-VISUALS-001/MANIFEST.json) and the [Client editions](releases/OZ-TAXONOMY-VISUALS-001-CLIENT/MANIFEST.json) share 425 symbols and 17 embedded WebP avatars across all 18 languages. Removing these fields recovers each prior edition byte for byte. [OZ-CATALOG-002-R6](releases/OZ-CATALOG-002/2026122503/catalogs.json) retains the existing eligibility rules, role hints and selectable inventory.
+
 ## Catalog registry generation 2026122502 · 25 December 2026
 
 [OZ-TAXONOMY-LANGUAGE-002](releases/OZ-TAXONOMY-LANGUAGE-002/MANIFEST.json) revises names, descriptions, navigation and search vocabulary across 18 languages. The [Client editions](releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/MANIFEST.json) use the same text with the existing Client Role hints. The Agent remains pinned to English MAINSTREAM-003.
