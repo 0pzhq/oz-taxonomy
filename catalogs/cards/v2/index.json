@@ -1,0 +1,1637 @@
+{
+  "version": 2,
+  "cards": {
+    "l2:people-relationships:connections-friendship": {
+      "avatar": "/assets/oz-cards/v2/b001-avatar.webp",
+      "background": "/assets/oz-cards/v2/b001.webp"
+    },
+    "l2:people-relationships:adult-relationships-intimacy": {
+      "avatar": "/assets/oz-cards/v2/b002-avatar.webp",
+      "background": "/assets/oz-cards/v2/b002.webp"
+    },
+    "l2:people-relationships:human-interaction-emotions": {
+      "avatar": "/assets/oz-cards/v2/b003-avatar.webp",
+      "background": "/assets/oz-cards/v2/b003.webp"
+    },
+    "l2:help-services:practical-local-help": {
+      "avatar": "/assets/oz-cards/v2/b004-avatar.webp",
+      "background": "/assets/oz-cards/v2/b004.webp"
+    },
+    "l2:help-services:professional-help": {
+      "avatar": "/assets/oz-cards/v2/b005-avatar.webp",
+      "background": "/assets/oz-cards/v2/b005.webp"
+    },
+    "l2:help-services:adult-services": {
+      "avatar": "/assets/oz-cards/v2/b006-avatar.webp",
+      "background": "/assets/oz-cards/v2/b006.webp"
+    },
+    "l2:family-care:parenting-children": {
+      "avatar": "/assets/oz-cards/v2/b007-avatar.webp",
+      "background": "/assets/oz-cards/v2/b007.webp"
+    },
+    "l2:family-care:caregiving-support": {
+      "avatar": "/assets/oz-cards/v2/b008-avatar.webp",
+      "background": "/assets/oz-cards/v2/b008.webp"
+    },
+    "l2:family-care:family-life-pets": {
+      "avatar": "/assets/oz-cards/v2/b009-avatar.webp",
+      "background": "/assets/oz-cards/v2/b009.webp"
+    },
+    "l2:home-living:home-spaces-design": {
+      "avatar": "/assets/oz-cards/v2/b010-avatar.webp",
+      "background": "/assets/oz-cards/v2/b010.webp"
+    },
+    "l2:home-living:garden-daily-living": {
+      "avatar": "/assets/oz-cards/v2/b011-avatar.webp",
+      "background": "/assets/oz-cards/v2/b011.webp"
+    },
+    "l2:work-money:careers-work-life": {
+      "avatar": "/assets/oz-cards/v2/b012-avatar.webp",
+      "background": "/assets/oz-cards/v2/b012.webp"
+    },
+    "l2:work-money:business-enterprise": {
+      "avatar": "/assets/oz-cards/v2/b013-avatar.webp",
+      "background": "/assets/oz-cards/v2/b013.webp"
+    },
+    "l2:work-money:money-finance": {
+      "avatar": "/assets/oz-cards/v2/b014-avatar.webp",
+      "background": "/assets/oz-cards/v2/b014.webp"
+    },
+    "l2:buy-sell-share:find-exchange-things": {
+      "avatar": "/assets/oz-cards/v2/b015-avatar.webp",
+      "background": "/assets/oz-cards/v2/b015.webp"
+    },
+    "l2:buy-sell-share:goods-creative-items": {
+      "avatar": "/assets/oz-cards/v2/b016-avatar.webp",
+      "background": "/assets/oz-cards/v2/b016.webp"
+    },
+    "l2:travel-places:trips-destinations": {
+      "avatar": "/assets/oz-cards/v2/b017-avatar.webp",
+      "background": "/assets/oz-cards/v2/b017.webp"
+    },
+    "l2:travel-places:stay-explore": {
+      "avatar": "/assets/oz-cards/v2/b018-avatar.webp",
+      "background": "/assets/oz-cards/v2/b018.webp"
+    },
+    "l2:travel-places:ways-to-travel": {
+      "avatar": "/assets/oz-cards/v2/b019-avatar.webp",
+      "background": "/assets/oz-cards/v2/b019.webp"
+    },
+    "l2:food-drink:cooking-food": {
+      "avatar": "/assets/oz-cards/v2/b020-avatar.webp",
+      "background": "/assets/oz-cards/v2/b020.webp"
+    },
+    "l2:food-drink:dining-drinks": {
+      "avatar": "/assets/oz-cards/v2/b021-avatar.webp",
+      "background": "/assets/oz-cards/v2/b021.webp"
+    },
+    "l2:arts-culture:music-performance": {
+      "avatar": "/assets/oz-cards/v2/b022-avatar.webp",
+      "background": "/assets/oz-cards/v2/b022.webp"
+    },
+    "l2:arts-culture:film-books-stories": {
+      "avatar": "/assets/oz-cards/v2/b023-avatar.webp",
+      "background": "/assets/oz-cards/v2/b023.webp"
+    },
+    "l2:arts-culture:visual-arts-making": {
+      "avatar": "/assets/oz-cards/v2/b024-avatar.webp",
+      "background": "/assets/oz-cards/v2/b024.webp"
+    },
+    "l2:arts-culture:adult-media-expression": {
+      "avatar": "/assets/oz-cards/v2/b025-avatar.webp",
+      "background": "/assets/oz-cards/v2/b025.webp"
+    },
+    "l2:games-hobbies:games-play": {
+      "avatar": "/assets/oz-cards/v2/b026-avatar.webp",
+      "background": "/assets/oz-cards/v2/b026.webp"
+    },
+    "l2:games-hobbies:hobbies-collecting": {
+      "avatar": "/assets/oz-cards/v2/b027-avatar.webp",
+      "background": "/assets/oz-cards/v2/b027.webp"
+    },
+    "l2:sports-fitness:sports-teams": {
+      "avatar": "/assets/oz-cards/v2/b028-avatar.webp",
+      "background": "/assets/oz-cards/v2/b028.webp"
+    },
+    "l2:sports-fitness:training-competition": {
+      "avatar": "/assets/oz-cards/v2/b029-avatar.webp",
+      "background": "/assets/oz-cards/v2/b029.webp"
+    },
+    "l2:nature-outdoors:nature-wildlife": {
+      "avatar": "/assets/oz-cards/v2/b030-avatar.webp",
+      "background": "/assets/oz-cards/v2/b030.webp"
+    },
+    "l2:nature-outdoors:outdoor-activities": {
+      "avatar": "/assets/oz-cards/v2/b031-avatar.webp",
+      "background": "/assets/oz-cards/v2/b031.webp"
+    },
+    "l2:technology:software-internet": {
+      "avatar": "/assets/oz-cards/v2/b032-avatar.webp",
+      "background": "/assets/oz-cards/v2/b032.webp"
+    },
+    "l2:technology:devices-emerging-tech": {
+      "avatar": "/assets/oz-cards/v2/b033-avatar.webp",
+      "background": "/assets/oz-cards/v2/b033.webp"
+    },
+    "l2:making-repair:make-build": {
+      "avatar": "/assets/oz-cards/v2/b034-avatar.webp",
+      "background": "/assets/oz-cards/v2/b034.webp"
+    },
+    "l2:making-repair:fix-restore": {
+      "avatar": "/assets/oz-cards/v2/b035-avatar.webp",
+      "background": "/assets/oz-cards/v2/b035.webp"
+    },
+    "l2:learning-ideas:science-research": {
+      "avatar": "/assets/oz-cards/v2/b036-avatar.webp",
+      "background": "/assets/oz-cards/v2/b036.webp"
+    },
+    "l2:learning-ideas:philosophy-big-questions": {
+      "avatar": "/assets/oz-cards/v2/b037-avatar.webp",
+      "background": "/assets/oz-cards/v2/b037.webp"
+    },
+    "l2:learning-ideas:languages-knowledge": {
+      "avatar": "/assets/oz-cards/v2/b038-avatar.webp",
+      "background": "/assets/oz-cards/v2/b038.webp"
+    },
+    "l2:health-wellbeing:physical-health": {
+      "avatar": "/assets/oz-cards/v2/b039-avatar.webp",
+      "background": "/assets/oz-cards/v2/b039.webp"
+    },
+    "l2:health-wellbeing:emotional-wellbeing": {
+      "avatar": "/assets/oz-cards/v2/b040-avatar.webp",
+      "background": "/assets/oz-cards/v2/b040.webp"
+    },
+    "l2:health-wellbeing:health-knowledge": {
+      "avatar": "/assets/oz-cards/v2/b041-avatar.webp",
+      "background": "/assets/oz-cards/v2/b041.webp"
+    },
+    "l2:community-causes:community-belonging": {
+      "avatar": "/assets/oz-cards/v2/b042-avatar.webp",
+      "background": "/assets/oz-cards/v2/b042.webp"
+    },
+    "l2:community-causes:causes-public-life": {
+      "avatar": "/assets/oz-cards/v2/b043-avatar.webp",
+      "background": "/assets/oz-cards/v2/b043.webp"
+    },
+    "oz:group:people-relationships:attraction-anticipation": {
+      "avatar": "/assets/oz-cards/v2/b044-avatar.webp",
+      "background": "/assets/oz-cards/v2/b044.webp"
+    },
+    "oz:group:people-relationships:friendship": {
+      "avatar": "/assets/oz-cards/v2/b045-avatar.webp",
+      "background": "/assets/oz-cards/v2/b045.webp"
+    },
+    "oz:od:75110000000000000": {
+      "avatar": "/assets/oz-cards/v2/b046-avatar.webp",
+      "background": "/assets/oz-cards/v2/b046.webp"
+    },
+    "oz:group:people-relationships:boundaries-fallout": {
+      "avatar": "/assets/oz-cards/v2/b047-avatar.webp",
+      "background": "/assets/oz-cards/v2/b047.webp"
+    },
+    "oz:group:people-relationships:desire-sensation": {
+      "avatar": "/assets/oz-cards/v2/b048-avatar.webp",
+      "background": "/assets/oz-cards/v2/b048.webp"
+    },
+    "oz:group:people-relationships:dominance-submission": {
+      "avatar": "/assets/oz-cards/v2/b049-avatar.webp",
+      "background": "/assets/oz-cards/v2/b049.webp"
+    },
+    "oz:group:people-relationships:fetishes": {
+      "avatar": "/assets/oz-cards/v2/b050-avatar.webp",
+      "background": "/assets/oz-cards/v2/b050.webp"
+    },
+    "oz:group:people-relationships:intimacy-taboo": {
+      "avatar": "/assets/oz-cards/v2/b051-avatar.webp",
+      "background": "/assets/oz-cards/v2/b051.webp"
+    },
+    "oz:od:75110900000000000": {
+      "avatar": "/assets/oz-cards/v2/b052-avatar.webp",
+      "background": "/assets/oz-cards/v2/b052.webp"
+    },
+    "oz:group:people-relationships:touch-anticipation": {
+      "avatar": "/assets/oz-cards/v2/b053-avatar.webp",
+      "background": "/assets/oz-cards/v2/b053.webp"
+    },
+    "oz:group:people-relationships:attachment-letting-go": {
+      "avatar": "/assets/oz-cards/v2/b054-avatar.webp",
+      "background": "/assets/oz-cards/v2/b054.webp"
+    },
+    "oz:group:people-relationships:connection-belonging": {
+      "avatar": "/assets/oz-cards/v2/b055-avatar.webp",
+      "background": "/assets/oz-cards/v2/b055.webp"
+    },
+    "oz:group:people-relationships:feelings-between-people": {
+      "avatar": "/assets/oz-cards/v2/b056-avatar.webp",
+      "background": "/assets/oz-cards/v2/b056.webp"
+    },
+    "oz:group:people-relationships:instinct-disruption": {
+      "avatar": "/assets/oz-cards/v2/b057-avatar.webp",
+      "background": "/assets/oz-cards/v2/b057.webp"
+    },
+    "oz:group:people-relationships:power-influence": {
+      "avatar": "/assets/oz-cards/v2/b058-avatar.webp",
+      "background": "/assets/oz-cards/v2/b058.webp"
+    },
+    "oz:group:people-relationships:rivalry-negotiation": {
+      "avatar": "/assets/oz-cards/v2/b059-avatar.webp",
+      "background": "/assets/oz-cards/v2/b059.webp"
+    },
+    "oz:group:people-relationships:trust-betrayal": {
+      "avatar": "/assets/oz-cards/v2/b060-avatar.webp",
+      "background": "/assets/oz-cards/v2/b060.webp"
+    },
+    "oz:od:10100800000000000": {
+      "avatar": "/assets/oz-cards/v2/b061-avatar.webp",
+      "background": "/assets/oz-cards/v2/b061.webp"
+    },
+    "oz:od:10100300000000000": {
+      "avatar": "/assets/oz-cards/v2/b062-avatar.webp",
+      "background": "/assets/oz-cards/v2/b062.webp"
+    },
+    "oz:od:10100900000000000": {
+      "avatar": "/assets/oz-cards/v2/b063-avatar.webp",
+      "background": "/assets/oz-cards/v2/b063.webp"
+    },
+    "oz:od:75030100000000000": {
+      "avatar": "/assets/oz-cards/v2/b064-avatar.webp",
+      "background": "/assets/oz-cards/v2/b064.webp"
+    },
+    "oz:od:75030900000000000": {
+      "avatar": "/assets/oz-cards/v2/b065-avatar.webp",
+      "background": "/assets/oz-cards/v2/b065.webp"
+    },
+    "oz:od:90080201000000000": {
+      "avatar": "/assets/oz-cards/v2/b066-avatar.webp",
+      "background": "/assets/oz-cards/v2/b066.webp"
+    },
+    "oz:od:90080302000000000": {
+      "avatar": "/assets/oz-cards/v2/b067-avatar.webp",
+      "background": "/assets/oz-cards/v2/b067.webp"
+    },
+    "oz:od:90080300000000000": {
+      "avatar": "/assets/oz-cards/v2/b068-avatar.webp",
+      "background": "/assets/oz-cards/v2/b068.webp"
+    },
+    "oz:group:family-care:family-ties-inherited-stories": {
+      "avatar": "/assets/oz-cards/v2/b069-avatar.webp",
+      "background": "/assets/oz-cards/v2/b069.webp"
+    },
+    "oz:od:75030208000000000": {
+      "avatar": "/assets/oz-cards/v2/b070-avatar.webp",
+      "background": "/assets/oz-cards/v2/b070.webp"
+    },
+    "oz:od:90080900000000000": {
+      "avatar": "/assets/oz-cards/v2/b071-avatar.webp",
+      "background": "/assets/oz-cards/v2/b071.webp"
+    },
+    "oz:od:90081000000000000": {
+      "avatar": "/assets/oz-cards/v2/b072-avatar.webp",
+      "background": "/assets/oz-cards/v2/b072.webp"
+    },
+    "oz:od:70080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b073-avatar.webp",
+      "background": "/assets/oz-cards/v2/b073.webp"
+    },
+    "oz:od:70080500000000000": {
+      "avatar": "/assets/oz-cards/v2/b074-avatar.webp",
+      "background": "/assets/oz-cards/v2/b074.webp"
+    },
+    "oz:od:10080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b075-avatar.webp",
+      "background": "/assets/oz-cards/v2/b075.webp"
+    },
+    "oz:od:70050000000000000": {
+      "avatar": "/assets/oz-cards/v2/b076-avatar.webp",
+      "background": "/assets/oz-cards/v2/b076.webp"
+    },
+    "oz:od:70050800000000000": {
+      "avatar": "/assets/oz-cards/v2/b077-avatar.webp",
+      "background": "/assets/oz-cards/v2/b077.webp"
+    },
+    "oz:od:10050500000000000": {
+      "avatar": "/assets/oz-cards/v2/b078-avatar.webp",
+      "background": "/assets/oz-cards/v2/b078.webp"
+    },
+    "oz:group:work-money:power-teamwork": {
+      "avatar": "/assets/oz-cards/v2/b079-avatar.webp",
+      "background": "/assets/oz-cards/v2/b079.webp"
+    },
+    "oz:od:10050507000000000": {
+      "avatar": "/assets/oz-cards/v2/b080-avatar.webp",
+      "background": "/assets/oz-cards/v2/b080.webp"
+    },
+    "oz:od:10050100000000000": {
+      "avatar": "/assets/oz-cards/v2/b081-avatar.webp",
+      "background": "/assets/oz-cards/v2/b081.webp"
+    },
+    "oz:od:60110300000000000": {
+      "avatar": "/assets/oz-cards/v2/b082-avatar.webp",
+      "background": "/assets/oz-cards/v2/b082.webp"
+    },
+    "oz:od:10040100000000000": {
+      "avatar": "/assets/oz-cards/v2/b083-avatar.webp",
+      "background": "/assets/oz-cards/v2/b083.webp"
+    },
+    "oz:od:10060100000000000": {
+      "avatar": "/assets/oz-cards/v2/b084-avatar.webp",
+      "background": "/assets/oz-cards/v2/b084.webp"
+    },
+    "oz:od:10040801000000000": {
+      "avatar": "/assets/oz-cards/v2/b085-avatar.webp",
+      "background": "/assets/oz-cards/v2/b085.webp"
+    },
+    "oz:od:10040601000000000": {
+      "avatar": "/assets/oz-cards/v2/b086-avatar.webp",
+      "background": "/assets/oz-cards/v2/b086.webp"
+    },
+    "oz:od:10060200000000000": {
+      "avatar": "/assets/oz-cards/v2/b087-avatar.webp",
+      "background": "/assets/oz-cards/v2/b087.webp"
+    },
+    "oz:od:10010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b088-avatar.webp",
+      "background": "/assets/oz-cards/v2/b088.webp"
+    },
+    "oz:od:10060300000000000": {
+      "avatar": "/assets/oz-cards/v2/b089-avatar.webp",
+      "background": "/assets/oz-cards/v2/b089.webp"
+    },
+    "oz:od:10060901000000000": {
+      "avatar": "/assets/oz-cards/v2/b090-avatar.webp",
+      "background": "/assets/oz-cards/v2/b090.webp"
+    },
+    "oz:od:10040300000000000": {
+      "avatar": "/assets/oz-cards/v2/b091-avatar.webp",
+      "background": "/assets/oz-cards/v2/b091.webp"
+    },
+    "oz:od:10040600000000000": {
+      "avatar": "/assets/oz-cards/v2/b092-avatar.webp",
+      "background": "/assets/oz-cards/v2/b092.webp"
+    },
+    "oz:od:10060700000000000": {
+      "avatar": "/assets/oz-cards/v2/b093-avatar.webp",
+      "background": "/assets/oz-cards/v2/b093.webp"
+    },
+    "oz:od:10060000000000000": {
+      "avatar": "/assets/oz-cards/v2/b094-avatar.webp",
+      "background": "/assets/oz-cards/v2/b094.webp"
+    },
+    "oz:od:10040503000000000": {
+      "avatar": "/assets/oz-cards/v2/b095-avatar.webp",
+      "background": "/assets/oz-cards/v2/b095.webp"
+    },
+    "oz:od:10040800000000000": {
+      "avatar": "/assets/oz-cards/v2/b096-avatar.webp",
+      "background": "/assets/oz-cards/v2/b096.webp"
+    },
+    "oz:od:10110000000000000": {
+      "avatar": "/assets/oz-cards/v2/b097-avatar.webp",
+      "background": "/assets/oz-cards/v2/b097.webp"
+    },
+    "oz:od:10060903000000000": {
+      "avatar": "/assets/oz-cards/v2/b098-avatar.webp",
+      "background": "/assets/oz-cards/v2/b098.webp"
+    },
+    "oz:od:10040900000000000": {
+      "avatar": "/assets/oz-cards/v2/b099-avatar.webp",
+      "background": "/assets/oz-cards/v2/b099.webp"
+    },
+    "oz:od:10020100000000000": {
+      "avatar": "/assets/oz-cards/v2/b100-avatar.webp",
+      "background": "/assets/oz-cards/v2/b100.webp"
+    },
+    "oz:od:10020200000000000": {
+      "avatar": "/assets/oz-cards/v2/b101-avatar.webp",
+      "background": "/assets/oz-cards/v2/b101.webp"
+    },
+    "oz:od:10020400000000000": {
+      "avatar": "/assets/oz-cards/v2/b102-avatar.webp",
+      "background": "/assets/oz-cards/v2/b102.webp"
+    },
+    "oz:od:70020300000000000": {
+      "avatar": "/assets/oz-cards/v2/b103-avatar.webp",
+      "background": "/assets/oz-cards/v2/b103.webp"
+    },
+    "oz:od:70070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b104-avatar.webp",
+      "background": "/assets/oz-cards/v2/b104.webp"
+    },
+    "oz:od:70090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b105-avatar.webp",
+      "background": "/assets/oz-cards/v2/b105.webp"
+    },
+    "oz:od:70111000000000000": {
+      "avatar": "/assets/oz-cards/v2/b106-avatar.webp",
+      "background": "/assets/oz-cards/v2/b106.webp"
+    },
+    "oz:od:70010100000000000": {
+      "avatar": "/assets/oz-cards/v2/b107-avatar.webp",
+      "background": "/assets/oz-cards/v2/b107.webp"
+    },
+    "oz:od:70010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b108-avatar.webp",
+      "background": "/assets/oz-cards/v2/b108.webp"
+    },
+    "oz:od:70010200000000000": {
+      "avatar": "/assets/oz-cards/v2/b109-avatar.webp",
+      "background": "/assets/oz-cards/v2/b109.webp"
+    },
+    "oz:od:70030500000000000": {
+      "avatar": "/assets/oz-cards/v2/b110-avatar.webp",
+      "background": "/assets/oz-cards/v2/b110.webp"
+    },
+    "oz:od:70030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b111-avatar.webp",
+      "background": "/assets/oz-cards/v2/b111.webp"
+    },
+    "oz:od:70030600000000000": {
+      "avatar": "/assets/oz-cards/v2/b112-avatar.webp",
+      "background": "/assets/oz-cards/v2/b112.webp"
+    },
+    "oz:od:70010403000000000": {
+      "avatar": "/assets/oz-cards/v2/b113-avatar.webp",
+      "background": "/assets/oz-cards/v2/b113.webp"
+    },
+    "oz:od:70030402000000000": {
+      "avatar": "/assets/oz-cards/v2/b114-avatar.webp",
+      "background": "/assets/oz-cards/v2/b114.webp"
+    },
+    "oz:group:travel-places:destinations": {
+      "avatar": "/assets/oz-cards/v2/b115-avatar.webp",
+      "background": "/assets/oz-cards/v2/b115.webp"
+    },
+    "oz:od:90090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b116-avatar.webp",
+      "background": "/assets/oz-cards/v2/b116.webp"
+    },
+    "oz:od:90110000000000000": {
+      "avatar": "/assets/oz-cards/v2/b117-avatar.webp",
+      "background": "/assets/oz-cards/v2/b117.webp"
+    },
+    "oz:od:90010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b118-avatar.webp",
+      "background": "/assets/oz-cards/v2/b118.webp"
+    },
+    "oz:od:90100000000000000": {
+      "avatar": "/assets/oz-cards/v2/b119-avatar.webp",
+      "background": "/assets/oz-cards/v2/b119.webp"
+    },
+    "oz:od:70040700000000000": {
+      "avatar": "/assets/oz-cards/v2/b120-avatar.webp",
+      "background": "/assets/oz-cards/v2/b120.webp"
+    },
+    "oz:od:70040600000000000": {
+      "avatar": "/assets/oz-cards/v2/b121-avatar.webp",
+      "background": "/assets/oz-cards/v2/b121.webp"
+    },
+    "oz:od:70040800000000000": {
+      "avatar": "/assets/oz-cards/v2/b122-avatar.webp",
+      "background": "/assets/oz-cards/v2/b122.webp"
+    },
+    "oz:od:70040200000000000": {
+      "avatar": "/assets/oz-cards/v2/b123-avatar.webp",
+      "background": "/assets/oz-cards/v2/b123.webp"
+    },
+    "oz:od:40070202001000000": {
+      "avatar": "/assets/oz-cards/v2/b124-avatar.webp",
+      "background": "/assets/oz-cards/v2/b124.webp"
+    },
+    "oz:od:40070201000000000": {
+      "avatar": "/assets/oz-cards/v2/b125-avatar.webp",
+      "background": "/assets/oz-cards/v2/b125.webp"
+    },
+    "oz:od:50080201000000000": {
+      "avatar": "/assets/oz-cards/v2/b126-avatar.webp",
+      "background": "/assets/oz-cards/v2/b126.webp"
+    },
+    "oz:od:50080202000000000": {
+      "avatar": "/assets/oz-cards/v2/b127-avatar.webp",
+      "background": "/assets/oz-cards/v2/b127.webp"
+    },
+    "oz:od:40070100000000000": {
+      "avatar": "/assets/oz-cards/v2/b128-avatar.webp",
+      "background": "/assets/oz-cards/v2/b128.webp"
+    },
+    "oz:od:40070202002000000": {
+      "avatar": "/assets/oz-cards/v2/b129-avatar.webp",
+      "background": "/assets/oz-cards/v2/b129.webp"
+    },
+    "oz:od:40070102005000000": {
+      "avatar": "/assets/oz-cards/v2/b130-avatar.webp",
+      "background": "/assets/oz-cards/v2/b130.webp"
+    },
+    "oz:od:50080100000000000": {
+      "avatar": "/assets/oz-cards/v2/b131-avatar.webp",
+      "background": "/assets/oz-cards/v2/b131.webp"
+    },
+    "oz:od:40070200000000000": {
+      "avatar": "/assets/oz-cards/v2/b132-avatar.webp",
+      "background": "/assets/oz-cards/v2/b132.webp"
+    },
+    "oz:od:40070202003000000": {
+      "avatar": "/assets/oz-cards/v2/b133-avatar.webp",
+      "background": "/assets/oz-cards/v2/b133.webp"
+    },
+    "oz:od:50080200000000000": {
+      "avatar": "/assets/oz-cards/v2/b134-avatar.webp",
+      "background": "/assets/oz-cards/v2/b134.webp"
+    },
+    "oz:od:40070506000000000": {
+      "avatar": "/assets/oz-cards/v2/b135-avatar.webp",
+      "background": "/assets/oz-cards/v2/b135.webp"
+    },
+    "oz:od:40070803000000000": {
+      "avatar": "/assets/oz-cards/v2/b136-avatar.webp",
+      "background": "/assets/oz-cards/v2/b136.webp"
+    },
+    "oz:od:40070506007000000": {
+      "avatar": "/assets/oz-cards/v2/b137-avatar.webp",
+      "background": "/assets/oz-cards/v2/b137.webp"
+    },
+    "oz:od:40070400000000000": {
+      "avatar": "/assets/oz-cards/v2/b138-avatar.webp",
+      "background": "/assets/oz-cards/v2/b138.webp"
+    },
+    "oz:od:40070500000000000": {
+      "avatar": "/assets/oz-cards/v2/b139-avatar.webp",
+      "background": "/assets/oz-cards/v2/b139.webp"
+    },
+    "oz:od:40070800000000000": {
+      "avatar": "/assets/oz-cards/v2/b140-avatar.webp",
+      "background": "/assets/oz-cards/v2/b140.webp"
+    },
+    "oz:od:50080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b141-avatar.webp",
+      "background": "/assets/oz-cards/v2/b141.webp"
+    },
+    "oz:od:40070201006000000": {
+      "avatar": "/assets/oz-cards/v2/b142-avatar.webp",
+      "background": "/assets/oz-cards/v2/b142.webp"
+    },
+    "oz:od:40070807000000000": {
+      "avatar": "/assets/oz-cards/v2/b143-avatar.webp",
+      "background": "/assets/oz-cards/v2/b143.webp"
+    },
+    "oz:od:40090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b144-avatar.webp",
+      "background": "/assets/oz-cards/v2/b144.webp"
+    },
+    "oz:od:40070810000000000": {
+      "avatar": "/assets/oz-cards/v2/b145-avatar.webp",
+      "background": "/assets/oz-cards/v2/b145.webp"
+    },
+    "oz:od:40070202008000000": {
+      "avatar": "/assets/oz-cards/v2/b146-avatar.webp",
+      "background": "/assets/oz-cards/v2/b146.webp"
+    },
+    "oz:od:50080403000000000": {
+      "avatar": "/assets/oz-cards/v2/b147-avatar.webp",
+      "background": "/assets/oz-cards/v2/b147.webp"
+    },
+    "oz:od:40070211000000000": {
+      "avatar": "/assets/oz-cards/v2/b148-avatar.webp",
+      "background": "/assets/oz-cards/v2/b148.webp"
+    },
+    "oz:od:40090800000000000": {
+      "avatar": "/assets/oz-cards/v2/b149-avatar.webp",
+      "background": "/assets/oz-cards/v2/b149.webp"
+    },
+    "oz:od:40070211006000000": {
+      "avatar": "/assets/oz-cards/v2/b150-avatar.webp",
+      "background": "/assets/oz-cards/v2/b150.webp"
+    },
+    "oz:od:50080800000000000": {
+      "avatar": "/assets/oz-cards/v2/b151-avatar.webp",
+      "background": "/assets/oz-cards/v2/b151.webp"
+    },
+    "oz:od:50080801000000000": {
+      "avatar": "/assets/oz-cards/v2/b152-avatar.webp",
+      "background": "/assets/oz-cards/v2/b152.webp"
+    },
+    "oz:od:50080700000000000": {
+      "avatar": "/assets/oz-cards/v2/b153-avatar.webp",
+      "background": "/assets/oz-cards/v2/b153.webp"
+    },
+    "oz:od:40070507000000000": {
+      "avatar": "/assets/oz-cards/v2/b154-avatar.webp",
+      "background": "/assets/oz-cards/v2/b154.webp"
+    },
+    "oz:od:40060100000000000": {
+      "avatar": "/assets/oz-cards/v2/b155-avatar.webp",
+      "background": "/assets/oz-cards/v2/b155.webp"
+    },
+    "oz:od:50020202000000000": {
+      "avatar": "/assets/oz-cards/v2/b156-avatar.webp",
+      "background": "/assets/oz-cards/v2/b156.webp"
+    },
+    "oz:group:arts-culture:atmosphere-creative-twists": {
+      "avatar": "/assets/oz-cards/v2/b157-avatar.webp",
+      "background": "/assets/oz-cards/v2/b157.webp"
+    },
+    "oz:od:50070504001000000": {
+      "avatar": "/assets/oz-cards/v2/b158-avatar.webp",
+      "background": "/assets/oz-cards/v2/b158.webp"
+    },
+    "oz:od:50070100000000000": {
+      "avatar": "/assets/oz-cards/v2/b159-avatar.webp",
+      "background": "/assets/oz-cards/v2/b159.webp"
+    },
+    "oz:od:50070506001000000": {
+      "avatar": "/assets/oz-cards/v2/b160-avatar.webp",
+      "background": "/assets/oz-cards/v2/b160.webp"
+    },
+    "oz:od:50070510001000000": {
+      "avatar": "/assets/oz-cards/v2/b161-avatar.webp",
+      "background": "/assets/oz-cards/v2/b161.webp"
+    },
+    "oz:od:40030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b162-avatar.webp",
+      "background": "/assets/oz-cards/v2/b162.webp"
+    },
+    "oz:od:40100200000000000": {
+      "avatar": "/assets/oz-cards/v2/b163-avatar.webp",
+      "background": "/assets/oz-cards/v2/b163.webp"
+    },
+    "oz:od:40060300000000000": {
+      "avatar": "/assets/oz-cards/v2/b164-avatar.webp",
+      "background": "/assets/oz-cards/v2/b164.webp"
+    },
+    "oz:od:40040500000000000": {
+      "avatar": "/assets/oz-cards/v2/b165-avatar.webp",
+      "background": "/assets/oz-cards/v2/b165.webp"
+    },
+    "oz:group:arts-culture:impossible-worlds": {
+      "avatar": "/assets/oz-cards/v2/b166-avatar.webp",
+      "background": "/assets/oz-cards/v2/b166.webp"
+    },
+    "oz:od:40060600000000000": {
+      "avatar": "/assets/oz-cards/v2/b167-avatar.webp",
+      "background": "/assets/oz-cards/v2/b167.webp"
+    },
+    "oz:od:40040505000000000": {
+      "avatar": "/assets/oz-cards/v2/b168-avatar.webp",
+      "background": "/assets/oz-cards/v2/b168.webp"
+    },
+    "oz:od:50070500000000000": {
+      "avatar": "/assets/oz-cards/v2/b169-avatar.webp",
+      "background": "/assets/oz-cards/v2/b169.webp"
+    },
+    "oz:od:50070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b170-avatar.webp",
+      "background": "/assets/oz-cards/v2/b170.webp"
+    },
+    "oz:group:arts-culture:mischief-humor": {
+      "avatar": "/assets/oz-cards/v2/b171-avatar.webp",
+      "background": "/assets/oz-cards/v2/b171.webp"
+    },
+    "oz:od:50070705000000000": {
+      "avatar": "/assets/oz-cards/v2/b172-avatar.webp",
+      "background": "/assets/oz-cards/v2/b172.webp"
+    },
+    "oz:od:40060500000000000": {
+      "avatar": "/assets/oz-cards/v2/b173-avatar.webp",
+      "background": "/assets/oz-cards/v2/b173.webp"
+    },
+    "oz:od:40060800000000000": {
+      "avatar": "/assets/oz-cards/v2/b174-avatar.webp",
+      "background": "/assets/oz-cards/v2/b174.webp"
+    },
+    "oz:od:50020600000000000": {
+      "avatar": "/assets/oz-cards/v2/b175-avatar.webp",
+      "background": "/assets/oz-cards/v2/b175.webp"
+    },
+    "oz:od:40030300000000000": {
+      "avatar": "/assets/oz-cards/v2/b176-avatar.webp",
+      "background": "/assets/oz-cards/v2/b176.webp"
+    },
+    "oz:od:40080703000000000": {
+      "avatar": "/assets/oz-cards/v2/b177-avatar.webp",
+      "background": "/assets/oz-cards/v2/b177.webp"
+    },
+    "oz:od:50070703000000000": {
+      "avatar": "/assets/oz-cards/v2/b178-avatar.webp",
+      "background": "/assets/oz-cards/v2/b178.webp"
+    },
+    "oz:od:50070700000000000": {
+      "avatar": "/assets/oz-cards/v2/b179-avatar.webp",
+      "background": "/assets/oz-cards/v2/b179.webp"
+    },
+    "oz:od:50070706000000000": {
+      "avatar": "/assets/oz-cards/v2/b180-avatar.webp",
+      "background": "/assets/oz-cards/v2/b180.webp"
+    },
+    "oz:od:50020203000000000": {
+      "avatar": "/assets/oz-cards/v2/b181-avatar.webp",
+      "background": "/assets/oz-cards/v2/b181.webp"
+    },
+    "oz:od:40100600000000000": {
+      "avatar": "/assets/oz-cards/v2/b182-avatar.webp",
+      "background": "/assets/oz-cards/v2/b182.webp"
+    },
+    "oz:od:50071000000000000": {
+      "avatar": "/assets/oz-cards/v2/b183-avatar.webp",
+      "background": "/assets/oz-cards/v2/b183.webp"
+    },
+    "oz:od:50010101000000000": {
+      "avatar": "/assets/oz-cards/v2/b184-avatar.webp",
+      "background": "/assets/oz-cards/v2/b184.webp"
+    },
+    "oz:od:50010100000000000": {
+      "avatar": "/assets/oz-cards/v2/b185-avatar.webp",
+      "background": "/assets/oz-cards/v2/b185.webp"
+    },
+    "oz:od:50010200000000000": {
+      "avatar": "/assets/oz-cards/v2/b186-avatar.webp",
+      "background": "/assets/oz-cards/v2/b186.webp"
+    },
+    "oz:od:50010102000000000": {
+      "avatar": "/assets/oz-cards/v2/b187-avatar.webp",
+      "background": "/assets/oz-cards/v2/b187.webp"
+    },
+    "oz:od:50010300000000000": {
+      "avatar": "/assets/oz-cards/v2/b188-avatar.webp",
+      "background": "/assets/oz-cards/v2/b188.webp"
+    },
+    "oz:od:50010500000000000": {
+      "avatar": "/assets/oz-cards/v2/b189-avatar.webp",
+      "background": "/assets/oz-cards/v2/b189.webp"
+    },
+    "oz:od:50010605000000000": {
+      "avatar": "/assets/oz-cards/v2/b190-avatar.webp",
+      "background": "/assets/oz-cards/v2/b190.webp"
+    },
+    "oz:od:50010600000000000": {
+      "avatar": "/assets/oz-cards/v2/b191-avatar.webp",
+      "background": "/assets/oz-cards/v2/b191.webp"
+    },
+    "oz:od:50010607000000000": {
+      "avatar": "/assets/oz-cards/v2/b192-avatar.webp",
+      "background": "/assets/oz-cards/v2/b192.webp"
+    },
+    "oz:od:50010204000000000": {
+      "avatar": "/assets/oz-cards/v2/b193-avatar.webp",
+      "background": "/assets/oz-cards/v2/b193.webp"
+    },
+    "oz:od:50010707000000000": {
+      "avatar": "/assets/oz-cards/v2/b194-avatar.webp",
+      "background": "/assets/oz-cards/v2/b194.webp"
+    },
+    "oz:od:50010700000000000": {
+      "avatar": "/assets/oz-cards/v2/b195-avatar.webp",
+      "background": "/assets/oz-cards/v2/b195.webp"
+    },
+    "oz:od:50010906000000000": {
+      "avatar": "/assets/oz-cards/v2/b196-avatar.webp",
+      "background": "/assets/oz-cards/v2/b196.webp"
+    },
+    "oz:od:50010709000000000": {
+      "avatar": "/assets/oz-cards/v2/b197-avatar.webp",
+      "background": "/assets/oz-cards/v2/b197.webp"
+    },
+    "oz:od:50011000000000000": {
+      "avatar": "/assets/oz-cards/v2/b198-avatar.webp",
+      "background": "/assets/oz-cards/v2/b198.webp"
+    },
+    "oz:group:arts-culture:adult-expression-atmosphere": {
+      "avatar": "/assets/oz-cards/v2/b199-avatar.webp",
+      "background": "/assets/oz-cards/v2/b199.webp"
+    },
+    "oz:od:40010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b200-avatar.webp",
+      "background": "/assets/oz-cards/v2/b200.webp"
+    },
+    "oz:od:40010100000000000": {
+      "avatar": "/assets/oz-cards/v2/b201-avatar.webp",
+      "background": "/assets/oz-cards/v2/b201.webp"
+    },
+    "oz:od:20020401000000000": {
+      "avatar": "/assets/oz-cards/v2/b202-avatar.webp",
+      "background": "/assets/oz-cards/v2/b202.webp"
+    },
+    "oz:od:20020402000000000": {
+      "avatar": "/assets/oz-cards/v2/b203-avatar.webp",
+      "background": "/assets/oz-cards/v2/b203.webp"
+    },
+    "oz:od:40040100000000000": {
+      "avatar": "/assets/oz-cards/v2/b204-avatar.webp",
+      "background": "/assets/oz-cards/v2/b204.webp"
+    },
+    "oz:od:40040200000000000": {
+      "avatar": "/assets/oz-cards/v2/b205-avatar.webp",
+      "background": "/assets/oz-cards/v2/b205.webp"
+    },
+    "oz:od:40040103000000000": {
+      "avatar": "/assets/oz-cards/v2/b206-avatar.webp",
+      "background": "/assets/oz-cards/v2/b206.webp"
+    },
+    "oz:od:20020800000000000": {
+      "avatar": "/assets/oz-cards/v2/b207-avatar.webp",
+      "background": "/assets/oz-cards/v2/b207.webp"
+    },
+    "oz:od:40040902000000000": {
+      "avatar": "/assets/oz-cards/v2/b208-avatar.webp",
+      "background": "/assets/oz-cards/v2/b208.webp"
+    },
+    "oz:od:20020200000000000": {
+      "avatar": "/assets/oz-cards/v2/b209-avatar.webp",
+      "background": "/assets/oz-cards/v2/b209.webp"
+    },
+    "oz:od:40040300000000000": {
+      "avatar": "/assets/oz-cards/v2/b210-avatar.webp",
+      "background": "/assets/oz-cards/v2/b210.webp"
+    },
+    "oz:od:20020400000000000": {
+      "avatar": "/assets/oz-cards/v2/b211-avatar.webp",
+      "background": "/assets/oz-cards/v2/b211.webp"
+    },
+    "oz:od:40040000000000000": {
+      "avatar": "/assets/oz-cards/v2/b212-avatar.webp",
+      "background": "/assets/oz-cards/v2/b212.webp"
+    },
+    "oz:od:40040600000000000": {
+      "avatar": "/assets/oz-cards/v2/b213-avatar.webp",
+      "background": "/assets/oz-cards/v2/b213.webp"
+    },
+    "oz:od:20020403000000000": {
+      "avatar": "/assets/oz-cards/v2/b214-avatar.webp",
+      "background": "/assets/oz-cards/v2/b214.webp"
+    },
+    "oz:od:20020404000000000": {
+      "avatar": "/assets/oz-cards/v2/b215-avatar.webp",
+      "background": "/assets/oz-cards/v2/b215.webp"
+    },
+    "oz:od:40040908000000000": {
+      "avatar": "/assets/oz-cards/v2/b216-avatar.webp",
+      "background": "/assets/oz-cards/v2/b216.webp"
+    },
+    "oz:od:20020406000000000": {
+      "avatar": "/assets/oz-cards/v2/b217-avatar.webp",
+      "background": "/assets/oz-cards/v2/b217.webp"
+    },
+    "oz:od:40040910000000000": {
+      "avatar": "/assets/oz-cards/v2/b218-avatar.webp",
+      "background": "/assets/oz-cards/v2/b218.webp"
+    },
+    "oz:od:40040900000000000": {
+      "avatar": "/assets/oz-cards/v2/b219-avatar.webp",
+      "background": "/assets/oz-cards/v2/b219.webp"
+    },
+    "oz:od:90060100000000000": {
+      "avatar": "/assets/oz-cards/v2/b220-avatar.webp",
+      "background": "/assets/oz-cards/v2/b220.webp"
+    },
+    "oz:od:90060205001000000": {
+      "avatar": "/assets/oz-cards/v2/b221-avatar.webp",
+      "background": "/assets/oz-cards/v2/b221.webp"
+    },
+    "oz:od:90060300000000000": {
+      "avatar": "/assets/oz-cards/v2/b222-avatar.webp",
+      "background": "/assets/oz-cards/v2/b222.webp"
+    },
+    "oz:od:90020000000000000": {
+      "avatar": "/assets/oz-cards/v2/b223-avatar.webp",
+      "background": "/assets/oz-cards/v2/b223.webp"
+    },
+    "oz:od:90060205002000000": {
+      "avatar": "/assets/oz-cards/v2/b224-avatar.webp",
+      "background": "/assets/oz-cards/v2/b224.webp"
+    },
+    "oz:od:90060205004000000": {
+      "avatar": "/assets/oz-cards/v2/b225-avatar.webp",
+      "background": "/assets/oz-cards/v2/b225.webp"
+    },
+    "oz:od:90060903000000000": {
+      "avatar": "/assets/oz-cards/v2/b226-avatar.webp",
+      "background": "/assets/oz-cards/v2/b226.webp"
+    },
+    "oz:od:90060800000000000": {
+      "avatar": "/assets/oz-cards/v2/b227-avatar.webp",
+      "background": "/assets/oz-cards/v2/b227.webp"
+    },
+    "oz:od:90060206000000000": {
+      "avatar": "/assets/oz-cards/v2/b228-avatar.webp",
+      "background": "/assets/oz-cards/v2/b228.webp"
+    },
+    "oz:od:90021200000000000": {
+      "avatar": "/assets/oz-cards/v2/b229-avatar.webp",
+      "background": "/assets/oz-cards/v2/b229.webp"
+    },
+    "oz:od:90060607000000000": {
+      "avatar": "/assets/oz-cards/v2/b230-avatar.webp",
+      "background": "/assets/oz-cards/v2/b230.webp"
+    },
+    "oz:od:80030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b231-avatar.webp",
+      "background": "/assets/oz-cards/v2/b231.webp"
+    },
+    "oz:od:80030304000000000": {
+      "avatar": "/assets/oz-cards/v2/b232-avatar.webp",
+      "background": "/assets/oz-cards/v2/b232.webp"
+    },
+    "oz:od:80010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b233-avatar.webp",
+      "background": "/assets/oz-cards/v2/b233.webp"
+    },
+    "oz:od:80010404000000000": {
+      "avatar": "/assets/oz-cards/v2/b234-avatar.webp",
+      "background": "/assets/oz-cards/v2/b234.webp"
+    },
+    "oz:od:80020000000000000": {
+      "avatar": "/assets/oz-cards/v2/b235-avatar.webp",
+      "background": "/assets/oz-cards/v2/b235.webp"
+    },
+    "oz:od:80020404000000000": {
+      "avatar": "/assets/oz-cards/v2/b236-avatar.webp",
+      "background": "/assets/oz-cards/v2/b236.webp"
+    },
+    "oz:od:80090300000000000": {
+      "avatar": "/assets/oz-cards/v2/b237-avatar.webp",
+      "background": "/assets/oz-cards/v2/b237.webp"
+    },
+    "oz:od:80090400000000000": {
+      "avatar": "/assets/oz-cards/v2/b238-avatar.webp",
+      "background": "/assets/oz-cards/v2/b238.webp"
+    },
+    "oz:od:80110300000000000": {
+      "avatar": "/assets/oz-cards/v2/b239-avatar.webp",
+      "background": "/assets/oz-cards/v2/b239.webp"
+    },
+    "oz:od:80050000000000000": {
+      "avatar": "/assets/oz-cards/v2/b240-avatar.webp",
+      "background": "/assets/oz-cards/v2/b240.webp"
+    },
+    "oz:od:80060000000000000": {
+      "avatar": "/assets/oz-cards/v2/b241-avatar.webp",
+      "background": "/assets/oz-cards/v2/b241.webp"
+    },
+    "oz:od:80060404000000000": {
+      "avatar": "/assets/oz-cards/v2/b242-avatar.webp",
+      "background": "/assets/oz-cards/v2/b242.webp"
+    },
+    "oz:od:80060300000000000": {
+      "avatar": "/assets/oz-cards/v2/b243-avatar.webp",
+      "background": "/assets/oz-cards/v2/b243.webp"
+    },
+    "oz:od:80110307001004000": {
+      "avatar": "/assets/oz-cards/v2/b244-avatar.webp",
+      "background": "/assets/oz-cards/v2/b244.webp"
+    },
+    "oz:od:80090600000000000": {
+      "avatar": "/assets/oz-cards/v2/b245-avatar.webp",
+      "background": "/assets/oz-cards/v2/b245.webp"
+    },
+    "oz:od:80090800000000000": {
+      "avatar": "/assets/oz-cards/v2/b246-avatar.webp",
+      "background": "/assets/oz-cards/v2/b246.webp"
+    },
+    "oz:od:80110000000000000": {
+      "avatar": "/assets/oz-cards/v2/b247-avatar.webp",
+      "background": "/assets/oz-cards/v2/b247.webp"
+    },
+    "oz:od:80120000000000000": {
+      "avatar": "/assets/oz-cards/v2/b248-avatar.webp",
+      "background": "/assets/oz-cards/v2/b248.webp"
+    },
+    "oz:od:80091100000000000": {
+      "avatar": "/assets/oz-cards/v2/b249-avatar.webp",
+      "background": "/assets/oz-cards/v2/b249.webp"
+    },
+    "oz:od:30040000000000000": {
+      "avatar": "/assets/oz-cards/v2/b250-avatar.webp",
+      "background": "/assets/oz-cards/v2/b250.webp"
+    },
+    "oz:od:80070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b251-avatar.webp",
+      "background": "/assets/oz-cards/v2/b251.webp"
+    },
+    "oz:od:75020300000000000": {
+      "avatar": "/assets/oz-cards/v2/b252-avatar.webp",
+      "background": "/assets/oz-cards/v2/b252.webp"
+    },
+    "oz:od:75020000000000000": {
+      "avatar": "/assets/oz-cards/v2/b253-avatar.webp",
+      "background": "/assets/oz-cards/v2/b253.webp"
+    },
+    "oz:od:75020900000000000": {
+      "avatar": "/assets/oz-cards/v2/b254-avatar.webp",
+      "background": "/assets/oz-cards/v2/b254.webp"
+    },
+    "oz:od:75020203000000000": {
+      "avatar": "/assets/oz-cards/v2/b255-avatar.webp",
+      "background": "/assets/oz-cards/v2/b255.webp"
+    },
+    "oz:od:90070100000000000": {
+      "avatar": "/assets/oz-cards/v2/b256-avatar.webp",
+      "background": "/assets/oz-cards/v2/b256.webp"
+    },
+    "oz:od:90071005000000000": {
+      "avatar": "/assets/oz-cards/v2/b257-avatar.webp",
+      "background": "/assets/oz-cards/v2/b257.webp"
+    },
+    "oz:od:90070500000000000": {
+      "avatar": "/assets/oz-cards/v2/b258-avatar.webp",
+      "background": "/assets/oz-cards/v2/b258.webp"
+    },
+    "oz:od:90070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b259-avatar.webp",
+      "background": "/assets/oz-cards/v2/b259.webp"
+    },
+    "oz:od:90071000000000000": {
+      "avatar": "/assets/oz-cards/v2/b260-avatar.webp",
+      "background": "/assets/oz-cards/v2/b260.webp"
+    },
+    "oz:od:20070100000000000": {
+      "avatar": "/assets/oz-cards/v2/b261-avatar.webp",
+      "background": "/assets/oz-cards/v2/b261.webp"
+    },
+    "oz:od:20070200000000000": {
+      "avatar": "/assets/oz-cards/v2/b262-avatar.webp",
+      "background": "/assets/oz-cards/v2/b262.webp"
+    },
+    "oz:od:20060100000000000": {
+      "avatar": "/assets/oz-cards/v2/b263-avatar.webp",
+      "background": "/assets/oz-cards/v2/b263.webp"
+    },
+    "oz:od:20050100000000000": {
+      "avatar": "/assets/oz-cards/v2/b264-avatar.webp",
+      "background": "/assets/oz-cards/v2/b264.webp"
+    },
+    "oz:od:20010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b265-avatar.webp",
+      "background": "/assets/oz-cards/v2/b265.webp"
+    },
+    "oz:od:20090100000000000": {
+      "avatar": "/assets/oz-cards/v2/b266-avatar.webp",
+      "background": "/assets/oz-cards/v2/b266.webp"
+    },
+    "oz:od:20090200000000000": {
+      "avatar": "/assets/oz-cards/v2/b267-avatar.webp",
+      "background": "/assets/oz-cards/v2/b267.webp"
+    },
+    "oz:od:20070400000000000": {
+      "avatar": "/assets/oz-cards/v2/b268-avatar.webp",
+      "background": "/assets/oz-cards/v2/b268.webp"
+    },
+    "oz:od:20050200000000000": {
+      "avatar": "/assets/oz-cards/v2/b269-avatar.webp",
+      "background": "/assets/oz-cards/v2/b269.webp"
+    },
+    "oz:od:20060400000000000": {
+      "avatar": "/assets/oz-cards/v2/b270-avatar.webp",
+      "background": "/assets/oz-cards/v2/b270.webp"
+    },
+    "oz:od:20070600000000000": {
+      "avatar": "/assets/oz-cards/v2/b271-avatar.webp",
+      "background": "/assets/oz-cards/v2/b271.webp"
+    },
+    "oz:od:20010304000000000": {
+      "avatar": "/assets/oz-cards/v2/b272-avatar.webp",
+      "background": "/assets/oz-cards/v2/b272.webp"
+    },
+    "oz:od:20050400000000000": {
+      "avatar": "/assets/oz-cards/v2/b273-avatar.webp",
+      "background": "/assets/oz-cards/v2/b273.webp"
+    },
+    "oz:od:20060000000000000": {
+      "avatar": "/assets/oz-cards/v2/b274-avatar.webp",
+      "background": "/assets/oz-cards/v2/b274.webp"
+    },
+    "oz:od:20091004000000000": {
+      "avatar": "/assets/oz-cards/v2/b275-avatar.webp",
+      "background": "/assets/oz-cards/v2/b275.webp"
+    },
+    "oz:od:20050406000000000": {
+      "avatar": "/assets/oz-cards/v2/b276-avatar.webp",
+      "background": "/assets/oz-cards/v2/b276.webp"
+    },
+    "oz:od:20070900000000000": {
+      "avatar": "/assets/oz-cards/v2/b277-avatar.webp",
+      "background": "/assets/oz-cards/v2/b277.webp"
+    },
+    "oz:od:20071000000000000": {
+      "avatar": "/assets/oz-cards/v2/b278-avatar.webp",
+      "background": "/assets/oz-cards/v2/b278.webp"
+    },
+    "oz:od:20010300000000000": {
+      "avatar": "/assets/oz-cards/v2/b279-avatar.webp",
+      "background": "/assets/oz-cards/v2/b279.webp"
+    },
+    "oz:od:20060600000000000": {
+      "avatar": "/assets/oz-cards/v2/b280-avatar.webp",
+      "background": "/assets/oz-cards/v2/b280.webp"
+    },
+    "oz:od:20050700000000000": {
+      "avatar": "/assets/oz-cards/v2/b281-avatar.webp",
+      "background": "/assets/oz-cards/v2/b281.webp"
+    },
+    "oz:od:20080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b282-avatar.webp",
+      "background": "/assets/oz-cards/v2/b282.webp"
+    },
+    "oz:od:20010507000000000": {
+      "avatar": "/assets/oz-cards/v2/b283-avatar.webp",
+      "background": "/assets/oz-cards/v2/b283.webp"
+    },
+    "oz:od:20050406006000000": {
+      "avatar": "/assets/oz-cards/v2/b284-avatar.webp",
+      "background": "/assets/oz-cards/v2/b284.webp"
+    },
+    "oz:od:20090900000000000": {
+      "avatar": "/assets/oz-cards/v2/b285-avatar.webp",
+      "background": "/assets/oz-cards/v2/b285.webp"
+    },
+    "oz:od:20091000000000000": {
+      "avatar": "/assets/oz-cards/v2/b286-avatar.webp",
+      "background": "/assets/oz-cards/v2/b286.webp"
+    },
+    "oz:od:20060900000000000": {
+      "avatar": "/assets/oz-cards/v2/b287-avatar.webp",
+      "background": "/assets/oz-cards/v2/b287.webp"
+    },
+    "oz:od:20050800000000000": {
+      "avatar": "/assets/oz-cards/v2/b288-avatar.webp",
+      "background": "/assets/oz-cards/v2/b288.webp"
+    },
+    "oz:od:20040100000000000": {
+      "avatar": "/assets/oz-cards/v2/b289-avatar.webp",
+      "background": "/assets/oz-cards/v2/b289.webp"
+    },
+    "oz:od:60040400000000000": {
+      "avatar": "/assets/oz-cards/v2/b290-avatar.webp",
+      "background": "/assets/oz-cards/v2/b290.webp"
+    },
+    "oz:od:60040600000000000": {
+      "avatar": "/assets/oz-cards/v2/b291-avatar.webp",
+      "background": "/assets/oz-cards/v2/b291.webp"
+    },
+    "oz:od:20041100000000000": {
+      "avatar": "/assets/oz-cards/v2/b292-avatar.webp",
+      "background": "/assets/oz-cards/v2/b292.webp"
+    },
+    "oz:od:20040400000000000": {
+      "avatar": "/assets/oz-cards/v2/b293-avatar.webp",
+      "background": "/assets/oz-cards/v2/b293.webp"
+    },
+    "oz:od:20040800000000000": {
+      "avatar": "/assets/oz-cards/v2/b294-avatar.webp",
+      "background": "/assets/oz-cards/v2/b294.webp"
+    },
+    "oz:od:20040900000000000": {
+      "avatar": "/assets/oz-cards/v2/b295-avatar.webp",
+      "background": "/assets/oz-cards/v2/b295.webp"
+    },
+    "oz:od:90030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b296-avatar.webp",
+      "background": "/assets/oz-cards/v2/b296.webp"
+    },
+    "oz:od:90030700000000000": {
+      "avatar": "/assets/oz-cards/v2/b297-avatar.webp",
+      "background": "/assets/oz-cards/v2/b297.webp"
+    },
+    "oz:od:90031000000000000": {
+      "avatar": "/assets/oz-cards/v2/b298-avatar.webp",
+      "background": "/assets/oz-cards/v2/b298.webp"
+    },
+    "oz:od:60020100000000000": {
+      "avatar": "/assets/oz-cards/v2/b299-avatar.webp",
+      "background": "/assets/oz-cards/v2/b299.webp"
+    },
+    "oz:od:60050401000000000": {
+      "avatar": "/assets/oz-cards/v2/b300-avatar.webp",
+      "background": "/assets/oz-cards/v2/b300.webp"
+    },
+    "oz:od:60050303001000000": {
+      "avatar": "/assets/oz-cards/v2/b301-avatar.webp",
+      "background": "/assets/oz-cards/v2/b301.webp"
+    },
+    "oz:od:60050402000000000": {
+      "avatar": "/assets/oz-cards/v2/b302-avatar.webp",
+      "background": "/assets/oz-cards/v2/b302.webp"
+    },
+    "oz:od:60050403000000000": {
+      "avatar": "/assets/oz-cards/v2/b303-avatar.webp",
+      "background": "/assets/oz-cards/v2/b303.webp"
+    },
+    "oz:od:60080100000000000": {
+      "avatar": "/assets/oz-cards/v2/b304-avatar.webp",
+      "background": "/assets/oz-cards/v2/b304.webp"
+    },
+    "oz:od:60080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b305-avatar.webp",
+      "background": "/assets/oz-cards/v2/b305.webp"
+    },
+    "oz:od:60080200000000000": {
+      "avatar": "/assets/oz-cards/v2/b306-avatar.webp",
+      "background": "/assets/oz-cards/v2/b306.webp"
+    },
+    "oz:od:60050100000000000": {
+      "avatar": "/assets/oz-cards/v2/b307-avatar.webp",
+      "background": "/assets/oz-cards/v2/b307.webp"
+    },
+    "oz:od:60050303000000000": {
+      "avatar": "/assets/oz-cards/v2/b308-avatar.webp",
+      "background": "/assets/oz-cards/v2/b308.webp"
+    },
+    "oz:od:60020000000000000": {
+      "avatar": "/assets/oz-cards/v2/b309-avatar.webp",
+      "background": "/assets/oz-cards/v2/b309.webp"
+    },
+    "oz:od:60110100000000000": {
+      "avatar": "/assets/oz-cards/v2/b310-avatar.webp",
+      "background": "/assets/oz-cards/v2/b310.webp"
+    },
+    "oz:od:60020300000000000": {
+      "avatar": "/assets/oz-cards/v2/b311-avatar.webp",
+      "background": "/assets/oz-cards/v2/b311.webp"
+    },
+    "oz:od:60020400000000000": {
+      "avatar": "/assets/oz-cards/v2/b312-avatar.webp",
+      "background": "/assets/oz-cards/v2/b312.webp"
+    },
+    "oz:od:60020600000000000": {
+      "avatar": "/assets/oz-cards/v2/b313-avatar.webp",
+      "background": "/assets/oz-cards/v2/b313.webp"
+    },
+    "oz:od:60070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b314-avatar.webp",
+      "background": "/assets/oz-cards/v2/b314.webp"
+    },
+    "oz:od:60050300000000000": {
+      "avatar": "/assets/oz-cards/v2/b315-avatar.webp",
+      "background": "/assets/oz-cards/v2/b315.webp"
+    },
+    "oz:od:60020700000000000": {
+      "avatar": "/assets/oz-cards/v2/b316-avatar.webp",
+      "background": "/assets/oz-cards/v2/b316.webp"
+    },
+    "oz:od:60050402005000000": {
+      "avatar": "/assets/oz-cards/v2/b317-avatar.webp",
+      "background": "/assets/oz-cards/v2/b317.webp"
+    },
+    "oz:od:60050400000000000": {
+      "avatar": "/assets/oz-cards/v2/b318-avatar.webp",
+      "background": "/assets/oz-cards/v2/b318.webp"
+    },
+    "oz:od:60110400000000000": {
+      "avatar": "/assets/oz-cards/v2/b319-avatar.webp",
+      "background": "/assets/oz-cards/v2/b319.webp"
+    },
+    "oz:od:60110600000000000": {
+      "avatar": "/assets/oz-cards/v2/b320-avatar.webp",
+      "background": "/assets/oz-cards/v2/b320.webp"
+    },
+    "oz:od:60050402007000000": {
+      "avatar": "/assets/oz-cards/v2/b321-avatar.webp",
+      "background": "/assets/oz-cards/v2/b321.webp"
+    },
+    "oz:od:60050402008000000": {
+      "avatar": "/assets/oz-cards/v2/b322-avatar.webp",
+      "background": "/assets/oz-cards/v2/b322.webp"
+    },
+    "oz:od:60080800000000000": {
+      "avatar": "/assets/oz-cards/v2/b323-avatar.webp",
+      "background": "/assets/oz-cards/v2/b323.webp"
+    },
+    "oz:od:50020300000000000": {
+      "avatar": "/assets/oz-cards/v2/b324-avatar.webp",
+      "background": "/assets/oz-cards/v2/b324.webp"
+    },
+    "oz:group:learning-ideas:beauty-sensory-attention": {
+      "avatar": "/assets/oz-cards/v2/b325-avatar.webp",
+      "background": "/assets/oz-cards/v2/b325.webp"
+    },
+    "oz:group:learning-ideas:bias-doubt-belief": {
+      "avatar": "/assets/oz-cards/v2/b326-avatar.webp",
+      "background": "/assets/oz-cards/v2/b326.webp"
+    },
+    "oz:od:50090100000000000": {
+      "avatar": "/assets/oz-cards/v2/b327-avatar.webp",
+      "background": "/assets/oz-cards/v2/b327.webp"
+    },
+    "oz:group:learning-ideas:decisions-under-pressure": {
+      "avatar": "/assets/oz-cards/v2/b328-avatar.webp",
+      "background": "/assets/oz-cards/v2/b328.webp"
+    },
+    "oz:group:learning-ideas:epistemology": {
+      "avatar": "/assets/oz-cards/v2/b329-avatar.webp",
+      "background": "/assets/oz-cards/v2/b329.webp"
+    },
+    "oz:group:learning-ideas:existentialism": {
+      "avatar": "/assets/oz-cards/v2/b330-avatar.webp",
+      "background": "/assets/oz-cards/v2/b330.webp"
+    },
+    "oz:group:learning-ideas:insight-ingenuity": {
+      "avatar": "/assets/oz-cards/v2/b331-avatar.webp",
+      "background": "/assets/oz-cards/v2/b331.webp"
+    },
+    "oz:group:learning-ideas:loyalty-sacrifice-integrity": {
+      "avatar": "/assets/oz-cards/v2/b332-avatar.webp",
+      "background": "/assets/oz-cards/v2/b332.webp"
+    },
+    "oz:group:learning-ideas:metaphysics": {
+      "avatar": "/assets/oz-cards/v2/b333-avatar.webp",
+      "background": "/assets/oz-cards/v2/b333.webp"
+    },
+    "oz:group:learning-ideas:moral-gray-areas": {
+      "avatar": "/assets/oz-cards/v2/b334-avatar.webp",
+      "background": "/assets/oz-cards/v2/b334.webp"
+    },
+    "oz:group:learning-ideas:perception-mind-games": {
+      "avatar": "/assets/oz-cards/v2/b335-avatar.webp",
+      "background": "/assets/oz-cards/v2/b335.webp"
+    },
+    "oz:od:50090800000000000": {
+      "avatar": "/assets/oz-cards/v2/b336-avatar.webp",
+      "background": "/assets/oz-cards/v2/b336.webp"
+    },
+    "oz:od:50090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b337-avatar.webp",
+      "background": "/assets/oz-cards/v2/b337.webp"
+    },
+    "oz:group:learning-ideas:revenge-reckoning": {
+      "avatar": "/assets/oz-cards/v2/b338-avatar.webp",
+      "background": "/assets/oz-cards/v2/b338.webp"
+    },
+    "oz:od:50050802000000000": {
+      "avatar": "/assets/oz-cards/v2/b339-avatar.webp",
+      "background": "/assets/oz-cards/v2/b339.webp"
+    },
+    "oz:od:50050100000000000": {
+      "avatar": "/assets/oz-cards/v2/b340-avatar.webp",
+      "background": "/assets/oz-cards/v2/b340.webp"
+    },
+    "oz:od:75100300000000000": {
+      "avatar": "/assets/oz-cards/v2/b341-avatar.webp",
+      "background": "/assets/oz-cards/v2/b341.webp"
+    },
+    "oz:od:60030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b342-avatar.webp",
+      "background": "/assets/oz-cards/v2/b342.webp"
+    },
+    "oz:od:50050500000000000": {
+      "avatar": "/assets/oz-cards/v2/b343-avatar.webp",
+      "background": "/assets/oz-cards/v2/b343.webp"
+    },
+    "oz:od:50040000000000000": {
+      "avatar": "/assets/oz-cards/v2/b344-avatar.webp",
+      "background": "/assets/oz-cards/v2/b344.webp"
+    },
+    "oz:od:50050400000000000": {
+      "avatar": "/assets/oz-cards/v2/b345-avatar.webp",
+      "background": "/assets/oz-cards/v2/b345.webp"
+    },
+    "oz:od:60100600000000000": {
+      "avatar": "/assets/oz-cards/v2/b346-avatar.webp",
+      "background": "/assets/oz-cards/v2/b346.webp"
+    },
+    "oz:od:50060000000000000": {
+      "avatar": "/assets/oz-cards/v2/b347-avatar.webp",
+      "background": "/assets/oz-cards/v2/b347.webp"
+    },
+    "oz:od:50060400000000000": {
+      "avatar": "/assets/oz-cards/v2/b348-avatar.webp",
+      "background": "/assets/oz-cards/v2/b348.webp"
+    },
+    "oz:od:50060600000000000": {
+      "avatar": "/assets/oz-cards/v2/b349-avatar.webp",
+      "background": "/assets/oz-cards/v2/b349.webp"
+    },
+    "oz:od:75100700000000000": {
+      "avatar": "/assets/oz-cards/v2/b350-avatar.webp",
+      "background": "/assets/oz-cards/v2/b350.webp"
+    },
+    "oz:od:50060700000000000": {
+      "avatar": "/assets/oz-cards/v2/b351-avatar.webp",
+      "background": "/assets/oz-cards/v2/b351.webp"
+    },
+    "oz:od:50050407000000000": {
+      "avatar": "/assets/oz-cards/v2/b352-avatar.webp",
+      "background": "/assets/oz-cards/v2/b352.webp"
+    },
+    "oz:od:50050800000000000": {
+      "avatar": "/assets/oz-cards/v2/b353-avatar.webp",
+      "background": "/assets/oz-cards/v2/b353.webp"
+    },
+    "oz:od:60100700000000000": {
+      "avatar": "/assets/oz-cards/v2/b354-avatar.webp",
+      "background": "/assets/oz-cards/v2/b354.webp"
+    },
+    "oz:od:60100709000000000": {
+      "avatar": "/assets/oz-cards/v2/b355-avatar.webp",
+      "background": "/assets/oz-cards/v2/b355.webp"
+    },
+    "oz:od:60100800000000000": {
+      "avatar": "/assets/oz-cards/v2/b356-avatar.webp",
+      "background": "/assets/oz-cards/v2/b356.webp"
+    },
+    "oz:od:60100000000000000": {
+      "avatar": "/assets/oz-cards/v2/b357-avatar.webp",
+      "background": "/assets/oz-cards/v2/b357.webp"
+    },
+    "oz:od:30020000000000000": {
+      "avatar": "/assets/oz-cards/v2/b358-avatar.webp",
+      "background": "/assets/oz-cards/v2/b358.webp"
+    },
+    "oz:od:30030301000000000": {
+      "avatar": "/assets/oz-cards/v2/b359-avatar.webp",
+      "background": "/assets/oz-cards/v2/b359.webp"
+    },
+    "oz:od:30030000000000000": {
+      "avatar": "/assets/oz-cards/v2/b360-avatar.webp",
+      "background": "/assets/oz-cards/v2/b360.webp"
+    },
+    "oz:od:30020600000000000": {
+      "avatar": "/assets/oz-cards/v2/b361-avatar.webp",
+      "background": "/assets/oz-cards/v2/b361.webp"
+    },
+    "oz:od:30090200000000000": {
+      "avatar": "/assets/oz-cards/v2/b362-avatar.webp",
+      "background": "/assets/oz-cards/v2/b362.webp"
+    },
+    "oz:od:30050000000000000": {
+      "avatar": "/assets/oz-cards/v2/b363-avatar.webp",
+      "background": "/assets/oz-cards/v2/b363.webp"
+    },
+    "oz:od:30090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b364-avatar.webp",
+      "background": "/assets/oz-cards/v2/b364.webp"
+    },
+    "oz:od:30020900000000000": {
+      "avatar": "/assets/oz-cards/v2/b365-avatar.webp",
+      "background": "/assets/oz-cards/v2/b365.webp"
+    },
+    "oz:od:30010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b366-avatar.webp",
+      "background": "/assets/oz-cards/v2/b366.webp"
+    },
+    "oz:group:health-wellbeing:dark-moods-aftermath": {
+      "avatar": "/assets/oz-cards/v2/b367-avatar.webp",
+      "background": "/assets/oz-cards/v2/b367.webp"
+    },
+    "oz:group:health-wellbeing:identity-inner-conflict": {
+      "avatar": "/assets/oz-cards/v2/b368-avatar.webp",
+      "background": "/assets/oz-cards/v2/b368.webp"
+    },
+    "oz:group:health-wellbeing:intensity-release": {
+      "avatar": "/assets/oz-cards/v2/b369-avatar.webp",
+      "background": "/assets/oz-cards/v2/b369.webp"
+    },
+    "oz:od:30031304000000000": {
+      "avatar": "/assets/oz-cards/v2/b370-avatar.webp",
+      "background": "/assets/oz-cards/v2/b370.webp"
+    },
+    "oz:group:health-wellbeing:pleasure-drive-relief": {
+      "avatar": "/assets/oz-cards/v2/b371-avatar.webp",
+      "background": "/assets/oz-cards/v2/b371.webp"
+    },
+    "oz:group:health-wellbeing:renewal-self-acceptance": {
+      "avatar": "/assets/oz-cards/v2/b372-avatar.webp",
+      "background": "/assets/oz-cards/v2/b372.webp"
+    },
+    "oz:od:30110000000000000": {
+      "avatar": "/assets/oz-cards/v2/b373-avatar.webp",
+      "background": "/assets/oz-cards/v2/b373.webp"
+    },
+    "oz:od:60090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b374-avatar.webp",
+      "background": "/assets/oz-cards/v2/b374.webp"
+    },
+    "oz:od:75010202001000000": {
+      "avatar": "/assets/oz-cards/v2/b375-avatar.webp",
+      "background": "/assets/oz-cards/v2/b375.webp"
+    },
+    "oz:od:75010202000000000": {
+      "avatar": "/assets/oz-cards/v2/b376-avatar.webp",
+      "background": "/assets/oz-cards/v2/b376.webp"
+    },
+    "oz:od:75120301000000000": {
+      "avatar": "/assets/oz-cards/v2/b377-avatar.webp",
+      "background": "/assets/oz-cards/v2/b377.webp"
+    },
+    "oz:od:75120100000000000": {
+      "avatar": "/assets/oz-cards/v2/b378-avatar.webp",
+      "background": "/assets/oz-cards/v2/b378.webp"
+    },
+    "oz:od:75010000000000000": {
+      "avatar": "/assets/oz-cards/v2/b379-avatar.webp",
+      "background": "/assets/oz-cards/v2/b379.webp"
+    },
+    "oz:od:75120103000000000": {
+      "avatar": "/assets/oz-cards/v2/b380-avatar.webp",
+      "background": "/assets/oz-cards/v2/b380.webp"
+    },
+    "oz:od:75120200000000000": {
+      "avatar": "/assets/oz-cards/v2/b381-avatar.webp",
+      "background": "/assets/oz-cards/v2/b381.webp"
+    },
+    "oz:od:75120300000000000": {
+      "avatar": "/assets/oz-cards/v2/b382-avatar.webp",
+      "background": "/assets/oz-cards/v2/b382.webp"
+    },
+    "oz:od:75010200000000000": {
+      "avatar": "/assets/oz-cards/v2/b383-avatar.webp",
+      "background": "/assets/oz-cards/v2/b383.webp"
+    },
+    "oz:od:75010300000000000": {
+      "avatar": "/assets/oz-cards/v2/b384-avatar.webp",
+      "background": "/assets/oz-cards/v2/b384.webp"
+    },
+    "oz:od:75060000000000000": {
+      "avatar": "/assets/oz-cards/v2/b385-avatar.webp",
+      "background": "/assets/oz-cards/v2/b385.webp"
+    },
+    "oz:od:75120700000000000": {
+      "avatar": "/assets/oz-cards/v2/b386-avatar.webp",
+      "background": "/assets/oz-cards/v2/b386.webp"
+    },
+    "oz:od:75121000000000000": {
+      "avatar": "/assets/oz-cards/v2/b387-avatar.webp",
+      "background": "/assets/oz-cards/v2/b387.webp"
+    },
+    "oz:od:75121100000000000": {
+      "avatar": "/assets/oz-cards/v2/b388-avatar.webp",
+      "background": "/assets/oz-cards/v2/b388.webp"
+    },
+    "oz:od:75010100000000000": {
+      "avatar": "/assets/oz-cards/v2/b389-avatar.webp",
+      "background": "/assets/oz-cards/v2/b389.webp"
+    },
+    "oz:od:75010600000000000": {
+      "avatar": "/assets/oz-cards/v2/b390-avatar.webp",
+      "background": "/assets/oz-cards/v2/b390.webp"
+    },
+    "oz:od:75010700000000000": {
+      "avatar": "/assets/oz-cards/v2/b391-avatar.webp",
+      "background": "/assets/oz-cards/v2/b391.webp"
+    },
+    "oz:od:75010800000000000": {
+      "avatar": "/assets/oz-cards/v2/b392-avatar.webp",
+      "background": "/assets/oz-cards/v2/b392.webp"
+    },
+    "oz:od:75080100000000000": {
+      "avatar": "/assets/oz-cards/v2/b393-avatar.webp",
+      "background": "/assets/oz-cards/v2/b393.webp"
+    },
+    "oz:od:75070300000000000": {
+      "avatar": "/assets/oz-cards/v2/b394-avatar.webp",
+      "background": "/assets/oz-cards/v2/b394.webp"
+    },
+    "oz:group:community-causes:coercion-criminal-dynamics": {
+      "avatar": "/assets/oz-cards/v2/b395-avatar.webp",
+      "background": "/assets/oz-cards/v2/b395.webp"
+    },
+    "oz:od:75070400000000000": {
+      "avatar": "/assets/oz-cards/v2/b396-avatar.webp",
+      "background": "/assets/oz-cards/v2/b396.webp"
+    },
+    "oz:od:75070500000000000": {
+      "avatar": "/assets/oz-cards/v2/b397-avatar.webp",
+      "background": "/assets/oz-cards/v2/b397.webp"
+    },
+    "oz:od:75050200000000000": {
+      "avatar": "/assets/oz-cards/v2/b398-avatar.webp",
+      "background": "/assets/oz-cards/v2/b398.webp"
+    },
+    "oz:od:75050000000000000": {
+      "avatar": "/assets/oz-cards/v2/b399-avatar.webp",
+      "background": "/assets/oz-cards/v2/b399.webp"
+    },
+    "oz:od:75070000000000000": {
+      "avatar": "/assets/oz-cards/v2/b400-avatar.webp",
+      "background": "/assets/oz-cards/v2/b400.webp"
+    },
+    "oz:od:75080000000000000": {
+      "avatar": "/assets/oz-cards/v2/b401-avatar.webp",
+      "background": "/assets/oz-cards/v2/b401.webp"
+    },
+    "oz:od:75070407000000000": {
+      "avatar": "/assets/oz-cards/v2/b402-avatar.webp",
+      "background": "/assets/oz-cards/v2/b402.webp"
+    },
+    "oz:od:75050700000000000": {
+      "avatar": "/assets/oz-cards/v2/b403-avatar.webp",
+      "background": "/assets/oz-cards/v2/b403.webp"
+    },
+    "oz:od:75080109000000000": {
+      "avatar": "/assets/oz-cards/v2/b404-avatar.webp",
+      "background": "/assets/oz-cards/v2/b404.webp"
+    },
+    "oz:od:75090600000000000": {
+      "avatar": "/assets/oz-cards/v2/b405-avatar.webp",
+      "background": "/assets/oz-cards/v2/b405.webp"
+    },
+    "oz:od:75090000000000000": {
+      "avatar": "/assets/oz-cards/v2/b406-avatar.webp",
+      "background": "/assets/oz-cards/v2/b406.webp"
+    },
+    "oz:od:75050707000000000": {
+      "avatar": "/assets/oz-cards/v2/b407-avatar.webp",
+      "background": "/assets/oz-cards/v2/b407.webp"
+    },
+    "oz:group:community-causes:violence": {
+      "avatar": "/assets/oz-cards/v2/b408-avatar.webp",
+      "background": "/assets/oz-cards/v2/b408.webp"
+    }
+  }
+}

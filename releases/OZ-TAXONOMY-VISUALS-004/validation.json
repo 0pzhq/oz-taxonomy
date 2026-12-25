@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "publicationKind": "production",
+  "catalogs": {
+    "MAINSTREAM": {
+      "id": "oz.catalog.navigator.mainstream",
+      "selectableCount": 4578,
+      "localeCount": 18,
+      "recordCount": 7625,
+      "manifestSha256": "67d8cdb55062d9f21d90ef078d695e0d8606d1a32e65c6f73543e25fd4cc7c95"
+    },
+    "ANYTHING": {
+      "id": "oz.catalog.global.anything",
+      "selectableCount": 499,
+      "localeCount": 18,
+      "recordCount": 619,
+      "manifestSha256": "2d609779944c8576c20a1cb3aeac3b3f7d33c668443ebc6f7f8954a9ee4bea63"
+    }
+  },
+  "localizedPayloads": 36,
+  "partition": {
+    "master": 5077,
+    "mainstream": 4578,
+    "anything": 499,
+    "disjoint": true,
+    "complete": true
+  },
+  "publicFiles": 895,
+  "publicBytes": 35226850,
+  "l0CardPairs": 17,
+  "publishedCardIds": 423,
+  "artworkPairs": 425,
+  "checks": [
+    "registry-schema",
+    "manifest-schema",
+    "same-origin-paths",
+    "unique-catalog-ids",
+    "manifest-integrity",
+    "wire-integrity",
+    "decoded-integrity",
+    "bounded-decompression",
+    "locale-parity",
+    "registry-translations",
+    "role-hint-parity",
+    "source-field-preservation",
+    "canonical-ancestry",
+    "navigation-indices",
+    "card-assets-and-coverage",
+    "selectable-identity",
+    "global-partition",
+    "release-pair",
+    "channel-eligibility",
+    "regional-review-status",
+    "publication-purpose",
+    "dependency-graph",
+    "excluded-canonical-ids",
+    "delivered-publication-inventory"
+  ]
+}

@@ -17,7 +17,7 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlparse
-from catalog_exclusions import governed_sources
+from catalog_exclusions import excluded_ids, governed_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 LOCALES = "en he ru ja zh-hans ko es pt-br hi de fr it pl uk nl el cs sv".split()
@@ -293,27 +293,43 @@ def publish_catalog(output, config, *, catalog_id, name, kind, path, editions, s
 
 
 def publish_cards(repo, output, entrances):
-    """Publish one optional, immutable set of photographs for the global L0 IDs."""
-    directory = "catalogs/cards/v1"
-    index = (repo / directory / "index.json").read_bytes()
-    data = strict_json(index)
-    cards = data["cards"]
-    require(data["version"] == 1 and len(cards) == 17 and
-            cards.keys() == {area["id"] for area in entrances}, "Card index must cover exactly the L0 IDs")
+    """Keep L0 immutable and serve one shared index for the lower levels."""
+    areas = {area["id"] for area in entrances}
+    groups = [group for area in entrances for group in area["groups"]]
+    lower = {group["id"] for group in groups} | {b["id"] for group in groups for b in group["branches"]}
+    canonical = set(strict_json((repo / "catalogs/navigation-visuals.json").read_bytes()))
+    blocked = excluded_ids(repo)
+    require(len(areas) == 17 and len(canonical) == 425 and areas | lower == canonical - blocked,
+            "Source navigation and card inventory differ")
     hashes = set()
-    for key, pair in cards.items():
-        require(re.fullmatch(r"oz:l1:mainstream:[a-z0-9-]+", key), "Invalid L0 ID")
-        stem = "/assets/oz-cards/v1/" + key.split(":")[-1]
-        require(pair == {"avatar": stem + "-avatar.webp", "background": stem + ".webp"},
-                f"Incorrect card pair for {key}")
-        for path in pair.values():
-            raw = (repo / directory / Path(path).name).read_bytes()
-            require(raw[:4] == b"RIFF" and raw[8:12] == b"WEBP" and
-                    int.from_bytes(raw[4:8], "little") + 8 == len(raw), f"Invalid card WebP: {path}")
-            hashes.add(digest(raw))
-            save(output / "public" / path[1:], raw, immutable=True)
-    require(len(hashes) == 2 * len(cards), "Duplicate card artwork")
-    save(output / "public" / directory / "index.json", index, immutable=True)
+    for version, ids in ((1, areas), (2, canonical - areas)):
+        directory = f"catalogs/cards/v{version}"
+        index = (repo / directory / "index.json").read_bytes()
+        data = strict_json(index)
+        cards = data["cards"]
+        require(data["version"] == version and cards.keys() == ids, f"Incorrect v{version} card inventory")
+        for key, pair in cards.items():
+            slug = Path(pair["background"]).stem
+            if version == 1:
+                require(re.fullmatch(r"[a-z0-9-]+", slug) and key == "oz:l1:mainstream:" + slug,
+                        "Invalid L0 association")
+            else:
+                require(re.fullmatch(r"b[0-9]{3}", slug), "Invalid branch art filename")
+            stem = f"/assets/oz-cards/v{version}/{slug}"
+            require(pair == {"avatar": stem + "-avatar.webp", "background": stem + ".webp"},
+                    f"Incorrect card pair for {key}")
+            for path in pair.values():
+                raw = (repo / directory / Path(path).name).read_bytes()
+                require(raw[:4] == b"RIFF" and raw[8:12] == b"WEBP" and
+                        int.from_bytes(raw[4:8], "little") + 8 == len(raw), f"Invalid card WebP: {path}")
+                checksum = digest(raw)
+                require(checksum not in hashes, f"Duplicate card artwork: {path}")
+                hashes.add(checksum)
+                save(output / "public" / path[1:], raw, immutable=True)
+        if version == 2:
+            # All images have neutral filenames. Never expose excluded navigation IDs.
+            index = compact({"version": version, "cards": {k: v for k, v in cards.items() if k in lower}})
+        save(output / "public" / directory / "index.json", index, immutable=True)
 
 
 def manufacture(repo, output, config, include_regions=True, include_candidates=False):

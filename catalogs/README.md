@@ -13,9 +13,9 @@ The [release configuration](release.json) names the build program separately fro
 
 ## Explorer card artwork
 
-The optional [L0 card index](cards/v1/index.json) maps each canonical `l1[].id` to one photographic avatar and one background. Both global editions and all 18 languages share the same files. Explorer can fetch `/catalogs/cards/v1/index.json` when showing L0 cards and keep the embedded avatars and symbols for compact views or missing artwork. The existing catalog registry and language payloads remain unchanged.
+The [L0 index](cards/v1/index.json) covers the 17 areas. The [L1 and L2 index](cards/v2/index.json) covers 43 groups and 365 branches in MASTER. Each canonical navigation ID maps to one photographic avatar and one background. Both global editions and all 18 languages share these files. The public index omits excluded IDs. Explorer can fetch each index on demand and keep the embedded avatars and symbols for compact views or missing artwork.
 
-Both builds publish the index under `public/catalogs/cards/v1/` and its 34 WebPs under `public/assets/oz-cards/v1/` so the static asset host can serve them with the correct media type. The publication receipt covers their sizes and SHA-256 digests. Keep this version immutable when introducing future artwork.
+Both builds publish the indexes under `public/catalogs/cards/` and all 850 WebPs under `public/assets/oz-cards/`, preserving the version directories. The publication receipt covers their sizes and SHA-256 digests. The existing registry and language payloads remain unchanged. Keep published asset URLs immutable.
 
 ## Reproduce and qualify
 

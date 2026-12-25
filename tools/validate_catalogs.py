@@ -57,6 +57,7 @@ def canonical(item):
 
 def source_editions(repo):
     result = {}
+    navigation = parse((repo / "catalogs/navigation-visuals.json").read_bytes())
     for name, filename in (("mainstream", "index.json"), ("anything", "master-index.json")):
         idx = parse((repo / filename).read_bytes())
         result[name] = {}
@@ -67,32 +68,49 @@ def source_editions(repo):
             raw = (repo / path[len(prefix):]).read_bytes()
             need(sha(raw) == desc["sha256"] and len(raw) == desc["bytes"], "Source edition digest differs")
             result[name][locale] = parse(raw)
+            if filename == "master-index.json":
+                areas = result[name][locale]["l1"]
+                groups = [g for a in areas for g in a["groups"]]
+                branches = [b for g in groups for b in g["branches"]]
+                need((len(areas), len(groups), len(branches)) == (17, 43, 365) and
+                     {n["id"] for n in areas + groups + branches} == navigation.keys(),
+                     f"MASTER navigation coverage mismatch: {locale}")
     result["anything"] = governed_sources(repo, result["anything"], result["mainstream"])
     return result
 
 
 def inspect_cards(public, repo):
-    path = "/catalogs/cards/v1/index.json"
-    raw = resource(public, path).read_bytes()
-    need(raw == (repo / path[1:]).read_bytes(), "Card index differs from source")
-    index = parse(raw)
-    cards = index["cards"]
-    need(index["version"] == 1 and len(cards) == 17, "Unexpected card index")
-    images = set()
-    for key, pair in cards.items():
-        need(re.fullmatch(r"oz:l1:mainstream:[a-z0-9-]+", key), "Invalid card ID")
-        stem = "/assets/oz-cards/v1/" + key.rsplit(":", 1)[-1]
-        need(pair == {"avatar": stem + "-avatar.webp", "background": stem + ".webp"},
-             f"Card association mismatch: {key}")
-        for image in pair.values():
-            target = (public / image[1:]).resolve()
-            need(target.is_relative_to(public.resolve()), "Card path escapes publication")
-            data = target.read_bytes()
-            source = repo / "catalogs/cards/v1" / target.name
-            need(data == source.read_bytes() and data[8:12] == b"WEBP",
-                 f"Card artwork differs from source: {image}")
-            images.add(sha(data))
-    need(len(images) == 34, "Duplicate L0 artwork")
+    navigation = parse((repo / "catalogs/navigation-visuals.json").read_bytes())
+    areas = {key for key, node in navigation.items() if "avatar" in node}
+    blocked = excluded_ids(repo)
+    images, cards = set(), {}
+    for version, ids in ((1, areas), (2, navigation.keys() - areas)):
+        path = f"/catalogs/cards/v{version}/index.json"
+        source = repo / path[1:]
+        raw = resource(public, path).read_bytes()
+        original = parse(source.read_bytes())
+        need(original["version"] == version and original["cards"].keys() == ids,
+             "Source card index differs from canonical navigation")
+        active = {k: v for k, v in original["cards"].items() if k not in blocked}
+        need(parse(raw) == {"version": version, "cards": active}, "Card index differs from source")
+        if version == 1:
+            need(raw == source.read_bytes(), "Original L0 index changed")
+        cards.update(active)
+        for key, pair in original["cards"].items():
+            slug = key.rsplit(":", 1)[-1] if version == 1 else Path(pair["background"]).stem
+            pattern = r"[a-z0-9-]+" if version == 1 else r"b[0-9]{3}"
+            need(re.fullmatch(pattern, slug), "Invalid card filename")
+            stem = f"/assets/oz-cards/v{version}/{slug}"
+            need(pair == {"avatar": stem + "-avatar.webp", "background": stem + ".webp"},
+                 f"Card association mismatch: {key}")
+            for image in pair.values():
+                target = (public / image[1:]).resolve()
+                need(target.is_relative_to(public.resolve()), "Card path escapes publication")
+                data = target.read_bytes()
+                need(data == (source.parent / target.name).read_bytes() and data[8:12] == b"WEBP",
+                     f"Card artwork differs from source: {image}")
+                images.add(sha(data))
+    need(len(areas) == 17 and len(navigation) == 425 and len(images) == 850, "Incomplete or duplicate artwork")
     return cards
 
 
@@ -117,6 +135,8 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
     need(len(registry["catalogs"]) == len({e["id"] for e in registry["catalogs"]}), "Duplicate catalog ID")
     entries = {e["id"]: e for e in registry["catalogs"]}
     cards = inspect_cards(public, repo)
+    areas = {key for key in cards if key.startswith("oz:l1:")}
+    visible = {locale: set() for locale in LOCALES}
     descriptions = parse((repo / "catalogs/governance/catalog-descriptions.json").read_bytes())
     sources = source_editions(repo)
     blocked_ids = excluded_ids(repo)
@@ -243,9 +263,12 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                 original = {row["id"]: row for row in sources[kind][locale]["items"]}
                 need(all(key in original and row == original[key] for key, row in by_id.items()),
                      "Source record changed during manufacture")
-                need(len(payload["l1"]) == 17, "Global entrance compatibility changed")
-                need({area["id"] for area in payload["l1"]} == cards.keys(),
-                     f"L0 card coverage mismatch: {kind}/{locale}")
+                need(len(payload["l1"]) == 17 and {a["id"] for a in payload["l1"]} == areas,
+                     f"Global entrance compatibility changed: {kind}/{locale}")
+                groups = [g for area in payload["l1"] for g in area["groups"]]
+                for node in payload["l1"] + groups + [b for g in groups for b in g["branches"]]:
+                    need(node["id"] in cards, f"Missing card for {kind}/{locale}/{node['id']}")
+                    visible[locale].add(node["id"])
             elif kind == "regional":
                 need(entry["id"] in regional_sources, "Regional publication has no reviewed source")
                 regional = regional_sources[entry["id"]]
@@ -272,6 +295,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
             pair[kind] = {"ids": set(baseline), "releaseSetId": manifest["releaseSetId"],
                           "taxonomyRevision": manifest["source"]["taxonomyRevision"]}
     need(set(pair) == {"mainstream", "anything"}, "Missing global partition")
+    need(all(ids == cards.keys() for ids in visible.values()), "Published branch artwork coverage mismatch")
     full = {r["id"] for r in sources["anything"]["en"]["items"]
             if r.get("disposition") not in ("STRUCTURE", "CONTEXT") and not r.get("retiredEditorial")}
     approved = {r["id"] for r in sources["mainstream"]["en"]["items"]
@@ -301,11 +325,14 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
             "catalogs": output, "localizedPayloads": total_payloads,
             "partition": {"master": len(full), "mainstream": len(approved),
                           "anything": len(full - approved), "disjoint": True, "complete": True},
-            "publicFiles": len(actual), "publicBytes": publication["bytes"], "l0CardPairs": len(cards),
+            "publicFiles": len(actual), "publicBytes": publication["bytes"],
+            "l0CardPairs": len(areas),
+            "publishedCardIds": len(cards),
+            "artworkPairs": len(parse((repo / "catalogs/navigation-visuals.json").read_bytes())),
             "checks": ["registry-schema", "manifest-schema", "same-origin-paths", "unique-catalog-ids",
                        "manifest-integrity", "wire-integrity", "decoded-integrity", "bounded-decompression",
                        "locale-parity", "registry-translations", "role-hint-parity", "source-field-preservation", "canonical-ancestry",
-                       "navigation-indices", "l0-card-assets-and-coverage", "selectable-identity", "global-partition", "release-pair",
+                       "navigation-indices", "card-assets-and-coverage", "selectable-identity", "global-partition", "release-pair",
                        "channel-eligibility", "regional-review-status", "publication-purpose",
                        "dependency-graph", "excluded-canonical-ids", "delivered-publication-inventory"]}
 

@@ -57,7 +57,8 @@ def apply_exclusions(data, ids):
         area["groups"] = groups
     if "selectableTopicIds" in result:
         result["selectableTopicIds"] = [key for key in result["selectableTopicIds"] if key not in removed]
-    if any(key in json.dumps(result, ensure_ascii=False) for key in removed):
+    serialized = json.dumps(result, ensure_ascii=False)
+    if any(key in serialized for key in removed):
         raise ValueError("An excluded canonical ID remains in the source projection")
     return result
 

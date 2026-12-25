@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from manufacture_catalogs import manufacture, strict_json, selectable, deterministic_gzip
 from validate_catalogs import inspect_cards, inspect_publication, resource, parse
+from catalog_exclusions import excluded_ids
 
 
 class CatalogReleaseTests(unittest.TestCase):
@@ -79,6 +80,8 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["publicationKind"], "production")
         self.assertEqual(report["localizedPayloads"], 36)
         self.assertEqual(report["l0CardPairs"], 17)
+        self.assertEqual(report["artworkPairs"], 425)
+        self.assertEqual(report["publishedCardIds"], 423)
         self.assertEqual(report["partition"], {"master": 5077, "mainstream": 4578,
                                               "anything": 499, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
@@ -88,10 +91,29 @@ class CatalogReleaseTests(unittest.TestCase):
         public = self.isolated() / "public"
         cards = inspect_cards(public, ROOT)
         self.assertEqual(cards, inspect_cards(self.candidate / "public", ROOT))
-        first, second = list(cards.values())[:2]
-        image = public / first["background"][1:]
-        image.write_bytes((public / second["background"][1:]).read_bytes())
-        with self.assertRaisesRegex(ValueError, "Card artwork differs"):
+        for version in (1, 2):
+            with self.subTest(version=version):
+                index = parse((public / f"catalogs/cards/v{version}/index.json").read_bytes())
+                first, second = list(index["cards"].values())[:2]
+                image = public / first["background"][1:]
+                original = image.read_bytes()
+                image.write_bytes((public / second["background"][1:]).read_bytes())
+                with self.assertRaisesRegex(ValueError, "Card artwork differs"):
+                    inspect_cards(public, ROOT)
+                image.write_bytes(original)
+
+    def test_shared_cards_preserve_exclusions(self):
+        public = self.isolated() / "public"
+        path = "catalogs/cards/v2/index.json"
+        original = (ROOT / path).read_bytes()
+        source = parse(original)["cards"]
+        published = parse((public / path).read_bytes())["cards"]
+        self.assertEqual(len(source), 408)
+        self.assertEqual(len(published), 406)
+        self.assertEqual(published.keys(), source.keys() - excluded_ids(ROOT))
+        self.assertEqual(len(list((public / "assets/oz-cards/v2").glob("*.webp"))), 816)
+        (public / path).write_bytes(original)
+        with self.assertRaisesRegex(ValueError, "Card index differs"):
             inspect_cards(public, ROOT)
 
     def test_candidate_needs_explicit_review_validation(self):
