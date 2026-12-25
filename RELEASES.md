@@ -2,6 +2,12 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2026122502 · 25 December 2026
+
+[OZ-TAXONOMY-LANGUAGE-002](releases/OZ-TAXONOMY-LANGUAGE-002/MANIFEST.json) revises names, descriptions, navigation and search vocabulary across 18 languages. The [Client editions](releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/MANIFEST.json) use the same text with the existing Client Role hints. The Agent remains pinned to English MAINSTREAM-003.
+
+The [OZ-CATALOG-002-R5 registry](releases/OZ-CATALOG-002/2026122502/catalogs.json) retains 4,578 selectable MAINSTREAM Topics and 499 ANYTHING Topics. See the [publication receipt](releases/OZ-CATALOG-002/2026122502/PUBLICATION.json) and [validation](releases/OZ-CATALOG-002/2026122502/validation.json).
+
 ## Catalog registry generation 2026122501 · 25 December 2026
 
 [OZ-TAXONOMY-LANGUAGE-001](releases/OZ-TAXONOMY-LANGUAGE-001/MANIFEST.json) updates all 18 language editions of MAINSTREAM and MASTER. The [Client bundle](releases/OZ-TAXONOMY-LANGUAGE-001-CLIENT/MANIFEST.json) keeps its separate Role hints. OZ Agent v0.3.5 retains English MAINSTREAM-003.

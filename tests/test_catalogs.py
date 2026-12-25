@@ -200,10 +200,10 @@ class CatalogReleaseTests(unittest.TestCase):
                 self.assertEqual(set(entry["localized"]), set(source["languages"]))
                 releases.add(entry["release"])
             else:
-                self.assertEqual(entry["release"], "OZ-CATALOG-002-R4")
+                self.assertEqual(entry["release"], "OZ-CATALOG-002-R5")
                 self.assertEqual(manifest["source"]["taxonomyRevision"], self.config["globalSourceRevision"])
                 self.assertEqual(entry, next(e for e in self.registry["catalogs"] if e["id"] == entry["id"]))
-                self.assertEqual(manifest["publishedAt"], "2026-12-25T01:25:00Z")
+                self.assertEqual(manifest["publishedAt"], "2026-12-25T04:00:00Z")
         self.assertEqual(len(releases), 12)
 
 

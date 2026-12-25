@@ -4,7 +4,7 @@
 
 Base URL: https://github.com/0pzhq/oz-taxonomy
 
-Updated 25 December 2026. OZ-TAXONOMY-LANGUAGE-001 identifies the source graphs. OZ-CATALOG-002-R4 identifies the global web release. The [release record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md) tracks editorial changes, registry generations and compatibility.
+Updated 25 December 2026. OZ-TAXONOMY-LANGUAGE-002 identifies the source graphs. OZ-CATALOG-002-R5 identifies the global web release. The [release record](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md) tracks editorial changes, registry generations and compatibility.
 
 OZ Taxonomy is the canonical semantic vocabulary within Opportunity Zone, a human discovery network organized around a reason to meet. It helps resolve human objectives, subjects, activities and complementary contributions into shared concepts. It is not a person directory, a matching engine, a live network feed, a geographic routing map or an operational client.
 
@@ -12,9 +12,9 @@ Start with what someone wants to do. Help them FIND a person, BE FOUND through p
 
 The three public expression families are Roles (YOU CAN, 18), Intentions (YOU WANT, 24), and Moods (YOU FEEL, 24). Topics supply the subject or shared activity; Personas, geographic scope and participation mode provide context. Roles describe contributions within a Topic. Intentions and Moods are voluntary expressions, not inferred traits or canonical Topic IDs. These expression counts are not added to the MAINSTREAM inventory.
 
-OZ-TAXONOMY-LANGUAGE-001 publishes MAINSTREAM-004-L1 (7,625 records per locale) and MASTER-ROLES-001-L1 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. The December language update revised labels, descriptions and search terms while preserving canonical IDs, Role hints, order, navigation and eligibility.
+OZ-TAXONOMY-LANGUAGE-002 publishes MAINSTREAM-004-L2 (7,625 records per locale) and MASTER-ROLES-001-L2 (8,224 records per locale), each in 18 languages. The payload schema remains oz.navigator.v4.expanded-review. MAINSTREAM retains English navigation with 17 entrances, 40 groups and 345 branches. Record counts include structural, contextual and reference entries. The December language update revised labels, descriptions and search terms while preserving canonical IDs, Role hints, order, navigation and eligibility.
 
-The [web registry](https://0pz.me/catalogs/catalogs.json) lists available catalogs. OZ-CATALOG-002-R4 provides two global catalogs in 18 languages. MAINSTREAM has 4,578 selectable Topics in 7,625 records. ANYTHING adds 499 selectable Topics in 619 records. Their 5,077 selectable IDs are disjoint across the pair and reconstruct selectable MASTER after safety exclusions. Ancestors and other supporting records may overlap. For a web action require the verified locale’s `selectableTopicIds` and respect host eligibility. A keyword, branch, related ID or Role hint is insufficient.
+The [web registry](https://0pz.me/catalogs/catalogs.json) lists available catalogs. OZ-CATALOG-002-R5 provides two global catalogs in 18 languages. MAINSTREAM has 4,578 selectable Topics in 7,625 records. ANYTHING adds 499 selectable Topics in 619 records. Their 5,077 selectable IDs are disjoint across the pair and reconstruct selectable MASTER after safety exclusions. Ancestors and other supporting records may overlap. For a web action require the verified locale’s `selectableTopicIds` and respect host eligibility. A keyword, branch, related ID or Role hint is insufficient.
 
 OZ Agent v0.3.5 (OZ-052) uses the retained English MAINSTREAM-003 file even though the [legacy distribution index](https://0pzhq.github.io/taxonomy/index.json) lists nine locales. Verify the exact ID in the installed service. It has no registry switch, ANYTHING or country catalog API. Never repoint it to the newer source data.
 
@@ -53,15 +53,15 @@ Authorized live participation requires a compatible installed OZ Agent service, 
 
 - [Global catalog registry](https://0pz.me/catalogs/catalogs.json) for currently advertised web releases and immutable manifests.
 - [Registry contract](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/CONTRACT.md) for integrity checks, selectable sets and channel eligibility.
-- [Source configuration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/release.json) and [production validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-CATALOG-002/2026122501/validation.json) for the 18-language registry refresh. Verify deployment separately.
+- [Source configuration](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/release.json) and [production validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-CATALOG-002/2026122502/validation.json) for the 18-language registry refresh. Verify deployment separately.
 - [Regional dashboard](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/catalogs/programs/OZ-CATALOG-003/reports/dashboard.json) for the twelve country review candidates excluded from production.
 
-- [18-language MAINSTREAM index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): current OZ-MAINSTREAM-004-L1 URLs, sizes, digests, release and schema.
-- [18-language MASTER index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json): current OZ-MASTER-ROLES-001-L1, including all MASTER-only records.
-- [Language release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-001/MANIFEST.json): all 36 full/gzip editions and source identities.
+- [18-language MAINSTREAM index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json): current OZ-MAINSTREAM-004-L2 URLs, sizes, digests, release and schema.
+- [18-language MASTER index](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json): current OZ-MASTER-ROLES-001-L2, including all MASTER-only records.
+- [Language release manifest](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002/MANIFEST.json): all 36 full/gzip editions and source identities.
 - [Semantic decisions](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-001/decisions.json): ordered hints or explained skips by canonical ID.
-- [Independent validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-001/reports/validation.json): C1–C11 and integrity results.
-- [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-004-L1; verify against the current index.
+- [Independent validation](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002/reports/validation.json): C1–C11 and integrity results.
+- [English repository JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-004-L2; verify against the current index.
 - [Data guide](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/DATA.md): schema and Python verification/search example.
 - [Release integrity](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/RELEASES.md): current and historical releases, integrity and compatibility.
 - [European qualification](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/EUROPE-E1-001.md): historical MAINSTREAM-003 European editions and their original qualification.
