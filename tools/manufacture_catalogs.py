@@ -14,6 +14,7 @@ import gzip
 import hashlib
 import io
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlparse
 from catalog_exclusions import governed_sources
@@ -291,6 +292,30 @@ def publish_catalog(output, config, *, catalog_id, name, kind, path, editions, s
     return entry, manifest
 
 
+def publish_cards(repo, output, entrances):
+    """Publish one optional, immutable set of photographs for the global L0 IDs."""
+    directory = "catalogs/cards/v1"
+    index = (repo / directory / "index.json").read_bytes()
+    data = strict_json(index)
+    cards = data["cards"]
+    require(data["version"] == 1 and len(cards) == 17 and
+            cards.keys() == {area["id"] for area in entrances}, "Card index must cover exactly the L0 IDs")
+    hashes = set()
+    for key, pair in cards.items():
+        require(re.fullmatch(r"oz:l1:mainstream:[a-z0-9-]+", key), "Invalid L0 ID")
+        stem = "/assets/oz-cards/v1/" + key.split(":")[-1]
+        require(pair == {"avatar": stem + "-avatar.webp", "background": stem + ".webp"},
+                f"Incorrect card pair for {key}")
+        for path in pair.values():
+            raw = (repo / directory / Path(path).name).read_bytes()
+            require(raw[:4] == b"RIFF" and raw[8:12] == b"WEBP" and
+                    int.from_bytes(raw[4:8], "little") + 8 == len(raw), f"Invalid card WebP: {path}")
+            hashes.add(digest(raw))
+            save(output / "public" / path[1:], raw, immutable=True)
+    require(len(hashes) == 2 * len(cards), "Duplicate card artwork")
+    save(output / "public" / directory / "index.json", index, immutable=True)
+
+
 def manufacture(repo, output, config, include_regions=True, include_candidates=False):
     publication_kind = "review-candidate" if include_candidates else "production"
     existing_receipt = output / "PUBLICATION.json"
@@ -298,6 +323,7 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
         require(strict_json(existing_receipt.read_bytes()).get("publicationKind") == publication_kind,
                 "Use separate output directories for production and review-candidate publications")
     sources, indexes, source_manifest, manifest_digest = read_sources(repo)
+    publish_cards(repo, output, sources["MASTER"]["en"]["l1"])
     master_selected = {i["id"] for i in sources["MASTER"]["en"]["items"] if selectable(i)}
     mainstream_selected = {i["id"] for i in sources["MAINSTREAM"]["en"]["items"] if selectable(i)}
     anything_selected = master_selected - mainstream_selected

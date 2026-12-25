@@ -11,6 +11,12 @@ The global pair partitions the 5,077 selectable Topics in MASTER after applying 
 
 The [release configuration](release.json) names the build program separately from the global release `OZ-CATALOG-002-R6`. [Generation 2026122503](../releases/OZ-CATALOG-002/2026122503/catalogs.json) supplies both sets of [registry descriptions](governance/catalog-descriptions.json). Compare the served [registry](https://0pz.me/catalogs/catalogs.json) and both immutable manifest hashes before reporting a deployment. A working locale download does not establish that the menu description is localized.
 
+## Explorer card artwork
+
+The optional [L0 card index](cards/v1/index.json) maps each canonical `l1[].id` to one photographic avatar and one background. Both global editions and all 18 languages share the same files. Explorer can fetch `/catalogs/cards/v1/index.json` when showing L0 cards and keep the embedded avatars and symbols for compact views or missing artwork. The existing catalog registry and language payloads remain unchanged.
+
+Both builds publish the index under `public/catalogs/cards/v1/` and its 34 WebPs under `public/assets/oz-cards/v1/` so the static asset host can serve them with the correct media type. The publication receipt covers their sizes and SHA-256 digests. Keep this version immutable when introducing future artwork.
+
 ## Reproduce and qualify
 
 Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml).
@@ -25,7 +31,7 @@ OZ_CATALOG_TEST_RELEASE=dist/catalog-release OZ_CATALOG_TEST_CANDIDATE=dist/cata
 
 The compiler resolves the current committed `master-index.json` and `index.json`, requires their shared release manifest, verifies all source JSON and gzip digests, and preserves every supported field of retained global records. ANYTHING is calculated on every run. The independent validator checks the serialized output against source editions, reconstructs the partition, verifies wire and decoded bytes, and checks all locale and eligibility contracts. Tests rerun manufacture byte for byte and probe corruption and path attacks.
 
-`dist/catalog-release/public/catalogs/` is the deployable catalog subtree. `PUBLICATION.json` is its exact file inventory and digest receipt. `full/` holds the uncompressed inspection editions, while `reports/` holds partition, manufacturing and qualification evidence. Neither `full/` nor private manufacturing inputs belong in a website static overlay. Existing MASTER/MAINSTREAM endpoints remain untouched.
+`dist/catalog-release/public/` is the deployable catalog and artwork subtree. `PUBLICATION.json` is its exact file inventory and digest receipt. `full/` holds the uncompressed inspection editions, while `reports/` holds partition, manufacturing and qualification evidence. Neither `full/` nor private manufacturing inputs belong in a website static overlay. Existing MASTER/MAINSTREAM endpoints remain untouched.
 
 The production receipt declares `publicationKind: production`. It contains 36 payloads and omits the twelve regional candidates until their release review is complete. `reports/manufacturing.json` records the hold and outstanding items. The separate review bundle declares `publicationKind: review-candidate`, contains 60 current payloads (36 global and 24 country locale editions), and is suitable for the authorized staged country integration and browser qualification. Previous immutable payloads retained in a seeded output are additional inventory files, not additional current locale editions. Its validator requires `--allow-candidates`; an engineering PASS does not claim native review or production approval. Always use separate output directories. WWW staging must explicitly accept candidate publications when preparing that staged overlay.
 
