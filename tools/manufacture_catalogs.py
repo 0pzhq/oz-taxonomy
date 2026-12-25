@@ -406,6 +406,12 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
     sources, indexes, source_manifest, manifest_digest = read_sources(repo)
     publish_cards(repo, output, sources["MASTER"]["en"]["l1"])
     publish_additional_cards(repo, output, sources["MASTER"]["en"])
+    neutral = Path("catalogs/cards/neutral-v1/index.json")
+    library = strict_json((repo / neutral).read_bytes())
+    require(set(library["byAncestor"]) == {area["id"] for area in sources["MASTER"]["en"]["l1"]}
+            and set(library["byAncestor"].values()) == set(library["palettes"])
+            and library["rows"] == list(range(6)), "Invalid neutral card palettes")
+    save(output / "public" / neutral, compact(library), immutable=True)
     master_selected = {i["id"] for i in sources["MASTER"]["en"]["items"] if selectable(i)}
     mainstream_selected = {i["id"] for i in sources["MAINSTREAM"]["en"]["items"] if selectable(i)}
     anything_selected = master_selected - mainstream_selected
