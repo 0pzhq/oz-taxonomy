@@ -1,0 +1,439 @@
+{
+  "schema": "oz.taxonomy.navigation.validation.v1",
+  "status": "PASS",
+  "baseline": "OZ-TAXONOMY-LANGUAGE-002",
+  "files": [
+    {
+      "catalog": "MASTER",
+      "locale": "cs",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "aaa6d3405020ca2dba2c10fe21231f0e481a768607d2767516cabb6a857c5848",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "de",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "5f8d56bd8bcdb8c0829b3a6e88d8bfbff26c654b96f3cb056fd7f5c47196395a",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "el",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "b1f57652ab52fda7044ceb533ef178bd6ebe450cfffe1e01f32c8473662325d8",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "en",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "327fdc054e2c8c8831bec1c707ef24fd837786ab44809bebaa9bd11b6af17d28",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "es",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "0280c969c714ece0cd23f3390c533a7ebf5278235132a399cbefcf62006c2425",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "fr",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "0997a0462666acb50c5c53027f3eca03a557403f110381741c0487454683bb2b",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "he",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "ad23d7b65fa60cda82234ac1bc362d28b42909d59a828735c616f8f13f344e7e",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "hi",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "3cfb55d325cca7e3c5091649c66fee8693ef71801fae1272ce1904bf40edb7e6",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "it",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "63772b0b48cd8110121eddaf81a54916b623618265f288cd888d763afa36e125",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ja",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "7c0501f56d03965a024abe00a4cd86a05597f919511a5de753189171e6334c74",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ko",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "6f574634fad85c3aa90623041c6e0b0c2ef57371f440969abd986ecd97a5b63c",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "nl",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "6c41e76b4d7b0d3f252ca16dc40ee02ca5841a46bfa51d4398ea72ff5bffe0ba",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pl",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "aacf69cca6cc89d42ae35b626d589a616ea774e0b2223cbb71e741ecdafc8b2a",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "042e2e57e8f842d34976764c7ebb98b612131f21afb167dbe9b2b0ae87e8f1d5",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ru",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "adff6c0e85618b6a008bed83568995e96e4aa74f0eb2490624d70bfb530129d0",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "sv",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "2fbf93390651cf93eb77b3b071c8046b9a426a68fc03a9713c6e59abb804df19",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "uk",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "ecc95f456271a16b54e555f2bec315ba1d092614dfb1c2f3bda029f8cf9462ff",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "records": 8224,
+      "navigation": [
+        17,
+        43,
+        365
+      ],
+      "sha256": "bb0ada6f345fac1d364339cc68670a7d4a5111552e63a2f2c6c79dc18f985c33",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "5af6c88eb8151680fa084bf6f5632fdddea813e67cfea52fc2121b1c0bddc9c0",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "4dc957eda8a0735735c9de31ac1817967c019b009c29aeba1fb821ba036ef012",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "8eb2ed40283fbec42e75a5b79e9f132402bca20897192a9dfd7272ff89e80a44",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "ad0bfd3a24a4e0b96a8b293341a0a7b838225ee7e70fb1ec49d5e5dc0371502f",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "ff46f40417f9f548d75d4ee3f336a941d672f1cc0fa336ee624293c6e3f0194a",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "c2c7bdf8f18ee522845e3ff5882f4b7de381cae1ed28fb5decfb42da406ce4be",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "4795fe3084d59b3132a68b674cb1af97ff3fa7c97985d16838bfa88216ad3824",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "2ae1f3455f7891aebdcd12f11f0a330c30895700d47b5bc5ec4f58439dab7b5b",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "63a7c2444320cacacec2a7268f25be801b6a632f2471a538695afc12d5d1fe5f",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "4e0376f9a7b06651aff59643e33d990f9547e719339cd70bca06127dda84e437",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "4f2d7015ca3a8b6326c57b713cceebe9e02d8364af10ca8b5f5574af35951064",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "285a42d279134bf512c16bb0b729b3beabb73ad31bff140e3a272dd24b1fd2aa",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "c155a060397804a96c4a713303ee5ff2bc1907229aabaac7d9adcadd94354c19",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "4f2ac6be3e0d27da9dab13f315c7f749ba2f6ef9dfaefd93431e79ef0f7ecb91",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "a4068f9831dd46b7e92e73d5f3f587be354a3247bd71eb3659e2e926bebc654b",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "73892b6822193783e04e990f287160ca04f22969cd4d25bde0119a0eaecae8c6",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "2674a1916f9bb29bbbb7db5464699d2b83673df7042b2220a4fdda45c97aa88e",
+      "baselineBytesRecoveredExactly": true
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "records": 7625,
+      "navigation": [
+        17,
+        40,
+        345
+      ],
+      "sha256": "d7b94ca34281d22442bfe7f1f103806e0fa40fed192c527db26d245d18caa39f",
+      "baselineBytesRecoveredExactly": true
+    }
+  ]
+}

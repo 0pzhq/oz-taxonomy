@@ -1,0 +1,526 @@
+{
+  "schema": "oz.role-hints.release.v1",
+  "release": "OZ-TAXONOMY-VISUALS-001-CLIENT",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "mappingSha256": "2b12b0be9592c4650562ce912e44265250ec3f86fb09feb974d6da6566575a3b",
+  "catalogs": {
+    "MASTER": {
+      "release": "OZ-MASTER-ROLES-002-L2-V1",
+      "catalogId": "oz.catalog.navigator.expanded-review",
+      "locales": {
+        "en": {
+          "fullFile": "master/full/en.53fd7ac0666b04cebebaff00699eece460902a1880739b039c8a4701d5308d56.json",
+          "fullBytes": 5941293,
+          "fullSha256": "53fd7ac0666b04cebebaff00699eece460902a1880739b039c8a4701d5308d56",
+          "bootstrapFile": "master/bootstrap/en.53fd7ac0666b04cebebaff00699eece460902a1880739b039c8a4701d5308d56.json.gz",
+          "bootstrapBytes": 573980,
+          "bootstrapSha256": "e114bb5a7c7a6a05d2ea0d6a591ef6b84b0bd4cfeba94b82311b3f647238c7c8",
+          "sourceSha256": "d34eeb0feda34006f3a9d80cedf80b08797eef885ace16f19147885d42a76463",
+          "sourceBytes": 5859471,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/en.d34eeb0feda34006f3a9d80cedf80b08797eef885ace16f19147885d42a76463.json",
+          "priorPayloadSha256": "d34eeb0feda34006f3a9d80cedf80b08797eef885ace16f19147885d42a76463"
+        },
+        "he": {
+          "fullFile": "master/full/he.055eda4cc74816abdb0a471fa083f9d51700a91ba9f6c03f69e37a7af0509834.json",
+          "fullBytes": 6595294,
+          "fullSha256": "055eda4cc74816abdb0a471fa083f9d51700a91ba9f6c03f69e37a7af0509834",
+          "bootstrapFile": "master/bootstrap/he.055eda4cc74816abdb0a471fa083f9d51700a91ba9f6c03f69e37a7af0509834.json.gz",
+          "bootstrapBytes": 622176,
+          "bootstrapSha256": "be22bf503df75add0ddefd904901d91b11cb2c9ea2228fc4105dfddb5951ab2e",
+          "sourceSha256": "a7e2f3d837b4da7b819f63aea1f24cd6feed463876a39c7abc32b23820e0049f",
+          "sourceBytes": 6513472,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/he.a7e2f3d837b4da7b819f63aea1f24cd6feed463876a39c7abc32b23820e0049f.json",
+          "priorPayloadSha256": "a7e2f3d837b4da7b819f63aea1f24cd6feed463876a39c7abc32b23820e0049f"
+        },
+        "ru": {
+          "fullFile": "master/full/ru.8b4cd657e2ab01c0e2f5de810de1d961f3eeb9d368ffefa456ae18e7f769d4b8.json",
+          "fullBytes": 9380900,
+          "fullSha256": "8b4cd657e2ab01c0e2f5de810de1d961f3eeb9d368ffefa456ae18e7f769d4b8",
+          "bootstrapFile": "master/bootstrap/ru.8b4cd657e2ab01c0e2f5de810de1d961f3eeb9d368ffefa456ae18e7f769d4b8.json.gz",
+          "bootstrapBytes": 798114,
+          "bootstrapSha256": "8f43fd661d01c1821c4a913afdb3936074ff49bab919c62f7db60b7c04fe7207",
+          "sourceSha256": "811c00a13fa871ecb6bde7bf0885fec6b7eb365bb6bb99175484d12b5806bdfe",
+          "sourceBytes": 9299078,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/ru.811c00a13fa871ecb6bde7bf0885fec6b7eb365bb6bb99175484d12b5806bdfe.json",
+          "priorPayloadSha256": "811c00a13fa871ecb6bde7bf0885fec6b7eb365bb6bb99175484d12b5806bdfe"
+        },
+        "ja": {
+          "fullFile": "master/full/ja.8082c9bf1ffacc212797110c0738257d9b829359721cc62a704f5a97b217d420.json",
+          "fullBytes": 8152168,
+          "fullSha256": "8082c9bf1ffacc212797110c0738257d9b829359721cc62a704f5a97b217d420",
+          "bootstrapFile": "master/bootstrap/ja.8082c9bf1ffacc212797110c0738257d9b829359721cc62a704f5a97b217d420.json.gz",
+          "bootstrapBytes": 777554,
+          "bootstrapSha256": "ed1ddcdd935549b9e28c5f4ad057430459650b348bb8f9d12dd2d8a8c3d01c03",
+          "sourceSha256": "5c73ab653e85e9bdc8db7ff99f73edbbb182959ae3bd35194346cf3b26b78f14",
+          "sourceBytes": 8070346,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/ja.5c73ab653e85e9bdc8db7ff99f73edbbb182959ae3bd35194346cf3b26b78f14.json",
+          "priorPayloadSha256": "5c73ab653e85e9bdc8db7ff99f73edbbb182959ae3bd35194346cf3b26b78f14"
+        },
+        "zh-hans": {
+          "fullFile": "master/full/zh-hans.705c92365b07b821d9bcdaa567883e26016735a9fb1abc94e870b7a22df2b96d.json",
+          "fullBytes": 5836763,
+          "fullSha256": "705c92365b07b821d9bcdaa567883e26016735a9fb1abc94e870b7a22df2b96d",
+          "bootstrapFile": "master/bootstrap/zh-hans.705c92365b07b821d9bcdaa567883e26016735a9fb1abc94e870b7a22df2b96d.json.gz",
+          "bootstrapBytes": 627673,
+          "bootstrapSha256": "49784becc37116e606425e050a7eabf82226152ad269ca6960d9f74f6484a7f2",
+          "sourceSha256": "7b5b4b89cbc1dad7029a2c461911637d49654aacae0645a445b373b4df1708aa",
+          "sourceBytes": 5754941,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/zh-hans.7b5b4b89cbc1dad7029a2c461911637d49654aacae0645a445b373b4df1708aa.json",
+          "priorPayloadSha256": "7b5b4b89cbc1dad7029a2c461911637d49654aacae0645a445b373b4df1708aa"
+        },
+        "ko": {
+          "fullFile": "master/full/ko.f14815e4c994a51bef2639d060692f8c031f016860ca6108e0fc39e8f8142aed.json",
+          "fullBytes": 6016677,
+          "fullSha256": "f14815e4c994a51bef2639d060692f8c031f016860ca6108e0fc39e8f8142aed",
+          "bootstrapFile": "master/bootstrap/ko.f14815e4c994a51bef2639d060692f8c031f016860ca6108e0fc39e8f8142aed.json.gz",
+          "bootstrapBytes": 635162,
+          "bootstrapSha256": "358fb4a586db4a672f5df91b1cd8712bfbb58e89d538f94ead623343d3eec2a4",
+          "sourceSha256": "58e51730c59082f8da52ce8ac8abe0c72f73ca7727a2a7b75f428e16688c5f01",
+          "sourceBytes": 5934855,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/ko.58e51730c59082f8da52ce8ac8abe0c72f73ca7727a2a7b75f428e16688c5f01.json",
+          "priorPayloadSha256": "58e51730c59082f8da52ce8ac8abe0c72f73ca7727a2a7b75f428e16688c5f01"
+        },
+        "es": {
+          "fullFile": "master/full/es.9275edcf704d7d801199cc9d76d9f5158742b2298b2a7702e00d01831314af52.json",
+          "fullBytes": 6093708,
+          "fullSha256": "9275edcf704d7d801199cc9d76d9f5158742b2298b2a7702e00d01831314af52",
+          "bootstrapFile": "master/bootstrap/es.9275edcf704d7d801199cc9d76d9f5158742b2298b2a7702e00d01831314af52.json.gz",
+          "bootstrapBytes": 588914,
+          "bootstrapSha256": "bdf4bc5d5da8cc3337ff82cddfe23bf20a824bd86b15c6f16964f4035214c053",
+          "sourceSha256": "d7081f2e2146db1f1eadf193923ceb43096b868ce2bf4ebd59f89962a2dec223",
+          "sourceBytes": 6011886,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/es.d7081f2e2146db1f1eadf193923ceb43096b868ce2bf4ebd59f89962a2dec223.json",
+          "priorPayloadSha256": "d7081f2e2146db1f1eadf193923ceb43096b868ce2bf4ebd59f89962a2dec223"
+        },
+        "pt-br": {
+          "fullFile": "master/full/pt-br.395e70d9eb567a137c86f077b6af8eeea6778c8ed7f8dceb07b4e95eeaa9c948.json",
+          "fullBytes": 6092251,
+          "fullSha256": "395e70d9eb567a137c86f077b6af8eeea6778c8ed7f8dceb07b4e95eeaa9c948",
+          "bootstrapFile": "master/bootstrap/pt-br.395e70d9eb567a137c86f077b6af8eeea6778c8ed7f8dceb07b4e95eeaa9c948.json.gz",
+          "bootstrapBytes": 593113,
+          "bootstrapSha256": "4d1dd6df2ab904c3c310aa13a4a7db87c3ff9a690ef87674f23e522c147ddc54",
+          "sourceSha256": "2f15d9a2da24596bee73a092ba1bb85fe03b91a120780621dc2a88e10cba4ca4",
+          "sourceBytes": 6010429,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/pt-br.2f15d9a2da24596bee73a092ba1bb85fe03b91a120780621dc2a88e10cba4ca4.json",
+          "priorPayloadSha256": "2f15d9a2da24596bee73a092ba1bb85fe03b91a120780621dc2a88e10cba4ca4"
+        },
+        "hi": {
+          "fullFile": "master/full/hi.0c86d98f641a95ec2f9477a725b1753801bd7a4dafd926ce6ada9fb211282cc3.json",
+          "fullBytes": 7782168,
+          "fullSha256": "0c86d98f641a95ec2f9477a725b1753801bd7a4dafd926ce6ada9fb211282cc3",
+          "bootstrapFile": "master/bootstrap/hi.0c86d98f641a95ec2f9477a725b1753801bd7a4dafd926ce6ada9fb211282cc3.json.gz",
+          "bootstrapBytes": 683166,
+          "bootstrapSha256": "ff9f7ca4da1b92d779db04159da72ded2cd3968fbec20cd86042b932ebcd46b1",
+          "sourceSha256": "e406463024ee2adcc55beb26991e554cb6f7a82652eabfe361fa2ad51c70a844",
+          "sourceBytes": 7700346,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/hi.e406463024ee2adcc55beb26991e554cb6f7a82652eabfe361fa2ad51c70a844.json",
+          "priorPayloadSha256": "e406463024ee2adcc55beb26991e554cb6f7a82652eabfe361fa2ad51c70a844"
+        },
+        "de": {
+          "fullFile": "master/full/de.d78c358628df4534968e18f497a4e0df3d3e8b51d4b8cc93a5da89e514f7022a.json",
+          "fullBytes": 7259250,
+          "fullSha256": "d78c358628df4534968e18f497a4e0df3d3e8b51d4b8cc93a5da89e514f7022a",
+          "bootstrapFile": "master/bootstrap/de.d78c358628df4534968e18f497a4e0df3d3e8b51d4b8cc93a5da89e514f7022a.json.gz",
+          "bootstrapBytes": 717526,
+          "bootstrapSha256": "fc5fc2ebe7eafffe7c39bfebfa570fb79fe01eb4f770295e6a662e465e322195",
+          "sourceSha256": "c6e2e26a312b5b2d1994e4b1e0773432c323272069679dae016673bd255803c6",
+          "sourceBytes": 7177428,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/de.c6e2e26a312b5b2d1994e4b1e0773432c323272069679dae016673bd255803c6.json",
+          "priorPayloadSha256": "c6e2e26a312b5b2d1994e4b1e0773432c323272069679dae016673bd255803c6"
+        },
+        "fr": {
+          "fullFile": "master/full/fr.200933e42dc45d233e678e5f547888dd2b59df7aa936ac055a233273588a0ef7.json",
+          "fullBytes": 7340701,
+          "fullSha256": "200933e42dc45d233e678e5f547888dd2b59df7aa936ac055a233273588a0ef7",
+          "bootstrapFile": "master/bootstrap/fr.200933e42dc45d233e678e5f547888dd2b59df7aa936ac055a233273588a0ef7.json.gz",
+          "bootstrapBytes": 711970,
+          "bootstrapSha256": "72c7ad46c7c24168a51f8ce0aa9256e73059c4b5e545550dbfb00dd963a56f63",
+          "sourceSha256": "678953d665ab1779428b21697682523a0bd66ceac5e88281d319ec189ab7458f",
+          "sourceBytes": 7258879,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/fr.678953d665ab1779428b21697682523a0bd66ceac5e88281d319ec189ab7458f.json",
+          "priorPayloadSha256": "678953d665ab1779428b21697682523a0bd66ceac5e88281d319ec189ab7458f"
+        },
+        "it": {
+          "fullFile": "master/full/it.e3e1e561d2c1ab3aa1ef95d884166def4150aae501b6bba920993a103b4082a1.json",
+          "fullBytes": 7233261,
+          "fullSha256": "e3e1e561d2c1ab3aa1ef95d884166def4150aae501b6bba920993a103b4082a1",
+          "bootstrapFile": "master/bootstrap/it.e3e1e561d2c1ab3aa1ef95d884166def4150aae501b6bba920993a103b4082a1.json.gz",
+          "bootstrapBytes": 698411,
+          "bootstrapSha256": "74ad10fc5af11ffb7093765e76bc07db585beccf633150e4c9a69619f7d46c7d",
+          "sourceSha256": "b4c96cfd3ff204ee4fd5b8883c78a76fadac55d993b0281048775abdda8991ae",
+          "sourceBytes": 7151439,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/it.b4c96cfd3ff204ee4fd5b8883c78a76fadac55d993b0281048775abdda8991ae.json",
+          "priorPayloadSha256": "b4c96cfd3ff204ee4fd5b8883c78a76fadac55d993b0281048775abdda8991ae"
+        },
+        "pl": {
+          "fullFile": "master/full/pl.c09279971c3529a03bd975b3ee4511706e3f798fa5ef3e835caec721e0b71d63.json",
+          "fullBytes": 7302399,
+          "fullSha256": "c09279971c3529a03bd975b3ee4511706e3f798fa5ef3e835caec721e0b71d63",
+          "bootstrapFile": "master/bootstrap/pl.c09279971c3529a03bd975b3ee4511706e3f798fa5ef3e835caec721e0b71d63.json.gz",
+          "bootstrapBytes": 732181,
+          "bootstrapSha256": "1c8ec644a882466225e456a22e97e9b07621e3470bf61520fb2c7e844090717d",
+          "sourceSha256": "cc760fdd0a09167a11a2c1281b8bce8175dd5dd4e67471bc23f407c1b0c761fe",
+          "sourceBytes": 7220577,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/pl.cc760fdd0a09167a11a2c1281b8bce8175dd5dd4e67471bc23f407c1b0c761fe.json",
+          "priorPayloadSha256": "cc760fdd0a09167a11a2c1281b8bce8175dd5dd4e67471bc23f407c1b0c761fe"
+        },
+        "uk": {
+          "fullFile": "master/full/uk.9f6e1e9842d7d0af5295d91130300772fa574ff6edbb7eee0e981a9eb60f0b18.json",
+          "fullBytes": 8739242,
+          "fullSha256": "9f6e1e9842d7d0af5295d91130300772fa574ff6edbb7eee0e981a9eb60f0b18",
+          "bootstrapFile": "master/bootstrap/uk.9f6e1e9842d7d0af5295d91130300772fa574ff6edbb7eee0e981a9eb60f0b18.json.gz",
+          "bootstrapBytes": 808375,
+          "bootstrapSha256": "bf3307fe4c687c57cc2b1afe77671b46e5e2198caf34d0296317033fbd8cacbd",
+          "sourceSha256": "43b8c40509d2197949f2f22b4ed7dd2734e7247aad30dac19a9dfedd6e3f6af5",
+          "sourceBytes": 8657420,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/uk.43b8c40509d2197949f2f22b4ed7dd2734e7247aad30dac19a9dfedd6e3f6af5.json",
+          "priorPayloadSha256": "43b8c40509d2197949f2f22b4ed7dd2734e7247aad30dac19a9dfedd6e3f6af5"
+        },
+        "nl": {
+          "fullFile": "master/full/nl.c27b0942fb5ff7ce202d4d6cc780808dd1e28a598b76d4abd0e180dc88b17198.json",
+          "fullBytes": 7245771,
+          "fullSha256": "c27b0942fb5ff7ce202d4d6cc780808dd1e28a598b76d4abd0e180dc88b17198",
+          "bootstrapFile": "master/bootstrap/nl.c27b0942fb5ff7ce202d4d6cc780808dd1e28a598b76d4abd0e180dc88b17198.json.gz",
+          "bootstrapBytes": 703905,
+          "bootstrapSha256": "f9a8779d1e4e92196d5d4bea3522235a02fbedaa67b78988bf822c93247c5443",
+          "sourceSha256": "4a57c5b1df40a2dfb5ea2b53439da3407471f167e93a030608c487583c33ef54",
+          "sourceBytes": 7163949,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/nl.4a57c5b1df40a2dfb5ea2b53439da3407471f167e93a030608c487583c33ef54.json",
+          "priorPayloadSha256": "4a57c5b1df40a2dfb5ea2b53439da3407471f167e93a030608c487583c33ef54"
+        },
+        "el": {
+          "fullFile": "master/full/el.4ec9951e07e508ee647bcd9090bb7a63c8ccbadc36f03083e52e409003cd481a.json",
+          "fullBytes": 9119060,
+          "fullSha256": "4ec9951e07e508ee647bcd9090bb7a63c8ccbadc36f03083e52e409003cd481a",
+          "bootstrapFile": "master/bootstrap/el.4ec9951e07e508ee647bcd9090bb7a63c8ccbadc36f03083e52e409003cd481a.json.gz",
+          "bootstrapBytes": 831933,
+          "bootstrapSha256": "69b08ef1835e319ede213bd15362089458d631b8cf3c89e28aa44bbab83e05a5",
+          "sourceSha256": "fa11569552612884e983daa5850c37bc9a89c3362561f3d7150d29db38f1a594",
+          "sourceBytes": 9037238,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/el.fa11569552612884e983daa5850c37bc9a89c3362561f3d7150d29db38f1a594.json",
+          "priorPayloadSha256": "fa11569552612884e983daa5850c37bc9a89c3362561f3d7150d29db38f1a594"
+        },
+        "cs": {
+          "fullFile": "master/full/cs.a9be630d3f6b029996f54188388d4b4795508b96bc3e205fb52ed151dcd381dc.json",
+          "fullBytes": 7239184,
+          "fullSha256": "a9be630d3f6b029996f54188388d4b4795508b96bc3e205fb52ed151dcd381dc",
+          "bootstrapFile": "master/bootstrap/cs.a9be630d3f6b029996f54188388d4b4795508b96bc3e205fb52ed151dcd381dc.json.gz",
+          "bootstrapBytes": 720577,
+          "bootstrapSha256": "331cc219286dfc993a04a01b9dce463e3f9164cdfee1a4ff1feb1a1b4b754c72",
+          "sourceSha256": "6d020913e61f8d5ebaa57dcac9c66049a159c05579ea0edfbf64ad691e19d52b",
+          "sourceBytes": 7157362,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/cs.6d020913e61f8d5ebaa57dcac9c66049a159c05579ea0edfbf64ad691e19d52b.json",
+          "priorPayloadSha256": "6d020913e61f8d5ebaa57dcac9c66049a159c05579ea0edfbf64ad691e19d52b"
+        },
+        "sv": {
+          "fullFile": "master/full/sv.93f1e100692f348cb7117d7952fa0609f8826397fdbb535468a60a0cdc351199.json",
+          "fullBytes": 7089475,
+          "fullSha256": "93f1e100692f348cb7117d7952fa0609f8826397fdbb535468a60a0cdc351199",
+          "bootstrapFile": "master/bootstrap/sv.93f1e100692f348cb7117d7952fa0609f8826397fdbb535468a60a0cdc351199.json.gz",
+          "bootstrapBytes": 698317,
+          "bootstrapSha256": "df571f16c461484923a6af8273ed75392d864696e29b2e9251bb4399c60c68f5",
+          "sourceSha256": "af034c5019168613c2d98a10048af496f3307818a6070a557d8479c3359fd88c",
+          "sourceBytes": 7007653,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/master/full/sv.af034c5019168613c2d98a10048af496f3307818a6070a557d8479c3359fd88c.json",
+          "priorPayloadSha256": "af034c5019168613c2d98a10048af496f3307818a6070a557d8479c3359fd88c"
+        }
+      }
+    },
+    "MAINSTREAM": {
+      "release": "OZ-MAINSTREAM-005-L2-V1",
+      "catalogId": "oz.catalog.navigator.mainstream",
+      "locales": {
+        "en": {
+          "fullFile": "mainstream/full/en.2992432fd9d37494b323d70c37785acae562bdf2bb21305b141ca0f540383c26.json",
+          "fullBytes": 5506749,
+          "fullSha256": "2992432fd9d37494b323d70c37785acae562bdf2bb21305b141ca0f540383c26",
+          "bootstrapFile": "mainstream/bootstrap/en.2992432fd9d37494b323d70c37785acae562bdf2bb21305b141ca0f540383c26.json.gz",
+          "bootstrapBytes": 530124,
+          "bootstrapSha256": "74ad0b4ad13b2593c26b9ef89aab6775cd0e3205b519d3f0ec26514d449b47e4",
+          "sourceSha256": "ffb0016dc3784a6ec7b141c9e18a6e8b78f5d0ef282e308db75656575b0868ad",
+          "sourceBytes": 5425311,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/en.ffb0016dc3784a6ec7b141c9e18a6e8b78f5d0ef282e308db75656575b0868ad.json",
+          "priorPayloadSha256": "ffb0016dc3784a6ec7b141c9e18a6e8b78f5d0ef282e308db75656575b0868ad"
+        },
+        "he": {
+          "fullFile": "mainstream/full/he.5d24bdea12b5b4ef5bd90d528a780c3101da3b5cf825abf2eb41c999930afdf4.json",
+          "fullBytes": 6121296,
+          "fullSha256": "5d24bdea12b5b4ef5bd90d528a780c3101da3b5cf825abf2eb41c999930afdf4",
+          "bootstrapFile": "mainstream/bootstrap/he.5d24bdea12b5b4ef5bd90d528a780c3101da3b5cf825abf2eb41c999930afdf4.json.gz",
+          "bootstrapBytes": 575400,
+          "bootstrapSha256": "6e5f1a68307140bc30f385d2f5fb01405c3f8fb1c495e53dd24ab6fda27099cb",
+          "sourceSha256": "07933c04b842c485e497bcb9d496623b9eb2efb35588377ba63a7c107b7badfb",
+          "sourceBytes": 6039858,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/he.07933c04b842c485e497bcb9d496623b9eb2efb35588377ba63a7c107b7badfb.json",
+          "priorPayloadSha256": "07933c04b842c485e497bcb9d496623b9eb2efb35588377ba63a7c107b7badfb"
+        },
+        "ru": {
+          "fullFile": "mainstream/full/ru.5b5dbc25fc17068ccbc8f50d8e10cf635e2c86551916704ef249ed8be31e5fdb.json",
+          "fullBytes": 8697877,
+          "fullSha256": "5b5dbc25fc17068ccbc8f50d8e10cf635e2c86551916704ef249ed8be31e5fdb",
+          "bootstrapFile": "mainstream/bootstrap/ru.5b5dbc25fc17068ccbc8f50d8e10cf635e2c86551916704ef249ed8be31e5fdb.json.gz",
+          "bootstrapBytes": 737900,
+          "bootstrapSha256": "07986f2b299ae2b5c9a837201dc434a53d40bd72de7606cceaa0c511cec467c7",
+          "sourceSha256": "b41ac06e71452ace615b28305bc31b505b597dfdae16285c7c63142315a189d0",
+          "sourceBytes": 8616439,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/ru.b41ac06e71452ace615b28305bc31b505b597dfdae16285c7c63142315a189d0.json",
+          "priorPayloadSha256": "b41ac06e71452ace615b28305bc31b505b597dfdae16285c7c63142315a189d0"
+        },
+        "ja": {
+          "fullFile": "mainstream/full/ja.427a7018b0830fdc4359a85a6d0e3ca8fae944a9dea2a6299131ca403e9e6045.json",
+          "fullBytes": 7569361,
+          "fullSha256": "427a7018b0830fdc4359a85a6d0e3ca8fae944a9dea2a6299131ca403e9e6045",
+          "bootstrapFile": "mainstream/bootstrap/ja.427a7018b0830fdc4359a85a6d0e3ca8fae944a9dea2a6299131ca403e9e6045.json.gz",
+          "bootstrapBytes": 720622,
+          "bootstrapSha256": "e3fe4ada40b8ae91496b3c1d8e8ba3063e018a2edcd3119ecc01e11e955faad4",
+          "sourceSha256": "0af87c3522f2810e759ec2bfda67e4ef70895cb06182eb0732336f4cdc8ffcfe",
+          "sourceBytes": 7487923,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/ja.0af87c3522f2810e759ec2bfda67e4ef70895cb06182eb0732336f4cdc8ffcfe.json",
+          "priorPayloadSha256": "0af87c3522f2810e759ec2bfda67e4ef70895cb06182eb0732336f4cdc8ffcfe"
+        },
+        "zh-hans": {
+          "fullFile": "mainstream/full/zh-hans.9ddb430c4835cb18bec982205bb848b4805e813f535c65ff8db0ccdb302e4dac.json",
+          "fullBytes": 5417147,
+          "fullSha256": "9ddb430c4835cb18bec982205bb848b4805e813f535c65ff8db0ccdb302e4dac",
+          "bootstrapFile": "mainstream/bootstrap/zh-hans.9ddb430c4835cb18bec982205bb848b4805e813f535c65ff8db0ccdb302e4dac.json.gz",
+          "bootstrapBytes": 580403,
+          "bootstrapSha256": "ef582ca783575bd0c4e3920409f6ef385d649f2a95fc5e2110b1de01c1f350ed",
+          "sourceSha256": "90d5230336c91535b46b39698f9d24820f1d057f930f095987aa109760b3ec85",
+          "sourceBytes": 5335709,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/zh-hans.90d5230336c91535b46b39698f9d24820f1d057f930f095987aa109760b3ec85.json",
+          "priorPayloadSha256": "90d5230336c91535b46b39698f9d24820f1d057f930f095987aa109760b3ec85"
+        },
+        "ko": {
+          "fullFile": "mainstream/full/ko.57fdcf558629f0baf53a0d48c82c0a30b7ef4be7b79655de44f84e06c56ca0b2.json",
+          "fullBytes": 5580038,
+          "fullSha256": "57fdcf558629f0baf53a0d48c82c0a30b7ef4be7b79655de44f84e06c56ca0b2",
+          "bootstrapFile": "mainstream/bootstrap/ko.57fdcf558629f0baf53a0d48c82c0a30b7ef4be7b79655de44f84e06c56ca0b2.json.gz",
+          "bootstrapBytes": 586931,
+          "bootstrapSha256": "d6b3e062ce65ba94a827fb0ec2f3b5a80cffb020ddb5960527cfdcb3bf25e100",
+          "sourceSha256": "d7c47fdd32dcacc978424f8113d1abe04c8df2059190fec482848ae2ee9a2a47",
+          "sourceBytes": 5498600,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/ko.d7c47fdd32dcacc978424f8113d1abe04c8df2059190fec482848ae2ee9a2a47.json",
+          "priorPayloadSha256": "d7c47fdd32dcacc978424f8113d1abe04c8df2059190fec482848ae2ee9a2a47"
+        },
+        "es": {
+          "fullFile": "mainstream/full/es.80272d1760b21403161e450615590344c8244dd85f3894d55aca9836cef2cb13.json",
+          "fullBytes": 5652935,
+          "fullSha256": "80272d1760b21403161e450615590344c8244dd85f3894d55aca9836cef2cb13",
+          "bootstrapFile": "mainstream/bootstrap/es.80272d1760b21403161e450615590344c8244dd85f3894d55aca9836cef2cb13.json.gz",
+          "bootstrapBytes": 544143,
+          "bootstrapSha256": "85732eafdff061c31ad257c42f1204715652992234546aacd904d247ffb27cee",
+          "sourceSha256": "402095352e1fc5252687e5d4819fc5a71f0d050ed949c64e493b46e4c708d8a1",
+          "sourceBytes": 5571497,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/es.402095352e1fc5252687e5d4819fc5a71f0d050ed949c64e493b46e4c708d8a1.json",
+          "priorPayloadSha256": "402095352e1fc5252687e5d4819fc5a71f0d050ed949c64e493b46e4c708d8a1"
+        },
+        "pt-br": {
+          "fullFile": "mainstream/full/pt-br.0ba00424699c6d2f8933b1c3dcaebb1d2d64c9de46687eea8141ef0d1d215589.json",
+          "fullBytes": 5649451,
+          "fullSha256": "0ba00424699c6d2f8933b1c3dcaebb1d2d64c9de46687eea8141ef0d1d215589",
+          "bootstrapFile": "mainstream/bootstrap/pt-br.0ba00424699c6d2f8933b1c3dcaebb1d2d64c9de46687eea8141ef0d1d215589.json.gz",
+          "bootstrapBytes": 548394,
+          "bootstrapSha256": "70eb5a440f118a5c639513e8a57f12853fe8acf2b6a296c9f3a36e7a662c8c88",
+          "sourceSha256": "4d53d1f393fb7d4b0ae641e2a867ebc2fe709b45c0e6062c3e6d0b1bf8eea763",
+          "sourceBytes": 5568013,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/pt-br.4d53d1f393fb7d4b0ae641e2a867ebc2fe709b45c0e6062c3e6d0b1bf8eea763.json",
+          "priorPayloadSha256": "4d53d1f393fb7d4b0ae641e2a867ebc2fe709b45c0e6062c3e6d0b1bf8eea763"
+        },
+        "hi": {
+          "fullFile": "mainstream/full/hi.e6a1d670b0f235fc3a41a12585409d3340d4287a24465dd15bf85e104bda595a.json",
+          "fullBytes": 7223695,
+          "fullSha256": "e6a1d670b0f235fc3a41a12585409d3340d4287a24465dd15bf85e104bda595a",
+          "bootstrapFile": "mainstream/bootstrap/hi.e6a1d670b0f235fc3a41a12585409d3340d4287a24465dd15bf85e104bda595a.json.gz",
+          "bootstrapBytes": 632030,
+          "bootstrapSha256": "20d442e8c2d660e20e2e18e0f79e4b47a635ea011a49e7b4f16915245b26f559",
+          "sourceSha256": "cba0d3150e409e1471a7f097838db7559aa1cac46f1f2f5eba6ca1356f7205a9",
+          "sourceBytes": 7142257,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/hi.cba0d3150e409e1471a7f097838db7559aa1cac46f1f2f5eba6ca1356f7205a9.json",
+          "priorPayloadSha256": "cba0d3150e409e1471a7f097838db7559aa1cac46f1f2f5eba6ca1356f7205a9"
+        },
+        "de": {
+          "fullFile": "mainstream/full/de.f53f2a0b4d3384108cdd7b723dc9f20ee82066859427d58ac815463548a6e6df.json",
+          "fullBytes": 6718990,
+          "fullSha256": "f53f2a0b4d3384108cdd7b723dc9f20ee82066859427d58ac815463548a6e6df",
+          "bootstrapFile": "mainstream/bootstrap/de.f53f2a0b4d3384108cdd7b723dc9f20ee82066859427d58ac815463548a6e6df.json.gz",
+          "bootstrapBytes": 662758,
+          "bootstrapSha256": "a0bff1d917c8e8322ea6b8a194dfaecd800d07d411b9146eb2c54196e2e9206a",
+          "sourceSha256": "4fdd2452a118b80e6853462a6d4898fe1d9a271978f0446bb8aa61f7f4f308fb",
+          "sourceBytes": 6637552,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/de.4fdd2452a118b80e6853462a6d4898fe1d9a271978f0446bb8aa61f7f4f308fb.json",
+          "priorPayloadSha256": "4fdd2452a118b80e6853462a6d4898fe1d9a271978f0446bb8aa61f7f4f308fb"
+        },
+        "fr": {
+          "fullFile": "mainstream/full/fr.04e14697e546043f8760f2620528d8a25cb30658a7233d61c40953476e8022d4.json",
+          "fullBytes": 6802242,
+          "fullSha256": "04e14697e546043f8760f2620528d8a25cb30658a7233d61c40953476e8022d4",
+          "bootstrapFile": "mainstream/bootstrap/fr.04e14697e546043f8760f2620528d8a25cb30658a7233d61c40953476e8022d4.json.gz",
+          "bootstrapBytes": 657358,
+          "bootstrapSha256": "e7d92efaec1238d19d8b2fffbdb4f1951b604d8449dabaaeaf7e31307ca5184b",
+          "sourceSha256": "a3696a6822bd2b2497cc7b95a51a0e9e9ff54043692112c6613cbd1e61cf5e80",
+          "sourceBytes": 6720804,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/fr.a3696a6822bd2b2497cc7b95a51a0e9e9ff54043692112c6613cbd1e61cf5e80.json",
+          "priorPayloadSha256": "a3696a6822bd2b2497cc7b95a51a0e9e9ff54043692112c6613cbd1e61cf5e80"
+        },
+        "it": {
+          "fullFile": "mainstream/full/it.a83357762e46048f392dd743dece988dbcf3a2c4a5a25a8617d04181a10479ac.json",
+          "fullBytes": 6701883,
+          "fullSha256": "a83357762e46048f392dd743dece988dbcf3a2c4a5a25a8617d04181a10479ac",
+          "bootstrapFile": "mainstream/bootstrap/it.a83357762e46048f392dd743dece988dbcf3a2c4a5a25a8617d04181a10479ac.json.gz",
+          "bootstrapBytes": 644919,
+          "bootstrapSha256": "a68863905edce929c0af2e85952d056f0548419847fdfa916edacec01cd8ec95",
+          "sourceSha256": "53a742aa673ca04194182c3de581b2b0c57c226650672b4ba63e3597727ae6df",
+          "sourceBytes": 6620445,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/it.53a742aa673ca04194182c3de581b2b0c57c226650672b4ba63e3597727ae6df.json",
+          "priorPayloadSha256": "53a742aa673ca04194182c3de581b2b0c57c226650672b4ba63e3597727ae6df"
+        },
+        "pl": {
+          "fullFile": "mainstream/full/pl.d3f22f0675a31d70b917eb4ae1e8270368172a8a02206ae7f594bd05b02c41a0.json",
+          "fullBytes": 6765868,
+          "fullSha256": "d3f22f0675a31d70b917eb4ae1e8270368172a8a02206ae7f594bd05b02c41a0",
+          "bootstrapFile": "mainstream/bootstrap/pl.d3f22f0675a31d70b917eb4ae1e8270368172a8a02206ae7f594bd05b02c41a0.json.gz",
+          "bootstrapBytes": 676548,
+          "bootstrapSha256": "f052d5c22739181eeba61a25bc492ece4e4d4456cc3353aabdcb0c1e4b868c2a",
+          "sourceSha256": "d027bf836ed0fca7171364a20d3564856cd842368d3476160ef876abc11e6c06",
+          "sourceBytes": 6684430,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/pl.d027bf836ed0fca7171364a20d3564856cd842368d3476160ef876abc11e6c06.json",
+          "priorPayloadSha256": "d027bf836ed0fca7171364a20d3564856cd842368d3476160ef876abc11e6c06"
+        },
+        "uk": {
+          "fullFile": "mainstream/full/uk.bb40a9e9a6a4daefe6f95aeaef862d1dfda91cc020e730fdcfd3cc4e6d3ca567.json",
+          "fullBytes": 8094997,
+          "fullSha256": "bb40a9e9a6a4daefe6f95aeaef862d1dfda91cc020e730fdcfd3cc4e6d3ca567",
+          "bootstrapFile": "mainstream/bootstrap/uk.bb40a9e9a6a4daefe6f95aeaef862d1dfda91cc020e730fdcfd3cc4e6d3ca567.json.gz",
+          "bootstrapBytes": 746044,
+          "bootstrapSha256": "eb53dbee02919bc20ff66085abca4e5ee179b10cef80f8dff30b53bcd457ef3c",
+          "sourceSha256": "60d13e6992dc9fc97139f0eaa8e36591f0b357a6aa12836d6879195d38c106fd",
+          "sourceBytes": 8013559,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/uk.60d13e6992dc9fc97139f0eaa8e36591f0b357a6aa12836d6879195d38c106fd.json",
+          "priorPayloadSha256": "60d13e6992dc9fc97139f0eaa8e36591f0b357a6aa12836d6879195d38c106fd"
+        },
+        "nl": {
+          "fullFile": "mainstream/full/nl.220a77b7525122c6c2787d9da5e78d63ea50d406ecbb311d651c764a00fe4b33.json",
+          "fullBytes": 6710605,
+          "fullSha256": "220a77b7525122c6c2787d9da5e78d63ea50d406ecbb311d651c764a00fe4b33",
+          "bootstrapFile": "mainstream/bootstrap/nl.220a77b7525122c6c2787d9da5e78d63ea50d406ecbb311d651c764a00fe4b33.json.gz",
+          "bootstrapBytes": 649769,
+          "bootstrapSha256": "c3d9cba7a35328a84b40b0f1a635e834f6a4b465164421bf7fce5743880f30a8",
+          "sourceSha256": "663540951bc74d8fe12ac707d16e3fbcf00cec078dd365eb8de673907470854c",
+          "sourceBytes": 6629167,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/nl.663540951bc74d8fe12ac707d16e3fbcf00cec078dd365eb8de673907470854c.json",
+          "priorPayloadSha256": "663540951bc74d8fe12ac707d16e3fbcf00cec078dd365eb8de673907470854c"
+        },
+        "el": {
+          "fullFile": "mainstream/full/el.ce109c96eb611460c5c37742ae028e5eead1e7e0b92ae85e39b5f9b87b423052.json",
+          "fullBytes": 8441195,
+          "fullSha256": "ce109c96eb611460c5c37742ae028e5eead1e7e0b92ae85e39b5f9b87b423052",
+          "bootstrapFile": "mainstream/bootstrap/el.ce109c96eb611460c5c37742ae028e5eead1e7e0b92ae85e39b5f9b87b423052.json.gz",
+          "bootstrapBytes": 767026,
+          "bootstrapSha256": "2d21e82ada3964c3aa47aa2e956b9ddc25dd6e1b50caad01770e8bd3df11742a",
+          "sourceSha256": "c73b89862a1cc47e07beb74f2a5f6258334b36330854c048a2c64491c89bc3b0",
+          "sourceBytes": 8359757,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/el.c73b89862a1cc47e07beb74f2a5f6258334b36330854c048a2c64491c89bc3b0.json",
+          "priorPayloadSha256": "c73b89862a1cc47e07beb74f2a5f6258334b36330854c048a2c64491c89bc3b0"
+        },
+        "cs": {
+          "fullFile": "mainstream/full/cs.0af1af35a79231ad305dd8caa544920966d18c50565488fe5b7abd0dce708230.json",
+          "fullBytes": 6710468,
+          "fullSha256": "0af1af35a79231ad305dd8caa544920966d18c50565488fe5b7abd0dce708230",
+          "bootstrapFile": "mainstream/bootstrap/cs.0af1af35a79231ad305dd8caa544920966d18c50565488fe5b7abd0dce708230.json.gz",
+          "bootstrapBytes": 665590,
+          "bootstrapSha256": "59c531351f0ba4ae493229dc878fad4c21bc239d01d6608d45f91e2f54e9f261",
+          "sourceSha256": "3b4e9bcd8635db39de25ea6d4d3119c524990bce9a0c6e538b902b95f6fd1a0e",
+          "sourceBytes": 6629030,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/cs.3b4e9bcd8635db39de25ea6d4d3119c524990bce9a0c6e538b902b95f6fd1a0e.json",
+          "priorPayloadSha256": "3b4e9bcd8635db39de25ea6d4d3119c524990bce9a0c6e538b902b95f6fd1a0e"
+        },
+        "sv": {
+          "fullFile": "mainstream/full/sv.da104fbc7823bbb16b4d55ea999b8107986176d6cb2420f13393ec1daaabffab.json",
+          "fullBytes": 6566939,
+          "fullSha256": "da104fbc7823bbb16b4d55ea999b8107986176d6cb2420f13393ec1daaabffab",
+          "bootstrapFile": "mainstream/bootstrap/sv.da104fbc7823bbb16b4d55ea999b8107986176d6cb2420f13393ec1daaabffab.json.gz",
+          "bootstrapBytes": 644837,
+          "bootstrapSha256": "84ef2349f469e9aad81bc030de83488058ef068df18431bcdbeb9e308e4e2f70",
+          "sourceSha256": "f806e2b5f8081fa1018033632cc86118c1c040e78d7186d99c040eb36544f6a0",
+          "sourceBytes": 6485501,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/OZ-TAXONOMY-LANGUAGE-002-CLIENT/mainstream/full/sv.f806e2b5f8081fa1018033632cc86118c1c040e78d7186d99c040eb36544f6a0.json",
+          "priorPayloadSha256": "f806e2b5f8081fa1018033632cc86118c1c040e78d7186d99c040eb36544f6a0"
+        }
+      }
+    }
+  },
+  "navigationVisuals": {
+    "sha256": "be6a6d7f7579df22daf36c96b2c31fe9091745c910d4c6f8a5f64ffa23b8a38d",
+    "avatars": {
+      "/catalogs/avatars/v1/people-relationships.webp": {
+        "bytes": 3386,
+        "sha256": "1751adb51e4bc8b71f6e1e6670ed5339970e3c5606fb56fcff2d668945ce17e5"
+      },
+      "/catalogs/avatars/v1/help-services.webp": {
+        "bytes": 3076,
+        "sha256": "12d1d4e73ee240c927f384ec42e1ea81d72a11ce7cd77e435b5f50b0999fb777"
+      },
+      "/catalogs/avatars/v1/family-care.webp": {
+        "bytes": 3086,
+        "sha256": "4cf0e0b378c2a763b3ce5445e7d4f378395f9b52571ce675cb2abc63abf3f2a5"
+      },
+      "/catalogs/avatars/v1/home-living.webp": {
+        "bytes": 2790,
+        "sha256": "054b1f4e55fdc8b3aa48de7a4e0b6ad41713943b4d5a845fa75ee7faf22719e6"
+      },
+      "/catalogs/avatars/v1/work-money.webp": {
+        "bytes": 2958,
+        "sha256": "80c9cb5ad68f130a1f6a3a0961ee14499bd3c203ba9366fe16d2a3b8fb267ab9"
+      },
+      "/catalogs/avatars/v1/buy-sell-share.webp": {
+        "bytes": 3294,
+        "sha256": "fdfbd3e6f47b191c477862be7c6c2b2230c90f86ff609170f41e9a0ac412732b"
+      },
+      "/catalogs/avatars/v1/travel-places.webp": {
+        "bytes": 3794,
+        "sha256": "8185822c59495505255465c764200ea6a9f4b17c9cd4e28afbde0a56fe2badc5"
+      },
+      "/catalogs/avatars/v1/food-drink.webp": {
+        "bytes": 3278,
+        "sha256": "acfbaa976b5d86a53dab734dff5266feda73b6dfdca66087f3c780794d19939b"
+      },
+      "/catalogs/avatars/v1/arts-culture.webp": {
+        "bytes": 3924,
+        "sha256": "e67ba466ff36ba4ed3747ac1dc35fbc00880fc9a7139e57a00c29c1175b8a47c"
+      },
+      "/catalogs/avatars/v1/games-hobbies.webp": {
+        "bytes": 3270,
+        "sha256": "2c6789a671a62a43721d8d7a59eebe84a3e75aac880aa00386d1365f8dc18412"
+      },
+      "/catalogs/avatars/v1/sports-fitness.webp": {
+        "bytes": 3424,
+        "sha256": "e435f8d97a747f3ab4c0603199088d766058036c0bbda05acac5b212ca1210da"
+      },
+      "/catalogs/avatars/v1/nature-outdoors.webp": {
+        "bytes": 2708,
+        "sha256": "e43ec95068f3a1058dc0d0cae7eee29864460a5a73eee1f413d2c43440a1e5cd"
+      },
+      "/catalogs/avatars/v1/technology.webp": {
+        "bytes": 3174,
+        "sha256": "c3c376bfd03ab24cea49ffea41ec7db55551a7ca4f986fdd747f084f5351dfef"
+      },
+      "/catalogs/avatars/v1/making-repair.webp": {
+        "bytes": 3286,
+        "sha256": "edd972087eda5df26cdd09056aa42da2dffce8f086c542cf27afb5e4274fc671"
+      },
+      "/catalogs/avatars/v1/learning-ideas.webp": {
+        "bytes": 3740,
+        "sha256": "6105e157bff8218c85f340dfa77ea8cc8d04495f348936d8cb63882aa84f99bc"
+      },
+      "/catalogs/avatars/v1/health-wellbeing.webp": {
+        "bytes": 2810,
+        "sha256": "6a9471f5e75110ecb2730d665a42f13f10afc740552add415fe2f61870bc886b"
+      },
+      "/catalogs/avatars/v1/community-causes.webp": {
+        "bytes": 3604,
+        "sha256": "0595a9bd349f1c4bf0bc06190d422faf35c4bba36443ca99b9a823c64e597acd"
+      }
+    }
+  }
+}
