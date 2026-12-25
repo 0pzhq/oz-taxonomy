@@ -12,7 +12,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from manufacture_catalogs import manufacture, strict_json, selectable, deterministic_gzip
-from validate_catalogs import inspect_cards, inspect_publication, resource, parse
+from validate_catalogs import inspect_cards, inspect_geography, inspect_publication, resource, parse
 from catalog_exclusions import excluded_ids
 
 
@@ -82,6 +82,9 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["l0CardPairs"], 17)
         self.assertEqual(report["artworkPairs"], 425)
         self.assertEqual(report["publishedCardIds"], 423)
+        self.assertEqual(report["geographicAvatars"], 212)
+        self.assertEqual(report["geographicRecords"], 1286)
+        self.assertEqual(report["expandableBranches"], 525)
         self.assertEqual(report["partition"], {"master": 5077, "mainstream": 4578,
                                               "anything": 499, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
@@ -115,6 +118,35 @@ class CatalogReleaseTests(unittest.TestCase):
         (public / path).write_bytes(original)
         with self.assertRaisesRegex(ValueError, "Card index differs"):
             inspect_cards(public, ROOT)
+
+    def test_geographic_reuse_preserves_context(self):
+        path = "catalogs/cards/geo-v1/index.json"
+        raw = (self.release / "public" / path).read_bytes()
+        self.assertEqual(raw, (self.candidate / "public" / path).read_bytes())
+        topics = parse(raw)["topics"]
+        japan = {"50010201004000000": "b186", "90040302003000000": "b115", "50040103002003000": "b344",
+                 "50051003001002000": "b038", "90010504001002003": "b118"}
+        for key, parent in japan.items():
+            self.assertEqual(topics["oz:od:" + key], {"avatar": "/assets/oz-cards/geo-v1/g085.webp",
+                                                      "background": f"/assets/oz-cards/v2/{parent}.webp"})
+        self.assertEqual(topics["oz:od:90040302000000000"]["avatar"],  # East Asia and Eastern Asia
+                         topics["oz:od:20050404003009000"]["avatar"])
+        self.assertNotEqual(topics["oz:od:90040101005000000"]["avatar"],  # The two Congos
+                            topics["oz:od:90040101006000000"]["avatar"])
+        self.assertIn("oz:od:90040501010000000", topics)  # Georgia, country
+        self.assertNotIn("oz:od:90040205012000000", topics)  # Georgia, US state
+        self.assertNotIn("oz:od:90040203000000000", topics)  # Generic Islands group
+
+    def test_geographic_background_swap_rejected(self):
+        public = self.isolated() / "public"
+        path = public / "catalogs/cards/geo-v1/index.json"
+        data = parse(path.read_bytes())
+        data["topics"]["oz:od:90040302003000000"]["background"] = "/assets/oz-cards/v2/b344.webp"
+        path.write_text(json.dumps(data))
+        index = parse((ROOT / "master-index.json").read_bytes())
+        source = index["locales"]["en"]["url"].split("/main/")[1]
+        with self.assertRaisesRegex(ValueError, "Geographic card association"):
+            inspect_geography(public, ROOT, parse((ROOT / source).read_bytes()), inspect_cards(public, ROOT))
 
     def test_candidate_needs_explicit_review_validation(self):
         with self.assertRaisesRegex(ValueError, "Review-candidate publication requires"):

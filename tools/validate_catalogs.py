@@ -114,6 +114,86 @@ def inspect_cards(public, repo):
     return cards
 
 
+def inspect_avatar(public, directory, path):
+    file = (public / path[1:]).resolve()
+    need(file.is_relative_to(public.resolve()), "Avatar escaped publication")
+    raw = file.read_bytes()
+    need(raw == (directory / file.name).read_bytes() and raw[8:12] == b"WEBP",
+         f"Avatar differs from source: {path}")
+    # The extended WebP header stores the alpha flag and canvas dimensions minus one.
+    need(len(raw) >= 30 and raw[12:16] == b"VP8X" and raw[20] & 0x10 and
+         int.from_bytes(raw[24:27], "little") == int.from_bytes(raw[27:30], "little") == 255,
+         f"Expected a transparent 256-pixel avatar: {path}")
+    return sha(raw)
+
+
+def inspect_geography(public, repo, master, cards):
+    directory = repo / "catalogs/cards/geo-v1"
+    source = parse((directory / "entities.json").read_bytes())
+    index = parse(resource(public, "/catalogs/cards/geo-v1/index.json").read_bytes())
+    entities, topics = source["entities"], index["topics"]
+    need(source["version"] == index["version"] == 1 and len(entities) == 212 and len(topics) == 1286,
+         "Unexpected geographic inventory")
+    labels = {entity["label"]: slug for slug, entity in entities.items()}
+    need(len(labels) == len(entities), "Duplicate geographic label")
+    images, expected = set(), {}
+    for slug, entity in entities.items():
+        need(re.fullmatch(r"g[0-9]{3}", slug) and entity["ids"], "Invalid geographic identity")
+        path = f"/assets/oz-cards/geo-v1/{slug}.webp"
+        images.add(inspect_avatar(public, directory, path))
+        for key in entity["ids"]:
+            need(key not in expected, "Duplicate geographic assignment")
+            expected[key] = path
+    need(len(images) == len(entities) and topics.keys() == expected.keys(), "Geographic artwork mismatch")
+    # English labels serve only as an independent audit of reviewed canonical IDs.
+    aliases = {"Eastern Asia": "East Asia", "Southern Asia": "South Asia", "Eastern Africa": "East Africa",
+               "Northern Africa": "North Africa", "Western Africa": "West Africa"}
+    rows = master["items"]
+    by_id = {row["id"]: row for row in rows}
+    groups = {rows[i]["id"]: g["id"] for a in master["l1"] for g in a["groups"] for i in g["items"]}
+    branches = {}
+    for area in master["l1"]:
+        for group in area["groups"]:
+            for branch in group["branches"]:
+                branches[branch["id"]] = branch["id"]
+                for i in branch["items"] + [branch.get("topic")]:
+                    if i is not None:
+                        branches[rows[i]["id"]] = branch["id"]
+    for key, row in by_id.items():
+        label = aliases.get(row["n"], row["n"])
+        parent = by_id.get(row.get("sourceParent"), {})
+        is_state = label == "Georgia" and parent.get("n") == "United States"
+        need((key in expected) == (label in labels and not is_state), f"Geographic scope mismatch: {key}")
+        if key not in expected:
+            continue
+        need(expected[key].endswith("/" + labels[label] + ".webp"), f"Geographic identity mismatch: {key}")
+        ancestry = [key]
+        while by_id[ancestry[-1]].get("sourceParent"):
+            ancestry.append(by_id[ancestry[-1]]["sourceParent"])
+        owner = next((owners[ancestor] for owners in (branches, groups) for ancestor in ancestry
+                      if ancestor in owners), None)
+        need(owner in cards and topics[key] == {"avatar": expected[key], "background": cards[owner]["background"]},
+             f"Geographic card association mismatch: {key}")
+    return topics
+
+
+def inspect_expandable(public, repo, master, cards, geography):
+    directory = repo / "catalogs/cards/branches-v1"
+    index = parse(resource(public, "/catalogs/cards/branches-v1/index.json").read_bytes())
+    need(index == parse((directory / "index.json").read_bytes()) and index["version"] == 1,
+         "Expandable branch index differs from source")
+    parents = {row.get("sourceParent") for row in master["items"]}
+    backgrounds = {card["background"] for card in cards.values()}
+    hashes = set()
+    for key, pair in index["cards"].items():
+        need(key in parents and key not in cards and key not in geography, f"Invalid expandable branch: {key}")
+        need(re.fullmatch(r"/assets/oz-cards/branches-v1/x[0-9]{3}\.webp", pair["avatar"]) and
+             pair["background"] in backgrounds, f"Invalid branch artwork: {key}")
+        hashes.add(inspect_avatar(public, directory, pair["avatar"]))
+    need(len(hashes) == len(index["cards"]) == 525, "Incomplete expandable artwork")
+    return index["cards"]
+
+
 def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False):
     public = release / "public"
     publication = parse((release / "PUBLICATION.json").read_bytes())
@@ -139,6 +219,10 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
     visible = {locale: set() for locale in LOCALES}
     descriptions = parse((repo / "catalogs/governance/catalog-descriptions.json").read_bytes())
     sources = source_editions(repo)
+    geography = inspect_geography(public, repo, sources["anything"]["en"], cards)
+    expandable = inspect_expandable(public, repo, sources["anything"]["en"], cards, geography)
+    assigned = geography.keys() | expandable.keys()
+    delivered = {locale: set() for locale in LOCALES}
     blocked_ids = excluded_ids(repo)
     regional_sources = {parse(p.read_bytes())["catalogId"]: parse(p.read_bytes())
                         for p in (repo / "catalogs/sources").glob("*.json")}
@@ -265,6 +349,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                      "Source record changed during manufacture")
                 need(len(payload["l1"]) == 17 and {a["id"] for a in payload["l1"]} == areas,
                      f"Global entrance compatibility changed: {kind}/{locale}")
+                delivered[locale].update(by_id.keys() & assigned)
                 groups = [g for area in payload["l1"] for g in area["groups"]]
                 for node in payload["l1"] + groups + [b for g in groups for b in g["branches"]]:
                     need(node["id"] in cards, f"Missing card for {kind}/{locale}/{node['id']}")
@@ -296,6 +381,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                           "taxonomyRevision": manifest["source"]["taxonomyRevision"]}
     need(set(pair) == {"mainstream", "anything"}, "Missing global partition")
     need(all(ids == cards.keys() for ids in visible.values()), "Published branch artwork coverage mismatch")
+    need(all(ids == assigned for ids in delivered.values()), "Avatar locale coverage mismatch")
     full = {r["id"] for r in sources["anything"]["en"]["items"]
             if r.get("disposition") not in ("STRUCTURE", "CONTEXT") and not r.get("retiredEditorial")}
     approved = {r["id"] for r in sources["mainstream"]["en"]["items"]
@@ -329,10 +415,14 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
             "l0CardPairs": len(areas),
             "publishedCardIds": len(cards),
             "artworkPairs": len(parse((repo / "catalogs/navigation-visuals.json").read_bytes())),
+            "geographicAvatars": len({row["avatar"] for row in geography.values()}),
+            "geographicRecords": len(geography),
+            "expandableBranches": len(expandable),
             "checks": ["registry-schema", "manifest-schema", "same-origin-paths", "unique-catalog-ids",
                        "manifest-integrity", "wire-integrity", "decoded-integrity", "bounded-decompression",
                        "locale-parity", "registry-translations", "role-hint-parity", "source-field-preservation", "canonical-ancestry",
-                       "navigation-indices", "card-assets-and-coverage", "selectable-identity", "global-partition", "release-pair",
+                       "navigation-indices", "card-assets-and-coverage", "geographic-identity-and-ancestry",
+                       "selectable-identity", "global-partition", "release-pair",
                        "channel-eligibility", "regional-review-status", "publication-purpose",
                        "dependency-graph", "excluded-canonical-ids", "delivered-publication-inventory"]}
 

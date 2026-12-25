@@ -332,6 +332,71 @@ def publish_cards(repo, output, entrances):
         save(output / "public" / directory / "index.json", index, immutable=True)
 
 
+def geographic_index(master, entities, cards):
+    """Bind reviewed IDs to their own nearest navigation backgrounds."""
+    rows = master["items"]
+    parents = {row["id"]: row.get("sourceParent") for row in rows}
+    groups, branches = {}, {}
+    for area in master["l1"]:
+        for group in area["groups"]:
+            for index in group["items"]:
+                groups[rows[index]["id"]] = group["id"]
+            for branch in group["branches"]:
+                branches[branch["id"]] = branch["id"]
+                if branch.get("topic") is not None:
+                    branches[rows[branch["topic"]]["id"]] = branch["id"]
+                for index in branch["items"]:
+                    branches[rows[index]["id"]] = branch["id"]
+
+    avatars = {}
+    for slug, entity in entities.items():
+        require(re.fullmatch(r"g[0-9]{3}", slug) and entity["ids"], "Invalid geographic identity")
+        for key in entity["ids"]:
+            require(key in parents and key not in avatars, f"Unknown or duplicate geographic ID: {key}")
+            avatars[key] = f"/assets/oz-cards/geo-v1/{slug}.webp"
+    topics = {}
+    for key in parents:
+        if key not in avatars:
+            continue
+        current, group = key, None
+        while current and current not in branches:
+            group = group or groups.get(current)
+            current = parents[current]
+        owner = branches.get(current, group)
+        require(owner in cards, f"Missing geographic parent artwork: {key}")
+        topics[key] = {"avatar": avatars[key], "background": cards[owner]["background"]}
+    return {"version": 1, "topics": topics}
+
+
+def publish_additional_cards(repo, output, master):
+    source = repo / "catalogs/cards/geo-v1"
+    data = strict_json((source / "entities.json").read_bytes())
+    require(data["version"] == 1 and len(data["entities"]) == 212, "Invalid geographic inventory")
+    public = output / "public"
+    cards = strict_json((public / "catalogs/cards/v2/index.json").read_bytes())["cards"]
+    index = geographic_index(master, data["entities"], cards)
+    require(len(index["topics"]) == 1286, "Incomplete geographic assignments")
+    branches = strict_json((repo / "catalogs/cards/branches-v1/index.json").read_bytes())
+    parents = {item.get("sourceParent") for item in master["items"]}
+    backgrounds = {card["background"] for card in cards.values()}
+    require(branches["version"] == 1 and len(branches["cards"]) == 525 and
+            branches["cards"].keys() <= parents - cards.keys() - index["topics"].keys(),
+            "Invalid expandable branch inventory")
+    for card in branches["cards"].values():
+        require(re.fullmatch(r"/assets/oz-cards/branches-v1/x[0-9]{3}\.webp", card["avatar"]) and
+                card["background"] in backgrounds, "Invalid expandable branch artwork")
+    hashes = set()
+    for folder, payload, field in (("geo-v1", index, "topics"), ("branches-v1", branches, "cards")):
+        for path in sorted({pair["avatar"] for pair in payload[field].values()}):
+            raw = (repo / "catalogs/cards" / folder / Path(path).name).read_bytes()
+            require(raw[:4] == b"RIFF" and raw[8:12] == b"WEBP" and
+                    int.from_bytes(raw[4:8], "little") + 8 == len(raw), f"Invalid card WebP: {path}")
+            hashes.add(digest(raw))
+            save(public / path[1:], raw, immutable=True)
+        save(public / "catalogs/cards" / folder / "index.json", compact(payload), immutable=True)
+    require(len(hashes) == len(data["entities"]) + len(branches["cards"]), "Duplicate avatar artwork")
+
+
 def manufacture(repo, output, config, include_regions=True, include_candidates=False):
     publication_kind = "review-candidate" if include_candidates else "production"
     existing_receipt = output / "PUBLICATION.json"
@@ -340,6 +405,7 @@ def manufacture(repo, output, config, include_regions=True, include_candidates=F
                 "Use separate output directories for production and review-candidate publications")
     sources, indexes, source_manifest, manifest_digest = read_sources(repo)
     publish_cards(repo, output, sources["MASTER"]["en"]["l1"])
+    publish_additional_cards(repo, output, sources["MASTER"]["en"])
     master_selected = {i["id"] for i in sources["MASTER"]["en"]["items"] if selectable(i)}
     mainstream_selected = {i["id"] for i in sources["MAINSTREAM"]["en"]["items"] if selectable(i)}
     anything_selected = master_selected - mainstream_selected
