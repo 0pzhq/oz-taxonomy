@@ -1,20 +1,20 @@
 id	name	definition	search
-oz:activity:double-dating	ダブルデート	二組のカップルで出かけるデート。	二組のカップル|四人デート|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	好意の意思表示	初めから好意を素直に示すこと。	素直な好意|率直なアプローチ|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	思わせぶりなDM	好意をほのめかす個別メッセージ。	恋愛DM|個別メッセージ|Flirty DMs|DM flirting|sliding into DMs
+oz:activity:double-dating	ダブルデート	二組のカップルで一緒に出かけること。	二組のカップル|四人デート|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	好意を素直に伝える	気になる相手に最初から好意を隠さずに接すること。	好意の意思表示|素直な好意|率直なアプローチ|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	DMでの軽いアプローチ	相手への好意をさりげなくほのめかす個別メッセージ。	思わせぶりなDM|恋愛DM|個別メッセージ|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	さりげないアプローチ	小さな仕草で好意を伝えること。	マイクロフラーティング|小さな好意|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	小さなロマンス	何気ない気遣いで愛情を育むこと。	小さな気遣い|マイクロロマンス|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	日々の小さな愛情表現	何気ない気遣いで恋人同士のときめきを大切にすること。	小さなロマンス|小さな気遣い|マイクロロマンス|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	初対面の人との食事会	初めて会う人が集まる少人数の夕食会。	相席ディナー|食事交流会|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	友達づくりの散歩会	仲間をつくる気軽なグループ散歩。	散歩仲間|ウォーキング交流会|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	プラトニックなハグ	成人同士が同意のもとで寄り添う非性的な触れ合い。	非性的なハグ|合意のある触れ合い|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	スピード友活	短い会話で相手を替えながら友達を探す交流会。	友達づくり|友活イベント|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	プラトニックなハグ	大人同士がお互いの同意のもと、性的な意味を持たずに抱き合うこと。	非性的なハグ|合意のある触れ合い|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	スピード友活	短い会話を相手を替えながら繰り返し、気の合う友達を探す交流会。	友達づくり|友活イベント|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	マッチングアプリ疲れ	アプリで出会いを探し続ける疲労感。	恋活疲れ|婚活アプリ疲れ|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	合意に基づく非一夫一婦制	全員の合意のもと複数の相手と関係を築くこと。	倫理的非単婚|ノンモノガミー|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	別居型パートナーシップ	生活拠点を分けることを選ぶカップル。	別居カップル|通い婚|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	友人紹介プレゼン	友達の魅力を出会いの場で紹介する催し。	友達紹介イベント|友人推薦|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	友達の魅力をプレゼン	出会いを探す友達の魅力を、本人に代わって参加者に伝えるイベント。	友人紹介プレゼン|友達紹介イベント|友人推薦|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	リレーションシップ・アナーキー	恋愛と友情に既定の序列を設けない関係観。	関係性アナーキー|関係の非階層化|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	曖昧な関係	互いの期待や関係性がはっきりしない恋愛。	シチュエーションシップ|友達以上恋人未満|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	パートナーマッサージ	成人のパートナー同士が合意して行うマッサージ。	カップルマッサージ|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	曖昧な関係	お互いに好意はあっても、どんな関係なのかはっきりしていない状態。	シチュエーションシップ|友達以上恋人未満|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	パートナーマッサージ	大人のカップルが互いに同意したうえで、交代でマッサージをし合うこと。	カップルマッサージ|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	親密さの振り返り	パートナーと心地よい距離感について話す時間。	パートナーとの対話|親密さの確認|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	キンク交流会	共通の性的嗜好を持つ成人が公共の場で集う懇親会。	マンチ|キンク懇親会|Kink Munches|BDSM munch|kink social
 oz:concept:aftercare	アフターケア	合意した親密なプレイの後に心身を気遣うこと。	プレイ後のケア|心身のケア|Aftercare|BDSM aftercare|post-scene care
@@ -44,31 +44,31 @@ oz:concept:blindfold-play	目隠しプレイ	成人同士が合意して視覚�
 oz:concept:feather-play	羽根遊び	成人同士が合意して羽の感触を楽しむこと。	フェザープレイ|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	センセートフォーカス	互いの同意のもと触れる感覚に意識を向ける練習。	感覚集中法|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	温度プレイ	成人同士が合意して温冷の違いを楽しむこと。	温冷刺激|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	褒め合い	互いの良いところを伝え合うこと。	互いの良いところを伝え合うこと|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:compliment-exchange	褒め合い	お互いのすてきなところを順番に伝え合うこと。	Compliment Exchange|compliment circle|appreciation circle
 oz:activity:confession-night	打ち明け話の夜	自分から秘密や本音を明かす集まり。	自分から秘密や本音を明かす集まり|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	大胆な持論	議論を呼ぶ率直な意見。	議論を呼ぶ率直な意見|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	スマホなしの集まり	携帯を置いて交流する時間。	携帯を置いて交流する時間|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	パワポナイト	好きなテーマのスライドを発表し合う夜。	好きなテーマのスライドを発表し合う夜|PowerPoint Night|slide night|presentation party
+oz:activity:hot-takes	賛否が分かれる意見	思わず反論したくなるような持論を出し合って語ること。	大胆な持論|議論を呼ぶ率直な意見|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	スマホなしの集まり	スマホをしまって、その場にいる人との時間を楽しむ集まり。	携帯を置いて交流する時間|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	パワポナイト	友達同士で好きな話題を持ち寄り、短いスライドで面白おかしく紹介し合う夜。	好きなテーマのスライドを発表し合う夜|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	ストーリースラム	実話を語り合うライブ大会。	実話を語り合うライブ大会|Story Slams|storytelling slam|live storytelling
-oz:concept:benching	恋愛のキープ	本命以外を候補に残すこと。	本命以外を候補に残すこと|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	思わせぶりな小出し連絡	時々関心を示して期待を持たせること。	時々関心を示して期待を持たせること|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	恋愛のキープ	本命がうまくいかなかったときのために、付き合う約束はせず相手をつなぎ止めること。	Benching|dating bench|backup dating
+oz:concept:breadcrumbing	期待を持たせる連絡	たまに好意を見せて、相手に「いつか付き合えるかも」と思わせ続けること。	思わせぶりな小出し連絡|時々関心を示して期待を持たせること|Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	破局報告	別れを周囲に公表すること。	別れを周囲に公表すること|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	恋愛への強い執着	相手の気持ちにとらわれる状態。	相手の気持ちにとらわれる状態|Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	連絡断ち	別れた相手と連絡しない決まり。	別れた相手と連絡しない決まり|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	オービティング	連絡せず相手のSNSを見続けること。	連絡せず相手のSNSを見続けること|Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	日常共有の親近感	小さな近況から生まれる親密さ。	小さな近況から生まれる親密さ|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:ambient-intimacy	日々の投稿から生まれる親近感	何気ない日常の投稿をよく目にするうちに、相手を身近に感じること。	日常共有の親近感|Ambient Intimacy|ambient awareness|everyday updates
 oz:concept:digital-body-language	デジタルのボディランゲージ	返信速度や絵文字が伝える気持ち。	返信速度や絵文字が伝える気持ち|Digital Body Language|texting cues|online nonverbal cues
-oz:concept:friendship-breakups	友情の終わり	友人関係の解消。	友人関係の解消|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-breakups	友情の終わり	仲のよかった友人との関係が終わる経験。	友人関係の解消|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	友人関係の希薄化	親しい友達が減る社会現象。	親しい友達が減る社会現象|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	主人公症候群	自分を物語の中心とみなす傾向。	自分を物語の中心とみなす傾向|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	並行遊び	同じ場所で各自が好きなことをする時間。	同じ場所で各自が好きなことをする時間|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	一緒に過ごす自分の時間	そばにいながら、それぞれ好きなことをして過ごす心地よさ。	並行遊び|同じ場所で各自が好きなことをする時間|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	社交バッテリー	人付き合いに使える気力。	人付き合いに使える気力|Social Battery|social energy|social recharge
-oz:concept:social-fitness	ソーシャルフィットネス	人間関係を築き保つ力。	人間関係を築き保つ力|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	人付き合いの習慣	新しく知り合った人と親しくなり、交流を続けるための日々の習慣。	ソーシャルフィットネス|人間関係を築き保つ力|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	弱いつながり	知人との緩やかな関係。	知人との緩やかな関係|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	愛着スタイル	親密な関係での距離の取り方。	親密な関係での距離の取り方|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	つながりの呼びかけ	相手に関心や応答を求める合図。	相手に関心や応答を求める合図|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	気持ちを共有したいサイン	「ちょっと見て」のように、相手の関心を引いて一緒に何かを感じようとする言動。	つながりの呼びかけ|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	共同調整	互いに感情の安定を助けること。	互いに感情の安定を助けること|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	コンパージョン	パートナーが別の人と幸せなことを喜ぶ気持ち。	パートナーが別の人と幸せなことを喜ぶ気持ち|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	コンパージョン	パートナーが別の人と幸せに過ごすことを、自分も喜ばしく感じる気持ち。	パートナーが別の人と幸せなことを喜ぶ気持ち|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	心の開放性	感情を伝え合い受け止める余裕。	感情を伝え合い受け止める余裕|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	感情伝染	気分が人から人へ伝わる現象。	気分が人から人へ伝わる現象|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	感情労働	役割に合わせて感情を調整する仕事。	役割に合わせて感情を調整する仕事|Emotional Labor|emotion work|managing emotions
@@ -76,13 +76,13 @@ oz:concept:empathy-fatigue	共感疲れ	他人の感情を受け止め続ける�
 oz:concept:love-languages	愛の言語	愛情を伝えたり感じたりする方法。	愛情を伝えたり感じたりする方法|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	有害なポジティブ思考	つらい感情を否定する前向きさ。	つらい感情を否定する前向きさ|Toxic Positivity|forced optimism|dismissive positivity
 oz:concept:dogpiling	ネット上の集中攻撃	一人に批判が殺到する現象。	一人に批判が殺到する現象|Dogpiling|online dogpiling|social media pile-on
-oz:concept:doomscrolling	ドゥームスクロール	悪いニュースを延々と読む習慣。	ネガティブニュースの連続閲覧|Doomscrolling|doom scrolling|doom surfing
+oz:concept:doomscrolling	ドゥームスクロール	気が滅入るニュースを次々とスクロールして読むのをやめられないこと。	ネガティブニュースの連続閲覧|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	無限スクロール	下へ進むと続きが自動表示される仕組み。	下へ進むと続きが自動表示される仕組み|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	見逃す喜び	流行を追わない気楽さ。	流行を追わない気楽さ|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	あえて参加しない楽しみ	誘いを断って自分の時間を楽しむ心地よさ。	見逃す喜び|JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	通知オフの時間	一時的に通知を止める習慣。	一時的に通知を止める習慣|Notification Breaks|notification detox|muting alerts|notification fasting
-oz:concept:phubbing	ファビング	目の前の人よりスマホを優先すること。	目の前の人よりスマホを優先すること|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	怒りを誘う投稿	反応を稼ぐための挑発的な内容。	炎上狙い|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	一方的なトラウマの吐露	相手の準備を確かめず重い体験を話すこと。	相手の準備を確かめず重い体験を話すこと|Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:phubbing	ファビング	目の前の相手よりもスマホに気を取られてしまうこと。	目の前の人よりスマホを優先すること|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	怒りを誘う投稿	反応を稼ぐために、わざと人を怒らせる投稿。	炎上狙い|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	つらい体験を一方的に話すこと	相手に聞く余裕があるか確かめずに、つらい体験を打ち明けること。	一方的なトラウマの吐露|Trauma Dumping|emotional dumping|unsolicited oversharing
 oz:concept:darvo	DARVO	否認と攻撃で加害者と被害者を逆転させる手口。	否認と攻撃で加害者と被害者を逆転させる手口|DARVO|deny attack reverse victim and offender|blame reversal
 oz:concept:emotional-blackmail	感情的な脅迫	恐れや義務感で相手を動かすこと。	恐れや義務感で相手を動かすこと|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	罪悪感の植え付け	相手を従わせるために自責を促すこと。	相手を従わせるために自責を促すこと|Guilt Tripping|guilt trips|inducing guilt
@@ -91,7 +91,7 @@ oz:concept:love-bombing	ラブボミング	過剰な愛情表現による心理�
 oz:concept:negging	ネギング	褒め言葉に見せかけて自信を削ぐ発言。	褒め言葉に見せかけて自信を削ぐ発言|Negging|backhanded compliments|insult flirting
 oz:concept:peer-pressure	同調圧力	仲間と同じ行動を求める圧力。	仲間と同じ行動を求める圧力|Peer Pressure|group pressure|peer influence
 oz:concept:reciprocity	返報性	受けた好意を返そうとする傾向。	受けた好意を返そうとする傾向|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	無視による制裁	罰として相手と口をきかないこと。	罰として相手と口をきかないこと|Silent Treatment|punitive silence|withholding communication
+oz:concept:silent-treatment	罰としての無視	相手を懲らしめるために、わざと口をきかなくなること。	無視による制裁|Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	三角関係化	二者の対立に第三者を巻き込むこと。	二者の対立に第三者を巻き込むこと|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	交渉の最善代替案	合意できない場合に取れる最良の選択肢。	合意できない場合に取れる最良の選択肢|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	競争と協調	競合相手と協力する戦略。	競合相手と協力する戦略|Coopetition|co-opetition|competitive collaboration
@@ -100,7 +100,7 @@ oz:concept:negotiation-anchoring	交渉のアンカリング	最初の提案が�
 oz:activity:negotiation-role-play	交渉ロールプレイ	役割を分けて行う交渉練習。	役割を分けて行う交渉練習|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	原則立脚型交渉	利害と客観的基準を軸にした交渉。	利害と客観的基準を軸にした交渉|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	合意可能領域	双方が受け入れられる条件の範囲。	双方が受け入れられる条件の範囲|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	AIとの浮気	AIとの親密な交流を巡る恋愛の境界線。	AI恋人との浮気|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	AIとの浮気	AIとの親密なやり取りを浮気とみなすかどうかをめぐる、パートナーとの意見の違い。	AI恋人との浮気|AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	心の浮気	パートナー以外との秘密の心のつながり。	パートナー以外との秘密の心のつながり|Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	金銭面の裏切り	収支や借金をパートナーに隠すこと。	収支や借金をパートナーに隠すこと|Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	小さな浮気	合意した恋愛の境界を越える小さな行動。	合意した恋愛の境界を越える小さな行動|Micro-Cheating|microcheating|small betrayals
@@ -121,10 +121,10 @@ oz:concept:ai-readiness-assessments	AI導入準備度評価	組織のAI活用体
 oz:concept:sustainability-reporting	サステナビリティ報告	企業が環境や社会に与える影響の開示。	企業が環境や社会に与える影響の開示|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	クリエイター提携	企業と個人制作者の協業。	企業と個人制作者の協業|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	ソーシャルリスニング	公開投稿から評判を読み取る分析。	公開投稿から評判を読み取る分析|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	同意のワークショップ	成人が境界線と同意の伝え方を学ぶ場。	成人が境界線と同意の伝え方を学ぶ場|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	同意のワークショップ	大人が講師と一緒に、同意の伝え方や自分の境界線の示し方を練習する場。	Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	インティマシーコーディネーション	成人作品の親密な場面での合意と演出の調整。	成人作品の親密な場面での合意と演出の調整|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	住み慣れた家での老後	高齢者の在宅生活を支える仕組み。	高齢者の在宅生活を支える仕組み|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	食事の持ち寄り支援	大変な時期の人に交代で食事を届ける活動。	大変な時期の人に交代で食事を届ける活動|Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	交代で食事を届ける支援	大変な時期を過ごしている人に、みんなで分担して食事を届ける活動。	食事の持ち寄り支援|大変な時期の人に交代で食事を届ける活動|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	メモリーカフェ	記憶に不安のある人と介護者の交流会。	記憶に不安のある人と介護者の交流会|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	レスパイトケア	介護者が休むための一時的な代替ケア。	介護者が休むための一時的な代替ケア|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	猫カフェ巡り	猫と過ごせるカフェへの訪問。	猫と過ごせるカフェへの訪問|Cat Café Visits|cat cafe|cat lounge
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	リバースメンタリング	若手が先輩に�
 oz:activity:workations	ワーケーション	旅先に滞在しながらの遠隔勤務。	リモートワーク旅行|Workations|workcation|working holiday
 oz:concept:ghost-jobs	空求人	採用予定がないまま出す求人。	採用予定がないまま出す求人|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	職業インタビュー	仕事について経験者に話を聞くこと。	仕事について経験者に話を聞くこと|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	復職支援プログラム	離職期間を経て仕事に戻る研修。	離職期間を経て仕事に戻る研修|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	復職支援プログラム	しばらく仕事を離れていた人が、再び働き始めるのを支援する制度。	Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	非同期勤務	同時接続が不要なチーム作業。	同時接続が不要なチーム作業|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	会議疲れ	長時間や頻繁な会議による消耗。	長時間や頻繁な会議による消耗|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	ノー会議デー	集中作業のため会議を入れない日。	集中作業のため会議を入れない日|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	静かな解雇	支援や機会を減らして退職を迫ること。	支援や機会を減らして退職を迫ること|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	静かな解雇	職場での支援や成長の機会を減らし、自分から辞めるように仕向けること。	Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	AIエンジニア	人工知能システムの開発・保守職。	人工知能エンジニア|AI開発者|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	データ保護責任者	組織の個人情報管理を監督する役職。	組織の個人情報管理を監督する役職|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	信頼と安全の仕事	プラットフォームの安全を守る職種。	プラットフォームの安全を守る職種|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	電動トラック	電気モーターで走る貨物�
 oz:concept:robotaxis	ロボタクシー	自動運転車を使う旅客サービス。	自動運転車を使う旅客サービス|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	都市型航空交通	都市と周辺を結ぶ短距離空輸。	都市と周辺を結ぶ短距離空輸|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	袋分け家計管理	費目ごとに現金を封筒に分ける方法。	費目ごとに現金を封筒に分ける方法|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	予算のオープン宣言	使える金額の上限を周囲に伝えること。	使える金額の上限を周囲に伝えること|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	予算を率直に伝える	いくらまでなら無理なく出せるかを周りに伝えること。	予算のオープン宣言|使える金額の上限を周囲に伝えること|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	買わないチャレンジ	一定期間対象品の購入を休む試み。	一定期間対象品の購入を休む試み|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	サブスクの見直し	定期料金を確認して継続を判断すること。	定期料金を確認して継続を判断すること|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	デジタルバンキング	アプリやネットを使う銀行取引。	アプリやネットを使う銀行取引|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	ライブコマース	生配信を見ながらする�
 oz:concept:peer-to-peer-rentals	個人間レンタル	個人同士で行う有料の貸し借り。	個人同士で行う有料の貸し借り|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	リコマース	中古品の再販売ビジネス。	中古品の再販売ビジネス|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	整備済み電子機器	点検と修理を経た中古機器。	点検と修理を経た中古機器|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	古着リメイク	中古品を新しいスタイルに作り替えること。	中古品を新しいスタイルに作り替えること|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	古着や中古品のリメイク	古着や中古品に手を加えて、違った雰囲気に仕上げること。	古着リメイク|Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	韓国コスメ	韓国の美容習慣やスキンケア。	韓国美容|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	体験ギフト	催しや活動を贈るプレゼント。	催しや活動を贈るプレゼント|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	定期便ボックス	選りすぐりの商品が定期的に届くサービス。	選りすぐりの商品が定期的に届くサービス|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	電気自動車	蓄えた電力で走る自動車�
 oz:concept:plug-in-hybrids	プラグインハイブリッド	外部充電とエンジンを併用する車。	外部充電とエンジンを併用する車|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	少人数婚	招待客を絞った小さな結婚式。	招待客を絞った小さな結婚式|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	推しグッズ交換	ファン同士で関連グッズを交換すること。	ファン同士で関連グッズを交換すること|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	古着購入品紹介	最近見つけた中古品のお披露目。	最近見つけた中古品のお披露目|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:activity:thrift-hauls	古着購入品紹介	古着屋やリサイクルショップで最近見つけた掘り出し物を紹介すること。	最近見つけた中古品のお披露目|Thrift Hauls|thrift haul videos|secondhand hauls
 oz:concept:punch-needle-kits	パンチニードルキット	糸のループで模様を作る手芸セット。	糸のループで模様を作る手芸セット|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	リソグラフ作品	鮮やかなインクを重ねた印刷物。	鮮やかなインクを重ねた印刷物|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	ツアーグッズ	コンサートツアーの衣類や記念品。	コンサートツアーの衣類や記念品|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	限定プレス盤	色やデザインの異なるレコード。	色やデザインの異なるレコード|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	本とのブラインドデート	ヒントだけで包まれた本を選ぶ楽しみ。	ヒントだけで包まれた本を選ぶ楽しみ|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	本とのブラインドデート	タイトルを伏せて包装した本を、内容のヒントだけで選ぶ楽しみ。	ヒントだけで包まれた本を選ぶ楽しみ|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	小口染め	本のページの縁に施す彩色や絵柄。	本のページの縁に施す彩色や絵柄|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	カプセルワードローブ	着回せる少数の服の組み合わせ。	ミニマルコーデ|着回し|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	一緒に準備しよう	身支度の様子を共有する動画。	一緒に準備|お出かけ準備動画|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -350,7 +350,7 @@ oz:concept:orange-wine	オレンジワイン	白ブドウを果皮ごと発酵�
 oz:concept:specialty-coffee	スペシャルティコーヒー	産地や精製、焙煎を重視するコーヒー文化。	産地や精製、焙煎を重視するコーヒー文化|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	露骨な歌詞の表示	オリジナルと編集済み音源を区別する表記。	オリジナルと編集済み音源を区別する表記|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	ライブ・ループ	その場で録音を重ねる演奏。	その場で録音を重ねる演奏|Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	オープンデッキ	DJが交代で演奏する会。	DJが交代で演奏する会|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	オープンデッキ	参加したDJが交代で短いセットを披露するイベント。	DJが交代で演奏する会|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	一日合唱団	その日に集まって歌を仕上げる会。	その日に集まって歌を仕上げる会|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	レコード鑑賞会	アナログ盤を一緒に聴く会。	アナログ盤を一緒に聴く会|Vinyl Listening Parties|record night|vinyl night|album listening party
 oz:concept:arvo-part	アルヴォ・ペルト	エストニアの現代作曲家。	エストニアの現代作曲家|Arvo Pärt|Arvo Part|tintinnabuli
@@ -369,7 +369,7 @@ oz:concept:billie-eilish	ビリー・アイリッシュ	繊細な歌声の米国
 oz:concept:blackpink	ブラックピンク	韓国のポップグループ。	韓国のポップグループ|BLACKPINK|Blink fandom|Black Pink K-pop
 oz:concept:bruno-mars	ブルーノ・マーズ	ファンクとポップを融合する米国の歌手。	ファンクとポップを融合する米国の歌手|Bruno Mars|Peter Hernandez|Hooligans fandom
 oz:concept:bts	BTS	韓国のグループ・防弾少年団。	韓国のグループ・防弾少年団|BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	バーナ・ボーイ	ナイジェリアのアフロビーツ歌手。	ナイジェリアのアフロビーツ歌手|Burna Boy|Damini Ogulu|African Giant
+oz:concept:burna-boy	バーナ・ボーイ	アフロビーツにダンスホールやアフロポップを織り交ぜるナイジェリアの歌手。	Burna Boy|Damini Ogulu|African Giant
 oz:concept:chappell-roan	チャペル・ローン	舞台演出が特徴の米国のポップ歌手。	舞台演出が特徴の米国のポップ歌手|Chappell Roan|Kayleigh Amstutz|Midwest Princess
 oz:concept:charli-xcx	チャーリーXCX	英国の実験的ポップ歌手。	英国の実験的ポップ歌手|Charli XCX|Charli Aitchison|Brat pop
 oz:concept:coldplay	コールドプレイ	英国のロックバンド。	英国のロックバンド|Coldplay|Chris Martin band|Coldplay music
@@ -385,7 +385,7 @@ oz:concept:laufey	レイヴェイ	アイスランドのジャズポップ歌手�
 oz:concept:linkin-park	リンキン・パーク	米国のミクスチャーロックバンド。	米国のミクスチャーロックバンド|Linkin Park|LP band|Linkin Park music
 oz:concept:olivia-rodrigo	オリヴィア・ロドリゴ	米国のポップロック歌手。	米国のポップロック歌手|Olivia Rodrigo|Livies|Olivia Rodrigo music
 oz:concept:peso-pluma	ペソ・プルマ	メキシコのコリード歌手。	メキシコのコリード歌手|Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	レマ	ナイジェリアのアフロビーツ歌手。	ナイジェリアのアフロビーツ歌手|Rema|Divine Ikubor|Rema music
+oz:concept:rema	レマ	アフロビーツにポップや電子音を取り入れたナイジェリアのアーティスト。	Rema|Divine Ikubor|Rema music
 oz:concept:rosalia	ロザリア	フラメンコを取り入れたスペインの歌手。	フラメンコを取り入れたスペインの歌手|Rosalía|Rosalia Vila|Rosalia music
 oz:concept:sabrina-carpenter	サブリナ・カーペンター	遊び心ある歌詞の米国の歌手。	遊び心ある歌詞の米国の歌手|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
 oz:concept:sleep-token	スリープ・トークン	覆面で活動する英国のバンド。	覆面で活動する英国のバンド|Sleep Token|Vessel band|Sleep Token music
@@ -484,7 +484,7 @@ oz:concept:dreamcore	ドリームコア	夢のような懐かしさを描く美�
 oz:concept:found-footage	ファウンドフッテージ	発見された映像を装う物語。	発見された映像を装う物語|Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	リミナルスペース	無人の通路などが醸す非日常感。	無人の通路などが醸す非日常感|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	スローバーン	緊張や恋心がゆっくり高まる展開。	緊張や恋心がゆっくり高まる展開|Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	信頼できない語り手	語りの真偽が疑わしい人物。	語りの真偽が疑わしい人物|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:unreliable-narrators	信頼できない語り手	話を聞くほどに、実際はどうだったのか疑いたくなるような語り手。	Unreliable Narrators|unreliable narration|deceptive storyteller
 oz:concept:silvia-moreno-garcia	シルヴィア・モレノ＝ガルシア	ゴシックホラー作家。	ゴシックホラー作家|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
 oz:concept:stephen-graham-jones	スティーヴン・グレアム・ジョーンズ	ブラックフィート族のホラー作家。	ブラックフィート族のホラー作家|Stephen Graham Jones|SGJ author|The Only Good Indians author
 oz:concept:chimamanda-ngozi-adichie	チママンダ・ンゴズィ・アディーチェ	ナイジェリアの小説家。	ナイジェリアの小説家|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	ポケット宇宙	現実の内外に隠れた独立
 oz:concept:the-backrooms	バックルーム	不気味な部屋が続く架空の迷宮。	不気味な部屋が続く架空の迷宮|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	IMAX	大画面の映画撮影・上映方式。	大画面の映画撮影・上映方式|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	インディペンデント映画	大手スタジオに依存しない映画。	大手スタジオに依存しない映画|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	親父ギャグ対決	笑わずに駄じゃれを言い合う勝負。	笑わずに駄じゃれを言い合う勝負|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	親父ギャグ対決	交互に寒いダジャレを言い合い、どちらが先に笑うかを競う遊び。	Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	ミーム対決	お題に合う面白いミームを競う遊び。	お題に合う面白いミームを競う遊び|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	気候フィクション	気候変動が暮らしに及ぼす影響を描く小説。	気候変動が暮らしに及ぼす影響を描く小説|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	癒やし系ファンタジー	友情や日常を描く穏やかな幻想小説。	友情や日常を描く穏やかな幻想小説|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -553,7 +553,7 @@ oz:concept:amanda-gorman	アマンダ・ゴーマン	式典の朗読で知られ
 oz:concept:mary-oliver	メアリー・オリヴァー	自然を詠む米国の詩人。	自然を詠む米国の詩人|Mary Oliver|Wild Geese poet|Mary Oliver poetry
 oz:concept:rupi-kaur	ルピ・クーア	挿絵付きの短詩で知られるカナダの詩人。	挿絵付きの短詩で知られるカナダの詩人|Rupi Kaur|Milk and Honey poet|Kaur poetry
 oz:concept:warsan-shire	ワルサン・シャイア	ソマリア系英国人の詩人。	ソマリア系英国人の詩人|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	ホラティウス	古代ローマの抒情詩人。	古代ローマの抒情詩人|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:horace	ホラティウス	頌歌や風刺詩に友情や時の流れを描いた古代ローマの詩人。	古代ローマの抒情詩人|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	ルクレティウス	自然と哲学を詠んだローマの詩人。	自然と哲学を詠んだローマの詩人|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	リミテッドシリーズ	決まった話数で完結するドラマ。	決まった話数で完結するドラマ|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	恋愛リアリティ番組	恋の行方を追う実録番組。	恋の行方を追う実録番組|Reality Dating Shows|dating reality TV|dating competition series
@@ -726,33 +726,33 @@ oz:concept:womens-premier-league-cricket	女子プレミアリーグ・クリケ
 oz:concept:college-football-playoff	カレッジフットボール・プレーオフ	米大学アメフトの王者決定戦。	米大学アメフトの王者決定戦|College Football Playoff|CFP football|FBS playoffs
 oz:activity:flag-football	フラッグフットボール	旗を取ってタックルに代える競技。	旗を取ってタックルに代える競技|Flag Football|non tackle football|five on five flag
 oz:concept:nfl-draft	NFLドラフト	米プロアメフトの新人指名会議。	米プロアメフトの新人指名会議|NFL Draft|pro football draft|NFL prospects
-oz:concept:alabama-crimson-tide-football	アラバマ・クリムゾンタイド	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Alabama Crimson Tide Football|Alabama football|Bama football
-oz:concept:georgia-bulldogs-football	ジョージア・ブルドッグス	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:alabama-crimson-tide-football	アラバマ・クリムゾンタイド	アラバマ大学のアメリカンフットボール部。	Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	ジョージア・ブルドッグス	ジョージア大学のアメリカンフットボール部。	Georgia Bulldogs Football|UGA football|Dawgs football
 oz:concept:houston-texans	ヒューストン・テキサンズ	ヒューストンのNFLチーム。	ヒューストンのNFLチーム|Houston Texans|Texans football|Houston NFL
-oz:concept:michigan-wolverines-football	ミシガン・ウルヴァリンズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Michigan Wolverines Football|Michigan football|U of M football
-oz:concept:notre-dame-fighting-irish-football	ノートルダム・ファイティングアイリッシュ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
-oz:concept:ohio-state-buckeyes-football	オハイオ州立バックアイズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
-oz:concept:oregon-ducks-football	オレゴン・ダックス	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Oregon Ducks Football|Oregon football|Ducks football
-oz:concept:texas-longhorns-football	テキサス・ロングホーンズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:michigan-wolverines-football	ミシガン・ウルヴァリンズ	ミシガン大学のアメリカンフットボール部。	Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	ノートルダム・ファイティングアイリッシュ	ノートルダム大学のアメリカンフットボール部。	Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	オハイオ州立バックアイズ	オハイオ州立大学のアメリカンフットボール部。	Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	オレゴン・ダックス	オレゴン大学のアメリカンフットボール部。	Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	テキサス・ロングホーンズ	テキサス大学オースティン校のアメリカンフットボール部。	Texas Longhorns Football|Texas football|UT Austin football
 oz:concept:banana-ball	バナナボール	独自ルールと演出のエンタメ野球。	独自ルールと演出のエンタメ野球|Banana Ball|Savannah Bananas baseball|show baseball
 oz:concept:womens-pro-baseball-league	米国女子プロ野球リーグ	米国の女子プロ野球大会。	米国の女子プロ野球大会|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
 oz:concept:world-baseball-classic	ワールド・ベースボール・クラシック	野球の国・地域別国際大会。	野球の国・地域別国際大会|World Baseball Classic|WBC baseball|international baseball classic
-oz:concept:colorado-rockies	コロラド・ロッキーズ	米大リーグの野球チーム。	米大リーグの野球チーム|Colorado Rockies|Rockies baseball|Denver MLB
-oz:concept:kansas-city-royals	カンザスシティ・ロイヤルズ	米大リーグの野球チーム。	米大リーグの野球チーム|Kansas City Royals|Royals baseball|Kansas City MLB
-oz:concept:milwaukee-brewers	ミルウォーキー・ブルワーズ	米大リーグの野球チーム。	米大リーグの野球チーム|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
-oz:concept:minnesota-twins	ミネソタ・ツインズ	米大リーグの野球チーム。	米大リーグの野球チーム|Minnesota Twins|Twins baseball|Minnesota MLB
-oz:concept:tampa-bay-rays	タンパベイ・レイズ	米大リーグの野球チーム。	米大リーグの野球チーム|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
-oz:concept:washington-nationals	ワシントン・ナショナルズ	米大リーグの野球チーム。	米大リーグの野球チーム|Washington Nationals|Nats baseball|Washington DC MLB
+oz:concept:colorado-rockies	コロラド・ロッキーズ	デンバーを本拠地とするメジャーリーグの球団。	Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	カンザスシティ・ロイヤルズ	カンザスシティーを本拠地とするメジャーリーグの球団。	Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	ミルウォーキー・ブルワーズ	ミルウォーキーを本拠地とするメジャーリーグの球団。	Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	ミネソタ・ツインズ	ミネアポリスとセントポールを代表するメジャーリーグの球団。	Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	タンパベイ・レイズ	タンパベイ地域を本拠地とするメジャーリーグの球団。	Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	ワシントン・ナショナルズ	ワシントンD.C.を本拠地とするメジャーリーグの球団。	Washington Nationals|Nats baseball|Washington DC MLB
 oz:activity:3x3-basketball	3人制バスケットボール	一つのゴールを使う3対3の競技。	一つのゴールを使う3対3の競技|3x3 Basketball|three on three basketball|half court basketball
 oz:concept:euroleague	ユーロリーグ	欧州の男子クラブバスケ大会。	欧州の男子クラブバスケ大会|EuroLeague|Euroleague basketball|European club basketball
 oz:concept:unrivaled-basketball	アンライバルド	女子3人制プロバスケリーグ。	女子3人制プロバスケリーグ|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
 oz:concept:wnba	WNBA	北米女子プロバスケットボールリーグ。	北米女子プロバスケットボールリーグ|WNBA|Women’s National Basketball Association|WNBA basketball
-oz:concept:denver-nuggets	デンバー・ナゲッツ	NBAのプロバスケットボールチーム。	NBAのプロバスケットボールチーム|Denver Nuggets|Nuggets basketball|Denver NBA
-oz:concept:golden-state-valkyries	ゴールデンステート・ヴァルキリーズ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Golden State Valkyries|Valkyries basketball|Golden State WNBA
-oz:concept:indiana-fever	インディアナ・フィーバー	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Indiana Fever|Fever basketball|Indiana WNBA
-oz:concept:las-vegas-aces	ラスベガス・エーシズ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Las Vegas Aces|Aces basketball|Las Vegas WNBA
-oz:concept:memphis-grizzlies	メンフィス・グリズリーズ	NBAのプロバスケットボールチーム。	NBAのプロバスケットボールチーム|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
-oz:concept:new-york-liberty	ニューヨーク・リバティ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|New York Liberty|Liberty basketball|NY Liberty
+oz:concept:denver-nuggets	デンバー・ナゲッツ	デンバーを本拠地とするNBAのプロバスケットボールチーム。	Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	ゴールデンステート・ヴァルキリーズ	サンフランシスコを本拠地とするWNBAの女子バスケットボールチーム。	Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	インディアナ・フィーバー	インディアナポリスを本拠地とするWNBAの女子バスケットボールチーム。	Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	ラスベガス・エーシズ	ラスベガスを本拠地とするWNBAの女子バスケットボールチーム。	Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	メンフィス・グリズリーズ	メンフィスを本拠地とするNBAのプロバスケットボールチーム。	Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	ニューヨーク・リバティ	ニューヨークを本拠地とするWNBAの女子バスケットボールチーム。	New York Liberty|Liberty basketball|NY Liberty
 oz:activity:cyclocross	シクロクロス	障害物のある短い周回自転車レース。	障害物のある短い周回自転車レース|Cyclocross|cyclo cross|CX racing
 oz:activity:gravel-cycling	グラベルライド	未舗装路と舗装路を走る自転車活動。	未舗装路と舗装路を走る自転車活動|Gravel Cycling|gravel biking|gravel riding
 oz:activity:indoor-cycling	インドアサイクリング	室内の固定式自転車での運動。	室内の固定式自転車での運動|Indoor Cycling|virtual cycling|smart trainer rides
@@ -779,16 +779,16 @@ oz:activity:night-golf	ナイターゴルフ	日没後に照明下で楽しむ�
 oz:activity:simulator-golf	シミュレーションゴルフ	実際の打球で遊ぶ仮想コース。	実際の打球で遊ぶ仮想コース|Simulator Golf|indoor golf|golf simulator
 oz:concept:professional-womens-hockey-league	女子プロホッケーリーグ	北米女子アイスホッケーのプロリーグ。	北米女子アイスホッケーのプロリーグ|Professional Women’s Hockey League|PWHL|women’s pro hockey
 oz:concept:stanley-cup	スタンレーカップ	NHLの優勝トロフィー。	NHLの優勝トロフィー|Stanley Cup|NHL playoffs|Stanley Cup Final
-oz:concept:florida-panthers	フロリダ・パンサーズ	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Florida Panthers|Panthers hockey|Florida NHL
-oz:concept:seattle-kraken	シアトル・クラーケン	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Seattle Kraken|Kraken hockey|Seattle NHL
-oz:concept:tampa-bay-lightning	タンパベイ・ライトニング	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
-oz:concept:utah-mammoth	ユタ・マンモス	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Utah Mammoth|Mammoth hockey|Utah NHL
-oz:concept:vegas-golden-knights	ベガス・ゴールデンナイツ	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:concept:florida-panthers	フロリダ・パンサーズ	フロリダ州南部を本拠地とするNHLのアイスホッケーチーム。	Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	シアトル・クラーケン	シアトルを本拠地とするNHLのアイスホッケーチーム。	Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	タンパベイ・ライトニング	タンパベイ地域を本拠地とするNHLのアイスホッケーチーム。	Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	ユタ・マンモス	ソルトレイクシティーを本拠地とするNHLのアイスホッケーチーム。	Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	ベガス・ゴールデンナイツ	ラスベガスを本拠地とするNHLのアイスホッケーチーム。	Vegas Golden Knights|Golden Knights hockey|Vegas NHL
 oz:activity:pond-hockey	ポンドホッケー	屋外の氷上で楽しむ草ホッケー。	屋外の氷上で楽しむ草ホッケー|Pond Hockey|outdoor hockey|shinny hockey
-oz:concept:afc-bournemouth	AFCボーンマス	イングランドのサッカークラブ。	イングランドのサッカークラブ|AFC Bournemouth|Bournemouth football|The Cherries football
-oz:concept:brentford-fc	ブレントフォードFC	イングランドのサッカークラブ。	イングランドのサッカークラブ|Brentford FC|Brentford football|The Bees football
-oz:concept:brighton-and-hove-albion	ブライトン・アンド・ホーヴ・アルビオン	イングランドのサッカークラブ。	イングランドのサッカークラブ|Brighton & Hove Albion|Brighton football|BHAFC
-oz:concept:crystal-palace-fc	クリスタル・パレスFC	イングランドのサッカークラブ。	イングランドのサッカークラブ|Crystal Palace FC|Crystal Palace football|CPFC
+oz:concept:afc-bournemouth	AFCボーンマス	チェリーズの愛称で親しまれるイングランドのサッカークラブ。	AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	ブレントフォードFC	ビーズの愛称を持つロンドン西部のサッカークラブ。	Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	ブライトン・アンド・ホーヴ・アルビオン	イングランド南岸のブライトンを本拠地とするサッカークラブ。	Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	クリスタル・パレスFC	ロンドン南部のセルハースト・パークを本拠地とするサッカークラブ。	Crystal Palace FC|Crystal Palace football|CPFC
 oz:activity:brazilian-jiu-jitsu	ブラジリアン柔術	寝技を中心とする組み技格闘技。	寝技を中心とする組み技格闘技|Brazilian Jiu-Jitsu|BJJ|Brazilian jujitsu
 oz:activity:krav-maga	クラヴマガ	イスラエル発祥の護身術。	イスラエル発祥の護身術|Krav Maga|Krav Maga classes|Israeli self defense
 oz:activity:mixed-martial-arts	総合格闘技	打撃と組み技を併用する競技。	打撃と組み技を併用する競技|Mixed Martial Arts|MMA|mixed martial arts training
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	マルチエージェントシステム	複数の
 oz:concept:open-source-ai	オープンソースAI	公開されたコードやモデルを利用するAI。	オープンソース人工知能|Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	プロンプトエンジニアリング	AIへの指示の設計と改善。	プロンプト設計|AI指示文|Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	ベクトルデータベース	ベクトルを保存し類似度で検索するデータベース。	データベース|ベクトルDB|ベクトル検索|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	バイブコーディング	自然な言葉でAIに指示しながら進める開発。	バイブコーディング|ヴァイブコーディング|AIプログラミング|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	バイブコーディング	作りたいものをAIに言葉で伝え、実際に動かしながら仕上げていく開発スタイル。	バイブコーディング|ヴァイブコーディング|AIプログラミング|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	ワークフロー自動化	繰り返し作業の手順を自動でつなぐこと。	業務フロー自動化|Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	量子化	数値の精度を抑えてモデルを軽くする手法。	モデル量子化|Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	検索拡張生成	検索結果を参照して回答を生成する技術。	検索連携AI|Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
@@ -917,7 +917,7 @@ oz:concept:github-copilot	GitHub Copilot	開発環境で使うAIコーディン�
 oz:concept:openai-codex	OpenAI Codex	プログラミング作業を担うAIエージェント。	オープンAIコーデックス|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	Agent2Agentプロトコル	異なるエージェントが連携する通信規約。	異なるエージェントが連携する通信規約|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
 oz:concept:model-context-protocol	モデルコンテキストプロトコル	AIと外部データやツールの接続規格。	AIと外部データやツールの接続規格|Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	軽量な配信・購読型の通信規約。	軽量な配信・購読型の通信規約|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	機器がトピックごとにメッセージを配信・購読できる軽量な通信プロトコル。	軽量な配信・購読型の通信規約|MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	メールマガジン発行	読者への定期的な記事配信。	読者への定期的な記事配信|Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	AI検索	人工知能を使う情報探索。	人工知能を使う情報探索|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	セマンティック検索	言葉の意味に基づく検索。	言葉の意味に基づく検索|Semantic Search|vector search|similarity search|meaning based search
@@ -1040,7 +1040,7 @@ oz:activity:philosophy-cafes	哲学カフェ	哲学の問いを気軽に語り�
 oz:activity:philosophy-walks	哲学散歩	歩きながら哲学的な問いを考えること。	歩きながら哲学的な問いを考えること|Philosophy Walks|walking philosophy|philosophical walks
 oz:concept:cynicism	キュニコス派	慣習や物質的な豊かさを疑った古代ギリシャの哲学。	犬儒学派|Cynicism|ancient Cynics|Cynic philosophy
 oz:concept:stoicism	ストア哲学	徳と自分で制御できる範囲を重視する古代哲学。	徳と自分で制御できる範囲を重視する古代哲学|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
-oz:concept:anemoia	アネモイア	経験したことのない時代への郷愁。	経験したことのない時代への郷愁|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:anemoia	アネモイア	自分が生きたことのない時代を懐かしく感じること。	経験したことのない時代への郷愁|Anemoia|historical nostalgia|borrowed nostalgia
 oz:concept:asmr	ASMR	優しい音や動きで感じる心地よいぞくぞく感。	優しい音や動きで感じる心地よいぞくぞく感|ASMR|autonomous sensory meridian response|sound tingles
 oz:concept:frisson	フリソン	音楽や芸術に心を動かされたときの震え。	音楽や芸術に心を動かされたときの震え|Frisson|aesthetic chills|music chills
 oz:activity:soundwalks	サウンドウォーク	移り変わる音に耳を澄ませて歩くこと。	移り変わる音に耳を澄ませて歩くこと|Soundwalks|sound walks|listening walks
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	ポストヒューマニズム	人間中心の世界観�
 oz:concept:choice-overload	選択肢過多	選択肢が多すぎて選びにくくなる現象。	選択肢が多すぎて選びにくくなる現象|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	認知的過負荷	情報量が一度に処理できる限度を超える状態。	情報量が一度に処理できる限度を超える状態|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	決断疲れ	何度も意思決定を重ねて生じる疲労。	何度も意思決定を重ねて生じる疲労|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	ギャンブラーの誤謬	過去の偶然の結果が次の確率を変えるという誤解。	過去の偶然の結果が次の確率を変えるという誤解|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	ギャンブラーの誤謬	コインで表が5回続くと、次は裏が出やすいと思い込むこと。	Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	機会費用	選ばなかった最善の選択肢の価値。	選ばなかった最善の選択肢の価値|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	リスク認知	危険の起こりやすさや重大さの捉え方。	危険の起こりやすさや重大さの捉え方|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	認識的バブル	重要な異なる声が届かない情報環境。	重要な異なる声が届かない情報環境|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1147,7 +1147,7 @@ oz:concept:lifelong-learning	生涯学習	成人後のさまざまな時期に�
 oz:concept:microcredentials	マイクロクレデンシャル	特定の技能や知識を証明する短期資格。	特定の技能や知識を証明する短期資格|Microcredentials|micro credentials|digital credentials
 oz:concept:chronic-illness	慢性疾患	長く続く病気との日々の暮らし。	長く続く病気との日々の暮らし|Chronic Illness|long term conditions|chronic disease
 oz:concept:health-equity	健康の公平性	誰もが健康を実現する公平な機会。	誰もが健康を実現する公平な機会|Health Equity|health disparities|equal access to care
-oz:activity:movement-snacks	こま切れ運動	一日に何度か短時間ずつ体を動かす習慣。	一日に何度か短時間ずつ体を動かす習慣|Movement Snacks|exercise snacks|movement breaks
+oz:activity:movement-snacks	こま切れ運動	一日の合間に短い運動を何度か取り入れること。	一日に何度か短時間ずつ体を動かす習慣|Movement Snacks|exercise snacks|movement breaks
 oz:activity:patient-advocacy	患者の権利擁護	医療の意思決定で患者の利益を代弁する活動。	医療の意思決定で患者の利益を代弁する活動|Patient Advocacy|patient rights advocacy|health advocacy
 oz:concept:sleep-health	睡眠と健康	睡眠パターンと日々の健康の関係。	睡眠パターンと日々の健康の関係|Sleep Health|sleep quality|sleep science
 oz:activity:sleep-tracking	睡眠記録	睡眠のパターンを継続して記録。	睡眠のパターンを継続して記録|Sleep Tracking|sleep diary|sleep logs
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	持続血糖測定器	グルコース値�
 oz:concept:remote-patient-monitoring	遠隔患者モニタリング	自宅から測定値を医療チームと共有。	自宅から測定値を医療チームと共有|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	遠隔医療	通信を通じて受ける医療サービス。	通信を通じて受ける医療サービス|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	アートセラピー	専門家との治療で芸術表現を用いる方法。	専門家との治療で芸術表現を用いる方法|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	ボディダブリング	集中を保つために人と並んで作業する方法。	集中を保つために人と並んで作業する方法|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	ボディダブリング	誰かと一緒にそれぞれの作業をすることで、集中しやすくする工夫。	集中を保つために人と並んで作業する方法|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	デジタルデトックス	計画的にデジタル機器から離れること。	計画的にデジタル機器から離れること|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	感謝日記	ありがたいと感じたことを書き留める習慣。	ありがたいと感じたことを書き留める習慣|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	気分の記録	日々の気分の移り変わりを記録。	日々の気分の移り変わりを記録|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	感情の麻痺	自分の気持ちから切り離�
 oz:concept:survivor-guilt	サバイバーズギルト	他の人が亡くなる中で生き残った罪悪感。	他の人が亡くなる中で生き残った罪悪感|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	インポスター症候群	実績があっても自分の能力を疑う心理。	実績があっても自分の能力を疑う心理|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	マスキング	社会の期待に合わせて自然な反応や行動を隠すこと。	社会の期待に合わせて自然な反応や行動を隠すこと|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	人に合わせすぎる傾向	自分の望みより他人の評価を優先すること。	自分の望みより他人の評価を優先すること|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	人に合わせすぎる傾向	人に嫌われたくなくて、自分の気持ちや希望を後回しにすること。	People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	完璧主義	自他に極端に高い基準を求める傾向。	自他に極端に高い基準を求める傾向|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	アドレナリンラッシュ	急に体が冴えてエネルギーが湧く感覚。	急に体が冴えてエネルギーが湧く感覚|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	カタルシス	強い感情を表した後の解放感。	強い感情を表した後の解放感|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	海外在住者ネットワーク	外国で生活を�
 oz:activity:interfaith-dialogue	宗教間対話	異なる宗教の人々による対話。	異なる宗教の人々による対話|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	言語交流カフェ	さまざまな言語で気軽に話す集まり。	さまざまな言語で気軽に話す集まり|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	まちの語り合い	地域に結びつく個人の体験を共有。	地域に結びつく個人の体験を共有|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	まちの歩きやすさ調査	近所を歩いて障壁や便利な設備を記録。	近所を歩いて障壁や便利な設備を記録|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	まちの歩きやすさ調査	近所を実際に歩き、歩きやすい工夫や通行の妨げになるものを記録する活動。	近所を歩いて障壁や便利な設備を記録|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	ポーチフェスト	家の玄関先が地元音楽家の舞台になる地域の祭り。	家の玄関先が地元音楽家の舞台になる地域の祭り|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	世俗的コミュニティ	宗教組織の外で生活を分かち合う集まり。	宗教組織の外で生活を分かち合う集まり|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	スキル交換	得意な技術をお互いに教え合うこと。	得意な技術をお互いに教え合うこと|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	スキル交換	お互いの得意なことを教え合い、新しいスキルを身につけること。	得意な技術をお互いに教え合うこと|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	都市のコモンズ	住民が共同で管理する都市空間や資源。	住民が共同で管理する都市空間や資源|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	ジューンティーンス	米国の奴隷解放を祝う記念日。	米国の奴隷解放を祝う記念日|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	ケイジャン文化	アカディア人の移住に根ざすルイジアナの伝統。	アカディア人の移住に根ざすルイジアナの伝統|Cajun Culture|Acadian Louisiana|Cajun heritage

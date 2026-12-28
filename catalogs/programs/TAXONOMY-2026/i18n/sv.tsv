@@ -1,20 +1,20 @@
 id	name	definition	search
 oz:activity:double-dating	Dubbeldejt	Två par som går på dejt tillsammans.	Två par som går på dejt tillsammans|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	Att visa intresse öppet	Dejting utan att spela svårfångad.	Dejting utan att spela svårfångad|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	Flört i DM	Flörtiga direktmeddelanden.	Flörtiga direktmeddelanden|Flirty DMs|DM flirting|sliding into DMs
+oz:concept:chalance	Dejta utan spel	Att visa direkt att man gillar någon.	Att visa intresse öppet|Dejting utan att spela svårfångad|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	Flört i DM	Lekfulla direktmeddelanden som antyder att man är intresserad.	Flörtiga direktmeddelanden|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	Mikroflört	Små signaler som visar intresse.	Små signaler som visar intresse|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	Mikroromantik	Små kärlekshandlingar i vardagen.	Små kärlekshandlingar i vardagen|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	Små kärleksgester	Små saker man gör för varandra för att hålla romantiken vid liv.	Mikroromantik|Små kärlekshandlingar i vardagen|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	Middag med främlingar	En måltid där man lär känna nya människor.	En måltid där man lär känna nya människor|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	Vänskapspromenader	Promenader för att träffa nya vänner.	Promenader för att träffa nya vänner|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	Platoniskt gos	Ömsesidig närhet utan sexuella avsikter.	Ömsesidig närhet utan sexuella avsikter|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	Speedfriending	Korta möten för att hitta nya vänner.	Korta möten för att hitta nya vänner|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	Vänskapliga kramar	Vuxna som kramas i samförstånd för närhetens skull, utan sexuella avsikter.	Platoniskt gos|Ömsesidig närhet utan sexuella avsikter|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	Speedfriending	Träffa nya vänner genom korta samtal där man byter samtalspartner.	Korta möten för att hitta nya vänner|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	Dejtingappströtthet	Att bli less på att svepa och dejta via appar.	Att bli less på att svepa och dejta via appar|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	Etisk icke-monogami	Flera relationer med allas vetskap och samtycke.	Flera relationer med allas vetskap och samtycke|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	Särboliv	Att vara ett par men bo på skilda håll.	Att vara ett par men bo på skilda håll|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	Pitcha en vän	Presentera en singelvän för möjliga dejter.	Presentera en singelvän för möjliga dejter|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	Pitcha en vän	På en singelkväll berättar man varför någon borde gå på dejt med ens vän.	Presentera en singelvän för möjliga dejter|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	Relationsanarki	Relationer utan förutbestämd rangordning.	Relationer utan förutbestämd rangordning|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	Situationship	En nära relation utan tydlig etikett.	En nära relation utan tydlig etikett|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	Parmassage	Massage som man upplever tillsammans.	Massage som man upplever tillsammans|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	Situationship	Man träffas utan att riktigt ha pratat om vad man vill med relationen.	Situationships|undefined relationship|situationship
+oz:activity:couples-massage	Parmassage	Vuxna partner som turas om att ge varandra massage när båda vill.	Massage som man upplever tillsammans|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	Samtal om intimitet	Att stämma av behov och gränser tillsammans.	Att stämma av behov och gränser tillsammans|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	Kinkträffar	Sociala träffar för kinkintresserade utan sexuella aktiviteter.	Kink Munches|BDSM munch|kink social
 oz:concept:aftercare	Efteromsorg	Omtanke och stöd efter en intensiv intim upplevelse.	Aftercare|BDSM aftercare|post-scene care
@@ -44,31 +44,31 @@ oz:concept:blindfold-play	Lek med ögonbindel	Att med samtycke uppleva beröring
 oz:concept:feather-play	Fjäderlek	Lätt beröring med fjädrar.	Lätt beröring med fjädrar|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	Sensualitetsträning	Att uppmärksamma hur beröring känns.	Att uppmärksamma hur beröring känns|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	Temperaturlek	Att utforska värme och kyla vid beröring.	Att utforska värme och kyla vid beröring|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	Ge varandra komplimanger	Att uttrycka uppskattning för varandra.	Att uttrycka uppskattning för varandra|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:compliment-exchange	Ge varandra komplimanger	Turas om att berätta vad man uppskattar hos varandra.	Compliment Exchange|compliment circle|appreciation circle
 oz:activity:confession-night	Bekännelsekväll	En kväll då man delar personliga berättelser.	En kväll då man delar personliga berättelser|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	Heta åsikter	Spetsiga påståenden som väcker debatt.	Spetsiga påståenden som väcker debatt|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	Mobilfritt umgänge	Att umgås med mobilerna undanlagda.	Att umgås med mobilerna undanlagda|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	Powerpointkväll	Korta roliga presentationer för vänner.	Korta roliga presentationer för vänner|PowerPoint Night|slide night|presentation party
+oz:activity:hot-takes	Åsikter som väcker debatt	Dela starka åsikter som får i gång en diskussion.	Heta åsikter|Spetsiga påståenden som väcker debatt|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	Mobilfritt umgänge	Träffas och låta mobilen ligga kvar i fickan.	Att umgås med mobilerna undanlagda|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	Powerpointkväll	En kväll där vänner turas om att hålla roliga presentationer om sina favoritämnen.	Korta roliga presentationer för vänner|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	Berättarslam	Tävling i att berätta egna historier inför publik.	Story Slams|storytelling slam|live storytelling
-oz:concept:benching	Benching	Att hålla någon kvar som ett andrahandsval.	Att hålla någon kvar som ett andrahandsval|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	Breadcrumbing	Små tecken på intresse utan avsikt att gå vidare.	Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	Benching	Hålla någon på halster som ett andrahandsval utan att binda sig.	Benching|dating bench|backup dating
+oz:concept:breadcrumbing	Breadcrumbing	Visa precis så mycket intresse då och då att den andra fortsätter hoppas på mer.	Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	Offentliga uppbrott	Att berätta på nätet att en relation tagit slut.	Att berätta på nätet att en relation tagit slut|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	Limerens	Intensiv förälskelse med stark längtan efter gensvar.	Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	Ingen kontakt efter uppbrott	Att avstå från kontakt med sitt ex.	Att avstå från kontakt med sitt ex|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	Orbiting	Att följa någon på nätet efter att kontakten upphört.	Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	Vardagsnärhet på nätet	En känsla av närhet genom små uppdateringar.	En känsla av närhet genom små uppdateringar|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:ambient-intimacy	Vardagsnärhet på nätet	Känslan av närhet som växer när man får små inblickar i någons vardag.	Ambient Intimacy|ambient awareness|everyday updates
 oz:concept:digital-body-language	Digitalt kroppsspråk	Ton och avsikt i ordval, svarstid och emoji.	Ton och avsikt i ordval, svarstid och emoji|Digital Body Language|texting cues|online nonverbal cues
-oz:concept:friendship-breakups	När vänskap tar slut	Att gå skilda vägar som vänner.	Att gå skilda vägar som vänner|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-breakups	När vänskap tar slut	När en nära vänskap tar slut.	Att gå skilda vägar som vänner|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	Vänskapsbrist	En utveckling mot färre nära vänner.	En utveckling mot färre nära vänner|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	Huvudpersonssyndrom	Att se sig själv som huvudperson i allas liv.	Att se sig själv som huvudperson i allas liv|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	Parallellt umgänge	Att vara tillsammans men göra olika saker.	Att vara tillsammans men göra olika saker|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	Parallellt umgänge	Njuta av varandras sällskap medan var och en håller på med sitt.	Att vara tillsammans men göra olika saker|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	Socialt batteri	Orken att umgås med andra.	Orken att umgås med andra|Social Battery|social energy|social recharge
-oz:concept:social-fitness	Social träning	Att öva på att skapa och vårda relationer.	Att öva på att skapa och vårda relationer|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	Vårda sina relationer	Små vanor i vardagen som gör det lättare att lära känna människor och hålla kontakten.	Social träning|Att öva på att skapa och vårda relationer|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	Svaga band	Ytliga kontakter utanför den närmaste kretsen.	Ytliga kontakter utanför den närmaste kretsen|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	Anknytningsmönster	Hur man söker trygghet och närhet i relationer.	Hur man söker trygghet och närhet i relationer|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	Kontaktförsök	Små inviter till närhet och uppmärksamhet.	Små inviter till närhet och uppmärksamhet|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	Små försök till kontakt	En blick eller kommentar för att få den andras uppmärksamhet en stund.	Kontaktförsök|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	Samreglering	Att hitta lugnet med stöd av någon annan.	Att hitta lugnet med stöd av någon annan|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	Medglädje	Glädje över en partners lycka med någon annan.	Glädje över en partners lycka med någon annan|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	Medglädje	Att glädjas åt att ens partner är lycklig med någon annan.	Glädje över en partners lycka med någon annan|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	Känslomässig tillgänglighet	Att vara öppen och lyhörd för känslor.	Att vara öppen och lyhörd för känslor|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	Känslosmitta	Hur känslor sprids mellan människor.	Hur känslor sprids mellan människor|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	Emotionellt arbete	Ansträngningen att hantera känslor i möten med andra.	Emotional Labor|emotion work|managing emotions
@@ -76,13 +76,13 @@ oz:concept:empathy-fatigue	Empatitrötthet	Utmattning av att ta del av andras sv
 oz:concept:love-languages	Kärleksspråk	Olika sätt att visa och ta emot kärlek.	Olika sätt att visa och ta emot kärlek|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	Toxisk positivitet	Krav på att vara positiv även när livet är svårt.	Toxic Positivity|forced optimism|dismissive positivity
 oz:concept:dogpiling	Drev på nätet	När många samtidigt angriper en person.	När många samtidigt angriper en person|Dogpiling|online dogpiling|social media pile-on
-oz:concept:doomscrolling	Domedagsskrollande	Att fastna i ett flöde av dåliga nyheter.	Att fastna i ett flöde av dåliga nyheter|Doomscrolling|doom scrolling|doom surfing
+oz:concept:doomscrolling	Doomscrolling	Att fastna i flödet och fortsätta läsa den ena dåliga nyheten efter den andra.	Domedagsskrollande|Att fastna i ett flöde av dåliga nyheter|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	Oändlig skrollning	Ett flöde som fylls på medan man skrollar.	Ett flöde som fylls på medan man skrollar|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	Glädjen i att avstå	Lättnaden i att slippa vara med på allt.	Lättnaden i att slippa vara med på allt|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	Glädjen i att avstå	Glädjen i att tacka nej till en träff och ha kvällen för sig själv.	JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	Pausa aviseringar	Stunder utan notiser från appar.	Stunder utan notiser från appar|Notification Breaks|notification detox|muting alerts|notification fasting
-oz:concept:phubbing	Mobilnonchalans	Att ignorera någon för att titta på mobilen.	Att ignorera någon för att titta på mobilen|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	Ilskebete	Innehåll som provocerar för att få reaktioner.	Innehåll som provocerar för att få reaktioner|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	Traumadumpning	Att dela svåra upplevelser utan att fråga om den andre orkar lyssna.	Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:phubbing	Mobilnonchalans	Att fastna i mobilen och ignorera den man är med.	Att ignorera någon för att titta på mobilen|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	Provocerande inlägg	Inlägg som medvetet gör folk arga för att få reaktioner.	Ilskebete|Innehåll som provocerar för att få reaktioner|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	Traumadumpning	Att berätta om svåra upplevelser utan att fråga om den andra orkar lyssna.	Trauma Dumping|emotional dumping|unsolicited oversharing
 oz:concept:darvo	DARVO	Att neka, angripa och kasta om rollerna mellan offer och förövare.	DARVO|deny attack reverse victim and offender|blame reversal
 oz:concept:emotional-blackmail	Känslomässig utpressning	Påtryckning genom rädsla, plikt eller skuld.	Påtryckning genom rädsla, plikt eller skuld|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	Skuldbeläggning	Att väcka skuldkänslor för att påverka ett beslut.	Guilt Tripping|guilt trips|inducing guilt
@@ -91,7 +91,7 @@ oz:concept:love-bombing	Kärleksbombning	Överväldigande uppvaktning i början 
 oz:concept:negging	Negging	Förtäckta förolämpningar för att skapa osäkerhet.	Negging|backhanded compliments|insult flirting
 oz:concept:peer-pressure	Grupptryck	När gruppen påverkar individens val.	När gruppen påverkar individens val|Peer Pressure|group pressure|peer influence
 oz:concept:reciprocity	Ömsesidighet	Att ge och återgälda tjänster.	Att ge och återgälda tjänster|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	Utfrysning genom tystnad	Att straffa någon genom att vägra prata.	Att straffa någon genom att vägra prata|Silent Treatment|punitive silence|withholding communication
+oz:concept:silent-treatment	Tystnad som straff	Att medvetet sluta prata med någon för att straffa personen.	Utfrysning genom tystnad|Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	Triangulering i relationer	Att dra in en tredje person i en konflikt.	Att dra in en tredje person i en konflikt|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	Bästa alternativ till en uppgörelse	Det bästa valet om förhandlingen misslyckas.	Det bästa valet om förhandlingen misslyckas|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	Konkurrenssamarbete	När konkurrenter samarbetar på vissa områden.	När konkurrenter samarbetar på vissa områden|Coopetition|co-opetition|competitive collaboration
@@ -100,7 +100,7 @@ oz:concept:negotiation-anchoring	Förankring i förhandlingar	Hur det första bu
 oz:activity:negotiation-role-play	Rollspel i förhandlingsteknik	Att öva på förhandlingar i olika roller.	Att öva på förhandlingar i olika roller|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	Principbaserad förhandling	Fokus på intressen och sakliga kriterier.	Fokus på intressen och sakliga kriterier|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	Förhandlingsutrymme	Det spann som båda parter kan godta.	Det spann som båda parter kan godta|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	Otrohet med AI	När en relation med en chattbot bryter mot parets gränser.	AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	Otrohet med AI	När man är oense om huruvida intima samtal med en AI räknas som otrohet.	AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	Känslomässig otrohet	En hemlig känslomässig relation utanför parförhållandet.	Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	Ekonomisk otrohet	Att dölja utgifter eller skulder för sin partner.	Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	Mikrootrohet	Små handlingar som går över gränsen för trohet.	Små handlingar som går över gränsen för trohet|Micro-Cheating|microcheating|small betrayals
@@ -121,10 +121,10 @@ oz:concept:ai-readiness-assessments	Bedöma AI-mognad	Kartlägga förutsättning
 oz:concept:sustainability-reporting	Hållbarhetsrapportering	Redovisning av miljöpåverkan och socialt ansvar.	Redovisning av miljöpåverkan och socialt ansvar|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	Kreatörssamarbeten	Samarbeten mellan kreatörer och varumärken.	Samarbeten mellan kreatörer och varumärken|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	Omvärldsbevakning i sociala medier	Följa samtal och trender på nätet.	Följa samtal och trender på nätet|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	Samtyckesworkshop	Övningar i att prata om vilja och gränser.	Övningar i att prata om vilja och gränser|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	Samtyckesworkshop	Ledda övningar där vuxna tränar på att uttrycka samtycke och sätta gränser.	Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	Intimitetskoordinering	Stöd vid intima scener på scen och film.	Stöd vid intima scener på scen och film|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	Åldras hemma	Att bo kvar hemma på äldre dagar.	Att bo kvar hemma på äldre dagar|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	Matlag på tur	Att turas om att laga mat åt någon som behöver stöd.	Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	Mat på tur	Turas om att lämna mat till någon som har det svårt.	Matlag på tur|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	Minneskafé	Mötesplats för personer med demens och anhöriga.	Mötesplats för personer med demens och anhöriga|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	Avlösning för anhöriga	Tillfällig hjälp så att den som vårdar får vila.	Tillfällig hjälp så att den som vårdar får vila|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	Besöka kattkafé	Fika i sällskap med katter.	Fika i sällskap med katter|Cat Café Visits|cat cafe|cat lounge
@@ -165,7 +165,7 @@ oz:concept:robot-vacuums	Robotdammsugare	Självgående dammsugare.	Självgående
 oz:concept:accessory-dwelling-units	Komplementbostäder	Extra bostad på samma tomt.	Extra bostad på samma tomt|Accessory Dwelling Units|ADU|granny flats|backyard cottages
 oz:concept:co-living	Coliving	Egna rum med gemensamma ytor och tjänster.	Egna rum med gemensamma ytor och tjänster|Co-Living|coliving|shared housing
 oz:activity:mending-parties	Lagningskvällar	Laga kläder tillsammans.	Laga kläder tillsammans|Mending Parties|mending party|clothing repair meetup
-oz:activity:seed-swaps	Fröbyten	Byta fröer med andra odlare.	Byta fröer med andra odlare|Seed Swaps|seed exchange|garden seed swap
+oz:activity:seed-swaps	Fröbyten	Byta fröer med andra som odlar.	Byta fröer med andra odlare|Seed Swaps|seed exchange|garden seed swap
 oz:concept:foodscaping	Ätbar trädgård	Varva prydnadsväxter med ätbara grödor.	Varva prydnadsväxter med ätbara grödor|Foodscaping|edible landscaping|edible gardens
 oz:concept:native-plant-gardening	Odla inhemska växter	Trädgård med arter som hör hemma i trakten.	Trädgård med arter som hör hemma i trakten|Native Plant Gardening|native gardens|native landscaping
 oz:activity:rain-gardening	Regnrabatter	Planteringar som fångar upp regnvatten.	Planteringar som fångar upp regnvatten|Rain Gardening|rain garden|stormwater garden
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	Omvänt mentorskap	Yngre kollegor handleder mer er
 oz:activity:workations	Jobbsemester	Arbeta på distans från ett resmål.	Arbeta på distans från ett resmål|Workations|workcation|working holiday
 oz:concept:ghost-jobs	Spökjobb	Jobbannonser utan aktuell rekrytering.	Jobbannonser utan aktuell rekrytering|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	Informationsintervjuer	Samtal för att lära känna ett yrke.	Samtal för att lära känna ett yrke|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	Återvändarprogram	Praktik efter ett längre karriäruppehåll.	Praktik efter ett längre karriäruppehåll|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	Tillbaka i arbetslivet	Program som hjälper människor att börja jobba igen efter ett längre uppehåll.	Återvändarprogram|Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	Asynkront arbete	Samarbete utan krav på samtidighet.	Samarbete utan krav på samtidighet|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	Möteströtthet	Trötthet efter många möten.	Trötthet efter många möten|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	Mötesfria dagar	Dagar avsatta för ostört arbete.	Dagar avsatta för ostört arbete|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	Tyst uppsägning	Att få anställda att själva säga upp sig.	Att få anställda att själva säga upp sig|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	Tyst uppsägning	Ge en anställd allt mindre stöd och färre möjligheter för att få personen att säga upp sig.	Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	AI-ingenjörer	Utveckling och införande av AI-system.	Utveckling och införande av AI-system|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	Dataskyddsombud	Tillsyn över hanteringen av personuppgifter.	Tillsyn över hanteringen av personuppgifter|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	Jobb inom Trust and Safety	Arbete med trygghet på digitala plattformar.	Arbete med trygghet på digitala plattformar|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	Ellastbilar	Eldrivna lastfordon.	Eldrivna lastfordon|
 oz:concept:robotaxis	Robotaxi	Självkörande taxibilar.	Självkörande taxibilar|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	Urban luftmobilitet	Korta flygresor i och omkring städer.	Korta flygresor i och omkring städer|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	Kuvertmetoden	Dela upp kontanter i kuvert efter utgift.	Dela upp kontanter i kuvert efter utgift|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	Prata öppet om sin budget	Vara tydlig med vad man har råd med.	Vara tydlig med vad man har råd med|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	Prata öppet om sin budget	Säga öppet vad man har råd med och var gränsen går.	Vara tydlig med vad man har råd med|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	Köpstopp	Avstå från onödiga köp under en period.	Avstå från onödiga köp under en period|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	Se över abonnemang	Gå igenom återkommande avgifter.	Gå igenom återkommande avgifter|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	Digitala banktjänster	Bankärenden på nätet och i appar.	Bankärenden på nätet och i appar|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	Liveshopping	Köpa varor under en direktsändning.	Kö
 oz:concept:peer-to-peer-rentals	Privatuthyrning	Hyra saker av andra privatpersoner.	Hyra saker av andra privatpersoner|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	Återhandel	Vidareförsäljning av begagnade varor.	Vidareförsäljning av begagnade varor|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	Rekonditionerad elektronik	Kontrollerade och renoverade prylar.	Kontrollerade och renoverade prylar|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	Fynda och sälja vidare	Rusta upp loppisfynd och sälja med vinst.	Rusta upp loppisfynd och sälja med vinst|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	Göra om loppisfynd	Ge begagnade kläder och prylar ett nytt utseende.	Fynda och sälja vidare|Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	K-beauty	Koreansk hudvård och kosmetik.	Koreansk hudvård och kosmetik|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	Upplevelsepresenter	Ge bort en aktivitet.	Ge bort en aktivitet|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	Prenumerationsboxar	Regelbundna leveranser av utvalda produkter.	Regelbundna leveranser av utvalda produkter|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	Elfordon	Fordon med elmotor.	Fordon med elmotor|Ele
 oz:concept:plug-in-hybrids	Laddhybrider	Hybridfordon med laddbart batteri.	Hybridfordon med laddbart batteri|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	Mikrobröllop	Intima bröllop med få gäster.	Intima bröllop med få gäster|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	Byta merch	Byta samlarprylar med andra fans.	Byta samlarprylar med andra fans|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	Loppisfynd	Visa upp sina fynd från second hand.	Visa upp sina fynd från second hand|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:activity:thrift-hauls	Loppisfynd	Visa upp det man nyligen hittat på loppis eller i secondhandbutiker.	Visa upp sina fynd från second hand|Thrift Hauls|thrift haul videos|secondhand hauls
 oz:concept:punch-needle-kits	Punch needle-kit	Material för att brodera öglor med stansnål.	Material för att brodera öglor med stansnål|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	Risograftryck	Färgtryck i flera lager.	Färgtryck i flera lager|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	Turnémerch	Prylar och kläder från konsertturnéer.	Prylar och kläder från konsertturnéer|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	Vinylvarianter	Olika utgåvor av samma skiva.	Olika utgåvor av samma skiva|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	Blinddejt med en bok	Välja en inslagen bok utan att veta titeln.	Välja en inslagen bok utan att veta titeln|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	Blinddejt med en bok	Välja en inslagen bok med hjälp av ledtrådar om innehållet, utan att se titeln.	Välja en inslagen bok utan att veta titeln|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	Färgade boksnitt	Dekorerade kanter på boksidor.	Dekorerade kanter på boksidor|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	Kapselgarderob	Få plagg som är lätta att kombinera.	Få plagg som är lätta att kombinera|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	GRWM-videor	Videor där man gör sig i ordning.	Videor där man gör sig i ordning|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -350,7 +350,7 @@ oz:concept:orange-wine	Orangevin	Vitt vin som jäst med skalen.	Vitt vin som jä
 oz:concept:specialty-coffee	Specialkaffe	Kaffe av hög kvalitet med spårbart ursprung.	Kaffe av hög kvalitet med spårbart ursprung|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	Explicita låttexter	Grovt eller sexuellt språk i låtar.	Grovt eller sexuellt språk i låtar|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	Livelooping	Spela in och lägga ljudslingor ovanpå varandra live.	Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	Öppet DJ-bås	Spela ett eget set inför publik.	Spela ett eget set inför publik|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	Öppet DJ-bås	En kväll där olika dj:ar turas om att spela korta set.	Spela ett eget set inför publik|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	Popupkörer	Tillfälliga körer som sjunger tillsammans.	Tillfälliga körer som sjunger tillsammans|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	Vinylkvällar	Lyssna på vinylskivor tillsammans.	Lyssna på vinylskivor tillsammans|Vinyl Listening Parties|record night|vinyl night|album listening party
 oz:concept:arvo-part	Arvo Pärt	Estnisk tonsättare.	Estnisk tonsättare|Arvo Pärt|Arvo Part|tintinnabuli
@@ -361,49 +361,49 @@ oz:concept:yo-yo-ma	Yo-Yo Ma	Amerikansk cellist.	Amerikansk cellist|Yo-Yo Ma|Yo 
 oz:activity:adult-ballet-classes	Balett för vuxna	Balettlektioner för vuxna.	Balettlektioner för vuxna|Adult Ballet Classes|beginner ballet|adult ballet|ballet for adults
 oz:concept:bachata-dancing	Bachata	Musik och pardans från Dominikanska republiken.	Musik och pardans från Dominikanska republiken|Bachata|bachata dancing|Dominican bachata
 oz:activity:west-coast-swing	West Coast Swing	Improviserad pardans inom swingfamiljen.	Improviserad pardans inom swingfamiljen|West Coast Swing|WCS dance|westie dance
-oz:concept:ariana-grande	Ariana Grande	Amerikansk popartist.	Amerikansk popartist|Ariana Grande|Arianators|Ariana Grande music
-oz:concept:arijit-singh	Arijit Singh	Indisk playbacksångare.	Indisk playbacksångare|Arijit Singh|Arijit songs|Bollywood playback singer
-oz:concept:bad-bunny	Bad Bunny	Puertoricansk reggaetonartist.	Puertoricansk reggaetonartist|Bad Bunny|Benito Martínez|El Conejo Malo
-oz:concept:beyonce	Beyoncé	Amerikansk pop- och R&B-artist.	Amerikansk pop- och R&B-artist|Beyoncé|Beyonce Knowles|Beyhive
-oz:concept:billie-eilish	Billie Eilish	Amerikansk sångerska och låtskrivare.	Amerikansk sångerska och låtskrivare|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
-oz:concept:blackpink	BLACKPINK	Sydkoreansk K-popgrupp.	Sydkoreansk K-popgrupp|BLACKPINK|Blink fandom|Black Pink K-pop
-oz:concept:bruno-mars	Bruno Mars	Amerikansk pop- och funkartist.	Amerikansk pop- och funkartist|Bruno Mars|Peter Hernandez|Hooligans fandom
-oz:concept:bts	BTS	Sydkoreansk K-popgrupp.	Sydkoreansk K-popgrupp|BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	Burna Boy	Nigeriansk afro-fusionartist.	Nigeriansk afro-fusionartist|Burna Boy|Damini Ogulu|African Giant
-oz:concept:chappell-roan	Chappell Roan	Amerikansk popartist.	Amerikansk popartist|Chappell Roan|Kayleigh Amstutz|Midwest Princess
-oz:concept:charli-xcx	Charli XCX	Brittisk popartist.	Brittisk popartist|Charli XCX|Charli Aitchison|Brat pop
-oz:concept:coldplay	Coldplay	Brittiskt rockband.	Brittiskt rockband|Coldplay|Chris Martin band|Coldplay music
-oz:concept:djo	Djo	Joe Keerys musikprojekt.	Joe Keerys musikprojekt|Djo|Joe Keery music|Djo band
-oz:concept:drake	Drake	Kanadensisk rappare.	Kanadensisk rappare|Drake|Aubrey Graham|Drizzy
-oz:concept:dua-lipa	Dua Lipa	Brittisk popartist.	Brittisk popartist|Dua Lipa|Dua Lipa music|Future Nostalgia artist
-oz:concept:ella-langley	Ella Langley	Amerikansk countryartist.	Amerikansk countryartist|Ella Langley|Ella Langley country|Ella Langley music
-oz:concept:fred-again	Fred again..	Brittisk elektronisk musikproducent.	Brittisk elektronisk musikproducent|Fred again..|Fred Gibson|Fred Again music
-oz:concept:karol-g	Karol G	Colombiansk reggaetonartist.	Colombiansk reggaetonartist|Karol G|Carolina Giraldo|La Bichota
-oz:concept:katseye	KATSEYE	Internationell popgrupp.	Internationell popgrupp|KATSEYE|EYEKONS|Katseye group
-oz:concept:kendrick-lamar	Kendrick Lamar	Amerikansk rappare.	Amerikansk rappare|Kendrick Lamar|K-Dot|Kendrick Duckworth
-oz:concept:laufey	Laufey	Isländsk jazz- och popartist.	Isländsk jazz- och popartist|Laufey|Laufey Lín Jónsdóttir|Laufey jazz
-oz:concept:linkin-park	Linkin Park	Amerikanskt rockband.	Amerikanskt rockband|Linkin Park|LP band|Linkin Park music
-oz:concept:olivia-rodrigo	Olivia Rodrigo	Amerikansk poprockartist.	Amerikansk poprockartist|Olivia Rodrigo|Livies|Olivia Rodrigo music
+oz:concept:ariana-grande	Ariana Grande	Amerikansk popsångerska med stort röstomfång och flerstämmiga arrangemang.	Ariana Grande|Arianators|Ariana Grande music
+oz:concept:arijit-singh	Arijit Singh	Indisk sångare känd för sina kärlekssånger i filmer på flera språk.	Indisk playbacksångare|Arijit Singh|Arijit songs|Bollywood playback singer
+oz:concept:bad-bunny	Bad Bunny	Artist från Puerto Rico som väver ihop reggaeton och latintrap med öns musiktraditioner.	Puertoricansk reggaetonartist|Bad Bunny|Benito Martínez|El Conejo Malo
+oz:concept:beyonce	Beyoncé	Amerikansk sångerska som rör sig mellan R&B, pop, dansmusik och country.	Amerikansk pop- och R&B-artist|Beyoncé|Beyonce Knowles|Beyhive
+oz:concept:billie-eilish	Billie Eilish	Amerikansk artist och låtskrivare med ett lågmält, nära sånguttryck.	Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
+oz:concept:blackpink	BLACKPINK	Sydkoreansk tjejgrupp som blandar danspop och hiphop.	BLACKPINK|Blink fandom|Black Pink K-pop
+oz:concept:bruno-mars	Bruno Mars	Amerikansk sångare som blandar funk, soul och pop på scen.	Amerikansk pop- och funkartist|Bruno Mars|Peter Hernandez|Hooligans fandom
+oz:concept:bts	BTS	Sydkoreansk grupp som förenar pop och rap med synkroniserad dans.	BTS|Bangtan Sonyeondan|BTS Army
+oz:concept:burna-boy	Burna Boy	Nigeriansk artist som blandar afrobeats, dancehall och afropop.	Nigeriansk afro-fusionartist|Burna Boy|Damini Ogulu|African Giant
+oz:concept:chappell-roan	Chappell Roan	Amerikansk popartist känd för queera berättelser och fantasifulla scenkläder.	Chappell Roan|Kayleigh Amstutz|Midwest Princess
+oz:concept:charli-xcx	Charli XCX	Brittisk sångerska och producent som gör experimentell klubbpop.	Charli XCX|Charli Aitchison|Brat pop
+oz:concept:coldplay	Coldplay	Brittiskt rockband känt för sina melodier och färgsprakande arenakonserter.	Brittiskt rockband|Coldplay|Chris Martin band|Coldplay music
+oz:concept:djo	Djo	Joe Keerys soloprojekt med psykedelisk synthpop.	Joe Keerys musikprojekt|Djo|Joe Keery music|Djo band
+oz:concept:drake	Drake	Rappare och sångare från Toronto, känd för sin melodiska hiphop.	Kanadensisk rappare|Drake|Aubrey Graham|Drizzy
+oz:concept:dua-lipa	Dua Lipa	Brittisk-albansk sångerska med discopräglad danspop.	Dua Lipa|Dua Lipa music|Future Nostalgia artist
+oz:concept:ella-langley	Ella Langley	Countryartist från Alabama med ett rättframt berättande och influenser från sydstatsrock.	Amerikansk countryartist|Ella Langley|Ella Langley country|Ella Langley music
+oz:concept:fred-again	Fred again..	Brittisk producent som bygger elektronisk musik kring röster inspelade i vardagen.	Brittisk elektronisk musikproducent|Fred again..|Fred Gibson|Fred Again music
+oz:concept:karol-g	Karol G	Colombiansk sångerska som blandar reggaeton och latinpop.	Colombiansk reggaetonartist|Karol G|Carolina Giraldo|La Bichota
+oz:concept:katseye	KATSEYE	Popgrupp vars medlemmar valdes ut i en internationell talangjakt.	Internationell popgrupp|KATSEYE|EYEKONS|Katseye group
+oz:concept:kendrick-lamar	Kendrick Lamar	Rappare från Compton som väver in samhällskritik i sina berättelser.	Amerikansk rappare|Kendrick Lamar|K-Dot|Kendrick Duckworth
+oz:concept:laufey	Laufey	Isländsk sångerska och låtskrivare som förenar jazz och pop med klassiska stråkarrangemang.	Isländsk jazz- och popartist|Laufey|Laufey Lín Jónsdóttir|Laufey jazz
+oz:concept:linkin-park	Linkin Park	Amerikanskt rockband som blandar rap och elektroniska ljud med tunga gitarrer.	Amerikanskt rockband|Linkin Park|LP band|Linkin Park music
+oz:concept:olivia-rodrigo	Olivia Rodrigo	Amerikansk sångerska och låtskrivare som växlar mellan popballader och punkinfluerad rock.	Amerikansk poprockartist|Olivia Rodrigo|Livies|Olivia Rodrigo music
 oz:concept:peso-pluma	Peso Pluma	Mexikansk sångare inom corridos tumbados.	Mexikansk sångare inom corridos tumbados|Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	Rema	Nigeriansk afrobeatsartist.	Nigeriansk afrobeatsartist|Rema|Divine Ikubor|Rema music
+oz:concept:rema	Rema	Nigeriansk artist som förenar afrobeats med pop och elektroniska ljud.	Nigeriansk afrobeatsartist|Rema|Divine Ikubor|Rema music
 oz:concept:rosalia	Rosalía	Spansk flamenco- och popartist.	Spansk flamenco- och popartist|Rosalía|Rosalia Vila|Rosalia music
-oz:concept:sabrina-carpenter	Sabrina Carpenter	Amerikansk popartist.	Amerikansk popartist|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
-oz:concept:sleep-token	Sleep Token	Brittiskt metalband.	Brittiskt metalband|Sleep Token|Vessel band|Sleep Token music
-oz:concept:sza	SZA	Amerikansk R&B-artist.	Amerikansk R&B-artist|SZA|Solána Rowe|SZA music
+oz:concept:sabrina-carpenter	Sabrina Carpenter	Amerikansk popsångerska med lekfulla texter och teatraliska framträdanden.	Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
+oz:concept:sleep-token	Sleep Token	Maskerat brittiskt band som blandar tunga gitarriff med stämningsfull pop.	Brittiskt metalband|Sleep Token|Vessel band|Sleep Token music
+oz:concept:sza	SZA	Amerikansk R&B-artist som skriver öppenhjärtiga texter på vardagligt språk.	Amerikansk R&B-artist|SZA|Solána Rowe|SZA music
 oz:concept:tame-impala	Tame Impala	Kevin Parkers psykedeliska musikprojekt.	Kevin Parkers psykedeliska musikprojekt|Tame Impala|Kevin Parker|Tame Impala music
-oz:concept:taylor-swift	Taylor Swift	Amerikansk sångerska och låtskrivare.	Amerikansk sångerska och låtskrivare|Taylor Swift|Swifties|Taylor Alison Swift
-oz:concept:the-weeknd	The Weeknd	Kanadensisk pop- och R&B-artist.	Kanadensisk pop- och R&B-artist|The Weeknd|Abel Tesfaye|XO fandom
-oz:concept:tyla	Tyla	Sydafrikansk popartist.	Sydafrikansk popartist|Tyla|Tyla Seethal|Tygers fandom
-oz:concept:yoasobi	YOASOBI	Japansk popduo.	Japansk popduo|YOASOBI|Ayase and Ikura|Yoasobi duo
+oz:concept:taylor-swift	Taylor Swift	Amerikansk sångerska och låtskrivare som rör sig mellan country, pop och folk.	Taylor Swift|Swifties|Taylor Alison Swift
+oz:concept:the-weeknd	The Weeknd	Kanadensisk sångare som förenar stämningsfull R&B med elektronisk pop.	Kanadensisk pop- och R&B-artist|The Weeknd|Abel Tesfaye|XO fandom
+oz:concept:tyla	Tyla	Sydafrikansk sångerska som blandar pop med rytmer från amapiano.	Sydafrikansk popartist|Tyla|Tyla Seethal|Tygers fandom
+oz:concept:yoasobi	YOASOBI	Japansk popduo som gör låtar av noveller.	Japansk popduo|YOASOBI|Ayase and Ikura|Yoasobi duo
 oz:concept:barbara-strozzi	Barbara Strozzi	Italiensk barocktonsättare.	Italiensk barocktonsättare|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
 oz:concept:the-beatles-anthology	The Beatles Anthology	Dokumentär- och musikprojekt om Beatles.	Dokumentär- och musikprojekt om Beatles|The Beatles Anthology|Beatles documentary|Beatles Anthology series
 oz:activity:aerial-silks	Luftakrobatik i tyg	Akrobatik i hängande tyg.	Akrobatik i hängande tyg|Aerial Silks|aerial fabric|tissu acrobatics
 oz:activity:cyr-wheel	Cyrhjul	Akrobatik i en stor rullande ring.	Akrobatik i en stor rullande ring|Cyr Wheel|roue Cyr|single wheel acrobatics
-oz:concept:candlelight-concerts	Konserter i levande ljus	Levande musik i skenet av ljus.	Levande musik i skenet av ljus|Candlelight Concerts|candlelit performances|classical by candlelight
+oz:concept:candlelight-concerts	Konserter i levande ljus	Intima konserter i skenet av levande ljus.	Levande musik i skenet av ljus|Candlelight Concerts|candlelit performances|classical by candlelight
 oz:concept:contemporary-classical-music	Nutida konstmusik	Samtida klassiska verk.	Samtida klassiska verk|Contemporary Classical Music|new concert music|living composers
 oz:concept:film-concerts	Filmkonserter	Filmvisning med levande orkester.	Filmvisning med levande orkester|Film Concerts|live to picture|movies with live orchestra
 oz:activity:orchestral-sight-reading	A prima vista i orkester	Spela tillsammans direkt från notbladet.	Spela tillsammans direkt från notbladet|Orchestral Sight-Reading|orchestra reading session|symphonic read through
-oz:concept:video-game-concerts	Spelmusikkonserter	Levande musik från tv- och datorspel.	Levande musik från tv- och datorspel|Video Game Concerts|game music concerts|symphonic game soundtracks
+oz:concept:video-game-concerts	Spelmusikkonserter	Konserter med musik från tv- och datorspel.	Levande musik från tv- och datorspel|Video Game Concerts|game music concerts|symphonic game soundtracks
 oz:concept:joseph-bologne	Joseph Bologne	Fransk tonsättare och violinist född på Guadeloupe.	Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
 oz:activity:join-a-random-play-dance	K-pop random play dance	Dansa kända koreografier till slumpade låtar.	Dansa kända koreografier till slumpade låtar|K-Pop Random Play Dance|Kpop RPD|random dance challenge
 oz:activity:shuffle-dance	Shuffledans	Dans med snabba glidande fotsteg.	Dans med snabba glidande fotsteg|Shuffle Dance|Melbourne shuffle|shuffling dance
@@ -427,8 +427,8 @@ oz:concept:reggaeton	Reggaeton	Latinamerikansk dansmusik med dembowrytm.	Latinam
 oz:activity:contact-improvisation	Kontaktimprovisation	Improviserad dans genom beröring och viktöverföring.	Contact Improvisation|contact improv|partner improvisation
 oz:concept:drag-performance	Dragshow	Scenframträdanden i drag.	Scenframträdanden i drag|Drag Performance|drag shows|drag artistry
 oz:activity:spoken-word	Spoken Word	Scenkonst med talad poesi.	Scenkonst med talad poesi|Spoken Word|performance poetry|spoken poetry
-oz:concept:lang-lang	Lang Lang	Kinesisk pianist.	Kinesisk pianist|Lang Lang|Lang Lang piano|Lang Lang pianist
-oz:concept:yuja-wang	Yuja Wang	Kinesisk pianist.	Kinesisk pianist|Yuja Wang|Wang Yuja|Yuja Wang piano
+oz:concept:lang-lang	Lang Lang	Kinesisk konsertpianist som engagerar sig i musikutbildning.	Lang Lang|Lang Lang piano|Lang Lang pianist
+oz:concept:yuja-wang	Yuja Wang	Kinesisk pianist känd för virtuosa solokonserter och framträdanden med orkester.	Yuja Wang|Wang Yuja|Yuja Wang piano
 oz:concept:hyperpop	Hyperpop	Elektronisk pop med överdrivna ljudeffekter.	Elektronisk pop med överdrivna ljudeffekter|Hyperpop|glitch pop|experimental internet pop
 oz:concept:synthpop	Syntpop	Pop med syntar och elektroniska rytmer.	Pop med syntar och elektroniska rytmer|Synthpop|synth pop|synthesizer pop
 oz:concept:internet-radio	Webbradio	Radiosändningar via internet.	Radiosändningar via internet|Internet Radio|web radio|online radio stations
@@ -438,19 +438,19 @@ oz:concept:shoegaze	Shoegaze	Drömsk rock med lager av gitarreffekter.	Drömsk r
 oz:concept:antonin-dvorak	Antonín Dvořák	Tjeckisk tonsättare från romantiken.	Tjeckisk tonsättare från romantiken|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
 oz:concept:clara-schumann	Clara Schumann	Tysk pianist och tonsättare.	Tysk pianist och tonsättare|Clara Schumann|Clara Wieck|Schumann pianist
 oz:concept:fanny-hensel	Fanny Hensel	Tysk tonsättare och pianist.	Tysk tonsättare och pianist|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
-oz:concept:hadestown	Hadestown	Musikal om Orfeus och Eurydike.	Musikal om Orfeus och Eurydike|Hadestown|Hadestown musical|Orpheus musical
-oz:concept:hamilton	Hamilton	Musikal om Alexander Hamilton.	Musikal om Alexander Hamilton|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
-oz:concept:schmigadoon	Schmigadoon!	Komediserie om musikalernas värld.	Komediserie om musikalernas värld|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
-oz:concept:six-the-musical	Musikalen Six	Henrik VIII:s fruar i poptappning.	Henrik VIII:s fruar i poptappning|Six the Musical|SIX musical|Tudor queens musical
-oz:concept:wicked	Wicked	Musikal om häxorna i Oz.	Musikal om häxorna i Oz|Wicked|Wicked musical|Oz musical
-oz:concept:lise-davidsen	Lise Davidsen	Norsk sopran.	Norsk sopran|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
-oz:concept:pretty-yende	Pretty Yende	Sydafrikansk sopran.	Sydafrikansk sopran|Pretty Yende|Yende soprano|Pretty Yende opera
+oz:concept:hadestown	Hadestown	Musikal som berättar myten om Orfeus och Eurydike med folkmusik och jazz.	Musikal om Orfeus och Eurydike|Hadestown|Hadestown musical|Orpheus musical
+oz:concept:hamilton	Hamilton	Musikal som skildrar Alexander Hamiltons liv genom rap och sång.	Musikal om Alexander Hamilton|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
+oz:concept:schmigadoon	Schmigadoon!	Scenkomedi om en småstad där alla lever som i en musikal.	Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
+oz:concept:six-the-musical	Musikalen Six	Henrik VIII:s sex fruar berättar sina historier i en musikal i konsertform.	Henrik VIII:s fruar i poptappning|Six the Musical|SIX musical|Tudor queens musical
+oz:concept:wicked	Wicked	Musikal om vänskapen mellan två häxor i landet Oz.	Musikal om häxorna i Oz|Wicked|Wicked musical|Oz musical
+oz:concept:lise-davidsen	Lise Davidsen	Norsk sopran känd för sina tolkningar av Wagner och Strauss.	Norsk sopran|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
+oz:concept:pretty-yende	Pretty Yende	Sydafrikansk sopran med bel canto som specialitet.	Sydafrikansk sopran|Pretty Yende|Yende soprano|Pretty Yende opera
 oz:concept:community-radio	Närradio	Radio av och för lokalsamhället.	Radio av och för lokalsamhället|Community Radio|local independent radio|community broadcasting
-oz:concept:jonas-kaufmann	Jonas Kaufmann	Tysk tenor.	Tysk tenor|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
-oz:activity:improv-comedy	Improkomedi	Skapa komiska scener i stunden.	Skapa komiska scener i stunden|Improv Comedy|improvisational comedy|improv jam
-oz:concept:playback-theatre	Playbackteater	Improvisera fram publikens egna berättelser.	Improvisera fram publikens egna berättelser|Playback Theatre|playback theater|personal story improvisation
-oz:activity:table-reads	Läsrepetition	Läsa manus högt tillsammans.	Läsa manus högt tillsammans|Table Reads|script reading|cold reading
-oz:concept:immersive-theatre	Immersiv teater	Teater där publiken befinner sig mitt i handlingen.	Immersive Theatre|immersive theater|promenade theater
+oz:concept:jonas-kaufmann	Jonas Kaufmann	Tysk tenor känd för sina roller i italienska, franska och tyska operor.	Tysk tenor|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
+oz:activity:improv-comedy	Improkomedi	Improvisera roliga scener utifrån publikens förslag.	Skapa komiska scener i stunden|Improv Comedy|improvisational comedy|improv jam
+oz:concept:playback-theatre	Playbackteater	Skådespelare improviserar scener utifrån berättelser från publiken.	Improvisera fram publikens egna berättelser|Playback Theatre|playback theater|personal story improvisation
+oz:activity:table-reads	Läsrepetition	Skådespelarna samlas för att läsa manuset högt tillsammans inför repetitionerna.	Läsa manus högt tillsammans|Table Reads|script reading|cold reading
+oz:concept:immersive-theatre	Immersiv teater	Teater där publiken rör sig bland skådespelarna mitt i handlingen.	Immersive Theatre|immersive theater|promenade theater
 oz:concept:projection-mapping	Projektionsmappning	Projicera bilder anpassade till byggnader och ytor.	Projection Mapping|video mapping|mapped projections
 oz:concept:duduk	Duduk	Armeniskt träblåsinstrument.	Armeniskt träblåsinstrument|Duduk|Armenian duduk|double reed woodwind
 oz:concept:electronic-wind-instruments	Elektroniska blåsinstrument	Styra elektroniska ljud med andningen.	Styra elektroniska ljud med andningen|Electronic Wind Instruments|EWI|wind synthesizer
@@ -458,7 +458,7 @@ oz:concept:anime	Anime	Japansk animation.	Japansk animation|Anime|Japanese anima
 oz:activity:book-swaps	Bokbyten	Byta böcker med varandra.	Byta böcker med varandra|Book Swaps|book exchange|book trading
 oz:concept:booktok-community	BookTok	Boktips och läsargemenskap på Tiktok.	Boktips och läsargemenskap på Tiktok|BookTok|TikTok books|TikTok reading community
 oz:activity:buddy-reads	Kompisläsning	Läsa samma bok och prata om den under tiden.	Läsa samma bok och prata om den under tiden|Buddy Reads|buddy reading|readalong
-oz:activity:fan-edits	Fanvideor	Klippa om scener ur favoritverk.	Klippa om scener ur favoritverk|Fan Edits|video fan editing|fandom edits
+oz:activity:fan-edits	Fanvideor	Klippa ihop favoritscener från filmer och serier till korta videor.	Klippa om scener ur favoritverk|Fan Edits|video fan editing|fandom edits
 oz:concept:filmtok	FilmTok	Filmtips och samtal om film på Tiktok.	Filmtips och samtal om film på Tiktok|FilmTok|MovieTok|TikTok films
 oz:concept:k-dramas	K-dramer	Dramaserier från Sydkorea.	Dramaserier från Sydkorea|K-Dramas|Korean dramas|Korean TV series
 oz:concept:letterboxd	Letterboxd	Social plattform för filmdagböcker och betyg.	Social plattform för filmdagböcker och betyg|Letterboxd|film diary|social film reviews
@@ -467,24 +467,24 @@ oz:concept:silent-reading-club	Tysta lästräffar	Läsa varsin bok tillsammans i
 oz:concept:tiktok-trends	Trender på Tiktok	Format och utmaningar som sprids på Tiktok.	Format och utmaningar som sprids på Tiktok|TikTok Trends|viral TikTok formats|TikTok challenges
 oz:concept:video-essays	Videoessäer	Utforska ett ämne genom filmklipp och berättarröst.	Video Essays|long form video commentary|YouTube essays
 oz:concept:shared-screen-viewing	Titta tillsammans	Gemensamma film- och seriekvällar.	Gemensamma film- och seriekvällar|Watch Parties|group streaming|watchalong
-oz:concept:anne-hathaway	Anne Hathaway	Amerikansk skådespelare.	Amerikansk skådespelare|Anne Hathaway|Anne Hathaway films|Hathaway actress
-oz:concept:florence-pugh	Florence Pugh	Brittisk skådespelare.	Brittisk skådespelare|Florence Pugh|Florence Pugh films|Pugh actress
-oz:concept:jenna-ortega	Jenna Ortega	Amerikansk film- och tv-skådespelare.	Amerikansk film- och tv-skådespelare|Jenna Ortega|Ortega actress|Wednesday actress
-oz:concept:michael-b-jordan	Michael B. Jordan	Amerikansk skådespelare och regissör.	Amerikansk skådespelare och regissör|Michael B. Jordan|Michael Bakari Jordan|Creed actor
-oz:concept:michelle-yeoh	Michelle Yeoh	Malaysisk skådespelare.	Malaysisk skådespelare|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
-oz:concept:pedro-pascal	Pedro Pascal	Chilensk-amerikansk skådespelare.	Chilensk-amerikansk skådespelare|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
-oz:concept:shah-rukh-khan	Shah Rukh Khan	Indisk filmskådespelare.	Indisk filmskådespelare|Shah Rukh Khan|SRK|Shahrukh Khan
-oz:concept:timothee-chalamet	Timothée Chalamet	Fransk-amerikansk skådespelare.	Fransk-amerikansk skådespelare|Timothée Chalamet|Timothee Chalamet|Chalamet films
-oz:concept:tom-holland	Tom Holland	Brittisk skådespelare.	Brittisk skådespelare|Tom Holland|Tom Holland actor|Spider-Man actor
-oz:concept:zendaya	Zendaya	Amerikansk skådespelare och sångerska.	Amerikansk skådespelare och sångerska|Zendaya|Zendaya Coleman|Zendaya movies
-oz:concept:euripides	Euripides	Antik grekisk tragediförfattare.	Antik grekisk tragediförfattare|Euripides|Greek tragedy|Medea playwright
+oz:concept:anne-hathaway	Anne Hathaway	Amerikansk skådespelare känd från Djävulen bär Prada och Les Misérables.	Amerikansk skådespelare|Anne Hathaway|Anne Hathaway films|Hathaway actress
+oz:concept:florence-pugh	Florence Pugh	Brittisk skådespelare känd från Midsommar och Unga kvinnor.	Florence Pugh|Florence Pugh films|Pugh actress
+oz:concept:jenna-ortega	Jenna Ortega	Amerikansk skådespelare känd från serien Wednesday och flera skräckfilmer.	Amerikansk film- och tv-skådespelare|Jenna Ortega|Ortega actress|Wednesday actress
+oz:concept:michael-b-jordan	Michael B. Jordan	Amerikansk skådespelare och regissör känd från Creed och Sinners.	Amerikansk skådespelare och regissör|Michael B. Jordan|Michael Bakari Jordan|Creed actor
+oz:concept:michelle-yeoh	Michelle Yeoh	Malaysisk skådespelare känd för både kampsportsfilmer och dramatiska roller.	Malaysisk skådespelare|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
+oz:concept:pedro-pascal	Pedro Pascal	Chilensk-amerikansk skådespelare känd från The Last of Us och The Mandalorian.	Chilensk-amerikansk skådespelare|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
+oz:concept:shah-rukh-khan	Shah Rukh Khan	Stjärna inom den hindispråkiga filmen, känd för romantiska dramer och actionfilmer.	Indisk filmskådespelare|Shah Rukh Khan|SRK|Shahrukh Khan
+oz:concept:timothee-chalamet	Timothée Chalamet	Skådespelare känd från Dune och A Complete Unknown.	Fransk-amerikansk skådespelare|Timothée Chalamet|Timothee Chalamet|Chalamet films
+oz:concept:tom-holland	Tom Holland	Brittisk skådespelare känd för rollen som Spider-Man.	Tom Holland|Tom Holland actor|Spider-Man actor
+oz:concept:zendaya	Zendaya	Amerikansk skådespelare och sångerska känd från serien Euphoria och Dune-filmerna.	Amerikansk skådespelare och sångerska|Zendaya|Zendaya Coleman|Zendaya movies
+oz:concept:euripides	Euripides	Grekisk dramatiker från antiken som skrev bland annat Medea och Backanterna.	Antik grekisk tragediförfattare|Euripides|Greek tragedy|Medea playwright
 oz:activity:odyssey-read-alongs	Samläsning av Odysséen	Läsa och jämföra översättningar av Homeros.	Läsa och jämföra översättningar av Homeros|Odyssey Read-Alongs|Homer reading group|The Odyssey readalong
 oz:concept:analog-horror	Analog skräck	Skräck som efterliknar äldre sändningar och videoband.	Analog Horror|analogue horror|VHS horror
 oz:concept:dreamcore	Dreamcore	Surrealistisk och drömlik estetik.	Surrealistisk och drömlik estetik|Dreamcore|dreamlike aesthetic|surreal nostalgia
 oz:concept:found-footage	Found Footage	Filmer som ser ut att bestå av upphittat material.	Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	Liminala rum	Tomma övergångsplatser med en kuslig känsla.	Tomma övergångsplatser med en kuslig känsla|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	Slow burn	Berättelser där spänning eller romantik byggs upp långsamt.	Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	Opålitliga berättare	Berättarröster vars version kan ifrågasättas.	Berättarröster vars version kan ifrågasättas|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:unreliable-narrators	Opålitliga berättare	En berättare som får läsaren att undra vad som egentligen hände.	Unreliable Narrators|unreliable narration|deceptive storyteller
 oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Mexikansk-kanadensisk författare.	Mexikansk-kanadensisk författare|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
 oz:concept:stephen-graham-jones	Stephen Graham Jones	Amerikansk skräckförfattare.	Amerikansk skräckförfattare|Stephen Graham Jones|SGJ author|The Only Good Indians author
 oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Nigeriansk författare.	Nigeriansk författare|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	Fickuniversum	Avgränsade världar inuti ett större
 oz:concept:the-backrooms	The Backrooms	Nätskräck om oändliga rum och korridorer.	Nätskräck om oändliga rum och korridorer|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	IMAX	Bio på storformatsskärm.	Bio på storformatsskärm|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	Independentfilm	Film utanför de stora filmbolagen.	Film utanför de stora filmbolagen|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	Pappaskämtsduell	Tävla i torra ordvitsar.	Tävla i torra ordvitsar|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	Pappaskämtsduell	Turas om att dra torra pappaskämt och se vem som skrattar först.	Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	Memdueller	Tävla om roligaste memen på ett tema.	Tävla om roligaste memen på ett tema|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	Klimatfiktion	Berättelser om klimatförändringar.	Berättelser om klimatförändringar|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	Mysig fantasy	Vardagsnära magi i en varm miljö.	Vardagsnära magi i en varm miljö|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -553,7 +553,7 @@ oz:concept:amanda-gorman	Amanda Gorman	Amerikansk poet.	Amerikansk poet|Amanda G
 oz:concept:mary-oliver	Mary Oliver	Amerikansk naturpoet.	Amerikansk naturpoet|Mary Oliver|Wild Geese poet|Mary Oliver poetry
 oz:concept:rupi-kaur	Rupi Kaur	Kanadensisk poet född i Indien.	Kanadensisk poet född i Indien|Rupi Kaur|Milk and Honey poet|Kaur poetry
 oz:concept:warsan-shire	Warsan Shire	Brittisk poet med somaliska rötter.	Brittisk poet med somaliska rötter|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	Horatius	Romersk poet.	Romersk poet|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:horace	Horatius	Romersk poet som skrev oden och satirer om vänskap och tidens gång.	Romersk poet|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	Lucretius	Romersk poet och filosof.	Romersk poet och filosof|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	Miniserier	Serier med en avgränsad berättelse.	Serier med en avgränsad berättelse|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	Dejtingreality	Realityserier där deltagarna söker kärleken.	Realityserier där deltagarna söker kärleken|Reality Dating Shows|dating reality TV|dating competition series
@@ -585,11 +585,11 @@ oz:concept:kara-walker	Kara Walker	Amerikansk konstnär känd för silhuetter.	A
 oz:concept:marina-abramovic	Marina Abramović	Serbiskfödd performancekonstnär.	Serbiskfödd performancekonstnär|Marina Abramović|Marina Abramovic|Abramovic performance art
 oz:concept:takashi-murakami	Takashi Murakami	Japansk samtidskonstnär.	Japansk samtidskonstnär|Takashi Murakami|Murakami flowers|Superflat artist
 oz:concept:yayoi-kusama	Yayoi Kusama	Japansk konstnär känd för prickmönster.	Japansk konstnär känd för prickmönster|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
-oz:concept:amy-sherald	Amy Sherald	Amerikansk porträttmålare.	Amerikansk porträttmålare|Amy Sherald|Sherald portraits|Amy Sherald paintings
+oz:concept:amy-sherald	Amy Sherald	Amerikansk konstnär som målar människor i gråskala mot färgstarka bakgrunder.	Amy Sherald|Sherald portraits|Amy Sherald paintings
 oz:concept:david-hockney	David Hockney	Brittisk målare känd för poolmotiv.	Brittisk målare känd för poolmotiv|David Hockney|Hockney paintings|Hockney iPad art
 oz:concept:hilma-af-klint	Hilma af Klint	Svensk pionjär inom abstrakt måleri.	Svensk pionjär inom abstrakt måleri|Hilma af Klint|af Klint paintings|Swedish abstract painter
 oz:concept:jenny-saville	Jenny Saville	Brittisk figurativ målare.	Brittisk figurativ målare|Jenny Saville|Saville paintings|Jenny Saville portraits
-oz:concept:kehinde-wiley	Kehinde Wiley	Amerikansk porträttmålare.	Amerikansk porträttmålare|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
+oz:concept:kehinde-wiley	Kehinde Wiley	Amerikansk konstnär som målar svarta samtida modeller i klassisk porträttstil.	Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
 oz:activity:paint-and-sip	Måla och skåla	En social målarkväll med dryck.	En social målarkväll med dryck|Paint and Sip|paint night|sip and paint
 oz:activity:plein-air-painting	Friluftsmåleri	Måla motiv utomhus på plats.	Måla motiv utomhus på plats|Plein Air Painting|outdoor painting|painting en plein air
 oz:concept:lowbrow-art	Lowbrowkonst	Populärkultur och surrealism i alternativ konst.	Populärkultur och surrealism i alternativ konst|Lowbrow Art|pop surrealism|lowbrow painting
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	Multiagentsystem	System där flera agenter samver
 oz:concept:open-source-ai	AI med öppen källkod	AI-verktyg vars kod kan granskas, ändras och delas.	Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	Promptteknik	Att formulera och testa instruktioner till AI-modeller.	Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	Vektordatabaser	Lagring och sökning av vektorer utifrån likhet.	databaser|databas|Lagring och sökning av vektorer utifrån likhet|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	Vibekodning	Att programmera genom att beskriva vad man vill ha för en AI.	vibe-kodning|vibekoda|AI-programmering|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	Vibekodning	Beskriva för en AI vad programmet ska göra och prova det den skapar.	vibe-kodning|vibekoda|AI-programmering|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	Automatisering av arbetsflöden	Att låta en följd av uppgifter köras automatiskt.	Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	Kvantisering	Lägre talprecision för att minska modellens resursbehov.	Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	Generering med informationshämtning	AI-svar som bygger på information hämtad vid sökningen.	Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
@@ -917,7 +917,7 @@ oz:concept:github-copilot	GitHub Copilot	AI-assistent för programmering från G
 oz:concept:openai-codex	OpenAI Codex	Kodagent från OpenAI som skriver och testar kod.	Kodagent från OpenAI som skriver och testar kod|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	Agent2Agent-protokollet	Standard för kommunikation mellan AI-agenter.	Standard för kommunikation mellan AI-agenter|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
 oz:concept:model-context-protocol	Model Context Protocol	Protokoll som kopplar AI-modeller till verktyg och datakällor.	Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	Resurssnålt protokoll för meddelanden mellan enheter.	MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	Resurssnålt protokoll där enheter publicerar meddelanden och prenumererar på ämnen.	MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	Utgivning av nyhetsbrev	Att redigera och skicka nyhetsbrev till prenumeranter.	Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	AI-sökning	Söktjänster som formulerar svar med hjälp av AI.	Söktjänster som formulerar svar med hjälp av AI|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	Semantisk sökning	Sökning utifrån frågans innebörd.	Sökning utifrån frågans innebörd|Semantic Search|vector search|similarity search|meaning based search
@@ -1040,7 +1040,7 @@ oz:activity:philosophy-cafes	Filosofikaféer	Öppna samtal om filosofiska frågo
 oz:activity:philosophy-walks	Filosofiska promenader	Att utforska en filosofisk fråga till fots.	filosofipromenader|Philosophy Walks|walking philosophy|philosophical walks
 oz:concept:cynicism	Kynism	Antik grekisk filosofi som utmanade normer och materiell bekvämlighet.	kynikerna|Cynicism|ancient Cynics|Cynic philosophy
 oz:concept:stoicism	Stoicism	Antik filosofi om dygd och gränserna för vad vi kan styra.	antik filosofi om dygd och gränserna för vad vi kan styra|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
-oz:concept:anemoia	Anemoia	Nostalgi inför en tid man aldrig själv upplevt.	nostalgi inför en tid man aldrig själv upplevt|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:anemoia	Anemoia	Att längta tillbaka till en tid man aldrig har upplevt.	nostalgi inför en tid man aldrig själv upplevt|Anemoia|historical nostalgia|borrowed nostalgia
 oz:concept:asmr	ASMR	Behagliga pirrningar som vissa känner av mjuka ljud eller rörelser.	ASMR|autonomous sensory meridian response|sound tingles
 oz:concept:frisson	Frisson	En plötslig rysning av musik, konst eller starka känslor.	musikrysningar|Frisson|aesthetic chills|music chills
 oz:activity:soundwalks	Ljudpromenader	Att upptäcka en plats genom att lyssna på förändringar i ljudmiljön.	ljudvandring|Soundwalks|sound walks|listening walks
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	Posthumanism	Filosofi som ifrågasätter människans cen
 oz:concept:choice-overload	Valöverflöd	Svårigheter att välja när alternativen blir för många.	för många val|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	Kognitiv överbelastning	Mer information än man kan bearbeta på en gång.	mer information än man kan bearbeta på en gång|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	Beslutströtthet	Trötthet efter många beslut i följd.	trötthet efter många beslut i följd|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	Spelarens felslut	Tron att tidigare slumpresultat påverkar oddsen för oberoende händelser.	spelfällan|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	Spelarens felslut	Tron att chansen för klave ökar om det blivit krona fem gånger i rad.	spelfällan|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	Alternativkostnad	Värdet av det bästa alternativet man väljer bort.	värdet av det bästa alternativet man väljer bort|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	Riskuppfattning	Hur människor bedömer sannolikheten för och allvaret i en fara.	riskperception|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	Epistemiska bubblor	Informationsmiljöer där relevanta röster saknas.	kunskapsbubblor|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1147,7 +1147,7 @@ oz:concept:lifelong-learning	Livslångt lärande	Lärande under vuxenlivets olik
 oz:concept:microcredentials	Mikromeriter	Korta kvalifikationer för särskilda kunskaper eller färdigheter.	mikrokvalifikationer|Microcredentials|micro credentials|digital credentials
 oz:concept:chronic-illness	Kroniska sjukdomar	Att leva med långvarig sjukdom.	att leva med långvarig sjukdom|Chronic Illness|long term conditions|chronic disease
 oz:concept:health-equity	Jämlik hälsa	Lika möjligheter till god hälsa.	lika möjligheter till god hälsa|Health Equity|health disparities|equal access to care
-oz:activity:movement-snacks	Rörelsepauser	Korta övningar under dagen.	korta övningar under dagen|Movement Snacks|exercise snacks|movement breaks
+oz:activity:movement-snacks	Rörelsepauser	Små pauser för att röra på sig under dagen.	korta övningar under dagen|Movement Snacks|exercise snacks|movement breaks
 oz:activity:patient-advocacy	Patientföreträdarskap	Att företräda patienters intressen.	att företräda patienters intressen|Patient Advocacy|patient rights advocacy|health advocacy
 oz:concept:sleep-health	Sömnhälsa	Samband mellan sömn och hälsa.	samband mellan sömn och hälsa|Sleep Health|sleep quality|sleep science
 oz:activity:sleep-tracking	Sömnregistrering	Följa sina sömnmönster.	följa sina sömnmönster|Sleep Tracking|sleep diary|sleep logs
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	Kontinuerliga glukosmätare	Kroppsburna s
 oz:concept:remote-patient-monitoring	Distansmonitorering	Dela mätvärden hemifrån med vårdpersonal.	dela mätvärden hemifrån med vårdpersonal|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	Distansvård	Vårdkontakter på distans.	telemedicin|digital vård|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	Bildterapi	Konstnärligt skapande i terapi.	konstnärligt skapande i terapi|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	Body Doubling	Fokusera genom att arbeta bredvid någon.	fokusera genom att arbeta bredvid någon|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	Body Doubling	Jobba bredvid någon annan för att lättare hålla fokus.	fokusera genom att arbeta bredvid någon|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	Digital detox	Planerad paus från skärmar.	planerad paus från skärmar|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	Tacksamhetsdagbok	Skriva ner det man är tacksam för.	skriva ner det man är tacksam för|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	Humördagbok	Anteckna förändringar i humöret.	anteckna förändringar i humöret|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	Känslomässig avtrubbning	Avstånd till de egna k
 oz:concept:survivor-guilt	Överlevnadsskuld	Skuld över att ha överlevt när andra dog.	skuld över att ha överlevt när andra dog|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	Bluffsyndromet	Tvivel på egen förmåga trots framgångar.	tvivel på egen förmåga trots framgångar|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	Social maskering	Dölja naturliga reaktioner för att passa in.	dölja naturliga reaktioner för att passa in|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	Överdriven anpassning	Sätta andras gillande före egna behov.	sätta andras gillande före egna behov|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	Viljan att vara alla till lags	Att sätta sina egna behov åt sidan för att andra ska vara nöjda.	Överdriven anpassning|People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	Perfektionism	Orimligt höga krav på sig själv eller andra.	orimligt höga krav på sig själv eller andra|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	Adrenalinkick	Plötslig energi och skärpt uppmärksamhet.	plötslig energi och skärpt uppmärksamhet|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	Katarsis	Lättnad efter att ha uttryckt starka känslor.	lättnad efter att ha uttryckt starka känslor|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	Expatnätverk	Lokala kontakter för personer som bor u
 oz:activity:interfaith-dialogue	Interreligiös dialog	Samtal mellan personer med olika tro.	samtal mellan personer med olika tro|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	Språkkaféer	Öva språk genom avslappnade samtal.	öva språk genom avslappnade samtal|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	Berättelser från kvarteret	Dela personliga minnen av en plats.	dela personliga minnen av en plats|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	Gånginventeringar	Kartlägga hinder och bekvämligheter till fots.	kartlägga hinder och bekvämligheter till fots|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	Gånginventeringar	Gå en runda i kvarteret och notera vad som gör det lättare eller svårare att ta sig fram till fots.	kartlägga hinder och bekvämligheter till fots|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	Porchfest	Kvartersfestival med konserter på verandor.	kvartersfestival med konserter på verandor|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	Sekulära gemenskaper	Gemenskap utanför religiösa institutioner.	gemenskap utanför religiösa institutioner|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	Kunskapsutbyte	Lära varandra olika färdigheter.	lära varandra olika färdigheter|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	Kunskapsutbyte	Visa varandra hur man gör något man själv är bra på.	lära varandra olika färdigheter|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	Urbana allmänningar	Stadsrum och resurser som förvaltas gemensamt.	stadsrum och resurser som förvaltas gemensamt|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	Juneteenth	Amerikansk högtid till minne av frigörelsen från slaveriet.	amerikansk högtid till minne av frigörelsen från slaveriet|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	Cajunkultur	Traditioner i Louisiana med akadiska rötter.	traditioner i Louisiana med akadiska rötter|Cajun Culture|Acadian Louisiana|Cajun heritage

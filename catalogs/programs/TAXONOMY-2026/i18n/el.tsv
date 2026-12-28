@@ -1,20 +1,20 @@
 id	name	definition	search
-oz:activity:double-dating	Διπλό ραντεβού	Συνάντηση δύο ζευγαριών.	διπλό|ραντεβού|συνάντηση|ζευγαριών|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	Ανοιχτό ενδιαφέρον	Εκδήλωση έλξης από την αρχή.	ανοιχτό|ενδιαφέρον|εκδήλωση|έλξης|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	Φλερτ με προσωπικά μηνύματα	Ερωτικά υπονοούμενα στη συνομιλία.	φλερτ|προσωπικά|ερωτικά|υπονοούμενα|Flirty DMs|DM flirting|sliding into DMs
+oz:activity:double-dating	Διπλό ραντεβού	Δύο ζευγάρια βγαίνουν μαζί ραντεβού.	διπλό|ραντεβού|συνάντηση|ζευγαριών|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	Φλερτ χωρίς παιχνίδια	Δείχνεις από την αρχή ότι σου αρέσει κάποιος.	Ανοιχτό ενδιαφέρον|ανοιχτό|ενδιαφέρον|εκδήλωση|έλξης|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	Φλερτ με προσωπικά μηνύματα	Προσωπικά μηνύματα που αφήνουν να φανεί ότι σου αρέσει κάποιος.	φλερτ|προσωπικά|ερωτικά|υπονοούμενα|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	Διακριτικό φλερτ	Μικρά σημάδια έλξης.	διακριτικό|φλερτ|μικρά|σημάδια|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	Μικρές ρομαντικές κινήσεις	Ρομαντισμός στην καθημερινότητα.	μικρές|ρομαντικές|ρομαντισμός|καθημερινότητα|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	Μικρές ρομαντικές κινήσεις	Μικρές καθημερινές κινήσεις που κρατούν ζωντανό τον έρωτα.	μικρές|ρομαντικές|ρομαντισμός|καθημερινότητα|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	Δείπνο με αγνώστους	Γνωριμίες στο ίδιο τραπέζι.	δείπνο|αγνώστους|γνωριμίες|ίδιο|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	Βόλτες γνωριμιών	Νέες φιλίες στο περπάτημα.	βόλτες|γνωριμιών|νέες|φιλίες|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	Φιλικές αγκαλιές	Συναινετική επαφή χωρίς ερωτικό χαρακτήρα.	φιλικές|αγκαλιές|συναινετική|επαφή|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	Ταχείες φιλικές γνωριμίες	Σύντομες συζητήσεις για νέες φιλίες.	ταχείες|φιλικές|σύντομες|συζητήσεις|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	Φιλικές αγκαλιές	Αγκαλιές μεταξύ ενηλίκων με αμοιβαία συναίνεση, χωρίς σεξουαλική πρόθεση.	φιλικές|αγκαλιές|συναινετική|επαφή|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	Ταχείες φιλικές γνωριμίες	Σύντομες συζητήσεις με διαφορετικά άτομα για να κάνεις νέους φίλους.	ταχείες|φιλικές|σύντομες|συζητήσεις|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	Κόπωση από εφαρμογές γνωριμιών	Εξάντληση από την αναζήτηση συντρόφου στο διαδίκτυο.	κόπωση|εφαρμογές|εξάντληση|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	Ηθική μη μονογαμία	Πολλαπλές σχέσεις με συναίνεση όλων.	ηθική|μονογαμία|πολλαπλές|σχέσεις|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	Ζευγάρια σε χωριστά σπίτια	Σταθερή σχέση με χωριστές κατοικίες.	ζευγάρια|χωριστά|σταθερή|σχέση|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	Παρουσίαση φίλου για γνωριμίες	Συστάσεις φίλων σε πιθανούς συντρόφους.	παρουσίαση|φίλου|συστάσεις|φίλων|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	Γνωριμίες μέσω φίλων	Σε μια βραδιά γνωριμιών παρουσιάζεις έναν φίλο ή μια φίλη που ψάχνει ταίρι.	Παρουσίαση φίλου για γνωριμίες|παρουσίαση|φίλου|συστάσεις|φίλων|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	Σχεσιακή αναρχία	Σχέσεις χωρίς προκαθορισμένη ιεραρχία.	σχεσιακή|αναρχία|σχέσεις|προκαθορισμένη|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	Απροσδιόριστη σχέση	Ερωτική σχέση χωρίς σαφείς προσδοκίες.	απροσδιόριστη|σχέση|ερωτική|σαφείς|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	Μασάζ για ζευγάρια	Αμοιβαίο μασάζ μεταξύ συντρόφων.	μασάζ|ζευγάρια|αμοιβαίο|συντρόφων|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	Σχέση χωρίς ταμπέλα	Δύο άνθρωποι βγαίνουν μαζί χωρίς να έχουν ξεκαθαρίσει τι περιμένουν ο ένας από τον άλλο.	Απροσδιόριστη σχέση|απροσδιόριστη|σχέση|ερωτική|σαφείς|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	Μασάζ για ζευγάρια	Δύο ενήλικοι σύντροφοι κάνουν εναλλάξ μασάζ ο ένας στον άλλο με αμοιβαία συναίνεση.	μασάζ|ζευγάρια|αμοιβαίο|συντρόφων|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	Συζητήσεις για την οικειότητα	Συζήτηση επιθυμιών και ορίων στο ζευγάρι.	συζητήσεις|οικειότητα|συζήτηση|επιθυμιών|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	Συναντήσεις της κοινότητας BDSM	Ανεπίσημες συναντήσεις ενηλίκων σε δημόσιο χώρο.	συναντήσεις|κοινότητας|ανεπίσημες|Kink Munches|BDSM munch|kink social
 oz:concept:aftercare	Φροντίδα μετά τη συνεύρεση	Υποστήριξη μετά από ερωτικό παιχνίδι.	φροντίδα|μετά|υποστήριξη|ερωτικό|Aftercare|BDSM aftercare|post-scene care
@@ -44,31 +44,31 @@ oz:concept:blindfold-play	Παιχνίδι με δεμένα μάτια	Συνα
 oz:concept:feather-play	Παιχνίδι με φτερά	Απαλό άγγιγμα με φτερό.	φτερά|απαλό|άγγιγμα|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	Εστίαση στις αισθήσεις	Προσοχή στις αισθήσεις κατά το αμοιβαίο άγγιγμα.	εστίαση|αισθήσεις|προσοχή|αμοιβαίο|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	Παιχνίδι με τη θερμοκρασία	Εναλλαγή ζέστης και κρύου.	θερμοκρασία|εναλλαγή|ζέστης|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	Ανταλλαγή κομπλιμέντων	Αμοιβαίος έπαινος.	κομπλιμέντων|αμοιβαίος|έπαινος|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:compliment-exchange	Ανταλλαγή κομπλιμέντων	Λέμε με τη σειρά τι εκτιμάμε ο ένας στον άλλο.	κομπλιμέντων|αμοιβαίος|έπαινος|Compliment Exchange|compliment circle|appreciation circle
 oz:activity:confession-night	Βραδιά εξομολογήσεων	Προσωπικές εκμυστηρεύσεις στην παρέα.	βραδιά|εξομολογήσεων|προσωπικές|εκμυστηρεύσεις|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	Αμφιλεγόμενες απόψεις	Δηλώσεις που προκαλούν συζήτηση.	αμφιλεγόμενες|απόψεις|δηλώσεις|προκαλούν|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	Συναντήσεις χωρίς κινητά	Επικοινωνία χωρίς οθόνες.	συναντήσεις|κινητά|επικοινωνία|οθόνες|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	Βραδιά PowerPoint	Διασκεδαστικές παρουσιάσεις για φίλους.	βραδιά|powerpoint|διασκεδαστικές|παρουσιάσεις|PowerPoint Night|slide night|presentation party
+oz:activity:hot-takes	Αμφιλεγόμενες απόψεις	Ανταλλαγή απόψεων που σηκώνουν πολλή κουβέντα.	αμφιλεγόμενες|απόψεις|δηλώσεις|προκαλούν|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	Συναντήσεις χωρίς κινητά	Βρισκόμαστε από κοντά και αφήνουμε τα κινητά στην άκρη.	συναντήσεις|κινητά|επικοινωνία|οθόνες|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	Βραδιά PowerPoint	Μια βραδιά με φίλους όπου ο καθένας παρουσιάζει με χιούμορ το αγαπημένο του θέμα.	βραδιά|powerpoint|διασκεδαστικές|παρουσιάσεις|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	Διαγωνισμός αφήγησης	Προσωπικές ιστορίες επί σκηνής.	διαγωνισμός|αφήγησης|προσωπικές|ιστορίες|Story Slams|storytelling slam|live storytelling
-oz:concept:benching	Συναισθηματικός πάγκος	Διατήρηση εφεδρικού συντρόφου.	συναισθηματικός|πάγκος|διατήρηση|εφεδρικού|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	Ψίχουλα προσοχής	Σποραδικό φλερτ που συντηρεί ελπίδες.	ψίχουλα|προσοχής|σποραδικό|φλερτ|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	Κρατάω κάποιον σε αναμονή	Κρατάς κάποιον ως δεύτερη επιλογή χωρίς να δεσμεύεσαι.	Συναισθηματικός πάγκος|συναισθηματικός|πάγκος|διατήρηση|εφεδρικού|Benching|dating bench|backup dating
+oz:concept:breadcrumbing	Ψίχουλα προσοχής	Δίνεις πού και πού λίγη προσοχή, αρκετή για να συνεχίσει ο άλλος να ελπίζει.	ψίχουλα|προσοχής|σποραδικό|φλερτ|Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	Ανακοίνωση χωρισμού	Δημόσια γνωστοποίηση λήξης σχέσης.	ανακοίνωση|χωρισμού|δημόσια|γνωστοποίηση|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	Ερωτική εμμονή	Έντονη ανάγκη για ανταπόκριση.	ερωτική|εμμονή|έντονη|ανάγκη|Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	Κανόνας μη επικοινωνίας	Παύση επαφών μετά τον χωρισμό.	κανόνας|επικοινωνίας|παύση|επαφών|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	Orbiting	Παρακολούθηση προφίλ μετά τον χωρισμό.	παρακολούθηση|προφίλ|Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	Οικειότητα από απόσταση	Δεσμός μέσω καθημερινών αναρτήσεων.	οικειότητα|απόσταση|δεσμός|καθημερινών|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:ambient-intimacy	Οικειότητα από απόσταση	Νιώθεις κοντά σε κάποιον μέσα από τις μικρές στιγμές που μοιράζεται από τη μέρα του.	οικειότητα|απόσταση|δεσμός|καθημερινών|Ambient Intimacy|ambient awareness|everyday updates
 oz:concept:digital-body-language	Ψηφιακή γλώσσα του σώματος	Μη λεκτικά σήματα σε μηνύματα.	λεκτικά|σήματα|Digital Body Language|texting cues|online nonverbal cues
-oz:concept:friendship-breakups	Τέλος φιλίας	Απομάκρυνση από στενό φίλο.	τέλος|φιλίας|απομάκρυνση|στενό|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-breakups	Τέλος φιλίας	Όταν τελειώνει μια στενή φιλία.	τέλος|φιλίας|απομάκρυνση|στενό|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	Κρίση φιλίας	Μείωση στενών φίλων.	κρίση|φιλίας|μείωση|στενών|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	Σύνδρομο πρωταγωνιστή	Οι άλλοι ως κομπάρσοι.	σύνδρομο|πρωταγωνιστή|άλλοι|κομπάρσοι|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	Παράλληλο παιχνίδι	Κοινός χρόνος με ξεχωριστές ασχολίες.	παράλληλο|κοινός|χρόνος|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	Μαζί, ο καθένας με τα δικά του	Χαιρόμαστε την παρέα ο ένας του άλλου ενώ κάνουμε διαφορετικά πράγματα.	Παράλληλο παιχνίδι|παράλληλο|κοινός|χρόνος|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	Κοινωνική μπαταρία	Ενέργεια για κοινωνική συναναστροφή.	κοινωνική|μπαταρία|ενέργεια|συναναστροφή|Social Battery|social energy|social recharge
-oz:concept:social-fitness	Κοινωνική ευεξία	Συνήθειες που ενισχύουν δεσμούς.	κοινωνική|ευεξία|συνήθειες|ενισχύουν|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	Φροντίδα των σχέσεων	Μικρές συνήθειες που μας βοηθούν να γνωρίζουμε κόσμο και να κρατάμε επαφή.	Κοινωνική ευεξία|κοινωνική|ευεξία|συνήθειες|ενισχύουν|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	Ασθενείς δεσμοί	Γνωριμίες πέρα από τον στενό κύκλο.	ασθενείς|δεσμοί|γνωριμίες|πέρα|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	Τύποι προσκόλλησης	Τρόποι αναζήτησης εγγύτητας και ασφάλειας.	τύποι|προσκόλλησης|τρόποι|αναζήτησης|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	Απόπειρες σύνδεσης	Μικρές προσκλήσεις για επαφή.	απόπειρες|σύνδεσης|μικρές|προσκλήσεις|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	Μικρά ανοίγματα επικοινωνίας	Μια ματιά ή μια κουβέντα για να τραβήξεις την προσοχή του άλλου και να μοιραστείτε μια στιγμή.	Απόπειρες σύνδεσης|απόπειρες|σύνδεσης|μικρές|προσκλήσεις|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	Συναισθηματική συνρύθμιση	Αμοιβαία συναισθηματική ηρεμία.	συναισθηματική|συνρύθμιση|αμοιβαία|ηρεμία|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	Χαρά για τη χαρά του συντρόφου	Χαρά για την ευτυχία του συντρόφου με άλλον άνθρωπο.	χαρά|ευτυχία|άλλον|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	Χαρά για τη χαρά του συντρόφου	Η χαρά που νιώθεις όταν ο σύντροφός σου είναι ευτυχισμένος με κάποιο άλλο άτομο.	χαρά|ευτυχία|άλλον|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	Συναισθηματική διαθεσιμότητα	Δεκτικότητα στα συναισθήματα των άλλων.	συναισθηματική|διαθεσιμότητα|δεκτικότητα|συναισθήματα|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	Συναισθηματική μετάδοση	Μετάδοση διάθεσης μεταξύ ανθρώπων.	συναισθηματική|μετάδοση|διάθεσης|ανθρώπων|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	Συναισθηματική εργασία	Προσαρμογή της έκφρασης συναισθημάτων στις προσδοκίες.	συναισθηματική|εργασία|προσαρμογή|έκφρασης|Emotional Labor|emotion work|managing emotions
@@ -76,13 +76,13 @@ oz:concept:empathy-fatigue	Κόπωση ενσυναίσθησης	Εξάντλ�
 oz:concept:love-languages	Γλώσσες αγάπης	Διαφορετικοί τρόποι έκφρασης αγάπης.	γλώσσες|αγάπης|διαφορετικοί|τρόποι|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	Τοξική θετικότητα	Επιβεβλημένη αισιοδοξία παρά τις δυσκολίες.	τοξική|θετικότητα|επιβεβλημένη|αισιοδοξία|Toxic Positivity|forced optimism|dismissive positivity
 oz:concept:dogpiling	Μαζική διαδικτυακή επίθεση	Επίθεση πολλών εναντίον ενός.	μαζική|διαδικτυακή|πολλών|εναντίον|Dogpiling|online dogpiling|social media pile-on
-oz:concept:doomscrolling	Doomscrolling	Εμμονική ανάγνωση δυσάρεστων ειδήσεων.	Εμμονική ανάγνωση δυσάρεστων ειδήσεων|Doomscrolling|doom scrolling|doom surfing
+oz:concept:doomscrolling	Doomscrolling	Όταν κολλάς στην οθόνη και διαβάζεις τη μια δυσάρεστη είδηση μετά την άλλη.	Εμμονική ανάγνωση δυσάρεστων ειδήσεων|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	Ατέρμονη κύλιση	Ροή περιεχομένου χωρίς σελιδοποίηση.	ατέρμονη|κύλιση|περιεχομένου|σελιδοποίηση|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	JoMO	Χαρά της αποχής από εκδηλώσεις.	χαρά|αποχής|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	JoMO	Η χαρά να πεις όχι σε μια έξοδο και να απολαύσεις τον χρόνο σου.	χαρά|αποχής|JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	Διαλείμματα από ειδοποιήσεις	Προσωρινή σίγαση ειδοποιήσεων.	διαλείμματα|ειδοποιήσεις|προσωρινή|σίγαση|Notification Breaks|notification detox|muting alerts|notification fasting
-oz:concept:phubbing	Phubbing	Αγνόηση συνομιλητή λόγω κινητού.	Αγνόηση συνομιλητή λόγω κινητού|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	Δόλωμα οργής	Περιεχόμενο που προκαλεί αγανάκτηση.	δόλωμα|οργής|περιεχόμενο|προκαλεί|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	Ανεξέλεγκτη εκφόρτιση τραύματος	Επώδυνες εξομολογήσεις χωρίς συναίνεση ακροατή.	ανεξέλεγκτη|εκφόρτιση|επώδυνες|εξομολογήσεις|Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:phubbing	Phubbing	Να αγνοείς τον άνθρωπο που έχεις απέναντί σου επειδή κοιτάς το κινητό σου.	Αγνόηση συνομιλητή λόγω κινητού|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	Αναρτήσεις που εξοργίζουν επίτηδες	Αναρτήσεις που σε θυμώνουν επίτηδες για να σε κάνουν να αντιδράσεις.	Δόλωμα οργής|δόλωμα|οργής|περιεχόμενο|προκαλεί|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	Μονόπλευρο ξέσπασμα	Μιλάς για οδυνηρές εμπειρίες χωρίς να ρωτήσεις αν ο άλλος αντέχει να ακούσει.	Ανεξέλεγκτη εκφόρτιση τραύματος|ανεξέλεγκτη|εκφόρτιση|επώδυνες|εξομολογήσεις|Trauma Dumping|emotional dumping|unsolicited oversharing
 oz:concept:darvo	DARVO	Άρνηση, επίθεση και αντιστροφή ρόλων θύματος και θύτη.	άρνηση|επίθεση|DARVO|deny attack reverse victim and offender|blame reversal
 oz:concept:emotional-blackmail	Συναισθηματικός εκβιασμός	Πίεση μέσω φόβου ή ενοχής.	συναισθηματικός|εκβιασμός|πίεση|φόβου|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	Ενοχοποίηση	Χειραγώγηση μέσω ενοχών.	Χειραγώγηση μέσω ενοχών|Guilt Tripping|guilt trips|inducing guilt
@@ -91,7 +91,7 @@ oz:concept:love-bombing	Βομβαρδισμός αγάπης	Υπερβολικ
 oz:concept:negging	Negging	Κομπλιμέντα με κρυφή προσβολή.	Κομπλιμέντα με κρυφή προσβολή|Negging|backhanded compliments|insult flirting
 oz:concept:peer-pressure	Πίεση συνομηλίκων	Πίεση συμμόρφωσης στην ομάδα.	πίεση|συνομηλίκων|συμμόρφωσης|Peer Pressure|group pressure|peer influence
 oz:concept:reciprocity	Αμοιβαιότητα	Ανταπόδοση πράξεων ή χάρης.	Ανταπόδοση πράξεων ή χάρης|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	Τιμωρητική σιωπή	Εσκεμμένη άρνηση επικοινωνίας.	τιμωρητική|σιωπή|εσκεμμένη|άρνηση|Silent Treatment|punitive silence|withholding communication
+oz:concept:silent-treatment	Τιμωρία με τη σιωπή	Σταματάς επίτηδες να μιλάς σε κάποιον για να τον τιμωρήσεις.	Τιμωρητική σιωπή|τιμωρητική|σιωπή|εσκεμμένη|άρνηση|Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	Τριγωνοποίηση	Εμπλοκή τρίτου σε σύγκρουση.	Εμπλοκή τρίτου σε σύγκρουση|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	BATNA	Καλύτερη εναλλακτική αν αποτύχουν οι διαπραγματεύσεις.	καλύτερη|εναλλακτική|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	Συνανταγωνισμός	Συνεργασία ανταγωνιστών.	Συνεργασία ανταγωνιστών|Coopetition|co-opetition|competitive collaboration
@@ -100,7 +100,7 @@ oz:concept:negotiation-anchoring	Αγκύρωση στη διαπραγμάτε�
 oz:activity:negotiation-role-play	Προσομοίωση διαπραγματεύσεων	Εξάσκηση με παιχνίδι ρόλων.	προσομοίωση|διαπραγματεύσεων|εξάσκηση|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	Διαπραγμάτευση βάσει αρχών	Αναζήτηση κοινών συμφερόντων και κριτηρίων.	διαπραγμάτευση|βάσει|κοινών|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	ZOPA	Ζώνη πιθανής συμφωνίας.	Ζώνη πιθανής συμφωνίας|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	Απιστία με AI	Παραβίαση εμπιστοσύνης μέσω σχέσης με chatbot.	απιστία|παραβίαση|εμπιστοσύνης|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	Απιστία με AI	Όταν ένα ζευγάρι διαφωνεί για το αν οι προσωπικές ερωτικές συνομιλίες με ΤΝ είναι απιστία.	απιστία|παραβίαση|εμπιστοσύνης|AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	Συναισθηματική απιστία	Κρυφός δεσμός που παραβιάζει συμφωνίες.	συναισθηματική|απιστία|κρυφός|δεσμός|Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	Οικονομική απιστία	Κρυφές δαπάνες ή χρέη στη σχέση.	οικονομική|απιστία|κρυφές|δαπάνες|Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	Μικροαπιστία	Μικρές παραβιάσεις ορίων πίστης.	Μικρές παραβιάσεις ορίων πίστης|Micro-Cheating|microcheating|small betrayals
@@ -111,7 +111,7 @@ oz:activity:brand-audits	Έλεγχος εμπορικής ταυτότητας	
 oz:concept:digital-accessibility-audits	Έλεγχος ψηφιακής προσβασιμότητας	Εντοπισμός εμποδίων για χρήστες.	ψηφιακής|εντοπισμός|εμποδίων|Digital Accessibility Audits|web accessibility review|WCAG audit
 oz:activity:podcast-editing	Μοντάζ podcast	Επεξεργασία ηχογραφήσεων.	μοντάζ|podcast|επεξεργασία|ηχογραφήσεων|Podcast Editing|audio post production|podcast production
 oz:activity:portfolio-reviews	Αξιολόγηση πορτφόλιο	Σχόλια για δείγματα δουλειάς.	αξιολόγηση|πορτφόλιο|σχόλια|δείγματα|Portfolio Reviews|portfolio critique|creative portfolio feedback
-oz:concept:prompt-engineering-services	Υπηρεσίες σχεδιασμού προτροπών	Σύνταξη οδηγιών για AI.	υπηρεσίες|σχεδιασμού|σύνταξη|οδηγιών|Prompt Engineering Services|prompt consulting|AI prompt design
+oz:concept:prompt-engineering-services	Υπηρεσίες σχεδιασμού προτροπών	Επαγγελματική βοήθεια στη σύνταξη και τη δοκιμή οδηγιών για συστήματα ΤΝ.	υπηρεσίες|σχεδιασμού|σύνταξη|οδηγιών|Prompt Engineering Services|prompt consulting|AI prompt design
 oz:activity:short-form-video-editing	Μοντάζ σύντομων βίντεο	Ετοιμασία βίντεο για κοινωνικά δίκτυα.	μοντάζ|σύντομων|ετοιμασία|κοινωνικά|Short-Form Video Editing|reels editing|shorts editing|TikTok editing
 oz:concept:ux-research	Έρευνα UX	Μελέτη εμπειρίας χρήστη.	έρευνα|εμπειρίας|UX Research|user research|user experience research
 oz:concept:virtual-assistants	Εικονικοί βοηθοί	Διοικητική υποστήριξη εξ αποστάσεως.	εικονικοί|βοηθοί|διοικητική|υποστήριξη|Virtual Assistants|remote assistant|virtual admin
@@ -121,10 +121,10 @@ oz:concept:ai-readiness-assessments	Αξιολόγηση ετοιμότητας 
 oz:concept:sustainability-reporting	Εκθέσεις βιωσιμότητας	Κοινωνικός και περιβαλλοντικός αντίκτυπος επιχειρήσεων.	εκθέσεις|βιωσιμότητας|κοινωνικός|περιβαλλοντικός|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	Συνεργασίες με δημιουργούς	Κοινά έργα εταιρειών και δημιουργών.	συνεργασίες|δημιουργούς|κοινά|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	Παρακολούθηση κοινωνικών δικτύων	Ανάλυση αναφορών επωνυμίας.	παρακολούθηση|κοινωνικών|ανάλυση|αναφορών|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	Εργαστήρια συναίνεσης	Επικοινωνία ορίων μεταξύ ενηλίκων.	εργαστήρια|συναίνεσης|επικοινωνία|ορίων|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	Εργαστήρια συναίνεσης	Εργαστήρια με συντονιστή όπου ενήλικες μαθαίνουν να εκφράζουν συναίνεση και να βάζουν όρια.	εργαστήρια|συναίνεσης|επικοινωνία|ορίων|Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	Συντονισμός ερωτικών σκηνών	Συμφωνία ορίων και κινήσεων ηθοποιών.	συντονισμός|ερωτικών|συμφωνία|ορίων|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	Γήρανση στο σπίτι	Αυτόνομη ζωή σε οικείο περιβάλλον.	γήρανση|σπίτι|αυτόνομη|οικείο|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	Εκ περιτροπής προσφορά γευμάτων	Πρόγραμμα παροχής έτοιμου φαγητού.	περιτροπής|προσφορά|πρόγραμμα|παροχής|Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	Εκ περιτροπής προσφορά γευμάτων	Συνεννοούμαστε για το ποιος θα πάει φαγητό κάθε μέρα σε κάποιον που περνάει δύσκολα.	περιτροπής|προσφορά|πρόγραμμα|παροχής|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	Καφέ μνήμης	Συναντήσεις ατόμων με απώλεια μνήμης και φροντιστών.	καφέ|μνήμης|συναντήσεις|ατόμων|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	Φροντίδα ανάπαυλας	Προσωρινή αναπλήρωση φροντιστή.	φροντίδα|ανάπαυλας|προσωρινή|αναπλήρωση|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	Επίσκεψη σε καφέ με γάτες	Καφές με συντροφιά γάτες.	επίσκεψη|καφέ|καφές|συντροφιά|Cat Café Visits|cat cafe|cat lounge
@@ -136,14 +136,14 @@ oz:activity:pet-fostering	Προσωρινή φιλοξενία ζώων	Στέ�
 oz:activity:pet-sitting-swaps	Αμοιβαία φύλαξη κατοικιδίων	Οι ιδιοκτήτες μοιράζονται τη φροντίδα.	αμοιβαία|φύλαξη|ιδιοκτήτες|μοιράζονται|Pet Sitting Swaps|pet care exchange|pet sitting exchange|reciprocal pet sitting
 oz:concept:pet-wearables	Φορετές συσκευές για κατοικίδια	Έξυπνα κολάρα και εντοπιστές.	φορετές|συσκευές|έξυπνα|κολάρα|Pet Wearables|smart collars|pet fitness trackers
 oz:concept:pet-friendly-workplaces	Γραφεία φιλικά στα κατοικίδια	Δυνατότητα παρουσίας ζώων στην εργασία.	γραφεία|φιλικά|δυνατότητα|παρουσίας|Pet-Friendly Workplaces|dogs at work|pet friendly offices
-oz:concept:bengal-cats	Γάτα Βεγγάλης	Φυλή οικόσιτης γάτας.	γάτα|βεγγάλης|φυλή|οικόσιτης|Bengal Cats|bengal breed|bengal cat breed
-oz:concept:ragdoll-cats	Ράγκντολ	Φυλή οικόσιτης γάτας.	Φυλή οικόσιτης γάτας|Ragdoll Cats|ragdoll breed|ragdoll cat breed
-oz:concept:australian-shepherds	Αυστραλιανός ποιμενικός	Φυλή σκύλων.	αυστραλιανός|ποιμενικός|φυλή|σκύλων|Australian Shepherds|Aussie dogs|Australian shepherd breed
-oz:concept:bernese-mountain-dogs	Ποιμενικός Βέρνης	Φυλή σκύλων.	ποιμενικός|βέρνης|φυλή|σκύλων|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
-oz:concept:french-bulldogs	Γαλλικό μπουλντόγκ	Φυλή σκύλων.	γαλλικό|μπουλντόγκ|φυλή|σκύλων|French Bulldogs|Frenchies|French bulldog breed
-oz:concept:golden-retrievers	Γκόλντεν ριτρίβερ	Φυλή σκύλων.	γκόλντεν|ριτρίβερ|φυλή|σκύλων|Golden Retrievers|golden retriever breed|goldens
-oz:concept:labrador-retrievers	Λαμπραντόρ ριτρίβερ	Φυλή σκύλων.	λαμπραντόρ|ριτρίβερ|φυλή|σκύλων|Labrador Retrievers|Labradors|Labrador breed|labs
-oz:concept:pembroke-welsh-corgis	Ουαλικό κόργκι Πεμπρόκ	Φυλή σκύλων.	ουαλικό|κόργκι|φυλή|σκύλων|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
+oz:concept:bengal-cats	Γάτα Βεγγάλης	Οικόσιτη γάτα με κηλίδες ή μαρμαρωτά σχέδια στο τρίχωμα.	γάτα|βεγγάλης|φυλή|οικόσιτης|Bengal Cats|bengal breed|bengal cat breed
+oz:concept:ragdoll-cats	Ράγκντολ	Μεγαλόσωμη γάτα με γαλάζια μάτια και πιο σκούρα άκρα.	Ragdoll Cats|ragdoll breed|ragdoll cat breed
+oz:concept:australian-shepherds	Αυστραλιανός ποιμενικός	Δραστήριος ποιμενικός σκύλος που διακρίνεται στο agility.	αυστραλιανός|ποιμενικός|φυλή|σκύλων|Australian Shepherds|Aussie dogs|Australian shepherd breed
+oz:concept:bernese-mountain-dogs	Ποιμενικός Βέρνης	Μεγαλόσωμος τρίχρωμος σκύλος εργασίας από την Ελβετία.	ποιμενικός|βέρνης|φυλή|σκύλων|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
+oz:concept:french-bulldogs	Γαλλικό μπουλντόγκ	Μικρόσωμος σκύλος συντροφιάς με μεγάλα όρθια αυτιά.	γαλλικό|μπουλντόγκ|φυλή|σκύλων|French Bulldogs|Frenchies|French bulldog breed
+oz:concept:golden-retrievers	Γκόλντεν ριτρίβερ	Σκύλος με πυκνό χρυσαφί τρίχωμα που φέρνει πίσω το θήραμα.	γκόλντεν|ριτρίβερ|φυλή|σκύλων|Golden Retrievers|golden retriever breed|goldens
+oz:concept:labrador-retrievers	Λαμπραντόρ ριτρίβερ	Κοντότριχος σκύλος με γερή ουρά που φέρνει πίσω το θήραμα.	λαμπραντόρ|ριτρίβερ|φυλή|σκύλων|Labrador Retrievers|Labradors|Labrador breed|labs
+oz:concept:pembroke-welsh-corgis	Ουαλικό κόργκι Πεμπρόκ	Βραχύποδος ποιμενικός σκύλος από την Ουαλία.	ουαλικό|κόργκι|φυλή|σκύλων|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
 oz:activity:canicross	Canicross	Τρέξιμο με σκύλο σε μονοπάτια.	τρέξιμο|σκύλο|Canicross|dog running|cross country with dogs
 oz:activity:dog-agility	Agility σκύλων	Διαδρομή εμποδίων για σκύλους.	agility|σκύλων|διαδρομή|εμποδίων|Dog Agility|agility training|dog obstacle course
 oz:activity:scent-work	Ασκήσεις όσφρησης	Αναζήτηση οσμών με σκύλο.	ασκήσεις|όσφρησης|οσμών|Scent Work|nose work|dog scent training
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	Αντίστροφη καθοδήγηση	Νεότ
 oz:activity:workations	Εργασία στις διακοπές	Τηλεργασία σε τόπο διακοπών.	εργασία|διακοπές|τηλεργασία|τόπο|Workations|workcation|working holiday
 oz:concept:ghost-jobs	Αγγελίες φαντάσματα	Αγγελίες χωρίς πρόθεση πρόσληψης.	αγγελίες|φαντάσματα|πρόθεση|πρόσληψης|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	Ενημερωτικές συνεντεύξεις	Συζητήσεις για ένα επάγγελμα.	ενημερωτικές|συνεντεύξεις|συζητήσεις|επάγγελμα|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	Πρακτική επανένταξης	Επιστροφή στην εργασία.	πρακτική|επανένταξης|επιστροφή|εργασία|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	Πρακτική επανένταξης	Προγράμματα που διευκολύνουν την επιστροφή στην εργασία μετά από διακοπή της σταδιοδρομίας.	πρακτική|επανένταξης|επιστροφή|εργασία|Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	Ασύγχρονη εργασία	Συνεργασία σε διαφορετικές ώρες.	ασύγχρονη|εργασία|συνεργασία|διαφορετικές|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	Κόπωση από συσκέψεις	Υπερβολικά πολλές συναντήσεις.	κόπωση|συσκέψεις|υπερβολικά|πολλές|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	Ημέρες χωρίς συσκέψεις	Χρόνος για συγκεντρωμένη εργασία.	ημέρες|συσκέψεις|χρόνος|συγκεντρωμένη|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	Σιωπηρή απόλυση	Πίεση εργαζομένου σε παραίτηση.	σιωπηρή|απόλυση|πίεση|εργαζομένου|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	Σιωπηρή απόλυση	Όταν στερούν από έναν εργαζόμενο στήριξη και ευκαιρίες για να τον ωθήσουν σε παραίτηση.	σιωπηρή|απόλυση|πίεση|εργαζομένου|Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	Μηχανικοί AI	Ανάπτυξη ευφυών συστημάτων.	μηχανικοί|ανάπτυξη|ευφυών|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	Υπεύθυνοι προστασίας δεδομένων	Εποπτεία επεξεργασίας προσωπικών δεδομένων.	υπεύθυνοι|προστασίας|εποπτεία|επεξεργασίας|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	Σταδιοδρομία στην ασφάλεια πλατφορμών	Προστασία χρηστών στο διαδίκτυο.	σταδιοδρομία|ασφάλεια|προστασία|χρηστών|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	Ηλεκτρικά φορτηγά	Ηλεκτροκί�
 oz:concept:robotaxis	Ρομποταξί	Ταξί χωρίς οδηγό.	Ταξί χωρίς οδηγό|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	Αστική εναέρια κινητικότητα	Σύντομες αστικές πτήσεις.	αστική|εναέρια|σύντομες|αστικές|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	Μέθοδος φακέλων	Κατανομή μετρητών ανά δαπάνη.	μέθοδος|φακέλων|κατανομή|μετρητών|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	Ανοιχτή συζήτηση προϋπολογισμού	Συζήτηση για όρια δαπανών.	ανοιχτή|συζήτηση|όρια|δαπανών|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	Ανοιχτή συζήτηση προϋπολογισμού	Να λες ανοιχτά πόσα χρήματα μπορείς να διαθέσεις.	ανοιχτή|συζήτηση|όρια|δαπανών|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	Πρόκληση αποχής από αγορές	Προσωρινή παύση αγορών.	πρόκληση|αποχής|προσωρινή|παύση|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	Έλεγχος συνδρομών	Επανεξέταση τακτικών χρεώσεων.	συνδρομών|επανεξέταση|τακτικών|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	Ψηφιακή τραπεζική	Ηλεκτρονικές τραπεζικές υπηρεσίες.	τραπεζική|ηλεκτρονικές|τραπεζικές|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	Αγορές σε ζωντανή μετάδοση	Πω
 oz:concept:peer-to-peer-rentals	Μίσθωση μεταξύ ιδιωτών	Ενοικίαση προσωπικών αντικειμένων.	μίσθωση|ιδιωτών|ενοικίαση|προσωπικών|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	Επαναπώληση	Μεταπώληση μεταχειρισμένων ειδών.	Μεταπώληση μεταχειρισμένων ειδών|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	Ανακατασκευασμένες συσκευές	Ελεγμένα ηλεκτρονικά μετά από επισκευή.	ανακατασκευασμένες|συσκευές|ελεγμένα|ηλεκτρονικά|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	Μεταποίηση μεταχειρισμένων ειδών	Νέα χρήση παλιών ευρημάτων.	μεταποίηση|μεταχειρισμένων|χρήση|παλιών|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	Μεταποίηση μεταχειρισμένων ειδών	Δίνεις νέο στιλ σε ρούχα ή αντικείμενα που βρήκες από δεύτερο χέρι.	μεταποίηση|μεταχειρισμένων|χρήση|παλιών|Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	Κορεάτικη ομορφιά	Κορεάτικη περιποίηση και μακιγιάζ.	κορεάτικη|ομορφιά|περιποίηση|μακιγιάζ|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	Δώρα εμπειριών	Εκδηλώσεις και δραστηριότητες ως δώρο.	δώρα|εμπειριών|εκδηλώσεις|δραστηριότητες|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	Συνδρομητικά κουτιά	Τακτικές αποστολές προϊόντων.	συνδρομητικά|κουτιά|τακτικές|αποστολές|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	Ηλεκτρικά οχήματα	Μεταφορέ�
 oz:concept:plug-in-hybrids	Επαναφορτιζόμενα υβριδικά	Υβριδικά αυτοκίνητα με φόρτιση από πρίζα.	επαναφορτιζόμενα|υβριδικά|αυτοκίνητα|φόρτιση|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	Μικροί γάμοι	Γάμοι με λίγους καλεσμένους.	μικροί|γάμοι|λίγους|καλεσμένους|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	Ανταλλαγή ειδών θαυμαστών	Ανταλλαγή συλλεκτικών αναμνηστικών.	ειδών|συλλεκτικών|αναμνηστικών|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	Παρουσιάσεις μεταχειρισμένων αγορών	Παρουσίαση πρόσφατων ευρημάτων.	παρουσιάσεις|μεταχειρισμένων|παρουσίαση|πρόσφατων|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:activity:thrift-hauls	Παρουσιάσεις μεταχειρισμένων αγορών	Δείχνεις τι ανακάλυψες πρόσφατα στα μαγαζιά με μεταχειρισμένα.	παρουσιάσεις|μεταχειρισμένων|παρουσίαση|πρόσφατων|Thrift Hauls|thrift haul videos|secondhand hauls
 oz:concept:punch-needle-kits	Κιτ κεντήματος με διατρητική βελόνα	Κέντημα με θηλιές νήματος.	κεντήματος|διατρητική|κέντημα|θηλιές|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	Εκτυπώσεις ριζογραφίας	Πολύχρωμες εκτυπώσεις σε στρώσεις.	εκτυπώσεις|ριζογραφίας|πολύχρωμες|στρώσεις|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	Αναμνηστικά περιοδείας	Συλλεκτικά είδη από συναυλίες.	αναμνηστικά|περιοδείας|συλλεκτικά|είδη|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	Παραλλαγές βινυλίου	Δίσκοι σε διαφορετικά χρώματα και σχέδια.	παραλλαγές|βινυλίου|δίσκοι|διαφορετικά|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	Ραντεβού στα τυφλά με βιβλίο	Επιλογή τυλιγμένου βιβλίου από στοιχεία.	ραντεβού|τυφλά|επιλογή|τυλιγμένου|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	Ραντεβού στα τυφλά με βιβλίο	Διαλέγεις ένα τυλιγμένο βιβλίο μόνο από μερικά στοιχεία για το περιεχόμενό του.	ραντεβού|τυφλά|επιλογή|τυλιγμένου|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	Χρωματιστές ακμές βιβλίων	Διακόσμηση στις άκρες των σελίδων.	χρωματιστές|ακμές|διακόσμηση|άκρες|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	Γκαρνταρόμπα κάψουλα	Λίγα ρούχα που συνδυάζονται εύκολα.	γκαρνταρόμπα|κάψουλα|λίγα|ρούχα|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	GRWM	Βίντεο «Ετοιμάσου μαζί μου».	Βίντεο «Ετοιμάσου μαζί μου»|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -265,8 +265,8 @@ oz:concept:tiktok-fashion-trends	Τάσεις μόδας στο TikTok	Στιλ 
 oz:concept:bag-charms	Κρεμαστά για τσάντες	Διακοσμητικά μπρελόκ τσάντας.	κρεμαστά|τσάντες|διακοσμητικά|μπρελόκ|Bag Charms|handbag charms|purse charms
 oz:concept:sneaker-loafers	Αθλητικά μοκασίνια	Μοκασίνια με σόλα αθλητικών.	αθλητικά|μοκασίνια|σόλα|αθλητικών|Sneaker Loafers|snoafers|loafer sneakers
 oz:concept:digital-pianos	Ψηφιακά πιάνα	Ηλεκτρονικά πλήκτρα με ήχο πιάνου.	ψηφιακά|πιάνα|ηλεκτρονικά|πλήκτρα|Digital Pianos|electronic piano|digital keyboard piano
-oz:concept:alex-consani	Alex Consani	Πασαρέλα και καμπάνιες μόδας.	alex|consani|πασαρέλα|καμπάνιες|Alex Consani|Alex Consani runway|Alex Consani modeling
-oz:concept:anok-yai	Anok Yai	Πασαρέλα και καμπάνιες μόδας.	anok|πασαρέλα|καμπάνιες|Anok Yai|Anok Yai runway|Anok Yai fashion
+oz:concept:alex-consani	Alex Consani	Μοντέλο γνωστό από τις πασαρέλες και τον Τύπο μόδας.	alex|consani|πασαρέλα|καμπάνιες|Alex Consani|Alex Consani runway|Alex Consani modeling
+oz:concept:anok-yai	Anok Yai	Μοντέλο σε επιδείξεις, καμπάνιες και φωτογραφίσεις μόδας.	anok|πασαρέλα|καμπάνιες|Anok Yai|Anok Yai runway|Anok Yai fashion
 oz:activity:eclipse-chasing	Κυνήγι εκλείψεων	Ταξίδια για παρατήρηση εκλείψεων.	κυνήγι|εκλείψεων|ταξίδια|παρατήρηση|Eclipse Chasing|eclipse tourism|solar eclipse travel
 oz:activity:set-jetting	Κινηματογραφικός τουρισμός	Ταξίδια σε τόπους γυρισμάτων.	κινηματογραφικός|τουρισμός|ταξίδια|τόπους|Set-Jetting|film tourism|screen tourism|set jetting
 oz:concept:akagera-national-park	Εθνικό πάρκο Ακαγκέρα	Σαβάνα και λίμνες της Ρουάντα.	εθνικό|πάρκο|σαβάνα|λίμνες|Akagera National Park|Akagera Rwanda|Akagera safari
@@ -350,52 +350,52 @@ oz:concept:orange-wine	Πορτοκαλί κρασί	Λευκά σταφύλια
 oz:concept:specialty-coffee	Καφές specialty	Επιλεγμένοι κόκκοι και μέθοδοι παρασκευής.	καφές|specialty|επιλεγμένοι|κόκκοι|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	Ακατάλληλοι στίχοι	Αθυροστομία στη μουσική.	ακατάλληλοι|στίχοι|αθυροστομία|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	Ζωντανό looping	Διαστρωμάτωση μουσικών επαναλήψεων.	ζωντανό|looping|διαστρωμάτωση|μουσικών|Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	Ανοιχτά DJ sets	Ευκαιρία εμφάνισης για DJ.	ανοιχτά|sets|ευκαιρία|εμφάνισης|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	Ανοιχτά DJ sets	Βραδιά όπου οι DJ παίζουν με τη σειρά σύντομα σετ.	ανοιχτά|sets|ευκαιρία|εμφάνισης|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	Χορωδία μιας βραδιάς	Ομαδικό τραγούδι χωρίς μόνιμο σχήμα.	χορωδία|βραδιάς|ομαδικό|τραγούδι|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	Βραδιές βινυλίου	Ομαδική ακρόαση δίσκων.	βραδιές|βινυλίου|ομαδική|ακρόαση|Vinyl Listening Parties|record night|vinyl night|album listening party
-oz:concept:arvo-part	Arvo Pärt	Κλασικές συνθέσεις και ερμηνείες.	arvo|pärt|συνθέσεις|Arvo Pärt|Arvo Part|tintinnabuli
-oz:concept:florence-price	Florence Price	Κλασικές συνθέσεις και ερμηνείες.	florence|price|συνθέσεις|Florence Price|Florence Beatrice Price|Price symphonies
-oz:concept:philip-glass	Philip Glass	Κλασικές συνθέσεις και ερμηνείες.	philip|glass|συνθέσεις|Philip Glass|Glass operas|minimalist composer
+oz:concept:arvo-part	Arvo Pärt	Εσθονός συνθέτης με λιτές αρμονίες που θυμίζουν καμπάνες.	arvo|pärt|συνθέσεις|Arvo Pärt|Arvo Part|tintinnabuli
+oz:concept:florence-price	Florence Price	Αμερικανίδα συνθέτρια με επιρροές από τα σπιρίτσουαλ και τον χορό.	florence|price|συνθέσεις|Florence Price|Florence Beatrice Price|Price symphonies
+oz:concept:philip-glass	Philip Glass	Αμερικανός συνθέτης γνωστός για τα επαναλαμβανόμενα μοτίβα σε όπερες και ταινίες.	philip|glass|συνθέσεις|Philip Glass|Glass operas|minimalist composer
 oz:concept:hilary-hahn	Hilary Hahn	Κοντσέρτα και ηχογραφήσεις βιολιού.	hilary|hahn|κοντσέρτα|ηχογραφήσεις|Hilary Hahn|Hilary Hahn violinist|Hahn violin
 oz:concept:yo-yo-ma	Yo-Yo Ma	Συναυλίες και ηχογραφήσεις βιολοντσέλου.	yo-yo|συναυλίες|ηχογραφήσεις|Yo-Yo Ma|Yo Yo Ma|Silkroad cellist
 oz:activity:adult-ballet-classes	Μπαλέτο ενηλίκων	Μαθήματα κλασικού χορού.	μπαλέτο|μαθήματα|κλασικού|Adult Ballet Classes|beginner ballet|adult ballet|ballet for adults
 oz:concept:bachata-dancing	Μπατσάτα	Δομινικανός χορός για ζευγάρια.	Δομινικανός χορός για ζευγάρια|Bachata|bachata dancing|Dominican bachata
 oz:activity:west-coast-swing	West Coast Swing	Χορός σουίνγκ σε ζευγάρια.	west|coast|χορός|σουίνγκ|West Coast Swing|WCS dance|westie dance
-oz:concept:ariana-grande	Ariana Grande	Τραγούδια, άλμπουμ και συναυλίες.	ariana|grande|Ariana Grande|Arianators|Ariana Grande music
+oz:concept:ariana-grande	Ariana Grande	Αμερικανίδα τραγουδίστρια της ποπ με μεγάλη φωνητική έκταση.	ariana|grande|Ariana Grande|Arianators|Ariana Grande music
 oz:concept:arijit-singh	Arijit Singh	Τραγούδια του ινδικού κινηματογράφου.	arijit|singh|ινδικού|Arijit Singh|Arijit songs|Bollywood playback singer
-oz:concept:bad-bunny	Bad Bunny	Λατινοαμερικανική μουσική και συναυλίες.	bunny|λατινοαμερικανική|Bad Bunny|Benito Martínez|El Conejo Malo
-oz:concept:beyonce	Beyoncé	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|Beyoncé|Beyonce Knowles|Beyhive
-oz:concept:billie-eilish	Billie Eilish	Τραγούδια, άλμπουμ και συναυλίες.	billie|eilish|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
-oz:concept:blackpink	BLACKPINK	Νοτιοκορεατικό ποπ συγκρότημα.	Νοτιοκορεατικό ποπ συγκρότημα|BLACKPINK|Blink fandom|Black Pink K-pop
-oz:concept:bruno-mars	Bruno Mars	Τραγούδια, άλμπουμ και συναυλίες.	bruno|mars|Bruno Mars|Peter Hernandez|Hooligans fandom
-oz:concept:bts	BTS	Νοτιοκορεατικό ποπ συγκρότημα.	Νοτιοκορεατικό ποπ συγκρότημα|BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	Burna Boy	Νιγηριανή μουσική και afrobeats.	burna|νιγηριανή|Burna Boy|Damini Ogulu|African Giant
-oz:concept:chappell-roan	Chappell Roan	Τραγούδια, άλμπουμ και συναυλίες.	chappell|roan|Chappell Roan|Kayleigh Amstutz|Midwest Princess
-oz:concept:charli-xcx	Charli XCX	Τραγούδια, άλμπουμ και συναυλίες.	charli|Charli XCX|Charli Aitchison|Brat pop
-oz:concept:coldplay	Coldplay	Ροκ συγκρότημα, δίσκοι και εμφανίσεις.	συγκρότημα|δίσκοι|Coldplay|Chris Martin band|Coldplay music
-oz:concept:djo	Djo	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|Djo|Joe Keery music|Djo band
-oz:concept:drake	Drake	Ραπ, άλμπουμ και συναυλίες.	Ραπ, άλμπουμ και συναυλίες|Drake|Aubrey Graham|Drizzy
-oz:concept:dua-lipa	Dua Lipa	Τραγούδια, άλμπουμ και συναυλίες.	lipa|Dua Lipa|Dua Lipa music|Future Nostalgia artist
-oz:concept:ella-langley	Ella Langley	Τραγούδια, άλμπουμ και συναυλίες.	ella|langley|Ella Langley|Ella Langley country|Ella Langley music
+oz:concept:bad-bunny	Bad Bunny	Πορτορικανός καλλιτέχνης που συνδυάζει ρεγκετόν και λάτιν τραπ.	bunny|λατινοαμερικανική|Bad Bunny|Benito Martínez|El Conejo Malo
+oz:concept:beyonce	Beyoncé	Αμερικανίδα τραγουδίστρια με ρεπερτόριο από R&B και ποπ μέχρι κάντρι.	Beyoncé|Beyonce Knowles|Beyhive
+oz:concept:billie-eilish	Billie Eilish	Αμερικανίδα τραγουδοποιός με χαρακτηριστική ψιθυριστή ερμηνεία.	billie|eilish|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
+oz:concept:blackpink	BLACKPINK	Νοτιοκορεατικό γυναικείο συγκρότημα που συνδυάζει χορευτική ποπ και χιπ χοπ.	BLACKPINK|Blink fandom|Black Pink K-pop
+oz:concept:bruno-mars	Bruno Mars	Αμερικανός τραγουδιστής που συνδυάζει φανκ, σόουλ και ποπ στη σκηνή.	bruno|mars|Bruno Mars|Peter Hernandez|Hooligans fandom
+oz:concept:bts	BTS	Νοτιοκορεατικό συγκρότημα που συνδυάζει ποπ, ραπ και συγχρονισμένες χορογραφίες.	BTS|Bangtan Sonyeondan|BTS Army
+oz:concept:burna-boy	Burna Boy	Νιγηριανός μουσικός που παντρεύει afrobeats, dancehall και αφροπόπ.	burna|νιγηριανή|Burna Boy|Damini Ogulu|African Giant
+oz:concept:chappell-roan	Chappell Roan	Αμερικανίδα τραγουδίστρια της ποπ με κουίρ ιστορίες και θεατρικά κοστούμια.	chappell|roan|Chappell Roan|Kayleigh Amstutz|Midwest Princess
+oz:concept:charli-xcx	Charli XCX	Βρετανίδα τραγουδίστρια και παραγωγός πειραματικής χορευτικής ποπ.	charli|Charli XCX|Charli Aitchison|Brat pop
+oz:concept:coldplay	Coldplay	Βρετανικό συγκρότημα με μελωδικό ροκ και μεγάλες συναυλίες σε στάδια.	συγκρότημα|δίσκοι|Coldplay|Chris Martin band|Coldplay music
+oz:concept:djo	Djo	Σόλο πρότζεκτ του Τζο Κίρι με ψυχεδελικό synth-pop ήχο.	Djo|Joe Keery music|Djo band
+oz:concept:drake	Drake	Ράπερ και τραγουδιστής από το Τορόντο με μελωδικό χιπ χοπ ήχο.	Drake|Aubrey Graham|Drizzy
+oz:concept:dua-lipa	Dua Lipa	Βρετανοαλβανή τραγουδίστρια με επιρροές από την ντίσκο στη χορευτική ποπ.	lipa|Dua Lipa|Dua Lipa music|Future Nostalgia artist
+oz:concept:ella-langley	Ella Langley	Τραγουδοποιός της κάντρι από την Αλαμπάμα με επιρροές από το ροκ του Νότου.	ella|langley|Ella Langley|Ella Langley country|Ella Langley music
 oz:concept:fred-again	Fred again..	Ηλεκτρονική μουσική και ζωντανά σετ.	fred|again|ηλεκτρονική|Fred again..|Fred Gibson|Fred Again music
-oz:concept:karol-g	Karol G	Λατινοαμερικανική μουσική και συναυλίες.	karol|λατινοαμερικανική|Karol G|Carolina Giraldo|La Bichota
-oz:concept:katseye	KATSEYE	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|KATSEYE|EYEKONS|Katseye group
-oz:concept:kendrick-lamar	Kendrick Lamar	Ραπ, άλμπουμ και συναυλίες.	kendrick|lamar|συναυλίες|Kendrick Lamar|K-Dot|Kendrick Duckworth
-oz:concept:laufey	Laufey	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|Laufey|Laufey Lín Jónsdóttir|Laufey jazz
-oz:concept:linkin-park	Linkin Park	Ροκ συγκρότημα, δίσκοι και εμφανίσεις.	linkin|park|συγκρότημα|δίσκοι|Linkin Park|LP band|Linkin Park music
-oz:concept:olivia-rodrigo	Olivia Rodrigo	Τραγούδια, άλμπουμ και συναυλίες.	olivia|rodrigo|Olivia Rodrigo|Livies|Olivia Rodrigo music
-oz:concept:peso-pluma	Peso Pluma	Λατινοαμερικανική μουσική και συναυλίες.	peso|pluma|λατινοαμερικανική|Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	Rema	Νιγηριανή μουσική και afrobeats.	Νιγηριανή μουσική και afrobeats|Rema|Divine Ikubor|Rema music
-oz:concept:rosalia	Rosalía	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|Rosalía|Rosalia Vila|Rosalia music
-oz:concept:sabrina-carpenter	Sabrina Carpenter	Τραγούδια, άλμπουμ και συναυλίες.	sabrina|carpenter|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
-oz:concept:sleep-token	Sleep Token	Ροκ συγκρότημα, δίσκοι και εμφανίσεις.	sleep|token|συγκρότημα|δίσκοι|Sleep Token|Vessel band|Sleep Token music
-oz:concept:sza	SZA	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|SZA|Solána Rowe|SZA music
+oz:concept:karol-g	Karol G	Κολομβιανή τραγουδίστρια γνωστή για τα τραγούδια της σε ρυθμούς ρεγκετόν και λάτιν ποπ.	karol|λατινοαμερικανική|Karol G|Carolina Giraldo|La Bichota
+oz:concept:katseye	KATSEYE	Ποπ συγκρότημα που προέκυψε από διεθνείς ακροάσεις.	KATSEYE|EYEKONS|Katseye group
+oz:concept:kendrick-lamar	Kendrick Lamar	Ράπερ από το Κόμπτον με αφηγηματικούς στίχους και κοινωνική κριτική.	kendrick|lamar|συναυλίες|Kendrick Lamar|K-Dot|Kendrick Duckworth
+oz:concept:laufey	Laufey	Ισλανδή τραγουδοποιός που συνδυάζει τζαζ, κλασικά έγχορδα και ποπ.	Laufey|Laufey Lín Jónsdóttir|Laufey jazz
+oz:concept:linkin-park	Linkin Park	Αμερικανικό ροκ συγκρότημα με ραπ, ηλεκτρονικά στοιχεία και βαριές κιθάρες.	linkin|park|συγκρότημα|δίσκοι|Linkin Park|LP band|Linkin Park music
+oz:concept:olivia-rodrigo	Olivia Rodrigo	Αμερικανίδα τραγουδοποιός που κινείται από τις ποπ μπαλάντες στο πανκ ροκ.	olivia|rodrigo|Olivia Rodrigo|Livies|Olivia Rodrigo music
+oz:concept:peso-pluma	Peso Pluma	Μεξικανός τραγουδιστής που έκανε γνωστά τα corridos tumbados.	peso|pluma|λατινοαμερικανική|Peso Pluma|Hassan Kabande|La Doble P
+oz:concept:rema	Rema	Νιγηριανός καλλιτέχνης που συνδυάζει afrobeats, ποπ και ηλεκτρονική μουσική.	Rema|Divine Ikubor|Rema music
+oz:concept:rosalia	Rosalía	Ισπανίδα τραγουδίστρια που παντρεύει το φλαμένκο με την πειραματική ποπ.	Rosalía|Rosalia Vila|Rosalia music
+oz:concept:sabrina-carpenter	Sabrina Carpenter	Αμερικανίδα τραγουδίστρια της ποπ με παιχνιδιάρικους στίχους και θεατρικές εμφανίσεις.	sabrina|carpenter|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
+oz:concept:sleep-token	Sleep Token	Βρετανικό συγκρότημα με μάσκες, βαριά ριφ και ατμοσφαιρική ποπ.	sleep|token|συγκρότημα|δίσκοι|Sleep Token|Vessel band|Sleep Token music
+oz:concept:sza	SZA	Αμερικανίδα τραγουδοποιός της R&B με άμεσους, εξομολογητικούς στίχους.	SZA|Solána Rowe|SZA music
 oz:concept:tame-impala	Tame Impala	Ψυχεδελικό μουσικό πρότζεκτ.	tame|impala|ψυχεδελικό|μουσικό|Tame Impala|Kevin Parker|Tame Impala music
-oz:concept:taylor-swift	Taylor Swift	Τραγούδια, άλμπουμ και συναυλίες.	taylor|swift|Taylor Swift|Swifties|Taylor Alison Swift
-oz:concept:the-weeknd	The Weeknd	Τραγούδια, άλμπουμ και συναυλίες.	weeknd|The Weeknd|Abel Tesfaye|XO fandom
-oz:concept:tyla	Tyla	Τραγούδια, άλμπουμ και συναυλίες.	Τραγούδια, άλμπουμ και συναυλίες|Tyla|Tyla Seethal|Tygers fandom
+oz:concept:taylor-swift	Taylor Swift	Αμερικανίδα τραγουδοποιός με επιρροές από κάντρι, ποπ και φολκ.	taylor|swift|Taylor Swift|Swifties|Taylor Alison Swift
+oz:concept:the-weeknd	The Weeknd	Καναδός τραγουδιστής που συνδυάζει ατμοσφαιρική R&B και ηλεκτροπόπ.	weeknd|The Weeknd|Abel Tesfaye|XO fandom
+oz:concept:tyla	Tyla	Νοτιοαφρικανή τραγουδίστρια που φέρνει τους ρυθμούς του amapiano στην ποπ.	Tyla|Tyla Seethal|Tygers fandom
 oz:concept:yoasobi	YOASOBI	Ιαπωνικό ποπ ντουέτο.	Ιαπωνικό ποπ ντουέτο|YOASOBI|Ayase and Ikura|Yoasobi duo
-oz:concept:barbara-strozzi	Barbara Strozzi	Κλασικές συνθέσεις και ερμηνείες.	barbara|strozzi|συνθέσεις|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
+oz:concept:barbara-strozzi	Barbara Strozzi	Βενετσιάνα τραγουδίστρια και συνθέτρια κοσμικής φωνητικής μουσικής.	barbara|strozzi|συνθέσεις|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
 oz:concept:the-beatles-anthology	The Beatles Anthology	Η ιστορία των Beatles.	beatles|anthology|ιστορία|The Beatles Anthology|Beatles documentary|Beatles Anthology series
 oz:activity:aerial-silks	Εναέρια πανιά	Ακροβατικά σε ύφασμα.	εναέρια|πανιά|ακροβατικά|ύφασμα|Aerial Silks|aerial fabric|tissu acrobatics
 oz:activity:cyr-wheel	Τροχός Cyr	Ακροβατικά μέσα σε στεφάνι.	τροχός|ακροβατικά|στεφάνι|Cyr Wheel|roue Cyr|single wheel acrobatics
@@ -404,7 +404,7 @@ oz:concept:contemporary-classical-music	Σύγχρονη κλασική μουσ
 oz:concept:film-concerts	Κινηματογραφικές συναυλίες	Προβολές με ορχήστρα.	κινηματογραφικές|συναυλίες|προβολές|ορχήστρα|Film Concerts|live to picture|movies with live orchestra
 oz:activity:orchestral-sight-reading	Ορχηστρική εκτέλεση πρίμα βίστα	Εκτέλεση άγνωστης παρτιτούρας.	ορχηστρική|εκτέλεση|άγνωστης|παρτιτούρας|Orchestral Sight-Reading|orchestra reading session|symphonic read through
 oz:concept:video-game-concerts	Συναυλίες μουσικής βιντεοπαιχνιδιών	Ζωντανή εκτέλεση μουσικής παιχνιδιών.	συναυλίες|μουσικής|ζωντανή|εκτέλεση|Video Game Concerts|game music concerts|symphonic game soundtracks
-oz:concept:joseph-bologne	Joseph Bologne	Κλασικές συνθέσεις και ερμηνείες.	joseph|bologne|συνθέσεις|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
+oz:concept:joseph-bologne	Joseph Bologne	Γάλλος βιολονίστας και συνθέτης της κλασικής περιόδου από τη Γουαδελούπη.	joseph|bologne|συνθέσεις|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
 oz:activity:join-a-random-play-dance	K-Pop Random Play Dance	Χορός με τυχαία τραγούδια K-pop.	k-pop|random|χορός|τυχαία|K-Pop Random Play Dance|Kpop RPD|random dance challenge
 oz:activity:shuffle-dance	Shuffle	Χορός με γλιστρητά βήματα.	Χορός με γλιστρητά βήματα|Shuffle Dance|Melbourne shuffle|shuffling dance
 oz:activity:tiktok-dance-challenges	Χορευτικές προκλήσεις TikTok	Αναπαραγωγή δημοφιλούς χορογραφίας.	χορευτικές|προκλήσεις|αναπαραγωγή|δημοφιλούς|TikTok Dance Challenges|viral choreography|TikTok dances|dance trends
@@ -427,26 +427,26 @@ oz:concept:reggaeton	Ρεγκετόν	Λατινοαμερικανική χορ�
 oz:activity:contact-improvisation	Αυτοσχεδιασμός επαφής	Χορός με μεταφορά βάρους.	αυτοσχεδιασμός|επαφής|χορός|μεταφορά|Contact Improvisation|contact improv|partner improvisation
 oz:concept:drag-performance	Παραστάσεις drag	Σκηνικό παιχνίδι με την έκφραση φύλου.	παραστάσεις|drag|σκηνικό|Drag Performance|drag shows|drag artistry
 oz:activity:spoken-word	Spoken Word	Σκηνική απαγγελία κειμένων και ποιημάτων.	spoken|word|σκηνική|απαγγελία|Spoken Word|performance poetry|spoken poetry
-oz:concept:lang-lang	Lang Lang	Συναυλίες και ηχογραφήσεις πιάνου.	lang|συναυλίες|ηχογραφήσεις|Lang Lang|Lang Lang piano|Lang Lang pianist
-oz:concept:yuja-wang	Yuja Wang	Συναυλίες και ηχογραφήσεις πιάνου.	yuja|wang|συναυλίες|ηχογραφήσεις|Yuja Wang|Wang Yuja|Yuja Wang piano
+oz:concept:lang-lang	Lang Lang	Κινέζος πιανίστας που προωθεί τη μουσική εκπαίδευση.	lang|συναυλίες|ηχογραφήσεις|Lang Lang|Lang Lang piano|Lang Lang pianist
+oz:concept:yuja-wang	Yuja Wang	Κινέζα πιανίστρια γνωστή για τα δεξιοτεχνικά ρεσιτάλ της.	yuja|wang|συναυλίες|ηχογραφήσεις|Yuja Wang|Wang Yuja|Yuja Wang piano
 oz:concept:hyperpop	Υπερπόπ	Πειραματική ηλεκτρονική ποπ.	Πειραματική ηλεκτρονική ποπ|Hyperpop|glitch pop|experimental internet pop
 oz:concept:synthpop	Συνθεσάιζερ ποπ	Ποπ με ηλεκτρονικά πλήκτρα.	συνθεσάιζερ|ηλεκτρονικά|πλήκτρα|Synthpop|synth pop|synthesizer pop
 oz:concept:internet-radio	Διαδικτυακό ραδιόφωνο	Ραδιοφωνικές εκπομπές μέσω διαδικτύου.	διαδικτυακό|ραδιόφωνο|ραδιοφωνικές|εκπομπές|Internet Radio|web radio|online radio stations
 oz:activity:podcasting	Podcasting	Παραγωγή ηχητικών εκπομπών.	Παραγωγή ηχητικών εκπομπών|Podcasting|podcast recording|podcast production
 oz:concept:metalcore	Metalcore	Συνδυασμός μέταλ και χαρντκόρ πανκ.	συνδυασμός|μέταλ|Metalcore|metallic hardcore|modern metalcore
 oz:concept:shoegaze	Shoegaze	Ροκ με επάλληλα στρώματα κιθάρας.	επάλληλα|στρώματα|Shoegaze|shoegazing|dreamy guitar rock
-oz:concept:antonin-dvorak	Antonín Dvořák	Κλασικές συνθέσεις και ερμηνείες.	antonín|dvořák|συνθέσεις|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
-oz:concept:clara-schumann	Clara Schumann	Κλασικές συνθέσεις και ερμηνείες.	clara|schumann|συνθέσεις|Clara Schumann|Clara Wieck|Schumann pianist
-oz:concept:fanny-hensel	Fanny Hensel	Κλασικές συνθέσεις και ερμηνείες.	fanny|hensel|συνθέσεις|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
-oz:concept:hadestown	Hadestown	Μιούζικαλ, τραγούδια και παραστάσεις.	Μιούζικαλ, τραγούδια και παραστάσεις|Hadestown|Hadestown musical|Orpheus musical
-oz:concept:hamilton	Hamilton	Μιούζικαλ, τραγούδια και παραστάσεις.	Μιούζικαλ, τραγούδια και παραστάσεις|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
-oz:concept:schmigadoon	Schmigadoon!	Θεατρική μουσική κωμωδία.	Θεατρική μουσική κωμωδία|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
-oz:concept:six-the-musical	Six the Musical	Μιούζικαλ, τραγούδια και παραστάσεις.	musical|μιούζικαλ|Six the Musical|SIX musical|Tudor queens musical
-oz:concept:wicked	Wicked	Μιούζικαλ, τραγούδια και παραστάσεις.	Μιούζικαλ, τραγούδια και παραστάσεις|Wicked|Wicked musical|Oz musical
-oz:concept:lise-davidsen	Lise Davidsen	Ρόλοι όπερας και συναυλίες.	lise|davidsen|όπερας|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
-oz:concept:pretty-yende	Pretty Yende	Ρόλοι όπερας και συναυλίες.	pretty|yende|όπερας|Pretty Yende|Yende soprano|Pretty Yende opera
+oz:concept:antonin-dvorak	Antonín Dvořák	Τσέχος συνθέτης που εμπνεύστηκε από τη λαϊκή μουσική στα ορχηστρικά του έργα.	antonín|dvořák|συνθέσεις|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
+oz:concept:clara-schumann	Clara Schumann	Γερμανίδα πιανίστρια και συνθέτρια της ρομαντικής περιόδου.	clara|schumann|συνθέσεις|Clara Schumann|Clara Wieck|Schumann pianist
+oz:concept:fanny-hensel	Fanny Hensel	Συνθέτρια του ρομαντισμού με τραγούδια, πιανιστικά έργα και μουσική δωματίου.	fanny|hensel|συνθέσεις|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
+oz:concept:hadestown	Hadestown	Ο μύθος του Ορφέα και της Ευρυδίκης σε μιούζικαλ με φολκ και τζαζ.	Hadestown|Hadestown musical|Orpheus musical
+oz:concept:hamilton	Hamilton	Η ζωή του Αλεξάντερ Χάμιλτον με ραπ και τραγούδια.	Hamilton|Hamilton musical|Lin-Manuel Miranda musical
+oz:concept:schmigadoon	Schmigadoon!	Κωμωδία για μια πόλη όπου όλοι ζουν σαν σε μιούζικαλ.	Θεατρική μουσική κωμωδία|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
+oz:concept:six-the-musical	Six the Musical	Ποπ μιούζικαλ για τις έξι συζύγους του Ερρίκου Η΄.	musical|μιούζικαλ|Six the Musical|SIX musical|Tudor queens musical
+oz:concept:wicked	Wicked	Μιούζικαλ για τη φιλία δύο μαγισσών στη χώρα του Οζ.	Wicked|Wicked musical|Oz musical
+oz:concept:lise-davidsen	Lise Davidsen	Νορβηγίδα υψίφωνος γνωστή για τις ερμηνείες της σε Βάγκνερ και Στράους.	lise|davidsen|όπερας|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
+oz:concept:pretty-yende	Pretty Yende	Νοτιοαφρικανή υψίφωνος με ειδίκευση στο μπελ κάντο.	pretty|yende|όπερας|Pretty Yende|Yende soprano|Pretty Yende opera
 oz:concept:community-radio	Κοινοτικό ραδιόφωνο	Τοπικοί εθελοντικοί σταθμοί.	κοινοτικό|ραδιόφωνο|τοπικοί|εθελοντικοί|Community Radio|local independent radio|community broadcasting
-oz:concept:jonas-kaufmann	Jonas Kaufmann	Ρόλοι όπερας και συναυλίες.	jonas|kaufmann|όπερας|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
+oz:concept:jonas-kaufmann	Jonas Kaufmann	Γερμανός τενόρος με ιταλικό, γαλλικό και γερμανικό ρεπερτόριο.	jonas|kaufmann|όπερας|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
 oz:activity:improv-comedy	Κωμικός αυτοσχεδιασμός	Αστείες σκηνές χωρίς σενάριο.	κωμικός|αυτοσχεδιασμός|αστείες|σκηνές|Improv Comedy|improvisational comedy|improv jam
 oz:concept:playback-theatre	Θέατρο playback	Δραματοποίηση ιστοριών θεατών.	θέατρο|playback|δραματοποίηση|ιστοριών|Playback Theatre|playback theater|personal story improvisation
 oz:activity:table-reads	Πρόβες ανάγνωσης	Ανάγνωση σεναρίου ανά ρόλο.	πρόβες|ανάγνωσης|ανάγνωση|σεναρίου|Table Reads|script reading|cold reading
@@ -467,16 +467,16 @@ oz:concept:silent-reading-club	Βραδιές σιωπηλής ανάγνωση�
 oz:concept:tiktok-trends	Τάσεις TikTok	Δημοφιλείς ήχοι και μοτίβα.	τάσεις|tiktok|δημοφιλείς|ήχοι|TikTok Trends|viral TikTok formats|TikTok challenges
 oz:concept:video-essays	Βιντεοδοκίμια	Ανάλυση με αφήγηση και εικόνα.	ανάλυση|αφήγηση|Video Essays|long form video commentary|YouTube essays
 oz:concept:shared-screen-viewing	Ομαδικές προβολές	Ταυτόχρονη παρακολούθηση και σχολιασμός.	ομαδικές|προβολές|ταυτόχρονη|παρακολούθηση|Watch Parties|group streaming|watchalong
-oz:concept:anne-hathaway	Anne Hathaway	Ταινίες, ρόλοι και υποκριτική.	anne|hathaway|Anne Hathaway|Anne Hathaway films|Hathaway actress
-oz:concept:florence-pugh	Florence Pugh	Ταινίες, ρόλοι και υποκριτική.	florence|pugh|Florence Pugh|Florence Pugh films|Pugh actress
-oz:concept:jenna-ortega	Jenna Ortega	Ταινίες, ρόλοι και υποκριτική.	jenna|ortega|Jenna Ortega|Ortega actress|Wednesday actress
-oz:concept:michael-b-jordan	Michael B. Jordan	Ταινίες, ρόλοι και υποκριτική.	michael|jordan|Michael B. Jordan|Michael Bakari Jordan|Creed actor
-oz:concept:michelle-yeoh	Michelle Yeoh	Ταινίες, ρόλοι και υποκριτική.	michelle|yeoh|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
-oz:concept:pedro-pascal	Pedro Pascal	Ταινίες, ρόλοι και υποκριτική.	pedro|pascal|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
-oz:concept:shah-rukh-khan	Shah Rukh Khan	Ταινίες, ρόλοι και υποκριτική.	shah|rukh|Shah Rukh Khan|SRK|Shahrukh Khan
-oz:concept:timothee-chalamet	Timothée Chalamet	Ταινίες, ρόλοι και υποκριτική.	timothée|chalamet|Timothée Chalamet|Timothee Chalamet|Chalamet films
-oz:concept:tom-holland	Tom Holland	Ταινίες, ρόλοι και υποκριτική.	holland|Tom Holland|Tom Holland actor|Spider-Man actor
-oz:concept:zendaya	Zendaya	Ταινίες, ρόλοι και υποκριτική.	Ταινίες, ρόλοι και υποκριτική|Zendaya|Zendaya Coleman|Zendaya movies
+oz:concept:anne-hathaway	Anne Hathaway	Αμερικανίδα ηθοποιός από την ταινία «Ο διάβολος φοράει Prada».	anne|hathaway|Anne Hathaway|Anne Hathaway films|Hathaway actress
+oz:concept:florence-pugh	Florence Pugh	Βρετανίδα ηθοποιός γνωστή από το Midsommar και τις Μικρές Κυρίες.	florence|pugh|Florence Pugh|Florence Pugh films|Pugh actress
+oz:concept:jenna-ortega	Jenna Ortega	Πρωταγωνίστρια της σειράς Wednesday και σύγχρονων ταινιών τρόμου.	jenna|ortega|Jenna Ortega|Ortega actress|Wednesday actress
+oz:concept:michael-b-jordan	Michael B. Jordan	Αμερικανός ηθοποιός και σκηνοθέτης γνωστός από το Creed και τους Αμαρτωλούς.	michael|jordan|Michael B. Jordan|Michael Bakari Jordan|Creed actor
+oz:concept:michelle-yeoh	Michelle Yeoh	Μαλαισιανή ηθοποιός σε δράματα και ταινίες πολεμικών τεχνών.	michelle|yeoh|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
+oz:concept:pedro-pascal	Pedro Pascal	Ηθοποιός με καταγωγή από τη Χιλή, γνωστός από τις σειρές The Last of Us και The Mandalorian.	pedro|pascal|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
+oz:concept:shah-rukh-khan	Shah Rukh Khan	Σταρ του Μπόλιγουντ σε αισθηματικά δράματα και ταινίες δράσης.	shah|rukh|Shah Rukh Khan|SRK|Shahrukh Khan
+oz:concept:timothee-chalamet	Timothée Chalamet	Ηθοποιός γνωστός από το Dune και το A Complete Unknown.	timothée|chalamet|Timothée Chalamet|Timothee Chalamet|Chalamet films
+oz:concept:tom-holland	Tom Holland	Βρετανός ηθοποιός γνωστός για τον ρόλο του Spider-Man.	holland|Tom Holland|Tom Holland actor|Spider-Man actor
+oz:concept:zendaya	Zendaya	Αμερικανίδα ηθοποιός από τη σειρά Euphoria και τις ταινίες Dune.	Zendaya|Zendaya Coleman|Zendaya movies
 oz:concept:euripides	Ευριπίδης	Αρχαίος Έλληνας τραγικός.	Αρχαίος Έλληνας τραγικός|Euripides|Greek tragedy|Medea playwright
 oz:activity:odyssey-read-alongs	Ομαδική ανάγνωση της Οδύσσειας	Σύγκριση μεταφράσεων Ομήρου.	ομαδική|ανάγνωση|σύγκριση|μεταφράσεων|Odyssey Read-Alongs|Homer reading group|The Odyssey readalong
 oz:concept:analog-horror	Αναλογικός τρόμος	Τρόμος με αισθητική παλιών εγγραφών.	αναλογικός|τρόμος|αισθητική|παλιών|Analog Horror|analogue horror|VHS horror
@@ -484,23 +484,23 @@ oz:concept:dreamcore	Dreamcore	Αισθητική μισοξεχασμένων �
 oz:concept:found-footage	Ευρεθέν υλικό	Μυθοπλασία σαν χαμένη καταγραφή.	ευρεθέν|υλικό|μυθοπλασία|χαμένη|Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	Μεταιχμιακοί χώροι	Έρημοι μεταβατικοί χώροι.	μεταιχμιακοί|χώροι|έρημοι|μεταβατικοί|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	Αργή εξέλιξη πλοκής	Σταδιακή κλιμάκωση έντασης.	αργή|εξέλιξη|σταδιακή|κλιμάκωση|Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	Αναξιόπιστος αφηγητής	Αμφιβολίες για την αλήθεια της αφήγησης.	αναξιόπιστος|αφηγητής|αμφιβολίες|αλήθεια|Unreliable Narrators|unreliable narration|deceptive storyteller
-oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Μυθιστορήματα και διηγήματα τρόμου.	silvia|moreno-garcia|μυθιστορήματα|διηγήματα|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
-oz:concept:stephen-graham-jones	Stephen Graham Jones	Μυθιστορήματα και διηγήματα τρόμου.	stephen|graham|μυθιστορήματα|διηγήματα|Stephen Graham Jones|SGJ author|The Only Good Indians author
-oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Βιβλία και λογοτεχνικό έργο.	chimamanda|ngozi|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
-oz:concept:elena-ferrante	Elena Ferrante	Βιβλία και λογοτεχνικό έργο.	elena|ferrante|Elena Ferrante|Neapolitan novels|My Brilliant Friend author
-oz:concept:emily-henry	Emily Henry	Βιβλία και λογοτεχνικό έργο.	emily|henry|Emily Henry|Emily Henry books|Beach Read author
-oz:concept:han-kang	Han Kang	Βιβλία και λογοτεχνικό έργο.	kang|Han Kang|The Vegetarian author|Korean Nobel novelist
-oz:concept:haruki-murakami	Haruki Murakami	Βιβλία και λογοτεχνικό έργο.	haruki|murakami|Haruki Murakami|Murakami fiction|Norwegian Wood author
-oz:concept:ocean-vuong	Ocean Vuong	Βιβλία και λογοτεχνικό έργο.	ocean|vuong|Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
-oz:concept:percival-everett	Percival Everett	Βιβλία και λογοτεχνικό έργο.	percival|everett|Percival Everett|James author|Erasure author
-oz:concept:rachel-reid	Rachel Reid	Βιβλία και λογοτεχνικό έργο.	rachel|reid|Rachel Reid|Game Changers author|Heated Rivalry author
-oz:concept:sally-rooney	Sally Rooney	Βιβλία και λογοτεχνικό έργο.	sally|rooney|Sally Rooney|Normal People author|Intermezzo author
-oz:concept:freida-mcfadden	Freida McFadden	Αστυνομικά μυθιστορήματα και θρίλερ.	freida|mcfadden|αστυνομικά|μυθιστορήματα|Freida McFadden|The Housemaid author|McFadden thrillers
-oz:concept:richard-osman	Richard Osman	Αστυνομικά μυθιστορήματα και θρίλερ.	richard|osman|αστυνομικά|μυθιστορήματα|Richard Osman|Thursday Murder Club author|Osman mysteries
-oz:concept:brandon-sanderson	Brandon Sanderson	Φανταστικοί κόσμοι και μυθιστορήματα.	brandon|sanderson|φανταστικοί|κόσμοι|Brandon Sanderson|Cosmere author|Mistborn author
-oz:concept:n-k-jemisin	N. K. Jemisin	Φανταστικοί κόσμοι και μυθιστορήματα.	jemisin|φανταστικοί|κόσμοι|N. K. Jemisin|NK Jemisin|Broken Earth author
-oz:concept:rebecca-yarros	Rebecca Yarros	Φανταστικοί κόσμοι και μυθιστορήματα.	rebecca|yarros|φανταστικοί|κόσμοι|Rebecca Yarros|Fourth Wing author|Empyrean author
+oz:concept:unreliable-narrators	Αναξιόπιστος αφηγητής	Αφηγητής που σε κάνει να αμφιβάλλεις για το τι πραγματικά συνέβη.	αναξιόπιστος|αφηγητής|αμφιβολίες|αλήθεια|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Μεξικανοκαναδή συγγραφέας γοτθικού τρόμου και φανταστικής λογοτεχνίας.	silvia|moreno-garcia|μυθιστορήματα|διηγήματα|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
+oz:concept:stephen-graham-jones	Stephen Graham Jones	Συγγραφέας τρόμου και σλάσερ από τη φυλή Μπλάκφιτ.	stephen|graham|μυθιστορήματα|διηγήματα|Stephen Graham Jones|SGJ author|The Only Good Indians author
+oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Νιγηριανή συγγραφέας που εξερευνά την ταυτότητα, τη μετανάστευση και το φύλο.	chimamanda|ngozi|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
+oz:concept:elena-ferrante	Elena Ferrante	Ιταλίδα μυθιστοριογράφος που γράφει για τη φιλία, τη φιλοδοξία και την οικογένεια.	elena|ferrante|Elena Ferrante|Neapolitan novels|My Brilliant Friend author
+oz:concept:emily-henry	Emily Henry	Αμερικανίδα συγγραφέας σύγχρονων αισθηματικών μυθιστορημάτων.	emily|henry|Emily Henry|Emily Henry books|Beach Read author
+oz:concept:han-kang	Han Kang	Νοτιοκορεάτισσα συγγραφέας που εξερευνά τη βία, τη μνήμη και το σώμα.	kang|Han Kang|The Vegetarian author|Korean Nobel novelist
+oz:concept:haruki-murakami	Haruki Murakami	Ιάπωνας συγγραφέας που μπλέκει την καθημερινότητα με το σουρεαλιστικό στοιχείο.	haruki|murakami|Haruki Murakami|Murakami fiction|Norwegian Wood author
+oz:concept:ocean-vuong	Ocean Vuong	Αμερικανός ποιητής και μυθιστοριογράφος βιετναμέζικης καταγωγής με θέμα την οικογένεια και την απώλεια.	ocean|vuong|Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
+oz:concept:percival-everett	Percival Everett	Αμερικανός συγγραφέας που ξαναδιαβάζει τους κλασικούς με σατιρική ματιά.	percival|everett|Percival Everett|James author|Erasure author
+oz:concept:rachel-reid	Rachel Reid	Καναδή συγγραφέας κουίρ αισθηματικών μυθιστορημάτων με φόντο το χόκεϊ επί πάγου.	rachel|reid|Rachel Reid|Game Changers author|Heated Rivalry author
+oz:concept:sally-rooney	Sally Rooney	Ιρλανδή συγγραφέας που εξερευνά τη φιλία, τις ταξικές διαφορές και την οικειότητα.	sally|rooney|Sally Rooney|Normal People author|Intermezzo author
+oz:concept:freida-mcfadden	Freida McFadden	Συγγραφέας ψυχολογικών θρίλερ με μυστικά και ανατροπές.	freida|mcfadden|αστυνομικά|μυθιστορήματα|Freida McFadden|The Housemaid author|McFadden thrillers
+oz:concept:richard-osman	Richard Osman	Βρετανός συγγραφέας αστυνομικών μυθιστορημάτων με ερασιτέχνες ντετέκτιβ.	richard|osman|αστυνομικά|μυθιστορήματα|Richard Osman|Thursday Murder Club author|Osman mysteries
+oz:concept:brandon-sanderson	Brandon Sanderson	Συγγραφέας φαντασίας με κόσμους που συνδέονται και σύνθετα συστήματα μαγείας.	brandon|sanderson|φανταστικοί|κόσμοι|Brandon Sanderson|Cosmere author|Mistborn author
+oz:concept:n-k-jemisin	N. K. Jemisin	Συγγραφέας φανταστικής λογοτεχνίας με θέματα την εξουσία, την ταυτότητα και τις οικολογικές ανατροπές.	jemisin|φανταστικοί|κόσμοι|N. K. Jemisin|NK Jemisin|Broken Earth author
+oz:concept:rebecca-yarros	Rebecca Yarros	Αμερικανίδα συγγραφέας ρομαντικής φαντασίας με καβαλάρηδες δράκων.	rebecca|yarros|φανταστικοί|κόσμοι|Rebecca Yarros|Fourth Wing author|Empyrean author
 oz:concept:manga-readers	Μάνγκα	Ιαπωνικά κόμικς.	Ιαπωνικά κόμικς|Manga|Japanese comics|manga series
 oz:concept:manhwa	Μάνχουα	Κορεάτικα κόμικς.	Κορεάτικα κόμικς|Manhwa|Korean comics|manhwa series
 oz:activity:fanfic-exchanges	Ανταλλαγή fanfiction	Ιστορίες θαυμαστών ως δώρα.	fanfiction|ιστορίες|θαυμαστών|Fanfic Exchanges|fic exchange|fanfiction gift exchange
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	Σύμπαντα τσέπης	Μικροί απομ�
 oz:concept:the-backrooms	The Backrooms	Διαδικτυακός θρύλος ενός λαβυρίνθου δωματίων.	backrooms|διαδικτυακός|θρύλος|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	IMAX	Κινηματογράφος μεγάλου φορμά.	Κινηματογράφος μεγάλου φορμά|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	Ανεξάρτητος κινηματογράφος	Ταινίες εκτός μεγάλων στούντιο.	ανεξάρτητος|κινηματογράφος|εκτός|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	Διαγωνισμοί πατρικών αστείων	Αναμέτρηση με απλά λογοπαίγνια.	διαγωνισμοί|πατρικών|αναμέτρηση|απλά|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	Μονομαχία με κρύα αστεία	Λέμε εναλλάξ κρύα αστεία και προσπαθούμε να μη γελάσουμε.	Διαγωνισμοί πατρικών αστείων|διαγωνισμοί|πατρικών|αναμέτρηση|απλά|Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	Μάχες μιμιδίων	Διαγωνισμός αστείων μιμιδίων.	μάχες|μιμιδίων|διαγωνισμός|αστείων|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	Κλιματική μυθοπλασία	Ιστορίες κλιματικής αλλαγής.	κλιματική|μυθοπλασία|ιστορίες|κλιματικής|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	Ζεστή λογοτεχνία φαντασίας	Μαγεία καθημερινότητας και φιλίας.	ζεστή|λογοτεχνία|μαγεία|καθημερινότητας|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -549,11 +549,11 @@ oz:concept:substack-newsletters	Ενημερωτικά δελτία Substack	Σ�
 oz:activity:blackout-poetry	Ποίηση διαγραφής	Ποιήματα με διαγραφή λέξεων.	ποίηση|διαγραφής|ποιήματα|διαγραφή|Blackout Poetry|erasure poems|found text poetry
 oz:concept:instapoetry	Ποίηση του Instagram	Σύντομα ποιήματα στα κοινωνικά δίκτυα.	ποίηση|instagram|σύντομα|ποιήματα|Instapoetry|Instagram poetry|social media poems
 oz:activity:poetry-slams	Ποιητικό σλαμ	Σκηνικός διαγωνισμός πρωτότυπης ποίησης.	ποιητικό|σλαμ|σκηνικός|διαγωνισμός|Poetry Slams|slam poetry|spoken word competition
-oz:concept:amanda-gorman	Amanda Gorman	Ποιήματα και ποιητικές συλλογές.	amanda|gorman|ποιήματα|ποιητικές|Amanda Gorman|The Hill We Climb poet|Gorman poetry
-oz:concept:mary-oliver	Mary Oliver	Ποιήματα και ποιητικές συλλογές.	mary|oliver|ποιήματα|ποιητικές|Mary Oliver|Wild Geese poet|Mary Oliver poetry
-oz:concept:rupi-kaur	Rupi Kaur	Ποιήματα και ποιητικές συλλογές.	rupi|kaur|ποιήματα|ποιητικές|Rupi Kaur|Milk and Honey poet|Kaur poetry
-oz:concept:warsan-shire	Warsan Shire	Ποιήματα και ποιητικές συλλογές.	warsan|shire|ποιήματα|ποιητικές|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	Οράτιος	Ρωμαίος ποιητής ωδών και σατιρών.	ρωμαίος|ποιητής|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:amanda-gorman	Amanda Gorman	Αμερικανίδα ποιήτρια γνωστή για τις απαγγελίες της σε δημόσιες τελετές.	amanda|gorman|ποιήματα|ποιητικές|Amanda Gorman|The Hill We Climb poet|Gorman poetry
+oz:concept:mary-oliver	Mary Oliver	Αμερικανίδα ποιήτρια με διεισδυτική ματιά στη φύση.	mary|oliver|ποιήματα|ποιητικές|Mary Oliver|Wild Geese poet|Mary Oliver poetry
+oz:concept:rupi-kaur	Rupi Kaur	Καναδή ποιήτρια γνωστή για τα σύντομα εικονογραφημένα ποιήματά της.	rupi|kaur|ποιήματα|ποιητικές|Rupi Kaur|Milk and Honey poet|Kaur poetry
+oz:concept:warsan-shire	Warsan Shire	Βρετανίδα ποιήτρια σομαλικής καταγωγής που γράφει για τον ξεριζωμό και την οικογένεια.	warsan|shire|ποιήματα|ποιητικές|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
+oz:concept:horace	Οράτιος	Ρωμαίος ποιητής που έγραψε ωδές και σάτιρες για τη φιλία και το πέρασμα του χρόνου.	ρωμαίος|ποιητής|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	Λουκρήτιος	Ρωμαίος ποιητής και φιλόσοφος.	Ρωμαίος ποιητής και φιλόσοφος|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	Μίνι σειρές	Αυτοτελής ιστορία σε λίγα επεισόδια.	μίνι|σειρές|αυτοτελής|ιστορία|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	Ριάλιτι γνωριμιών	Γνωριμίες μπροστά στην κάμερα.	ριάλιτι|γνωριμιών|γνωριμίες|μπροστά|Reality Dating Shows|dating reality TV|dating competition series
@@ -568,8 +568,8 @@ oz:activity:junk-journaling	Ημερολόγιο από αποκόμματα	Λ�
 oz:activity:linocut-printing	Εκτύπωση χαρακτικών λινόλεουμ	Αποτυπώματα χαραγμένου λινόλεουμ.	εκτύπωση|χαρακτικών|αποτυπώματα|χαραγμένου|Linocut Printing|linocut|linoleum block printing
 oz:activity:urban-sketching	Αστικό σκίτσο	Σχεδίαση πόλης εκ του φυσικού.	αστικό|σκίτσο|σχεδίαση|πόλης|Urban Sketching|location drawing|sketch walks
 oz:activity:architect-studio-tours	Επισκέψεις σε αρχιτεκτονικά γραφεία	Γνωριμία με το έργο αρχιτεκτόνων.	επισκέψεις|αρχιτεκτονικά|γνωριμία|έργο|Architect Studio Tours|architecture open studios|architect office tour
-oz:concept:francis-kere	Francis Kéré	Αρχιτεκτονικά έργα και κτίρια.	francis|kéré|αρχιτεκτονικά|Francis Kéré|Diébédo Francis Kéré|Kere architecture
-oz:concept:zaha-hadid	Zaha Hadid	Αρχιτεκτονικά έργα και κτίρια.	zaha|hadid|αρχιτεκτονικά|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
+oz:concept:francis-kere	Francis Kéré	Αρχιτέκτονας από την Μπουρκίνα Φάσο που χτίζει μαζί με τους κατοίκους με ντόπια υλικά.	francis|kéré|αρχιτεκτονικά|Francis Kéré|Diébédo Francis Kéré|Kere architecture
+oz:concept:zaha-hadid	Zaha Hadid	Ιρακινή και Βρετανίδα αρχιτέκτονας γνωστή για τις ρευστές φόρμες της.	zaha|hadid|αρχιτεκτονικά|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
 oz:concept:adaptive-reuse	Προσαρμοστική επανάχρηση	Νέες χρήσεις παλιών κτιρίων.	προσαρμοστική|επανάχρηση|νέες|χρήσεις|Adaptive Reuse|building conversion|repurposed buildings
 oz:concept:passive-house	Παθητικό σπίτι	Κατοικία χαμηλής ενεργειακής κατανάλωσης.	παθητικό|σπίτι|κατοικία|χαμηλής|Passive House|Passivhaus|passive house design
 oz:concept:african-art-history	Ιστορία αφρικανικής τέχνης	Καλλιτεχνικές παραδόσεις της ηπείρου.	ιστορία|αφρικανικής|καλλιτεχνικές|παραδόσεις|African Art History|African visual traditions|African art scholarship
@@ -579,17 +579,17 @@ oz:concept:floating-homes	Πλωτά σπίτια	Κατοικίες σε πλω
 oz:concept:kinetic-typography	Κινητική τυπογραφία	Κινούμενο κείμενο.	κινητική|τυπογραφία|κινούμενο|κείμενο|Kinetic Typography|animated text|moving type
 oz:concept:motion-design	Σχεδιασμός κίνησης	Κινούμενα γραφικά.	σχεδιασμός|κίνησης|κινούμενα|γραφικά|Motion Design|motion graphics|animated graphic design
 oz:concept:variable-fonts	Μεταβλητές γραμματοσειρές	Ρυθμιζόμενο πάχος και πλάτος γραμμάτων.	μεταβλητές|γραμματοσειρές|ρυθμιζόμενο|πάχος|Variable Fonts|variable type|font axes
-oz:concept:ai-weiwei	Ai Weiwei	Έργα τέχνης και εκθέσεις.	weiwei|τέχνης|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
-oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	Έργα τέχνης και εκθέσεις.	jean-michel|basquiat|τέχνης|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
-oz:concept:kara-walker	Kara Walker	Έργα τέχνης και εκθέσεις.	kara|walker|τέχνης|Kara Walker|Walker silhouettes|Kara Walker art
-oz:concept:marina-abramovic	Marina Abramović	Έργα τέχνης και εκθέσεις.	marina|abramović|τέχνης|Marina Abramović|Marina Abramovic|Abramovic performance art
-oz:concept:takashi-murakami	Takashi Murakami	Έργα τέχνης και εκθέσεις.	takashi|murakami|τέχνης|Takashi Murakami|Murakami flowers|Superflat artist
-oz:concept:yayoi-kusama	Yayoi Kusama	Έργα τέχνης και εκθέσεις.	yayoi|kusama|τέχνης|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
-oz:concept:amy-sherald	Amy Sherald	Ζωγραφική, πίνακες και εκθέσεις.	sherald|πίνακες|Amy Sherald|Sherald portraits|Amy Sherald paintings
-oz:concept:david-hockney	David Hockney	Ζωγραφική, πίνακες και εκθέσεις.	david|hockney|πίνακες|David Hockney|Hockney paintings|Hockney iPad art
-oz:concept:hilma-af-klint	Hilma af Klint	Ζωγραφική, πίνακες και εκθέσεις.	hilma|klint|πίνακες|Hilma af Klint|af Klint paintings|Swedish abstract painter
-oz:concept:jenny-saville	Jenny Saville	Ζωγραφική, πίνακες και εκθέσεις.	jenny|saville|πίνακες|Jenny Saville|Saville paintings|Jenny Saville portraits
-oz:concept:kehinde-wiley	Kehinde Wiley	Ζωγραφική, πίνακες και εκθέσεις.	kehinde|wiley|πίνακες|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
+oz:concept:ai-weiwei	Ai Weiwei	Κινέζος καλλιτέχνης που συνδυάζει γλυπτική, εγκαταστάσεις και πολιτική κριτική.	weiwei|τέχνης|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
+oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	Νεοϋορκέζος ζωγράφος που έβαζε λέξεις και σύμβολα σε επάλληλα στρώματα.	jean-michel|basquiat|τέχνης|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
+oz:concept:kara-walker	Kara Walker	Σιλουέτες και μνημειακές εγκαταστάσεις για την εξουσία και τον ρατσισμό.	kara|walker|τέχνης|Kara Walker|Walker silhouettes|Kara Walker art
+oz:concept:marina-abramovic	Marina Abramović	Καλλιτέχνιδα της περφόρμανς που εξερευνά την αντοχή και την επαφή με το κοινό.	marina|abramović|τέχνης|Marina Abramović|Marina Abramovic|Abramovic performance art
+oz:concept:takashi-murakami	Takashi Murakami	Ιάπωνας καλλιτέχνης που συνδυάζει ζωγραφική, ποπ κουλτούρα και ντιζάιν.	takashi|murakami|τέχνης|Takashi Murakami|Murakami flowers|Superflat artist
+oz:concept:yayoi-kusama	Yayoi Kusama	Γιαπωνέζα καλλιτέχνιδα γνωστή για τα δωμάτια με καθρέφτες και τα πουά μοτίβα.	yayoi|kusama|τέχνης|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
+oz:concept:amy-sherald	Amy Sherald	Αμερικανίδα ζωγράφος γνωστή για τις μορφές σε τόνους του γκρι σε χρωματιστό φόντο.	sherald|πίνακες|Amy Sherald|Sherald portraits|Amy Sherald paintings
+oz:concept:david-hockney	David Hockney	Βρετανός ζωγράφος γνωστός για τις πισίνες, τα τοπία και τα ψηφιακά του σχέδια.	david|hockney|πίνακες|David Hockney|Hockney paintings|Hockney iPad art
+oz:concept:hilma-af-klint	Hilma af Klint	Σουηδή πρωτοπόρος της αφηρημένης ζωγραφικής με πνευματικές αναζητήσεις.	hilma|klint|πίνακες|Hilma af Klint|af Klint paintings|Swedish abstract painter
+oz:concept:jenny-saville	Jenny Saville	Βρετανίδα ζωγράφος γνωστή για τα μεγάλα παραστατικά έργα και την εκφραστική πινελιά της.	jenny|saville|πίνακες|Jenny Saville|Saville paintings|Jenny Saville portraits
+oz:concept:kehinde-wiley	Kehinde Wiley	Αμερικανός ζωγράφος που απεικονίζει σύγχρονα μαύρα μοντέλα στο ύφος των παλιών δασκάλων.	kehinde|wiley|πίνακες|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
 oz:activity:paint-and-sip	Ζωγραφική με ποτό	Ομαδική ζωγραφική με συνοδεία ποτού.	ποτό|ομαδική|συνοδεία|Paint and Sip|paint night|sip and paint
 oz:activity:plein-air-painting	Υπαίθρια ζωγραφική	Ζωγραφική εκ του φυσικού σε εξωτερικό χώρο.	υπαίθρια|φυσικού|εξωτερικό|Plein Air Painting|outdoor painting|painting en plein air
 oz:concept:lowbrow-art	Lowbrow	Ποπ σουρεαλισμός.	Ποπ σουρεαλισμός|Lowbrow Art|pop surrealism|lowbrow painting
@@ -597,13 +597,13 @@ oz:concept:neo-expressionism	Νεοεξπρεσιονισμός	Επιστροφ
 oz:concept:photorealism	Φωτορεαλισμός	Ζωγραφική με φωτογραφική ακρίβεια.	Ζωγραφική με φωτογραφική ακρίβεια|Photorealism|photorealist painting|photo realism
 oz:concept:bauhaus	Μπάουχαους	Γερμανική σχολή αρχιτεκτονικής και σχεδιασμού.	γερμανική|σχολή|Bauhaus|Bauhaus school|Bauhaus movement
 oz:concept:harlem-renaissance	Αναγέννηση του Χάρλεμ	Άνθηση αφροαμερικανικού πολιτισμού.	αναγέννηση|χάρλεμ|άνθηση|αφροαμερικανικού|Harlem Renaissance|New Negro Movement|Harlem art movement
-oz:concept:cindy-sherman	Cindy Sherman	Φωτογραφίες και καλλιτεχνικές σειρές.	cindy|sherman|φωτογραφίες|καλλιτεχνικές|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
-oz:concept:sebastiao-salgado	Sebastião Salgado	Φωτογραφίες και καλλιτεχνικές σειρές.	sebastião|salgado|φωτογραφίες|καλλιτεχνικές|Sebastião Salgado|Sebastiao Salgado|Salgado photography
-oz:concept:zanele-muholi	Zanele Muholi	Φωτογραφίες και καλλιτεχνικές σειρές.	zanele|muholi|φωτογραφίες|καλλιτεχνικές|Zanele Muholi|Muholi portraits|visual activism
+oz:concept:cindy-sherman	Cindy Sherman	Σκηνοθετημένες φωτογραφίες για την ταυτότητα και την αναπαράσταση.	cindy|sherman|φωτογραφίες|καλλιτεχνικές|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
+oz:concept:sebastiao-salgado	Sebastião Salgado	Βραζιλιάνος φωτογράφος γνωστός για τις ασπρόμαυρες εικόνες εργασίας και τοπίων.	sebastião|salgado|φωτογραφίες|καλλιτεχνικές|Sebastião Salgado|Sebastiao Salgado|Salgado photography
+oz:concept:zanele-muholi	Zanele Muholi	Πορτρέτα μαύρων ΛΟΑΤΚΙ+ ατόμων στη Νότια Αφρική.	zanele|muholi|φωτογραφίες|καλλιτεχνικές|Zanele Muholi|Muholi portraits|visual activism
 oz:concept:digicam-photography	Φωτογραφία με παλιές ψηφιακές μηχανές	Αισθητική πρώτων ψηφιακών καμερών.	φωτογραφία|παλιές|αισθητική|πρώτων|Digicam Photography|retro digital cameras|compact camera aesthetic
 oz:activity:photo-walks	Φωτογραφικοί περίπατοι	Διαδρομές με φωτογραφική μηχανή.	φωτογραφικοί|περίπατοι|διαδρομές|φωτογραφική|Photo Walks|photowalk|photography walks
-oz:concept:el-anatsui	El Anatsui	Γλυπτά και εγκαταστάσεις.	anatsui|γλυπτά|εγκαταστάσεις|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
-oz:concept:louise-bourgeois	Louise Bourgeois	Γλυπτά και εγκαταστάσεις.	louise|bourgeois|γλυπτά|εγκαταστάσεις|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
+oz:concept:el-anatsui	El Anatsui	Γκανέζος καλλιτέχνης που μετατρέπει παλιοσίδερα σε μνημειακά κρεμαστά γλυπτά.	anatsui|γλυπτά|εγκαταστάσεις|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
+oz:concept:louise-bourgeois	Louise Bourgeois	Γαλλοαμερικανίδα γλύπτρια που εξερεύνησε τη μνήμη, την οικογένεια και το σώμα.	louise|bourgeois|γλυπτά|εγκαταστάσεις|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
 oz:concept:computational-photography	Υπολογιστική φωτογραφία	Συνδυασμός λήψεων με λογισμικό.	υπολογιστική|φωτογραφία|συνδυασμός|λήψεων|Computational Photography|algorithmic imaging|smartphone image processing
 oz:activity:light-painting	Ζωγραφική με φως	Φωτεινά ίχνη με μακρά έκθεση.	φωτεινά|ίχνη|Light Painting|long exposure drawing|light trail photography
 oz:concept:generative-art	Παραγωγική τέχνη	Δημιουργία με αλγορίθμους.	παραγωγική|τέχνη|αλγορίθμους|Generative Art|algorithmic art|creative coding art
@@ -626,13 +626,13 @@ oz:concept:cozy-games	Χαλαρωτικά παιχνίδια	Ήρεμο παι�
 oz:activity:game-jams	Game jams	Δημιουργία παιχνιδιών σε σύντομο χρόνο.	game|jams|παιχνιδιών|Game Jams|gamejam|game development marathon
 oz:activity:social-deduction-games	Παιχνίδια κοινωνικής εξαγωγής συμπερασμάτων	Ανακάλυψη κρυφών ρόλων παικτών.	κοινωνικής|ανακάλυψη|κρυφών|Social Deduction Games|hidden role games|party deduction
 oz:activity:speedrunning	Speedrunning	Ταχύτατη ολοκλήρωση παιχνιδιών.	Ταχύτατη ολοκλήρωση παιχνιδιών|Speedrunning|speed runs|speedrun races
-oz:concept:call-of-duty	Call of Duty	Ομαδικές μάχες σε βιντεοπαιχνίδι.	call|duty|ομαδικές|μάχες|Call of Duty|COD games|Warzone
-oz:concept:fortnite	Fortnite	Ομαδικές μάχες σε βιντεοπαιχνίδι.	Ομαδικές μάχες σε βιντεοπαιχνίδι|Fortnite|Fortnite Battle Royale|Fortnite Creative
+oz:concept:call-of-duty	Call of Duty	Σειρά παιχνιδιών στρατιωτικής δράσης με εκστρατείες και ομαδικές αναμετρήσεις.	call|duty|ομαδικές|μάχες|Call of Duty|COD games|Warzone
+oz:concept:fortnite	Fortnite	Πλατφόρμα παιχνιδιών με μάχες battle royale και νησιά που φτιάχνουν οι παίκτες.	Fortnite|Fortnite Battle Royale|Fortnite Creative
 oz:concept:grand-theft-auto	Grand Theft Auto	Σειρά παιχνιδιών εγκλήματος σε ανοιχτό κόσμο.	grand|theft|σειρά|παιχνιδιών|Grand Theft Auto|GTA|GTA Online
-oz:concept:marvel-rivals	Marvel Rivals	Ομαδικές μάχες σε βιντεοπαιχνίδι.	marvel|rivals|ομαδικές|μάχες|Marvel Rivals|Rivals game|Marvel hero shooter
-oz:concept:hollow-knight	Hollow Knight	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	hollow|knight|πλοκή|Hollow Knight|Hollow Knight Silksong|Hallownest
+oz:concept:marvel-rivals	Marvel Rivals	Ομαδικές μάχες με ήρωες και κακούς από τα κόμικς της Marvel.	marvel|rivals|ομαδικές|μάχες|Marvel Rivals|Rivals game|Marvel hero shooter
+oz:concept:hollow-knight	Hollow Knight	Περιπέτεια σε ζωγραφισμένα βασίλεια εντόμων που επικοινωνούν μεταξύ τους.	hollow|knight|πλοκή|Hollow Knight|Hollow Knight Silksong|Hallownest
 oz:concept:split-fiction	Split Fiction	Συνεργατική περιπέτεια για δύο.	split|fiction|συνεργατική|περιπέτεια|Split Fiction|Hazelight co-op|Split Fiction game
-oz:concept:the-last-of-us	The Last of Us	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	last|πλοκή|The Last of Us|TLOU|Last of Us games
+oz:concept:the-last-of-us	The Last of Us	Σειρά παιχνιδιών επιβίωσης μετά το ξέσπασμα μιας πανδημίας.	last|πλοκή|The Last of Us|TLOU|Last of Us games
 oz:concept:azul	Azul	Επιτραπέζιο παιχνίδι με ψηφιδωτά.	Επιτραπέζιο παιχνίδι με ψηφιδωτά|Azul|Azul board game|tile drafting game
 oz:concept:catan	Catan	Επιτραπέζιο στρατηγικής με οικισμούς.	Επιτραπέζιο στρατηγικής με οικισμούς|Catan|Settlers of Catan|Catan board game
 oz:concept:wingspan	Wingspan	Επιτραπέζιο παιχνίδι με πουλιά.	Επιτραπέζιο παιχνίδι με πουλιά|Wingspan|Wingspan board game|bird card game
@@ -640,10 +640,10 @@ oz:concept:pokemon-tcg	Pokémon TCG	Παιχνίδι συλλεκτικών κα
 oz:concept:texas-holdem	Τέξας Χόλντεμ	Πόκερ με κοινά φύλλα.	τέξας|χόλντεμ|πόκερ|κοινά|Texas Hold’em|Texas holdem|hold em poker
 oz:activity:blitz-chess	Σκάκι μπλιτς	Παρτίδες με ελάχιστο χρόνο.	σκάκι|μπλιτς|παρτίδες|ελάχιστο|Blitz Chess|speed chess|blitz tournament
 oz:activity:chess960	Σκάκι Φίσερ	960 αρχικές θέσεις.	σκάκι|φίσερ|αρχικές|θέσεις|Chess960|Fischer random chess|Freestyle Chess
-oz:concept:among-us	Among Us	Παιχνίδι αποκάλυψης κρυφών ρόλων.	among|αποκάλυψης|Among Us|Among Us game|crewmates and impostors
-oz:concept:arc-raiders	ARC Raiders	Ομαδικές μάχες σε βιντεοπαιχνίδι.	raiders|ομαδικές|μάχες|ARC Raiders|Arc Raiders game|Embark extraction game
-oz:concept:counter-strike-2	Counter-Strike 2	Ομαδικές μάχες σε βιντεοπαιχνίδι.	counter-strike|ομαδικές|μάχες|Counter-Strike 2|CS2|Counter Strike esports
-oz:concept:league-of-legends	League of Legends	Ομαδικές μάχες σε βιντεοπαιχνίδι.	league|legends|ομαδικές|μάχες|League of Legends|LoL esports|Summoner’s Rift
+oz:concept:among-us	Among Us	Το πλήρωμα προσπαθεί να ξεσκεπάσει τους απατεώνες ανάμεσά του.	among|αποκάλυψης|Among Us|Among Us game|crewmates and impostors
+oz:concept:arc-raiders	ARC Raiders	Αποστολές συλλογής και διαφυγής σε μια Γη όπου κυριαρχούν οι μηχανές.	raiders|ομαδικές|μάχες|ARC Raiders|Arc Raiders game|Embark extraction game
+oz:concept:counter-strike-2	Counter-Strike 2	Ομαδικό παιχνίδι βολών με σύντομους γύρους τακτικής.	counter-strike|ομαδικές|μάχες|Counter-Strike 2|CS2|Counter Strike esports
+oz:concept:league-of-legends	League of Legends	Δύο ομάδες ηρώων προσπαθούν να καταστρέψουν την αντίπαλη βάση.	league|legends|ομαδικές|μάχες|League of Legends|LoL esports|Summoner’s Rift
 oz:concept:minecraft	Minecraft	Κατασκευές και επιβίωση σε κόσμο από κύβους.	κατασκευές|επιβίωση|Minecraft|Minecraft Java|Minecraft Bedrock
 oz:concept:rocket-league	Rocket League	Ποδόσφαιρο με αυτοκίνητα.	rocket|league|ποδόσφαιρο|αυτοκίνητα|Rocket League|car soccer|Rocket League esports
 oz:concept:nintendo-switch-2	Nintendo Switch 2	Υβριδική κονσόλα Nintendo.	nintendo|switch|υβριδική|κονσόλα|Nintendo Switch 2|Switch 2|Nintendo hybrid console
@@ -657,23 +657,23 @@ oz:concept:extraction-shooters	Παιχνίδια βολών και διαφυγ
 oz:concept:roguelites	Παιχνίδια roguelite	Επαναλήψεις με μόνιμες αναβαθμίσεις.	roguelite|επαναλήψεις|μόνιμες|Roguelites|rogue lite games|run based games
 oz:concept:nyt-connections	NYT Connections	Γρίφος ομαδοποίησης λέξεων.	connections|γρίφος|ομαδοποίησης|NYT Connections|Connections puzzle|New York Times word groups
 oz:concept:wordle	Wordle	Καθημερινό παιχνίδι εύρεσης λέξης.	Καθημερινό παιχνίδι εύρεσης λέξης|Wordle|daily five letter puzzle|Wordle streak
-oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Παιχνίδι αποκάλυψης κρυφών ρόλων.	blood|clocktower|αποκάλυψης|Blood on the Clocktower|BOTC|Clocktower game nights
+oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Παιχνίδι με κρυφούς ρόλους και συντονιστή τον αφηγητή.	blood|clocktower|αποκάλυψης|Blood on the Clocktower|BOTC|Clocktower game nights
 oz:activity:miniature-painting	Βάψιμο μινιατούρων	Ζωγραφική σε φιγούρες παιχνιδιών.	βάψιμο|μινιατούρων|φιγούρες|Miniature Painting|mini painting|tabletop figure painting
 oz:activity:puzzle-hunts	Κυνήγι γρίφων	Ομαδική λύση διαδοχικών γρίφων.	κυνήγι|γρίφων|ομαδική|λύση|Puzzle Hunts|team puzzle hunt|metapuzzles
-oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	clair|obscur|πλοκή|Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
+oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Παιχνίδι ρόλων φαντασίας με μάχες σε γύρους που απαιτούν σωστό συγχρονισμό.	clair|obscur|πλοκή|Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
 oz:concept:daggerheart	Daggerheart	Επιτραπέζιο παιχνίδι ρόλων φαντασίας.	Επιτραπέζιο παιχνίδι ρόλων φαντασίας|Daggerheart|Daggerheart RPG|hope and fear dice
-oz:concept:genshin-impact	Genshin Impact	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	genshin|impact|πλοκή|Genshin Impact|Teyvat
-oz:concept:hades-ii	Hades II	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	hades|πλοκή|Hades II|Hades 2|Melinoe game
+oz:concept:genshin-impact	Genshin Impact	Παιχνίδι ρόλων σε ανοιχτό κόσμο με δυνάμεις των στοιχείων της φύσης.	genshin|impact|πλοκή|Genshin Impact|Genshin|Teyvat
+oz:concept:hades-ii	Hades II	Παιχνίδι δράσης όπου κάθε διαδρομή στον κόσμο των ελληνικών μύθων είναι διαφορετική.	hades|πλοκή|Hades II|Hades 2|Melinoe game
 oz:concept:stardew-valley	Stardew Valley	Προσομοίωση ζωής σε αγρόκτημα.	stardew|valley|προσομοίωση|ζωής|Stardew Valley|Pelican Town
 oz:concept:the-sims-4	The Sims 4	Βιντεοπαιχνίδι προσομοίωσης ζωής.	sims|προσομοίωσης|The Sims 4|Sims 4|TS4
 oz:concept:life-simulation	Προσομοίωση ζωής	Αναπαράσταση καθημερινής ζωής.	προσομοίωση|ζωής|αναπαράσταση|καθημερινής|Life Simulation|life sims|life simulators
 oz:activity:sim-racing	Προσομοίωση αγώνων	Εικονικοί αγώνες αυτοκινήτων.	προσομοίωση|αγώνων|εικονικοί|αγώνες|Sim Racing|simulation racing|racing simulators
-oz:concept:balatro	Balatro	Ψηφιακό παιχνίδι δημιουργίας τράπουλας.	Ψηφιακό παιχνίδι δημιουργίας τράπουλας|Balatro|Balatro game|joker deckbuilder
-oz:concept:slay-the-spire	Slay the Spire	Ψηφιακό παιχνίδι δημιουργίας τράπουλας.	slay|spire|ψηφιακό|Slay the Spire|STS deckbuilder|Spire deckbuilding
+oz:concept:balatro	Balatro	Παιχνίδι καρτών όπου συνδυάζεις χέρια πόκερ και τζόκερ για να κερδίσεις πόντους.	Balatro|Balatro game|joker deckbuilder
+oz:concept:slay-the-spire	Slay the Spire	Φτιάχνεις την τράπουλά σου μάχη με τη μάχη ανεβαίνοντας έναν πύργο.	slay|spire|ψηφιακό|Slay the Spire|STS deckbuilder|Spire deckbuilding
 oz:concept:teamfight-tactics	Teamfight Tactics	Αυτόματες μάχες επιλεγμένων ομάδων.	teamfight|tactics|αυτόματες|μάχες|Teamfight Tactics|TFT game|Riot auto battler
-oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Βιντεοπαιχνίδι προσομοίωσης ζωής.	animal|crossing|προσομοίωσης|Animal Crossing: New Horizons|ACNH|New Horizons island
-oz:concept:astro-bot	Astro Bot	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	astro|πλοκή|Astro Bot|Astro Bot game|PlayStation platformer
-oz:concept:cyberpunk-2077	Cyberpunk 2077	Βιντεοπαιχνίδι, πλοκή και χαρακτήρες.	cyberpunk|πλοκή|Cyberpunk 2077|Night City game|Cyberpunk RPG
+oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Παιχνίδι προσομοίωσης ζωής όπου χτίζεις μια κοινότητα σε νησί.	animal|crossing|προσομοίωσης|Animal Crossing: New Horizons|ACNH|New Horizons island
+oz:concept:astro-bot	Astro Bot	Παιχνίδι πλατφόρμας με αποστολές διάσωσης ρομπότ σε διάφορους πλανήτες.	astro|πλοκή|Astro Bot|Astro Bot game|PlayStation platformer
+oz:concept:cyberpunk-2077	Cyberpunk 2077	Παιχνίδι ρόλων σε μια πόλη όπου κυριαρχούν η τεχνολογία και οι πολυεθνικές.	cyberpunk|πλοκή|Cyberpunk 2077|Night City game|Cyberpunk RPG
 oz:concept:mario-kart-world	Mario Kart World	Αγώνες καρτ με ήρωες της Nintendo.	mario|kart|αγώνες|καρτ|Mario Kart World|Mario Kart World racing|MKW game
 oz:concept:cloud-gaming	Παιχνίδια στο νέφος	Εκτέλεση παιχνιδιών σε απομακρυσμένους διακομιστές.	νέφος|εκτέλεση|παιχνιδιών|Cloud Gaming|game streaming services|cloud games
 oz:concept:cross-platform-play	Παιχνίδι μεταξύ πλατφορμών	Κοινό παιχνίδι από διαφορετικές συσκευές.	πλατφορμών|κοινό|διαφορετικές|Cross-Platform Play|crossplay|cross play
@@ -686,7 +686,7 @@ oz:activity:speedcubing	Speedcubing	Επίλυση κύβου με χρονόμ�
 oz:concept:terrarium-making	Δημιουργία φυτικών τεράριων	Μικροί κήποι σε γυαλί.	φυτικών|μικροί|κήποι|Terrarium Making|terrarium building|bottle gardens
 oz:activity:parks-on-the-air	Parks on the Air	Ραδιοερασιτεχνικές επαφές από πάρκα.	parks|ραδιοερασιτεχνικές|επαφές|Parks on the Air|POTA|portable ham radio
 oz:concept:software-defined-radio	Ραδιόφωνο οριζόμενο από λογισμικό	Επεξεργασία ραδιοσημάτων με λογισμικό.	ραδιόφωνο|οριζόμενο|επεξεργασία|ραδιοσημάτων|Software-Defined Radio|SDR|software radio
-oz:concept:rivian	Rivian	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Rivian|Rivian R1T|Rivian R1S
+oz:concept:rivian	Rivian	Αμερικανική εταιρεία κατασκευής ηλεκτρικών pick-up και SUV.	Rivian|Rivian R1T|Rivian R1S
 oz:activity:plane-spotting	Παρατήρηση αεροσκαφών	Αναγνώριση και φωτογράφιση αεροπλάνων.	παρατήρηση|αεροσκαφών|αναγνώριση|φωτογράφιση|Plane Spotting|planespotting|aircraft spotting
 oz:concept:blind-boxes	Κουτιά έκπληξη	Τυχαία συλλεκτική φιγούρα.	κουτιά|έκπληξη|τυχαία|συλλεκτική|Blind Boxes|blind box collectibles|mystery figures
 oz:concept:enamel-pins	Καρφίτσες με σμάλτο	Συλλεκτικές διακοσμητικές κονκάρδες.	καρφίτσες|σμάλτο|συλλεκτικές|διακοσμητικές|Enamel Pins|lapel pins|pin trading
@@ -694,11 +694,11 @@ oz:concept:k-pop-photocards	Φωτοκάρτες K-pop	Συλλεκτικά πο
 oz:concept:labubu	Labubu	Συλλεκτικές φιγούρες της σειράς The Monsters.	συλλεκτικές|φιγούρες|Labubu|The Monsters figures|Pop Mart Labubu
 oz:concept:vinyl-toys	Φιγούρες βινυλίου	Συλλεκτικά παιχνίδια σχεδιαστών.	φιγούρες|βινυλίου|συλλεκτικά|Vinyl Toys|designer toys|art toys
 oz:concept:whisky-collecting	Συλλογή ουίσκι	Συλλογή σπάνιων φιαλών.	συλλογή|ουίσκι|σπάνιων|φιαλών|Whisky Collecting|whiskey collecting|rare whisky bottles
-oz:concept:polestar	Polestar	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Polestar|Polestar EV|Polestar cars
-oz:concept:volvo	Volvo	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Volvo|Volvo Cars|Volvo EV
-oz:concept:skoda	Škoda	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Škoda|Skoda Auto|Skoda cars
-oz:concept:acura	Acura	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Acura|Acura cars|Acura performance
-oz:concept:lexus	Lexus	Μάρκα αυτοκινήτων και μοντέλα.	Μάρκα αυτοκινήτων και μοντέλα|Lexus|Lexus cars|Lexus hybrids
+oz:concept:polestar	Polestar	Σουηδική μάρκα ηλεκτρικών αυτοκινήτων με έμφαση στη σχεδίαση και τις επιδόσεις.	Polestar|Polestar EV|Polestar cars
+oz:concept:volvo	Volvo	Σουηδική μάρκα αυτοκινήτων γνωστή για την ασφάλεια και τον σκανδιναβικό σχεδιασμό.	Volvo|Volvo Cars|Volvo EV
+oz:concept:skoda	Škoda	Τσεχική αυτοκινητοβιομηχανία γνωστή για οικογενειακά και ηλεκτρικά μοντέλα.	Škoda|Skoda Auto|Skoda cars
+oz:concept:acura	Acura	Πολυτελής μάρκα της Honda με σεντάν και SUV.	Acura|Acura cars|Acura performance
+oz:concept:lexus	Lexus	Ιαπωνική μάρκα πολυτελών αυτοκινήτων με υβριδικά σεντάν και SUV.	Lexus|Lexus cars|Lexus hybrids
 oz:concept:ktm-duke	KTM Duke	Σειρά μοτοσικλετών δρόμου KTM.	duke|σειρά|μοτοσικλετών|KTM Duke|Duke 390|KTM naked bikes
 oz:concept:royal-enfield-himalayan	Royal Enfield Himalayan	Ταξιδιωτική μοτοσικλέτα εκτός δρόμου.	royal|enfield|ταξιδιωτική|μοτοσικλέτα|Royal Enfield Himalayan|Himalayan 450|Royal Enfield adventure bike
 oz:concept:zero-motorcycles	Zero Motorcycles	Μάρκα ηλεκτρικών μοτοσικλετών.	zero|motorcycles|μάρκα|ηλεκτρικών|Zero Motorcycles|Zero electric motorcycles|Zero EV bikes
@@ -726,33 +726,33 @@ oz:concept:womens-premier-league-cricket	Women’s Premier League Cricket	Γυν
 oz:concept:college-football-playoff	College Football Playoff	Πλέι οφ πανεπιστημιακού αμερικανικού ποδοσφαίρου.	college|football|πλέι|πανεπιστημιακού|College Football Playoff|CFP football|FBS playoffs
 oz:activity:flag-football	Φλαγκ φούτμπολ	Αφαίρεση σημαίας αντί για ανατροπή.	φλαγκ|φούτμπολ|αφαίρεση|σημαίας|Flag Football|non tackle football|five on five flag
 oz:concept:nfl-draft	Ντραφτ NFL	Ετήσια επιλογή παικτών από ομάδες.	ντραφτ|ετήσια|επιλογή|NFL Draft|pro football draft|NFL prospects
-oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	alabama|crimson|πανεπιστημιακή|Alabama Crimson Tide Football|Alabama football|Bama football
-oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	georgia|bulldogs|πανεπιστημιακή|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου της Αλαμπάμα.	alabama|crimson|πανεπιστημιακή|Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου της Τζόρτζια.	georgia|bulldogs|πανεπιστημιακή|Georgia Bulldogs Football|UGA football|Dawgs football
 oz:concept:houston-texans	Houston Texans	Ομάδα NFL του Χιούστον.	houston|texans|χιούστον|Houston Texans|Texans football|Houston NFL
-oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	michigan|wolverines|πανεπιστημιακή|Michigan Wolverines Football|Michigan football|U of M football
-oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	notre|dame|πανεπιστημιακή|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
-oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	ohio|state|πανεπιστημιακή|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
-oz:concept:oregon-ducks-football	Oregon Ducks Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	oregon|ducks|πανεπιστημιακή|Oregon Ducks Football|Oregon football|Ducks football
-oz:concept:texas-longhorns-football	Texas Longhorns Football	Πανεπιστημιακή ομάδα αμερικανικού ποδοσφαίρου.	texas|longhorns|πανεπιστημιακή|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου του Μίσιγκαν.	michigan|wolverines|πανεπιστημιακή|Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου Νοτρ Νταμ.	notre|dame|πανεπιστημιακή|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Ομάδα αμερικανικού ποδοσφαίρου του Πολιτειακού Πανεπιστημίου του Οχάιο.	ohio|state|πανεπιστημιακή|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	Oregon Ducks Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου του Όρεγκον.	oregon|ducks|πανεπιστημιακή|Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	Texas Longhorns Football	Ομάδα αμερικανικού ποδοσφαίρου του Πανεπιστημίου του Τέξας στο Όστιν.	texas|longhorns|πανεπιστημιακή|Texas Longhorns Football|Texas football|UT Austin football
 oz:concept:banana-ball	Banana Ball	Μπέιζμπολ θεάματος με ειδικούς κανόνες.	banana|ball|μπέιζμπολ|θεάματος|Banana Ball|Savannah Bananas baseball|show baseball
 oz:concept:womens-pro-baseball-league	Women’s Pro Baseball League	Επαγγελματική λίγκα μπέιζμπολ γυναικών των ΗΠΑ.	women’s|baseball|επαγγελματική|λίγκα|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
 oz:concept:world-baseball-classic	World Baseball Classic	Διεθνές τουρνουά εθνικών ομάδων μπέιζμπολ.	world|baseball|διεθνές|τουρνουά|World Baseball Classic|WBC baseball|international baseball classic
-oz:concept:colorado-rockies	Colorado Rockies	Ομάδα μπέιζμπολ της MLB.	colorado|rockies|μπέιζμπολ|Colorado Rockies|Rockies baseball|Denver MLB
-oz:concept:kansas-city-royals	Kansas City Royals	Ομάδα μπέιζμπολ της MLB.	kansas|city|μπέιζμπολ|Kansas City Royals|Royals baseball|Kansas City MLB
-oz:concept:milwaukee-brewers	Milwaukee Brewers	Ομάδα μπέιζμπολ της MLB.	milwaukee|brewers|μπέιζμπολ|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
-oz:concept:minnesota-twins	Minnesota Twins	Ομάδα μπέιζμπολ της MLB.	minnesota|twins|μπέιζμπολ|Minnesota Twins|Twins baseball|Minnesota MLB
-oz:concept:tampa-bay-rays	Tampa Bay Rays	Ομάδα μπέιζμπολ της MLB.	tampa|rays|μπέιζμπολ|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
-oz:concept:washington-nationals	Washington Nationals	Ομάδα μπέιζμπολ της MLB.	washington|nationals|μπέιζμπολ|Washington Nationals|Nats baseball|Washington DC MLB
+oz:concept:colorado-rockies	Colorado Rockies	Ομάδα μπέιζμπολ του Ντένβερ που αγωνίζεται στην MLB.	colorado|rockies|μπέιζμπολ|Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	Kansas City Royals	Ομάδα μπέιζμπολ του Κάνσας Σίτι που αγωνίζεται στην MLB.	kansas|city|μπέιζμπολ|Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	Milwaukee Brewers	Ομάδα μπέιζμπολ του Μιλγουόκι που αγωνίζεται στην MLB.	milwaukee|brewers|μπέιζμπολ|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	Minnesota Twins	Ομάδα μπέιζμπολ της Μινεάπολης και του Σεντ Πολ που αγωνίζεται στην MLB.	minnesota|twins|μπέιζμπολ|Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	Tampa Bay Rays	Ομάδα μπέιζμπολ του Τάμπα Μπέι που αγωνίζεται στην MLB.	tampa|rays|μπέιζμπολ|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	Washington Nationals	Ομάδα μπέιζμπολ της Ουάσινγκτον που αγωνίζεται στην MLB.	washington|nationals|μπέιζμπολ|Washington Nationals|Nats baseball|Washington DC MLB
 oz:activity:3x3-basketball	Μπάσκετ 3×3	Δύο τριάδες σε ένα καλάθι.	μπάσκετ|τριάδες|καλάθι|3x3 Basketball|three on three basketball|half court basketball
 oz:concept:euroleague	Ευρωλίγκα	Διοργάνωση ευρωπαϊκών συλλόγων μπάσκετ.	Διοργάνωση ευρωπαϊκών συλλόγων μπάσκετ|EuroLeague|Euroleague basketball|European club basketball
 oz:concept:unrivaled-basketball	Unrivaled Basketball	Γυναικείο πρωτάθλημα μπάσκετ 3×3.	unrivaled|basketball|γυναικείο|πρωτάθλημα|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
 oz:concept:wnba	WNBA	Βορειοαμερικανικό πρωτάθλημα γυναικείου μπάσκετ.	Βορειοαμερικανικό πρωτάθλημα γυναικείου μπάσκετ|WNBA|Women’s National Basketball Association|WNBA basketball
-oz:concept:denver-nuggets	Denver Nuggets	Ομάδα μπάσκετ του NBA.	denver|nuggets|μπάσκετ|Denver Nuggets|Nuggets basketball|Denver NBA
-oz:concept:golden-state-valkyries	Golden State Valkyries	Ομάδα γυναικείου μπάσκετ του WNBA.	golden|state|γυναικείου|Golden State Valkyries|Valkyries basketball|Golden State WNBA
-oz:concept:indiana-fever	Indiana Fever	Ομάδα γυναικείου μπάσκετ του WNBA.	indiana|fever|γυναικείου|Indiana Fever|Fever basketball|Indiana WNBA
-oz:concept:las-vegas-aces	Las Vegas Aces	Ομάδα γυναικείου μπάσκετ του WNBA.	vegas|aces|γυναικείου|Las Vegas Aces|Aces basketball|Las Vegas WNBA
-oz:concept:memphis-grizzlies	Memphis Grizzlies	Ομάδα μπάσκετ του NBA.	memphis|grizzlies|μπάσκετ|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
-oz:concept:new-york-liberty	New York Liberty	Ομάδα γυναικείου μπάσκετ του WNBA.	york|liberty|γυναικείου|New York Liberty|Liberty basketball|NY Liberty
+oz:concept:denver-nuggets	Denver Nuggets	Ομάδα μπάσκετ του Ντένβερ που αγωνίζεται στο NBA.	denver|nuggets|μπάσκετ|Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	Golden State Valkyries	Ομάδα γυναικείου μπάσκετ του Σαν Φρανσίσκο που αγωνίζεται στο WNBA.	golden|state|γυναικείου|Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	Indiana Fever	Ομάδα γυναικείου μπάσκετ της Ιντιανάπολις που αγωνίζεται στο WNBA.	indiana|fever|γυναικείου|Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	Las Vegas Aces	Ομάδα γυναικείου μπάσκετ του Λας Βέγκας που αγωνίζεται στο WNBA.	vegas|aces|γυναικείου|Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	Memphis Grizzlies	Ομάδα μπάσκετ του Μέμφις που αγωνίζεται στο NBA.	memphis|grizzlies|μπάσκετ|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	New York Liberty	Ομάδα γυναικείου μπάσκετ της Νέας Υόρκης που αγωνίζεται στο WNBA.	york|liberty|γυναικείου|New York Liberty|Liberty basketball|NY Liberty
 oz:activity:cyclocross	Ποδηλατικό κρος	Ποδηλατικοί αγώνες με εμπόδια.	ποδηλατικό|κρος|ποδηλατικοί|αγώνες|Cyclocross|cyclo cross|CX racing
 oz:activity:gravel-cycling	Ποδηλασία σε χαλίκι	Διαδρομές σε χώμα και άσφαλτο.	ποδηλασία|χαλίκι|διαδρομές|χώμα|Gravel Cycling|gravel biking|gravel riding
 oz:activity:indoor-cycling	Ποδηλασία εσωτερικού χώρου	Άσκηση σε στατικό ποδήλατο.	ποδηλασία|εσωτερικού|άσκηση|στατικό|Indoor Cycling|virtual cycling|smart trainer rides
@@ -763,9 +763,9 @@ oz:concept:angel-city-fc	Angel City FC	Γυναικεία ποδοσφαιρικ
 oz:concept:atletico-madrid	Atlético Madrid	Ισπανική ποδοσφαιρική ομάδα της Μαδρίτης.	atlético|madrid|ισπανική|Atlético Madrid|Atletico Madrid|Atleti
 oz:concept:bayer-leverkusen	Bayer Leverkusen	Γερμανική ποδοσφαιρική ομάδα.	bayer|leverkusen|γερμανική|Bayer Leverkusen|Bayer 04|Leverkusen football
 oz:concept:bundesliga	Μπουντεσλίγκα	Κορυφαία κατηγορία γερμανικού ποδοσφαίρου.	Κορυφαία κατηγορία γερμανικού ποδοσφαίρου|Bundesliga|German Bundesliga|German first division football
-oz:concept:inter-miami-cf	Inter Miami CF	Ποδοσφαιρική ομάδα της MLS.	inter|miami|Inter Miami CF|Inter Miami|Miami MLS
+oz:concept:inter-miami-cf	Inter Miami CF	Ποδοσφαιρική ομάδα της νότιας Φλόριντα που αγωνίζεται στο MLS.	inter|miami|Inter Miami CF|Inter Miami|Miami MLS
 oz:concept:la-liga	Λα Λίγκα	Κορυφαία κατηγορία ισπανικού ποδοσφαίρου.	λίγκα|κορυφαία|κατηγορία|La Liga|LaLiga|Spanish primera division
-oz:concept:los-angeles-fc	Los Angeles FC	Ποδοσφαιρική ομάδα της MLS.	angeles|Los Angeles FC|LAFC|Los Angeles Football Club
+oz:concept:los-angeles-fc	Los Angeles FC	Ποδοσφαιρική ομάδα του Λος Άντζελες που αγωνίζεται στο MLS.	angeles|Los Angeles FC|LAFC|Los Angeles Football Club
 oz:concept:major-league-soccer	Major League Soccer	Πρωτάθλημα ποδοσφαίρου ΗΠΑ και Καναδά.	major|league|πρωτάθλημα|ποδοσφαίρου|Major League Soccer|MLS soccer|US Canadian soccer league
 oz:concept:national-womens-soccer-league	National Women’s Soccer League	Πρωτάθλημα γυναικείου ποδοσφαίρου ΗΠΑ.	national|women’s|πρωτάθλημα|γυναικείου|National Women’s Soccer League|NWSL|US women’s soccer league
 oz:concept:premier-league	Πρέμιερ Λιγκ	Κορυφαία κατηγορία αγγλικού ποδοσφαίρου.	πρέμιερ|λιγκ|κορυφαία|κατηγορία|Premier League|English Premier League|EPL football
@@ -779,16 +779,16 @@ oz:activity:night-golf	Νυχτερινό γκολφ	Παιχνίδι γκολφ
 oz:activity:simulator-golf	Γκολφ σε προσομοιωτή	Πραγματικά χτυπήματα σε εικονικό γήπεδο.	γκολφ|προσομοιωτή|πραγματικά|χτυπήματα|Simulator Golf|indoor golf|golf simulator
 oz:concept:professional-womens-hockey-league	Professional Women’s Hockey League	Βορειοαμερικανική λίγκα γυναικείου χόκεϊ.	professional|women’s|βορειοαμερικανική|λίγκα|Professional Women’s Hockey League|PWHL|women’s pro hockey
 oz:concept:stanley-cup	Κύπελλο Στάνλεϊ	Τρόπαιο νικητή των πλέι οφ του NHL.	κύπελλο|στάνλεϊ|τρόπαιο|νικητή|Stanley Cup|NHL playoffs|Stanley Cup Final
-oz:concept:florida-panthers	Florida Panthers	Ομάδα χόκεϊ επί πάγου του NHL.	florida|panthers|χόκεϊ|Florida Panthers|Panthers hockey|Florida NHL
-oz:concept:seattle-kraken	Seattle Kraken	Ομάδα χόκεϊ επί πάγου του NHL.	seattle|kraken|χόκεϊ|Seattle Kraken|Kraken hockey|Seattle NHL
-oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Ομάδα χόκεϊ επί πάγου του NHL.	tampa|lightning|χόκεϊ|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
-oz:concept:utah-mammoth	Utah Mammoth	Ομάδα χόκεϊ επί πάγου του NHL.	utah|mammoth|χόκεϊ|Utah Mammoth|Mammoth hockey|Utah NHL
-oz:concept:vegas-golden-knights	Vegas Golden Knights	Ομάδα χόκεϊ επί πάγου του NHL.	vegas|golden|χόκεϊ|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:concept:florida-panthers	Florida Panthers	Ομάδα χόκεϊ επί πάγου της νότιας Φλόριντα που αγωνίζεται στο NHL.	florida|panthers|χόκεϊ|Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	Seattle Kraken	Ομάδα χόκεϊ επί πάγου του Σιάτλ που αγωνίζεται στο NHL.	seattle|kraken|χόκεϊ|Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Ομάδα χόκεϊ επί πάγου του Τάμπα Μπέι που αγωνίζεται στο NHL.	tampa|lightning|χόκεϊ|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	Utah Mammoth	Ομάδα χόκεϊ επί πάγου του Σολτ Λέικ Σίτι που αγωνίζεται στο NHL.	utah|mammoth|χόκεϊ|Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	Vegas Golden Knights	Ομάδα χόκεϊ επί πάγου του Λας Βέγκας που αγωνίζεται στο NHL.	vegas|golden|χόκεϊ|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
 oz:activity:pond-hockey	Χόκεϊ σε παγωμένη λίμνη	Ερασιτεχνικό παιχνίδι σε φυσικό πάγο.	χόκεϊ|παγωμένη|ερασιτεχνικό|Pond Hockey|outdoor hockey|shinny hockey
-oz:concept:afc-bournemouth	AFC Bournemouth	Αγγλική ποδοσφαιρική ομάδα.	bournemouth|αγγλική|AFC Bournemouth|Bournemouth football|The Cherries football
-oz:concept:brentford-fc	Brentford FC	Αγγλική ποδοσφαιρική ομάδα.	brentford|αγγλική|Brentford FC|Brentford football|The Bees football
-oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Αγγλική ποδοσφαιρική ομάδα.	brighton|hove|αγγλική|Brighton & Hove Albion|Brighton football|BHAFC
-oz:concept:crystal-palace-fc	Crystal Palace FC	Αγγλική ποδοσφαιρική ομάδα.	crystal|palace|αγγλική|Crystal Palace FC|Crystal Palace football|CPFC
+oz:concept:afc-bournemouth	AFC Bournemouth	Αγγλικός ποδοσφαιρικός σύλλογος του Μπόρνμουθ με το προσωνύμιο «Κεράσια».	bournemouth|αγγλική|AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	Brentford FC	Ποδοσφαιρικός σύλλογος του δυτικού Λονδίνου με το προσωνύμιο «Μέλισσες».	brentford|αγγλική|Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Ποδοσφαιρική ομάδα του Μπράιτον στη νότια ακτή της Αγγλίας.	brighton|hove|αγγλική|Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	Crystal Palace FC	Ποδοσφαιρική ομάδα του νότιου Λονδίνου με έδρα το Σέλχαρστ Παρκ.	crystal|palace|αγγλική|Crystal Palace FC|Crystal Palace football|CPFC
 oz:activity:brazilian-jiu-jitsu	Βραζιλιάνικο ζίου ζίτσου	Πάλη στο έδαφος.	βραζιλιάνικο|ζίου|πάλη|έδαφος|Brazilian Jiu-Jitsu|BJJ|Brazilian jujitsu
 oz:activity:krav-maga	Κραβ μαγκά	Ισραηλινό σύστημα αυτοάμυνας.	κραβ|μαγκά|ισραηλινό|σύστημα|Krav Maga|Krav Maga classes|Israeli self defense
 oz:activity:mixed-martial-arts	Μικτές πολεμικές τέχνες	Συνδυασμός χτυπημάτων και πάλης.	μικτές|πολεμικές|συνδυασμός|χτυπημάτων|Mixed Martial Arts|MMA|mixed martial arts training
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	Πολυπρακτορικά συστήματα	�
 oz:concept:open-source-ai	AI ανοιχτού κώδικα	Ανοιχτά εργαλεία τεχνητής νοημοσύνης.	ανοιχτού|κώδικα|ανοιχτά|εργαλεία|Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	Μηχανική προτροπών	Σχεδιασμός οδηγιών για τεχνητή νοημοσύνη.	μηχανική|προτροπών|σχεδιασμός|οδηγιών|Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	Διανυσματικές βάσεις δεδομένων	Αναζήτηση βάσει ομοιότητας διανυσμάτων.	βάσεις δεδομένων|βάση δεδομένων|διανυσματικές|βάσεις|βάσει|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	Vibe coding	Δημιουργία κώδικα με περιγραφή του στόχου στην τεχνητή νοημοσύνη.	προγραμματισμός με AI|προγραμματισμός με ΤΝ|κώδικας με AI|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	Vibe coding	Περιγράφεις στην ΤΝ τι θέλεις να κάνει το πρόγραμμα και δοκιμάζεις το αποτέλεσμα.	προγραμματισμός με AI|προγραμματισμός με ΤΝ|κώδικας με AI|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	Αυτοματοποίηση ροών εργασίας	Αυτόματη εκτέλεση διαδοχικών εργασιών.	αυτοματοποίηση|ροών|αυτόματη|εκτέλεση|Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	Κβάντιση	Μείωση αριθμητικής ακρίβειας μοντέλου.	Μείωση αριθμητικής ακρίβειας μοντέλου|Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	Παραγωγή με ανάκτηση	Απαντήσεις AI βάσει ανακτημένων εγγράφων.	παραγωγή|ανάκτηση|απαντήσεις|βάσει|Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
@@ -877,7 +877,7 @@ oz:concept:apache-kafka	Apache Kafka	Πλατφόρμα ροών συμβάντ�
 oz:concept:edge-computing	Υπολογιστική παρυφών	Επεξεργασία δεδομένων κοντά στην πηγή.	υπολογιστική|παρυφών|επεξεργασία|δεδομένων|Edge Computing|edge cloud|edge processing
 oz:concept:mesh-networking	Δίκτυα πλέγματος	Μετάδοση μέσω γειτονικών κόμβων.	δίκτυα|πλέγματος|μετάδοση|γειτονικών|Mesh Networking|mesh wifi|wireless mesh|mesh network
 oz:concept:private-5g	Ιδιωτικά δίκτυα 5G	Αποκλειστική κινητή σύνδεση για οργανισμούς.	ιδιωτικά|δίκτυα|αποκλειστική|κινητή|Private 5G|5G networks|private cellular
-oz:concept:rabbitmq	RabbitMQ	Διαμεσολαβητής μηνυμάτων μεταξύ εφαρμογών.	Διαμεσολαβητής μηνυμάτων μεταξύ εφαρμογών|RabbitMQ|Rabbit MQ|AMQP broker
+oz:concept:rabbitmq	RabbitMQ	Λογισμικό που δρομολογεί μηνύματα σε ουρές για να επικοινωνούν οι εφαρμογές.	RabbitMQ|Rabbit MQ|AMQP broker
 oz:concept:satellite-internet	Δορυφορικό διαδίκτυο	Πρόσβαση μέσω δορυφόρων.	δορυφορικό|διαδίκτυο|πρόσβαση|δορυφόρων|Satellite Internet|satellite broadband|Starlink|low earth orbit internet
 oz:concept:wi-fi-7	Wi-Fi 7	Έβδομη γενιά ασύρματης δικτύωσης Wi-Fi.	wi-fi|έβδομη|γενιά|Wi-Fi 7|WiFi 7|wifi7|802.11be
 oz:concept:mongodb	MongoDB	Βάση δεδομένων εγγράφων.	Βάση δεδομένων εγγράφων|MongoDB|Mongo DB|Mongo|document database
@@ -906,18 +906,18 @@ oz:activity:text-to-image-generation	Δημιουργία εικόνων από 
 oz:activity:ui-prototyping	Πρωτότυπα διεπαφών	Σχεδίαση διαδραστικών προτύπων.	πρωτότυπα|διεπαφών|σχεδίαση|διαδραστικών|UI Prototyping|interactive prototypes|UX prototyping|interface design
 oz:concept:android	Android	Λειτουργικό σύστημα κινητών.	Λειτουργικό σύστημα κινητών|Android|Android OS|Android devices
 oz:concept:generative-engine-optimization	Βελτιστοποίηση για παραγωγικές μηχανές αναζήτησης	Ορατότητα στις απαντήσεις AI.	βελτιστοποίηση|παραγωγικές|ορατότητα|απαντήσεις|Generative Engine Optimization|GEO marketing|AI search optimization|answer engine optimization
-oz:concept:go-golang	Go (Golang)	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	golang|προγραμματισμού|Go (Golang)|Go programming|Go language
-oz:concept:kotlin	Kotlin	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	προγραμματισμού|Kotlin|Kotlin programming|Kotlin language
-oz:concept:python	Python	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	προγραμματισμού|Python|Python programming|Python 3|Python language
-oz:concept:rust	Rust	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	προγραμματισμού|Rust|Rust programming|Rustlang
-oz:concept:swift	Swift	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	προγραμματισμού|Swift|Swift programming|Swift language|SwiftUI
-oz:concept:typescript	TypeScript	Γλώσσα προγραμματισμού και ανάπτυξη λογισμικού.	προγραμματισμού|TypeScript|TS language|typed JavaScript
-oz:concept:claude-code	Claude Code	Βοηθός AI για προγραμματισμό.	claude|code|βοηθός|προγραμματισμό|Claude Code|ClaudeCode|Anthropic coding agent
-oz:concept:github-copilot	GitHub Copilot	Βοηθός AI για προγραμματισμό.	github|copilot|βοηθός|προγραμματισμό|GitHub Copilot|Copilot coding|GitHub AI assistant
-oz:concept:openai-codex	OpenAI Codex	Βοηθός AI για προγραμματισμό.	openai|codex|βοηθός|προγραμματισμό|OpenAI Codex|Codex CLI|OpenAI coding agent
+oz:concept:go-golang	Go (Golang)	Γλώσσα προγραμματισμού για δικτυακές υπηρεσίες και εργαλεία ανάπτυξης.	golang|προγραμματισμού|Go (Golang)|Golang|Go programming|Go language
+oz:concept:kotlin	Kotlin	Γλώσσα για εφαρμογές Android, διακομιστών και πολλαπλών πλατφορμών.	προγραμματισμού|Kotlin|Kotlin programming|Kotlin language
+oz:concept:python	Python	Γλώσσα γενικής χρήσης για αυτοματισμούς, ανάλυση δεδομένων και ανάπτυξη ιστοσελίδων.	προγραμματισμού|Python|Python programming|Python 3|Python language
+oz:concept:rust	Rust	Γλώσσα προγραμματισμού συστημάτων που διαχειρίζεται τη μνήμη με κανόνες ιδιοκτησίας.	προγραμματισμού|Rust|Rust programming|Rustlang
+oz:concept:swift	Swift	Γλώσσα που χρησιμοποιείται ευρέως για εφαρμογές σε συσκευές Apple.	προγραμματισμού|Swift|Swift programming|Swift language|SwiftUI
+oz:concept:typescript	TypeScript	Γλώσσα που προσθέτει στατικούς τύπους στη JavaScript.	προγραμματισμού|TypeScript|TS language|typed JavaScript
+oz:concept:claude-code	Claude Code	Βοηθός προγραμματισμού της Anthropic που δουλεύει με τα αρχεία ενός έργου.	claude|code|βοηθός|προγραμματισμό|Claude Code|ClaudeCode|Anthropic coding agent
+oz:concept:github-copilot	GitHub Copilot	Βοηθός που προτείνει κώδικα μέσα στον επεξεργαστή και στο GitHub.	github|copilot|βοηθός|προγραμματισμό|GitHub Copilot|Copilot coding|GitHub AI assistant
+oz:concept:openai-codex	OpenAI Codex	Πράκτορας της OpenAI για τροποποίηση και δοκιμή κώδικα.	openai|codex|βοηθός|προγραμματισμό|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	Πρωτόκολλο Agent2Agent	Ανταλλαγή εργασιών μεταξύ πρακτόρων AI.	πρωτόκολλο|agent|εργασιών|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
 oz:concept:model-context-protocol	Model Context Protocol	Πρότυπο σύνδεσης εργαλείων με εφαρμογές AI.	model|context|πρότυπο|σύνδεσης|Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	Ελαφρύ πρωτόκολλο ανταλλαγής μηνυμάτων.	Ελαφρύ πρωτόκολλο ανταλλαγής μηνυμάτων|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	Ελαφρύ πρωτόκολλο για δημοσίευση μηνυμάτων και εγγραφή σε θέματα.	Ελαφρύ πρωτόκολλο ανταλλαγής μηνυμάτων|MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	Έκδοση ενημερωτικών δελτίων	Σύνταξη μηνυμάτων για συνδρομητές.	έκδοση|ενημερωτικών|σύνταξη|μηνυμάτων|Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	Αναζήτηση με AI	Εύρεση και σύνοψη πληροφοριών με τεχνητή νοημοσύνη.	εύρεση|σύνοψη|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	Σημασιολογική αναζήτηση	Εύρεση βάσει του νοήματος της ερώτησης.	σημασιολογική|εύρεση|βάσει|Semantic Search|vector search|similarity search|meaning based search
@@ -926,7 +926,7 @@ oz:concept:passkeys	Κλειδιά πρόσβασης	Σύνδεση μέσω σ
 oz:concept:password-managers	Διαχειριστές κωδικών	Αποθήκευση και αυτόματη συμπλήρωση κωδικών.	διαχειριστές|κωδικών|αποθήκευση|αυτόματη|Password Managers|password manager|password vault
 oz:activity:phishing-awareness	Αναγνώριση ηλεκτρονικού ψαρέματος	Ενδείξεις παραπλανητικών μηνυμάτων.	αναγνώριση|ηλεκτρονικού|ενδείξεις|παραπλανητικών|Phishing Awareness|spotting phishing|scam recognition|phishing training
 oz:concept:zero-trust	Μοντέλο μηδενικής εμπιστοσύνης	Έλεγχος κάθε αιτήματος πρόσβασης.	μοντέλο|μηδενικής|κάθε|Zero Trust|zero trust security|zero trust architecture
-oz:concept:apache-pulsar	Apache Pulsar	Διαμεσολαβητής μηνυμάτων μεταξύ εφαρμογών.	apache|pulsar|διαμεσολαβητής|μηνυμάτων|Apache Pulsar|Pulsar messaging|Pulsar broker
+oz:concept:apache-pulsar	Apache Pulsar	Κατανεμημένη πλατφόρμα για ανταλλαγή μηνυμάτων και ροές συμβάντων.	apache|pulsar|διαμεσολαβητής|μηνυμάτων|Apache Pulsar|Pulsar messaging|Pulsar broker
 oz:concept:kubernetes	Kubernetes	Διαχείριση εφαρμογών σε κοντέινερ.	Διαχείριση εφαρμογών σε κοντέινερ|Kubernetes|K8s|container orchestration
 oz:concept:headless-cms	Headless CMS	Διαχείριση περιεχομένου ανεξάρτητα από την εμφάνιση.	headless|διαχείριση|περιεχομένου|Headless CMS|headless content management|API first CMS
 oz:concept:webflow	Webflow	Εργαλείο οπτικού σχεδιασμού ιστοσελίδων.	Εργαλείο οπτικού σχεδιασμού ιστοσελίδων|Webflow|Webflow CMS|Webflow Designer
@@ -1040,7 +1040,7 @@ oz:activity:philosophy-cafes	Φιλοσοφικά καφενεία	Ανοιχτ�
 oz:activity:philosophy-walks	Φιλοσοφικοί περίπατοι	Φιλοσοφικός στοχασμός στο περπάτημα.	φιλοσοφικοί|περίπατοι|φιλοσοφικός|στοχασμός|Philosophy Walks|walking philosophy|philosophical walks
 oz:concept:cynicism	Κυνική φιλοσοφία	Αρχαιοελληνική απόρριψη των κοινωνικών συμβάσεων.	κυνική|φιλοσοφία|αρχαιοελληνική|απόρριψη|Cynicism|ancient Cynics|Cynic philosophy
 oz:concept:stoicism	Στωικισμός	Αρχαία φιλοσοφία αρετής και αυτοκυριαρχίας.	αρχαία|φιλοσοφία|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
-oz:concept:anemoia	Ανεμόια	Νοσταλγία για μια εποχή που δεν ζήσαμε.	νοσταλγία|εποχή|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:anemoia	Ανεμόια	Νοσταλγία για μια εποχή που δεν έζησες ποτέ.	νοσταλγία|εποχή|Anemoia|historical nostalgia|borrowed nostalgia
 oz:concept:asmr	ASMR	Ευχάριστο μυρμήγκιασμα από απαλούς ήχους.	ευχάριστο|μυρμήγκιασμα|ASMR|autonomous sensory meridian response|sound tingles
 oz:concept:frisson	Συγκινητική ανατριχίλα	Ρίγος από τη μουσική ή την τέχνη.	συγκινητική|ανατριχίλα|ρίγος|Frisson|aesthetic chills|music chills
 oz:activity:soundwalks	Ηχητικοί περίπατοι	Εξερεύνηση τόπου μέσα από ήχους.	ηχητικοί|περίπατοι|εξερεύνηση|τόπου|Soundwalks|sound walks|listening walks
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	Μετανθρωπισμός	Αμφισβήτηση το
 oz:concept:choice-overload	Υπερφόρτωση επιλογών	Δυσκολία απόφασης λόγω πληθώρας επιλογών.	υπερφόρτωση|επιλογών|δυσκολία|απόφασης|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	Γνωστική υπερφόρτωση	Υπερβολικός όγκος πληροφοριών προς επεξεργασία.	γνωστική|υπερφόρτωση|υπερβολικός|όγκος|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	Κόπωση αποφάσεων	Εξάντληση από διαδοχικές επιλογές.	κόπωση|αποφάσεων|εξάντληση|διαδοχικές|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	Πλάνη του τζογαδόρου	Πεποίθηση ότι ανεξάρτητα τυχαία γεγονότα συνδέονται.	πλάνη|τζογαδόρου|πεποίθηση|ανεξάρτητα|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	Πλάνη του τζογαδόρου	Η πλάνη ότι μετά από πέντε συνεχόμενες κορώνες είναι πιο πιθανό να έρθουν γράμματα.	πλάνη|τζογαδόρου|πεποίθηση|ανεξάρτητα|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	Κόστος ευκαιρίας	Αξία της καλύτερης εναλλακτικής που χάθηκε.	κόστος|ευκαιρίας|αξία|καλύτερης|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	Αντίληψη κινδύνου	Εκτίμηση πιθανότητας και σοβαρότητας απειλών.	αντίληψη|κινδύνου|εκτίμηση|πιθανότητας|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	Επιστημικές φυσαλίδες	Περιβάλλοντα ενημέρωσης που αποκλείουν σημαντικές φωνές.	επιστημικές|φυσαλίδες|περιβάλλοντα|ενημέρωσης|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1084,12 +1084,12 @@ oz:concept:change-blindness	Τύφλωση στην αλλαγή	Αδυναμί�
 oz:concept:inattentional-blindness	Τύφλωση απροσεξίας	Παράβλεψη ορατού στοιχείου λόγω εστίασης αλλού.	τύφλωση|απροσεξίας|παράβλεψη|ορατού|Inattentional Blindness|invisible gorilla|selective attention
 oz:concept:mandela-effect	Φαινόμενο Μαντέλα	Κοινές ψευδείς αναμνήσεις.	φαινόμενο|μαντέλα|κοινές|ψευδείς|Mandela Effect|collective false memory|shared false memories
 oz:concept:optical-illusions	Οπτικές ψευδαισθήσεις	Εικόνες που ξεγελούν την όραση.	οπτικές|ψευδαισθήσεις|εικόνες|ξεγελούν|Optical Illusions|visual illusions|perceptual illusions
-oz:concept:bell-hooks	bell hooks	Φιλοσοφικά έργα και ιδέες.	bell|hooks|φιλοσοφικά|bell hooks|Gloria Jean Watkins|all about love
-oz:concept:byung-chul-han	Byung-Chul Han	Φιλοσοφικά έργα και ιδέες.	byung-chul|φιλοσοφικά|Byung-Chul Han|burnout society|Han philosophy
-oz:concept:hannah-arendt	Hannah Arendt	Φιλοσοφικά έργα και ιδέες.	hannah|arendt|φιλοσοφικά|Hannah Arendt|Arendt philosophy|the human condition
-oz:concept:judith-butler	Judith Butler	Φιλοσοφικά έργα και ιδέες.	judith|butler|φιλοσοφικά|Judith Butler|Butler philosophy|gender trouble
-oz:concept:martha-nussbaum	Martha Nussbaum	Φιλοσοφικά έργα και ιδέες.	martha|nussbaum|φιλοσοφικά|Martha Nussbaum|Nussbaum philosophy|capabilities approach
-oz:concept:simone-de-beauvoir	Simone de Beauvoir	Φιλοσοφικά έργα και ιδέες.	simone|beauvoir|φιλοσοφικά|Simone de Beauvoir|the second sex
+oz:concept:bell-hooks	bell hooks	Κείμενα για την αγάπη, την εκπαίδευση, τον φεμινισμό και τη φυλή.	bell|hooks|φιλοσοφικά|bell hooks|Gloria Jean Watkins|all about love
+oz:concept:byung-chul-han	Byung-Chul Han	Κριτική της ψηφιακής ζωής και της εξάντλησης από το κυνήγι της απόδοσης.	byung-chul|φιλοσοφικά|Byung-Chul Han|burnout society|Han philosophy
+oz:concept:hannah-arendt	Hannah Arendt	Πολιτική σκέψη γύρω από την εξουσία, την ευθύνη και τον δημόσιο βίο.	hannah|arendt|φιλοσοφικά|Hannah Arendt|Arendt philosophy|the human condition
+oz:concept:judith-butler	Judith Butler	Φιλοσοφικό έργο για την ταυτότητα, το φύλο και τις κοινωνικές νόρμες.	judith|butler|φιλοσοφικά|Judith Butler|Butler philosophy|gender trouble
+oz:concept:martha-nussbaum	Martha Nussbaum	Μελέτες για τις ανθρώπινες δυνατότητες, τα συναισθήματα και τη δικαιοσύνη.	martha|nussbaum|φιλοσοφικά|Martha Nussbaum|Nussbaum philosophy|capabilities approach
+oz:concept:simone-de-beauvoir	Simone de Beauvoir	Υπαρξιστικά και φεμινιστικά κείμενα για την ελευθερία και τους κοινωνικούς ρόλους.	simone|beauvoir|φιλοσοφικά|Simone de Beauvoir|Beauvoir|the second sex
 oz:concept:animal-ethics	Ηθική των ζώων	Ηθικές ευθύνες των ανθρώπων απέναντι στα ζώα.	ηθική|ζώων|ηθικές|ευθύνες|Animal Ethics|animal moral status|animal philosophy
 oz:concept:digital-ethics	Ψηφιακή ηθική	Ηθικά ζητήματα ψηφιακών τεχνολογιών.	ηθική|ηθικά|ζητήματα|Digital Ethics|technology ethics|ethics of technology
 oz:concept:environmental-ethics	Περιβαλλοντική ηθική	Υποχρεώσεις του ανθρώπου απέναντι στη φύση.	περιβαλλοντική|ηθική|υποχρεώσεις|ανθρώπου|Environmental Ethics|ecological ethics|ethics of nature
@@ -1147,7 +1147,7 @@ oz:concept:lifelong-learning	Διά βίου μάθηση	Εκπαίδευση �
 oz:concept:microcredentials	Μικροδιαπιστευτήρια	Πιστοποιήσεις συγκεκριμένων δεξιοτήτων.	Πιστοποιήσεις συγκεκριμένων δεξιοτήτων|Microcredentials|micro credentials|digital credentials
 oz:concept:chronic-illness	Χρόνιες παθήσεις	Ζωή με μακροχρόνια ασθένεια.	χρόνιες|παθήσεις|μακροχρόνια|ασθένεια|Chronic Illness|long term conditions|chronic disease
 oz:concept:health-equity	Ισότητα στην υγεία	Δίκαιες ευκαιρίες για καλή υγεία.	ισότητα|υγεία|δίκαιες|ευκαιρίες|Health Equity|health disparities|equal access to care
-oz:activity:movement-snacks	Μικρά διαλείμματα κίνησης	Σύντομες ασκήσεις μέσα στην ημέρα.	μικρά|διαλείμματα|σύντομες|ασκήσεις|Movement Snacks|exercise snacks|movement breaks
+oz:activity:movement-snacks	Μικρά διαλείμματα κίνησης	Σύντομα διαλείμματα για κίνηση μέσα στη μέρα.	μικρά|διαλείμματα|σύντομες|ασκήσεις|Movement Snacks|exercise snacks|movement breaks
 oz:activity:patient-advocacy	Προάσπιση δικαιωμάτων ασθενών	Εκπροσώπηση ασθενών στις αποφάσεις θεραπείας.	προάσπιση|δικαιωμάτων|εκπροσώπηση|αποφάσεις|Patient Advocacy|patient rights advocacy|health advocacy
 oz:concept:sleep-health	Ύπνος και υγεία	Σχέση του ρυθμού ύπνου με την ευεξία.	ύπνος|υγεία|σχέση|ρυθμού|Sleep Health|sleep quality|sleep science
 oz:activity:sleep-tracking	Παρακολούθηση ύπνου	Καταγραφή αλλαγών στις συνήθειες ύπνου.	παρακολούθηση|ύπνου|καταγραφή|αλλαγών|Sleep Tracking|sleep diary|sleep logs
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	Συσκευές συνεχούς παρ�
 oz:concept:remote-patient-monitoring	Τηλεπαρακολούθηση ασθενών	Αποστολή μετρήσεων από το σπίτι στην ιατρική ομάδα.	τηλεπαρακολούθηση|ασθενών|αποστολή|μετρήσεων|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	Τηλεϊατρική	Υπηρεσίες υγείας εξ αποστάσεως.	Υπηρεσίες υγείας εξ αποστάσεως|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	Εικαστική θεραπεία	Τέχνη σε συνεργασία με θεραπευτή.	εικαστική|θεραπεία|τέχνη|συνεργασία|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	Εργασία με παρέα	Παρουσία άλλου ατόμου για καλύτερη συγκέντρωση.	εργασία|παρέα|παρουσία|άλλου|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	Εργασία με παρέα	Δουλεύεις δίπλα σε κάποιον άλλο για να συγκεντρώνεσαι πιο εύκολα.	εργασία|παρέα|παρουσία|άλλου|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	Ψηφιακή αποτοξίνωση	Προγραμματισμένο διάλειμμα από ψηφιακές συσκευές.	αποτοξίνωση|προγραμματισμένο|διάλειμμα|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	Ημερολόγιο ευγνωμοσύνης	Καταγραφή όσων εκτιμάμε.	ημερολόγιο|ευγνωμοσύνης|καταγραφή|όσων|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	Παρακολούθηση διάθεσης	Καταγραφή μεταβολών της διάθεσης.	παρακολούθηση|διάθεσης|καταγραφή|μεταβολών|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	Συναισθηματικό μούδιασμα	Α
 oz:concept:survivor-guilt	Ενοχή του επιζώντος	Ενοχή για την επιβίωση όταν άλλοι χάθηκαν.	ενοχή|επιζώντος|επιβίωση|άλλοι|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	Σύνδρομο του απατεώνα	Αμφιβολία για τις ικανότητες παρά τις επιτυχίες.	σύνδρομο|απατεώνα|αμφιβολία|ικανότητες|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	Κοινωνική συγκάλυψη	Απόκρυψη φυσικών αντιδράσεων λόγω κοινωνικών προσδοκιών.	κοινωνική|συγκάλυψη|απόκρυψη|φυσικών|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	Ανάγκη να ευχαριστούμε τους άλλους	Αποδοχή των άλλων εις βάρος προσωπικών αναγκών.	ανάγκη|ευχαριστούμε|αποδοχή|βάρος|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	Ανάγκη να ευχαριστούμε τους άλλους	Βάζεις στην άκρη τις δικές σου ανάγκες για να ευχαριστείς τους άλλους.	ανάγκη|ευχαριστούμε|αποδοχή|βάρος|People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	Τελειομανία	Υπερβολικές απαιτήσεις από τον εαυτό ή άλλους.	υπερβολικές|απαιτήσεις|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	Έκρηξη αδρεναλίνης	Ξαφνικό κύμα ενέργειας και εγρήγορσης.	έκρηξη|αδρεναλίνης|ξαφνικό|κύμα|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	Κάθαρση	Ανακούφιση μετά την έκφραση έντονων συναισθημάτων.	ανακούφιση|μετά|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	Δίκτυα εκπατρισμένων	Γνωριμί
 oz:activity:interfaith-dialogue	Διαθρησκειακός διάλογος	Συζητήσεις μεταξύ ανθρώπων διαφορετικών θρησκειών.	διαθρησκειακός|διάλογος|συζητήσεις|ανθρώπων|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	Γλωσσικά καφέ	Ανεπίσημες συναντήσεις για γλωσσική εξάσκηση.	γλωσσικά|καφέ|ανεπίσημες|συναντήσεις|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	Ιστορίες της γειτονιάς	Ανταλλαγή προσωπικών αναμνήσεων για έναν τόπο.	ιστορίες|γειτονιάς|προσωπικών|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	Έλεγχος πεζών διαδρομών	Καταγραφή εμποδίων και υποδομών στον περίπατο.	πεζών|καταγραφή|εμποδίων|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	Έλεγχος πεζών διαδρομών	Περπατάμε στη γειτονιά και καταγράφουμε τι βοηθά ή δυσκολεύει τους πεζούς.	πεζών|καταγραφή|εμποδίων|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	Porchfest	Μουσικό φεστιβάλ γειτονιάς σε βεράντες.	μουσικό|φεστιβάλ|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	Κοσμικές κοινότητες	Κοινή ζωή εκτός θρησκευτικών θεσμών.	κοσμικές|κοινότητες|κοινή|εκτός|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	Ανταλλαγή δεξιοτήτων	Αμοιβαία διδασκαλία διαφορετικών δεξιοτήτων.	δεξιοτήτων|αμοιβαία|διδασκαλία|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	Ανταλλαγή δεξιοτήτων	Ο καθένας μαθαίνει στους άλλους κάτι που ξέρει να κάνει και μαθαίνει κάτι από αυτούς.	δεξιοτήτων|αμοιβαία|διδασκαλία|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	Αστικά κοινά	Κοινή διαχείριση αστικών πόρων από κατοίκους.	αστικά|κοινά|κοινή|διαχείριση|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	Juneteenth	Γιορτή της απελευθέρωσης από τη δουλεία στις ΗΠΑ.	γιορτή|απελευθέρωσης|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	Κουλτούρα των Καζούν	Παραδόσεις της ακαδικής διασποράς στη Λουιζιάνα.	κουλτούρα|καζούν|παραδόσεις|ακαδικής|Cajun Culture|Acadian Louisiana|Cajun heritage

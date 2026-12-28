@@ -1,23 +1,23 @@
 id	name	definition	search
-oz:activity:double-dating	Doppeldate	Treffen zweier Paare.	Treffen zweier Paare|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	Chalance	Offen Interesse zeigen.	Offen Interesse zeigen|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	Flirten per DM	Flirt im Privatchat.	Flirt im Privatchat|Flirty DMs|DM flirting|sliding into DMs
+oz:activity:double-dating	Doppeldate	Zwei Paare gehen gemeinsam aus.	Treffen zweier Paare|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	Flirten ohne Spielchen	Von Anfang an offen zeigen, dass man jemanden mag.	Offen Interesse zeigen|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	Flirten per DM	Private Nachrichten, mit denen man spielerisch Interesse zeigt.	Flirt im Privatchat|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	Mikroflirts	Subtile Flirtsignale.	Subtile Flirtsignale|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	Micro-Mance	Kleine Liebesgesten.	Kleine Liebesgesten|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	Kleine Liebesgesten	Kleine Aufmerksamkeiten, die im Alltag die Liebe lebendig halten.	Kleine Liebesgesten|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	Abendessen mit Fremden	Neue Leute beim Essen kennenlernen.	Neue Leute beim Essen kennenlernen|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	Freundschaftsspaziergänge	Beim Spazieren Kontakte knüpfen.	Beim Spazieren Kontakte knüpfen|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	Platonisches Kuscheln	Einvernehmliche Nähe ohne Sex.	Einvernehmliche Nähe ohne Sex|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	Speed Friending	Kurze Gespräche für neue Freundschaften.	Kurze Gespräche für neue Freundschaften|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	Platonisches Kuscheln	Erwachsene kuscheln im gegenseitigen Einvernehmen, ohne sexuelle Absicht.	Einvernehmliche Nähe ohne Sex|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	Speed-Friending	Bei kurzen Gesprächen mit wechselnden Partnern neue Freunde kennenlernen.	Kurze Gespräche für neue Freundschaften|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	Dating-App-Müdigkeit	Erschöpfung durch Online-Dating.	Erschöpfung durch Online-Dating|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	Ethische Nichtmonogamie	Mehrere Beziehungen im Einvernehmen.	Mehrere Beziehungen im Einvernehmen|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	Living Apart Together	Partnerschaft mit getrennten Wohnungen.	getrennt wohnen|LAT-Beziehung|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	Pitch a Friend	Freunde als Dates vorstellen.	Freunde als Dates vorstellen|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	Freunde verkuppeln	Bei einem Datingabend kurz erzählen, warum sich ein Date mit einem Freund oder einer Freundin lohnt.	Freunde als Dates vorstellen|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	Beziehungsanarchie	Beziehungen ohne feste Rangordnung.	Beziehungen ohne feste Rangordnung|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	Unverbindliche Beziehungen	Beziehung ohne klare Definition.	Beziehung ohne klare Definition|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	Partnermassage	Einvernehmliche gegenseitige Massage zu zweit.	Paarmassage|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	Beziehung ohne festen Status	Zwei Menschen haben etwas miteinander, lassen aber offen, was sie voneinander erwarten.	Unverbindliche Beziehungen|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	Partnermassage	Erwachsene Partner massieren sich abwechselnd, wenn beide das möchten.	Paarmassage|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	Intimitätsgespräche	Bedürfnisse und Grenzen besprechen.	Bedürfnisse und Grenzen besprechen|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	BDSM-Stammtische	Öffentliche Treffen für Erwachsene aus der Kink-Szene.	Kink-Stammtisch|Munch|Kink Munches|BDSM munch|kink social
-oz:concept:aftercare	Aftercare	Körperliche und emotionale Zuwendung nach einvernehmlichem Spiel.	Nachsorge|BDSM-Nachsorge|Aftercare|BDSM aftercare|post-scene care
+oz:concept:aftercare	Aftercare	Nach einem einvernehmlichen intimen Spiel aufeinander achten und füreinander da sein.	Nachsorge|BDSM-Nachsorge|Aftercare|BDSM aftercare|post-scene care
 oz:concept:safewords	Safewords	Vereinbarte Signale für eine Pause oder einen Stopp.	Stoppwort|Sicherheitswort|Safewords|safe word|stop signal
 oz:concept:desire-discrepancy	Unterschiedliche Lust	Ungleiche sexuelle Bedürfnisse.	Ungleiche sexuelle Bedürfnisse|Desire Discrepancy|mismatched libido|desire mismatch
 oz:concept:pleasure-gap	Lustgefälle	Unterschiede im sexuellen Genuss.	Unterschiede im sexuellen Genuss|Pleasure Gap|orgasm gap|pleasure inequality
@@ -44,69 +44,69 @@ oz:concept:blindfold-play	Spiele mit Augenbinde	Einvernehmliches Sinnesspiel mit
 oz:concept:feather-play	Federspiele	Sanfte Berührungen mit Federn.	Sanfte Berührungen mit Federn|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	Sensate Focus	Bewusstes Wahrnehmen einvernehmlicher Berührungen.	achtsame Berührung|Sensate-Focus-Übungen|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	Temperaturspiele	Einvernehmliches Spiel mit Wärme und Kälte.	Einvernehmliches Spiel mit Wärme und Kälte|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	Komplimente austauschen	Gegenseitige Wertschätzung.	Gegenseitige Wertschätzung|Compliment Exchange|compliment circle|appreciation circle
-oz:activity:confession-night	Beichtabend	Geheimnisse erzählen.	Geheimnisse erzählen|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	Hot Takes	Provokante Meinungen.	Provokante Meinungen|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	Handyfreie Treffen	Zeit zusammen ohne Bildschirm.	Zeit zusammen ohne Bildschirm|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	PowerPoint-Abend	Lustige Kurzvorträge.	Lustige Kurzvorträge|PowerPoint Night|slide night|presentation party
+oz:activity:compliment-exchange	Komplimente austauschen	Sich reihum sagen, was man aneinander schätzt.	Compliment Exchange|compliment circle|appreciation circle
+oz:activity:confession-night	Beichtabend	In der Runde etwas Persönliches erzählen, wenn man möchte.	Geheimnisse erzählen|Confession Night|confession game|anonymous confessions
+oz:activity:hot-takes	Steile Thesen	Meinungen in die Runde werfen, die zum Widerspruch reizen.	Provokante Meinungen|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	Handyfreie Treffen	Sich treffen und die Handys in der Tasche lassen.	Zeit zusammen ohne Bildschirm|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	PowerPoint-Abend	Freunde halten reihum witzige Kurzvorträge über ihre Lieblingsthemen.	Lustige Kurzvorträge|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	Story Slams	Kurze persönliche Geschichten vor Publikum erzählen.	Erzählwettbewerb|Geschichtenbühne|Story Slams|storytelling slam|live storytelling
-oz:concept:benching	Benching	Jemanden als Dating-Option hinhalten.	Jemanden als Dating-Option hinhalten|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	Breadcrumbing	Mit seltener Aufmerksamkeit hinhalten.	Mit seltener Aufmerksamkeit hinhalten|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	Benching	Jemanden als mögliche Alternative hinhalten, ohne sich festzulegen.	Benching|dating bench|backup dating
+oz:concept:breadcrumbing	Breadcrumbing	Ab und zu flirten, gerade so viel, dass der andere weiter auf eine Beziehung hofft.	Mit seltener Aufmerksamkeit hinhalten|Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	Trennung bekannt geben	Öffentliche Trennungsmitteilung.	Öffentliche Trennungsmitteilung|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	Limerenz	Intensive romantische Fixierung.	Intensive romantische Fixierung|Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	Kontaktsperre	Kontaktpause nach einer Trennung.	Kontaktpause nach einer Trennung|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	Orbiting	Nach Kontaktabbruch online weiter folgen.	Nach Kontaktabbruch online weiter folgen|Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	Beiläufige Nähe	Verbundenheit durch kleine Updates.	Verbundenheit durch kleine Updates|Ambient Intimacy|ambient awareness|everyday updates
-oz:concept:digital-body-language	Digitale Körpersprache	Zwischentöne in Nachrichten.	Zwischentöne in Nachrichten|Digital Body Language|texting cues|online nonverbal cues
+oz:concept:ambient-intimacy	Nähe durch Alltagsmomente	Sich jemandem nah fühlen, weil man immer wieder kleine Einblicke in den Alltag bekommt.	Beiläufige Nähe|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:digital-body-language	Digitale Körpersprache	Wie Satzzeichen, Antwortzeiten und Emojis den Ton einer Nachricht prägen.	Zwischentöne in Nachrichten|Digital Body Language|texting cues|online nonverbal cues
 oz:concept:friendship-breakups	Freundschaftsende	Zerbrechen einer Freundschaft.	Zerbrechen einer Freundschaft|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	Freundschaftsschwund	Weniger enge Freunde.	Weniger enge Freunde|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	Hauptfigur-Syndrom	Sich selbst im Mittelpunkt sehen.	Sich selbst im Mittelpunkt sehen|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	Paralleles Spielen	Nebeneinander Verschiedenes tun.	Nebeneinander Verschiedenes tun|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	Paralleles Spielen	Gemeinsam Zeit verbringen, während jeder für sich etwas anderes macht.	Nebeneinander Verschiedenes tun|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	Sozialer Akku	Energie für Kontakte.	Energie für Kontakte|Social Battery|social energy|social recharge
-oz:concept:social-fitness	Soziale Fitness	Beziehungen aktiv pflegen.	Beziehungen aktiv pflegen|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	Freundschaften pflegen	Kleine Gewohnheiten, die helfen, neue Freunde zu finden und in Kontakt zu bleiben.	Soziale Fitness|Beziehungen aktiv pflegen|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	Lose Bindungen	Lockere Bekanntschaften.	Lockere Bekanntschaften|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	Bindungsstile	Muster emotionaler Bindung.	Muster emotionaler Bindung|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	Kontaktangebote	Kleine Einladungen zu Nähe.	Kleine Einladungen zu Nähe|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	Kleine Gesten der Annäherung	Mit einem Blick oder einer Bemerkung versuchen, einen Moment miteinander zu teilen.	Kontaktangebote|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	Ko-Regulation	Gefühle gemeinsam regulieren.	Gefühle gemeinsam regulieren|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	Mitfreude	Freude am Liebesglück des Partners.	Freude am Liebesglück des Partners|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	Mitfreude	Sich darüber freuen, dass der eigene Partner oder die eigene Partnerin mit jemand anderem glücklich ist.	Freude am Liebesglück des Partners|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	Emotionale Verfügbarkeit	Offenheit für Nähe.	Offenheit für Nähe|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	Emotionale Ansteckung	Gefühle anderer übernehmen.	Gefühle anderer übernehmen|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	Emotionsarbeit	Umgang mit Gefühlen als Aufgabe.	Umgang mit Gefühlen als Aufgabe|Emotional Labor|emotion work|managing emotions
 oz:concept:empathy-fatigue	Empathiemüdigkeit	Erschöpfung durch Mitfühlen.	Erschöpfung durch Mitfühlen|Empathy Fatigue|empathic distress|empathy burnout
 oz:concept:love-languages	Sprachen der Liebe	Zuneigung ausdrücken.	Zuneigung ausdrücken|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	Toxische Positivität	Unangenehme Gefühle abwerten.	Unangenehme Gefühle abwerten|Toxic Positivity|forced optimism|dismissive positivity
-oz:concept:dogpiling	Dogpiling	Digitale Gruppenangriffe.	Digitale Gruppenangriffe|Dogpiling|online dogpiling|social media pile-on
+oz:concept:dogpiling	Dogpiling	Gemeinsam auf eine einzelne Person im Netz losgehen.	Digitale Gruppenangriffe|Dogpiling|online dogpiling|social media pile-on
 oz:concept:doomscrolling	Doomscrolling	Endlos schlechte Nachrichten lesen.	Endlos schlechte Nachrichten lesen|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	Endloses Scrollen	Automatisches Nachladen von Inhalten.	Automatisches Nachladen von Inhalten|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	JoMO	Freude am Verpassen.	Freude am Verpassen|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	JoMO	Das gute Gefühl, auch mal eine Einladung auszuschlagen und den Abend für sich zu haben.	JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	Benachrichtigungspausen	Benachrichtigungen vorübergehend stummschalten.	Benachrichtigungen vorübergehend stummschalten|Notification Breaks|notification detox|muting alerts|notification fasting
 oz:concept:phubbing	Phubbing	Das Handy dem Gegenüber vorziehen.	Das Handy dem Gegenüber vorziehen|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	Rage Bait	Gezielte Online-Provokation.	Gezielte Online-Provokation|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	Trauma Dumping	Ungefragtes Abladen belastender Erlebnisse.	Ungefragtes Abladen belastender Erlebnisse|Trauma Dumping|emotional dumping|unsolicited oversharing
-oz:concept:darvo	DARVO	Leugnen, angreifen und Opferrolle umkehren.	Leugnen, angreifen und Opferrolle umkehren|DARVO|deny attack reverse victim and offender|blame reversal
-oz:concept:emotional-blackmail	Emotionale Erpressung	Druck über Gefühle.	Druck über Gefühle|Emotional Blackmail|emotional pressure|fear obligation guilt
+oz:concept:rage-bait	Rage Bait	Beiträge, die gezielt wütend machen, damit möglichst viele darauf reagieren.	Gezielte Online-Provokation|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	Trauma Dumping	Von belastenden Erlebnissen erzählen, ohne zu fragen, ob das Gegenüber gerade zuhören kann.	Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:darvo	DARVO	Etwas abstreiten, das Gegenüber angreifen und Täter- und Opferrolle vertauschen.	Leugnen, angreifen und Opferrolle umkehren|DARVO|deny attack reverse victim and offender|blame reversal
+oz:concept:emotional-blackmail	Emotionale Erpressung	Mit Angst oder Schuldgefühlen jemanden dazu bringen, nachzugeben.	Druck über Gefühle|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	Guilt Tripping	Schuldgefühle erzeugen.	Schuldgefühle erzeugen|Guilt Tripping|guilt trips|inducing guilt
 oz:concept:halo-effect	Halo-Effekt	Ein Merkmal prägt das Gesamturteil.	Ein Merkmal prägt das Gesamturteil|Halo Effect|halo bias|first impression bias
 oz:concept:love-bombing	Love Bombing	Mit Zuneigung überschütten.	Mit Zuneigung überschütten|Love Bombing|lovebombing|excessive affection
 oz:concept:negging	Negging	Abwertende Komplimente.	Abwertende Komplimente|Negging|backhanded compliments|insult flirting
-oz:concept:peer-pressure	Gruppendruck	Anpassungsdruck unter Gleichgestellten.	Anpassungsdruck unter Gleichgestellten|Peer Pressure|group pressure|peer influence
-oz:concept:reciprocity	Gegenseitigkeit	Wechselseitiges Geben.	Wechselseitiges Geben|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	Strafendes Schweigen	Kontakt als Strafe verweigern.	Kontakt als Strafe verweigern|Silent Treatment|punitive silence|withholding communication
+oz:concept:peer-pressure	Gruppendruck	Der Druck, sich so zu verhalten, wie es die Gruppe erwartet.	Anpassungsdruck unter Gleichgestellten|Peer Pressure|group pressure|peer influence
+oz:concept:reciprocity	Gegenseitigkeit	Wie die Bereitschaft, einen Gefallen zu erwidern, Entscheidungen beeinflusst.	Wechselseitiges Geben|Reciprocity|norm of reciprocity|returning favors
+oz:concept:silent-treatment	Strafendes Schweigen	Absichtlich nicht mehr mit jemandem reden, um ihn zu bestrafen.	Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	Triangulation	Dritte in einen Konflikt hineinziehen.	Dritte in einen Konflikt hineinziehen|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	BATNA	Beste Alternative zur Verhandlungslösung.	Beste Alternative zur Verhandlungslösung|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	Koopetition	Kooperation unter Konkurrenten.	Kooperation unter Konkurrenten|Coopetition|co-opetition|competitive collaboration
 oz:concept:hardball-tactics	Harte Verhandlungstaktiken	Druckmittel am Verhandlungstisch.	Druckmittel am Verhandlungstisch|Hardball Tactics|hard bargaining|pressure tactics
 oz:concept:negotiation-anchoring	Verhandlungsanker	Erstes Angebot als Bezugspunkt.	Erstes Angebot als Bezugspunkt|Negotiation Anchoring|first offer effect|anchoring bias
-oz:activity:negotiation-role-play	Verhandlungsrollenspiel	Verhandlungen üben.	Verhandlungen üben|Negotiation Role-Play|mock negotiation|negotiation simulation
+oz:activity:negotiation-role-play	Verhandlungsrollenspiel	In verschiedenen Rollen eine Verhandlung durchspielen.	Verhandlungen üben|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	Sachbezogenes Verhandeln	Interessen statt Positionen abgleichen.	Interessen statt Positionen abgleichen|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	ZOPA	Möglicher Einigungsbereich.	Möglicher Einigungsbereich|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	Untreue mit KI	Intime Bindung an einen Chatbot.	Intime Bindung an einen Chatbot|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	Untreue mit KI	Wenn sich ein Paar uneinig ist, ob intime Chats mit einer KI schon Fremdgehen sind.	AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	Emotionale Affären	Heimliche emotionale Nähe.	Heimliche emotionale Nähe|Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	Finanzielle Untreue	Geld vor dem Partner verheimlichen.	Geld vor dem Partner verheimlichen|Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	Micro-Cheating	Kleine Grenzverletzungen in Beziehungen.	Kleine Grenzverletzungen in Beziehungen|Micro-Cheating|microcheating|small betrayals
 oz:concept:phone-snooping	Handy kontrollieren	Heimlich im fremden Handy lesen.	Heimlich im fremden Handy lesen|Phone Snooping|partner surveillance|checking a partner's phone
-oz:activity:grocery-runs	Einkaufshilfe	Lebensmittel für Nachbarn besorgen.	Lebensmittel für Nachbarn besorgen|Grocery Runs|grocery pickup|grocery shopping help
-oz:activity:tech-help-clinics	Techniksprechstunde	Hilfe mit digitalen Geräten.	Hilfe mit digitalen Geräten|Tech Help Clinics|tech drop-in|digital skills clinic
+oz:activity:grocery-runs	Einkaufshilfe	Für jemanden aus der Nachbarschaft Lebensmittel mitbringen.	Lebensmittel für Nachbarn besorgen|Grocery Runs|grocery pickup|grocery shopping help
+oz:activity:tech-help-clinics	Techniksprechstunde	Offene Sprechstunde für Fragen zu Geräten, Apps und Onlinediensten.	Hilfe mit digitalen Geräten|Tech Help Clinics|tech drop-in|digital skills clinic
 oz:activity:brand-audits	Markencheck	Markenauftritt prüfen.	Markenauftritt prüfen|Brand Audits|brand review|brand identity audit
 oz:concept:digital-accessibility-audits	Prüfung digitaler Barrierefreiheit	Digitale Angebote auf Zugangsbarrieren untersuchen.	WCAG-Audit|Barrierefreiheitstest|Digital Accessibility Audits|web accessibility review|WCAG audit
 oz:activity:podcast-editing	Podcast-Schnitt	Aufnahmen zu fertigen Podcastfolgen schneiden.	Audionachbearbeitung|Podcast schneiden|Podcast Editing|audio post production|podcast production
@@ -117,14 +117,14 @@ oz:concept:ux-research	UX-Forschung	Nutzererlebnis untersuchen.	Nutzererlebnis u
 oz:concept:virtual-assistants	Virtuelle Assistenz	Bürohilfe aus der Ferne.	Bürohilfe aus der Ferne|Virtual Assistants|remote assistant|virtual admin
 oz:concept:fractional-executives	Führungskräfte in Teilzeit	Leitung mehrerer Unternehmen.	Leitung mehrerer Unternehmen|Fractional Executives|fractional CFO|fractional COO|fractional leadership
 oz:concept:interim-management	Interim Management	Führung auf Zeit.	Führung auf Zeit|Interim Management|temporary management|interim leadership
-oz:concept:ai-readiness-assessments	KI-Reifeprüfung	Vorbereitung auf den KI-Einsatz.	Vorbereitung auf den KI-Einsatz|AI Readiness Assessments|AI readiness audit|artificial intelligence maturity
+oz:concept:ai-readiness-assessments	KI-Reifeprüfung	Prüfen, wie gut eine Organisation auf den Einsatz von KI vorbereitet ist.	Vorbereitung auf den KI-Einsatz|AI Readiness Assessments|AI readiness audit|artificial intelligence maturity
 oz:concept:sustainability-reporting	Nachhaltigkeitsberichterstattung	Unternehmensberichte zu sozialen und ökologischen Auswirkungen.	ESG-Berichte|Nachhaltigkeitsbericht|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	Creator-Kooperationen	Marken und Content-Creator.	Marken und Content-Creator|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	Social Listening	Markenreaktionen in sozialen Medien beobachten.	Markenreaktionen in sozialen Medien beobachten|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	Konsens-Workshops	Grenzen und Zustimmung besprechen.	Grenzen und Zustimmung besprechen|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	Konsens-Workshops	Erwachsene üben unter Anleitung, Zustimmung zu äußern und Grenzen zu setzen.	Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	Intimitätskoordination	Intime Szenen sicher abstimmen.	Intime Szenen sicher abstimmen|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	Zu Hause alt werden	Selbstständig wohnen im Alter.	Selbstständig wohnen im Alter|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	Essenshilfe organisieren	Kochplan für andere.	Kochplan für andere|Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	Essenshilfe organisieren	Gemeinsam organisieren, wer wann Essen zu jemandem bringt, der gerade Unterstützung braucht.	Kochplan für andere|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	Demenzcafés	Begegnungen für Betroffene und Angehörige.	Begegnungen für Betroffene und Angehörige|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	Entlastungspflege	Pause für pflegende Angehörige.	Pause für pflegende Angehörige|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	Katzencafé-Besuche	Kaffee in Katzengesellschaft.	Kaffee in Katzengesellschaft|Cat Café Visits|cat cafe|cat lounge
@@ -136,14 +136,14 @@ oz:activity:pet-fostering	Tierpflegestelle	Tiere vorübergehend aufnehmen.	Tiere
 oz:activity:pet-sitting-swaps	Tierbetreuung tauschen	Gegenseitig auf Haustiere aufpassen.	Gegenseitig auf Haustiere aufpassen|Pet Sitting Swaps|pet care exchange|pet sitting exchange|reciprocal pet sitting
 oz:concept:pet-wearables	Wearables für Haustiere	Intelligente Halsbänder.	Intelligente Halsbänder|Pet Wearables|smart collars|pet fitness trackers
 oz:concept:pet-friendly-workplaces	Tierfreundliche Büros	Haustiere am Arbeitsplatz.	Haustiere am Arbeitsplatz|Pet-Friendly Workplaces|dogs at work|pet friendly offices
-oz:concept:bengal-cats	Bengalkatzen	Hauskatzenrasse und Haltung.	Hauskatzenrasse und Haltung|Bengal Cats|bengal breed|bengal cat breed
-oz:concept:ragdoll-cats	Ragdoll-Katzen	Hauskatzenrasse und Haltung.	Hauskatzenrasse und Haltung|Ragdoll Cats|ragdoll breed|ragdoll cat breed
-oz:concept:australian-shepherds	Australian Shepherd	Hunderasse und Haltung.	Hunderasse und Haltung|Australian Shepherds|Aussie dogs|Australian shepherd breed
-oz:concept:bernese-mountain-dogs	Berner Sennenhund	Hunderasse und Haltung.	Hunderasse und Haltung|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
-oz:concept:french-bulldogs	Französische Bulldogge	Hunderasse und Haltung.	Hunderasse und Haltung|French Bulldogs|Frenchies|French bulldog breed
-oz:concept:golden-retrievers	Golden Retriever	Hunderasse und Haltung.	Hunderasse und Haltung|Golden Retrievers|golden retriever breed|goldens
-oz:concept:labrador-retrievers	Labrador Retriever	Hunderasse und Haltung.	Hunderasse und Haltung|Labrador Retrievers|Labradors|Labrador breed|labs
-oz:concept:pembroke-welsh-corgis	Welsh Corgi Pembroke	Hunderasse und Haltung.	Hunderasse und Haltung|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
+oz:concept:bengal-cats	Bengalkatzen	Hauskatze mit getupftem oder marmoriertem Fell.	Bengal Cats|bengal breed|bengal cat breed
+oz:concept:ragdoll-cats	Ragdoll-Katzen	Große, blauäugige Katze mit dunkleren Ohren, Pfoten und Schwanz.	Ragdoll Cats|ragdoll breed|ragdoll cat breed
+oz:concept:australian-shepherds	Australian Shepherd	Bewegungsfreudiger Hütehund, oft beim Agility zu sehen.	Australian Shepherds|Aussie dogs|Australian shepherd breed
+oz:concept:bernese-mountain-dogs	Berner Sennenhund	Großer dreifarbiger Arbeitshund aus der Schweiz.	Bernese Mountain Dogs|Berners|Bernese mountain dog breed
+oz:concept:french-bulldogs	Französische Bulldogge	Kompakter Begleithund mit markanten Fledermausohren.	French Bulldogs|Frenchies|French bulldog breed
+oz:concept:golden-retrievers	Golden Retriever	Apportierhund mit dichtem, goldfarbenem Fell.	Golden Retrievers|golden retriever breed|goldens
+oz:concept:labrador-retrievers	Labrador Retriever	Kurzhaariger Apportierhund mit kräftiger Otterrute.	Labrador Retrievers|Labradors|Labrador breed|labs
+oz:concept:pembroke-welsh-corgis	Welsh Corgi Pembroke	Kurzbeiniger Hütehund aus Wales.	Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
 oz:activity:canicross	Canicross	Geländelauf mit Hund.	Geländelauf mit Hund|Canicross|dog running|cross country with dogs
 oz:activity:dog-agility	Agility mit Hund	Hindernisparcours für Hunde.	Hindernisparcours für Hunde|Dog Agility|agility training|dog obstacle course
 oz:activity:scent-work	Nasenarbeit	Duftsuche mit Hund.	Duftsuche mit Hund|Scent Work|nose work|dog scent training
@@ -155,7 +155,7 @@ oz:concept:parental-burnout	Eltern-Burnout	Erschöpfung durch Elternpflichten.	E
 oz:concept:chinchillas	Chinchillas	Südamerikanische Nagetiere.	Südamerikanische Nagetiere|Chinchillas|pet chinchillas|chinchilla care
 oz:activity:bioactive-vivarium-builds	Bioaktive Terrarien bauen	Lebensräume mit lebendigem Boden.	Lebensräume mit lebendigem Boden|Bioactive Vivarium Builds|bioactive enclosures|vivarium setup
 oz:concept:jumping-spiders	Springspinnen	Sprungkräftige Spinnen mit gutem Sehvermögen.	Sprungkräftige Spinnen mit gutem Sehvermögen|Jumping Spiders|pet jumping spiders|salticidae
-oz:activity:color-drenching	Color Drenching	Räume in einer Farbe streichen.	Räume in einer Farbe streichen|Color Drenching|colour drenching|monochrome rooms
+oz:activity:color-drenching	Ein Raum in einer Farbe	Wände, Decke und Leisten im selben Farbton streichen.	Räume in einer Farbe streichen|Color Drenching|colour drenching|monochrome rooms
 oz:activity:home-staging	Home Staging	Immobilien für den Verkauf inszenieren.	Immobilien für den Verkauf inszenieren|Home Staging|property staging|house staging
 oz:concept:biophilic-design	Biophiles Design	Natur in Innenräumen.	Natur in Innenräumen|Biophilic Design|nature inspired interiors|biophilia
 oz:concept:dopamine-decor	Dopamine Decor	Farbenfrohe Einrichtung für gute Laune.	Farbenfrohe Einrichtung für gute Laune|Dopamine Decor|colorful decor|dopamine decorating
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	Reverse Mentoring	Jüngere beraten erfahrene Kolle
 oz:activity:workations	Workations	Arbeiten am Urlaubsort.	Arbeiten am Urlaubsort|Workations|workcation|working holiday
 oz:concept:ghost-jobs	Geisterstellen	Stellenanzeigen ohne Einstellungsabsicht.	Stellenanzeigen ohne Einstellungsabsicht|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	Berufserkundungsgespräche	Einblicke in einen Beruf.	Einblicke in einen Beruf|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	Wiedereinstiegsprogramme	Berufsrückkehr nach einer Pause.	Berufsrückkehr nach einer Pause|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	Wiedereinstiegsprogramme	Programme für den beruflichen Wiedereinstieg nach einer längeren Pause.	Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	Asynchrone Arbeit	Zeitversetzt zusammenarbeiten.	Zeitversetzt zusammenarbeiten|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	Meeting-Müdigkeit	Erschöpfung durch Besprechungen.	Erschöpfung durch Besprechungen|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	Meetingfreie Tage	Konzentriert arbeiten ohne Sitzungen.	Konzentriert arbeiten ohne Sitzungen|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	Quiet Firing	Beschäftigte zum Kündigen drängen.	Beschäftigte zum Kündigen drängen|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	Quiet Firing	Beschäftigten Unterstützung oder Chancen entziehen, damit sie von selbst kündigen.	Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	KI-Ingenieure	KI-Systeme entwickeln.	KI-Systeme entwickeln|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	Datenschutzbeauftragte	Schutz personenbezogener Daten.	Schutz personenbezogener Daten|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	Plattformsicherheit als Beruf	Vertrauen und Sicherheit im Netz.	Vertrauen und Sicherheit im Netz|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -212,7 +212,7 @@ oz:concept:microgrids	Mikronetze	Lokale Stromnetze.	Lokale Stromnetze|Microgrids
 oz:concept:cobots	Cobots	Kollaborative Roboter.	Kollaborative Roboter|Cobots|collaborative robots|collaborative robotics
 oz:concept:machine-vision	Industrielle Bildverarbeitung	Kameragestützte Qualitätskontrolle.	Kameragestützte Qualitätskontrolle|Machine Vision|industrial vision|automated visual inspection
 oz:concept:additive-manufacturing	Additive Fertigung	Schichtweiser 3D-Druck.	Schichtweiser 3D-Druck|Additive Manufacturing|industrial 3D printing|3D printing
-oz:concept:lights-out-manufacturing	Menschenleere Fabriken	Vollautomatische Fertigung.	Vollautomatische Fertigung|Lights-Out Manufacturing|dark factories|lights out factories
+oz:concept:lights-out-manufacturing	Menschenleere Fabriken	Automatisierte Fertigung, die mit sehr wenig Personal vor Ort auskommt.	Lights-Out Manufacturing|dark factories|lights out factories
 oz:concept:predictive-maintenance	Vorausschauende Wartung	Wartungsbedarf vorhersagen.	Wartungsbedarf vorhersagen|Predictive Maintenance|condition monitoring|equipment failure prediction
 oz:concept:carbon-fiber-composites	Carbonverbundwerkstoffe	Kohlefaserverstärkte Materialien.	Kohlefaserverstärkte Materialien|Carbon Fiber Composites|carbon fibre composites|CFRP
 oz:concept:last-mile-delivery	Letzte Meile	Letzte Etappe der Zustellung.	Letzte Etappe der Zustellung|Last-Mile Delivery|final mile delivery|last mile logistics
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	Elektro-Lkw	Elektrische Lastwagen.	Elektrische Lastwa
 oz:concept:robotaxis	Robotaxis	Selbstfahrende Taxis.	Selbstfahrende Taxis|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	Urbane Luftmobilität	Flugverkehr in Städten.	Flugverkehr in Städten|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	Cash Stuffing	Bargeld in Budgetumschläge aufteilen.	Bargeld in Budgetumschläge aufteilen|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	Loud Budgeting	Offen über Ausgabenlimits reden.	Offen über Ausgabenlimits reden|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	Offen über Geld reden	Ohne Umschweife sagen, wie viel man ausgeben kann oder möchte.	Offen über Ausgabenlimits reden|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	Kaufstopp-Challenges	Zeitweise auf Käufe verzichten.	Zeitweise auf Käufe verzichten|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	Abo-Check	Laufende Abos überprüfen.	Laufende Abos überprüfen|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	Digitales Banking	Bankgeschäfte per App.	Bankgeschäfte per App|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	Live Shopping	Einkaufen im Livestream.	Einkaufen im Li
 oz:concept:peer-to-peer-rentals	Privatvermietung	Gegenstände untereinander vermieten.	Gegenstände untereinander vermieten|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	Recommerce	Gewerblicher Wiederverkauf gebrauchter Waren.	Gewerblicher Wiederverkauf gebrauchter Waren|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	Generalüberholte Technik	Geprüfte Gebrauchtgeräte.	Geprüfte Gebrauchtgeräte|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	Thrift Flipping	Secondhand-Funde umgestalten.	Secondhand-Funde umgestalten|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	Secondhand-Funde umgestalten	Gebrauchten Dingen mit ein paar Änderungen einen neuen Look geben.	Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	K-Beauty	Koreanische Kosmetik und Hautpflege.	Koreanische Kosmetik und Hautpflege|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	Erlebnisgeschenke	Aktivitäten verschenken.	Aktivitäten verschenken|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	Abo-Boxen	Regelmäßige Produktauswahl.	Regelmäßige Produktauswahl|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	Elektrofahrzeuge	Fahrzeuge mit Elektroantrieb.	Fahr
 oz:concept:plug-in-hybrids	Plug-in-Hybride	Extern aufladbare Hybridautos.	Extern aufladbare Hybridautos|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	Minihochzeiten	Heiraten im kleinen Kreis.	Heiraten im kleinen Kreis|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	Fanartikel tauschen	Offizielle oder selbstgemachte Artikel unter Fans tauschen.	Merch-Tausch|Fanartikelbörse|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	Thrift Hauls	Secondhand-Einkäufe zeigen.	Secondhand-Einkäufe zeigen|Thrift Hauls|thrift haul videos|secondhand hauls
-oz:concept:punch-needle-kits	Punch-Needle-Sets	Sticksets mit Stanznadel.	Sticksets mit Stanznadel|Punch Needle Kits|punch needle embroidery|punch needle starter kit
+oz:activity:thrift-hauls	Secondhand-Funde zeigen	Anderen zeigen, was man zuletzt in Secondhandläden entdeckt hat.	Secondhand-Einkäufe zeigen|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:concept:punch-needle-kits	Punch-Needle-Sets	Sticksets mit Hohlnadel für Muster aus Garnschlaufen.	Sticksets mit Stanznadel|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	Risografiedrucke	Farbige Schablonendrucke.	Farbige Schablonendrucke|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	Tour-Merch	Kleidung und Sammlerstücke zu Konzertreisen.	Tourshirts|Konzertartikel|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	Vinylvarianten	Schallplatten in Sonderfarben.	Schallplatten in Sonderfarben|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	Blind Date mit einem Buch	Verpackte Bücher nach Hinweisen auswählen.	Verpackte Bücher nach Hinweisen auswählen|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	Blind Date mit einem Buch	Ein verpacktes Buch nur anhand von Hinweisen zum Inhalt auswählen.	Verpackte Bücher nach Hinweisen auswählen|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	Farbschnitt	Farbige Buchkanten.	Farbige Buchkanten|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	Capsule Wardrobe	Kombinierbare Basisgarderobe.	Kombinierbare Basisgarderobe|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	GRWM	Beim Anziehen und Fertigmachen mitfilmen.	Mach dich mit mir fertig|Outfit-Videos|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -265,8 +265,8 @@ oz:concept:tiktok-fashion-trends	TikTok-Modetrends	Beliebte Kleidungsstile und L
 oz:concept:bag-charms	Taschenanhänger	Deko für Handtaschen.	Deko für Handtaschen|Bag Charms|handbag charms|purse charms
 oz:concept:sneaker-loafers	Sneaker Loafers	Loafer mit Sneaker-Sohle.	Loafer mit Sneaker-Sohle|Sneaker Loafers|snoafers|loafer sneakers
 oz:concept:digital-pianos	Digitalpianos	Elektronische Klaviere.	Elektronische Klaviere|Digital Pianos|electronic piano|digital keyboard piano
-oz:concept:alex-consani	Alex Consani	Internationales Laufstegmodel.	Internationales Laufstegmodel|Alex Consani|Alex Consani runway|Alex Consani modeling
-oz:concept:anok-yai	Anok Yai	Internationales Laufstegmodel.	Internationales Laufstegmodel|Anok Yai|Anok Yai runway|Anok Yai fashion
+oz:concept:alex-consani	Alex Consani	Model auf dem Laufsteg und in den Modemedien.	Alex Consani|Alex Consani runway|Alex Consani modeling
+oz:concept:anok-yai	Anok Yai	Model für Modenschauen, Kampagnen und Fotostrecken.	Anok Yai|Anok Yai runway|Anok Yai fashion
 oz:activity:eclipse-chasing	Finsternisreisen	Sonnenfinsternissen nachreisen.	Sonnenfinsternissen nachreisen|Eclipse Chasing|eclipse tourism|solar eclipse travel
 oz:activity:set-jetting	Set-Jetting	Reisen zu Drehorten.	Reisen zu Drehorten|Set-Jetting|film tourism|screen tourism|set jetting
 oz:concept:akagera-national-park	Akagera-Nationalpark	Savanne in Ruanda.	Savanne in Ruanda|Akagera National Park|Akagera Rwanda|Akagera safari
@@ -323,7 +323,7 @@ oz:concept:sleep-tourism	Schlaftourismus	Erholungsreisen mit Fokus auf Schlaf.	E
 oz:concept:slow-travel	Slow Travel	Entschleunigtes Reisen.	Entschleunigtes Reisen|Slow Travel|slow tourism|unhurried travel
 oz:concept:ai-travel-planners	KI-Reiseplaner	Reiserouten mit KI entwerfen.	Reiserouten mit KI entwerfen|AI Travel Planners|AI itinerary planner|AI trip planning
 oz:concept:travel-esims	Reise-eSIMs	Mobiles Internet im Ausland.	Mobiles Internet im Ausland|Travel eSIMs|international eSIM|travel data plan
-oz:activity:hotel-hopping	Hotel Hopping	Hotels während einer Reise wechseln.	Hotels während einer Reise wechseln|Hotel Hopping|hotel switching|hotel hop
+oz:activity:hotel-hopping	Hotelwechsel auf Reisen	Auf einer Reise verschiedene Hotels ausprobieren.	Hotels während einer Reise wechseln|Hotel Hopping|hotel switching|hotel hop
 oz:activity:house-sitting	Haushüten	Während der Abwesenheit aufs Haus aufpassen.	Während der Abwesenheit aufs Haus aufpassen|House Sitting|housesitting|house sitter
 oz:concept:adults-only-resorts	Erwachsenenhotels	Urlaubsanlagen nur für Erwachsene.	Urlaubsanlagen nur für Erwachsene|Adults-Only Resorts|adult only hotels|adults only accommodation
 oz:concept:coliving-hotels	Coliving-Hotels	Unterkünfte mit Gemeinschaftsräumen.	Unterkünfte mit Gemeinschaftsräumen|Coliving Hotels|digital nomad accommodation|co-living spaces
@@ -344,58 +344,58 @@ oz:activity:hot-pot-nights	Hotpot-Abende	Gemeinsam am Tisch kochen.	Gemeinsam am
 oz:concept:korean-cuisine	Koreanische Küche	Gerichte aus Korea.	Gerichte aus Korea|Korean Cuisine|Korean food|hansik|Korean cooking
 oz:concept:alcohol-free-bars	Alkoholfreie Bars	Drinks ohne Alkohol.	Drinks ohne Alkohol|Alcohol-Free Bars|sober bars|zero proof bars
 oz:activity:matcha-crawls	Matcha-Touren	Matcha in mehreren Cafés probieren.	Matcha in mehreren Cafés probieren|Matcha Crawls|matcha cafe hopping|matcha tour
-oz:activity:supper-clubs	Supper Clubs	Private Dinnerclubs.	Private Dinnerclubs|Supper Clubs|supper club dinners|pop up dinners
+oz:activity:supper-clubs	Gemeinsame Menüabende	An einem gemeinsamen Tisch ein vorab zusammengestelltes Menü genießen.	Private Dinnerclubs|Supper Clubs|supper club dinners|pop up dinners
 oz:concept:natural-wine	Naturwein	Wein mit wenig Eingriffen.	Wein mit wenig Eingriffen|Natural Wine|low intervention wine|natural wines
 oz:concept:orange-wine	Orange Wine	Weißwein mit Maischegärung.	Weißwein mit Maischegärung|Orange Wine|skin contact white wine|amber wine
 oz:concept:specialty-coffee	Spezialitätenkaffee	Hochwertiger Kaffee ausgewählter Herkunft.	Hochwertiger Kaffee ausgewählter Herkunft|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	Explizite Songtexte	Unzensierte Liedtexte.	Unzensierte Liedtexte|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	Live Looping	Klangschleifen live schichten.	Klangschleifen live schichten|Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	Offenes DJ-Pult	Kurze Gastsets.	Kurze Gastsets|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	Offenes DJ-Pult	Ein Abend, an dem verschiedene DJs nacheinander kurze Sets spielen.	Kurze Gastsets|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	Pop-up-Chöre	Gemeinsam ein Lied einstudieren.	Gemeinsam ein Lied einstudieren|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	Vinyl-Hörabende	Gemeinsam Platten hören.	Gemeinsam Platten hören|Vinyl Listening Parties|record night|vinyl night|album listening party
-oz:concept:arvo-part	Arvo Pärt	Klassischer Komponist und seine Werke.	Klassischer Komponist und seine Werke|Arvo Pärt|Arvo Part|tintinnabuli
-oz:concept:florence-price	Florence Price	Klassische Komponistin und ihre Werke.	Klassische Komponistin und ihre Werke|Florence Price|Florence Beatrice Price|Price symphonies
-oz:concept:philip-glass	Philip Glass	Klassischer Komponist und seine Werke.	Klassischer Komponist und seine Werke|Philip Glass|Glass operas|minimalist composer
+oz:concept:arvo-part	Arvo Pärt	Estnischer Komponist mit einem unverwechselbaren Glockenklang.	Arvo Pärt|Arvo Part|tintinnabuli
+oz:concept:florence-price	Florence Price	US-Komponistin, die Spirituals und Tanzrhythmen ins Orchester brachte.	Florence Price|Florence Beatrice Price|Price symphonies
+oz:concept:philip-glass	Philip Glass	US-Komponist, bekannt für wiederkehrende Muster in Opern und Filmmusik.	Philip Glass|Glass operas|minimalist composer
 oz:concept:hilary-hahn	Hilary Hahn	US-amerikanische Geigerin.	US-amerikanische Geigerin|Hilary Hahn|Hilary Hahn violinist|Hahn violin
 oz:concept:yo-yo-ma	Yo-Yo Ma	Cellist und Kammermusiker.	Cellist und Kammermusiker|Yo-Yo Ma|Yo Yo Ma|Silkroad cellist
 oz:activity:adult-ballet-classes	Ballett für Erwachsene	Tanzunterricht für Erwachsene.	Tanzunterricht für Erwachsene|Adult Ballet Classes|beginner ballet|adult ballet|ballet for adults
 oz:concept:bachata-dancing	Bachata	Dominikanischer Paartanz.	Dominikanischer Paartanz|Bachata|bachata dancing|Dominican bachata
 oz:activity:west-coast-swing	West Coast Swing	Fließender Swing-Paartanz.	Fließender Swing-Paartanz|West Coast Swing|WCS dance|westie dance
-oz:concept:ariana-grande	Ariana Grande	Musik, Konzerte und Fangemeinde.	Ariana Grande|Arianators|Ariana Grande music
-oz:concept:arijit-singh	Arijit Singh	Musik, Konzerte und Fangemeinde.	Arijit Singh|Arijit songs|Bollywood playback singer
-oz:concept:bad-bunny	Bad Bunny	Musik, Konzerte und Fangemeinde.	Bad Bunny|Benito Martínez|El Conejo Malo
-oz:concept:beyonce	Beyoncé	Musik, Konzerte und Fangemeinde.	Beyoncé|Beyonce Knowles|Beyhive
-oz:concept:billie-eilish	Billie Eilish	Musik, Konzerte und Fangemeinde.	Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
-oz:concept:blackpink	BLACKPINK	Musik, Konzerte und Fangemeinde.	BLACKPINK|Blink fandom|Black Pink K-pop
-oz:concept:bruno-mars	Bruno Mars	Musik, Konzerte und Fangemeinde.	Bruno Mars|Peter Hernandez|Hooligans fandom
-oz:concept:bts	BTS	Musik, Konzerte und Fangemeinde.	BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	Burna Boy	Musik, Konzerte und Fangemeinde.	Burna Boy|Damini Ogulu|African Giant
-oz:concept:chappell-roan	Chappell Roan	Musik, Konzerte und Fangemeinde.	Chappell Roan|Kayleigh Amstutz|Midwest Princess
-oz:concept:charli-xcx	Charli XCX	Musik, Konzerte und Fangemeinde.	Charli XCX|Charli Aitchison|Brat pop
-oz:concept:coldplay	Coldplay	Musik, Konzerte und Fangemeinde.	Coldplay|Chris Martin band|Coldplay music
-oz:concept:djo	Djo	Musik, Konzerte und Fangemeinde.	Djo|Joe Keery music|Djo band
-oz:concept:drake	Drake	Musik, Konzerte und Fangemeinde.	Drake|Aubrey Graham|Drizzy
-oz:concept:dua-lipa	Dua Lipa	Musik, Konzerte und Fangemeinde.	Dua Lipa|Dua Lipa music|Future Nostalgia artist
-oz:concept:ella-langley	Ella Langley	Musik, Konzerte und Fangemeinde.	Ella Langley|Ella Langley country|Ella Langley music
-oz:concept:fred-again	Fred again..	Musik, Konzerte und Fangemeinde.	Fred again..|Fred Gibson|Fred Again music
-oz:concept:karol-g	Karol G	Musik, Konzerte und Fangemeinde.	Karol G|Carolina Giraldo|La Bichota
-oz:concept:katseye	KATSEYE	Musik, Konzerte und Fangemeinde.	KATSEYE|EYEKONS|Katseye group
-oz:concept:kendrick-lamar	Kendrick Lamar	Musik, Konzerte und Fangemeinde.	Kendrick Lamar|K-Dot|Kendrick Duckworth
-oz:concept:laufey	Laufey	Musik, Konzerte und Fangemeinde.	Laufey|Laufey Lín Jónsdóttir|Laufey jazz
-oz:concept:linkin-park	Linkin Park	Musik, Konzerte und Fangemeinde.	Linkin Park|LP band|Linkin Park music
-oz:concept:olivia-rodrigo	Olivia Rodrigo	Musik, Konzerte und Fangemeinde.	Olivia Rodrigo|Livies|Olivia Rodrigo music
-oz:concept:peso-pluma	Peso Pluma	Musik, Konzerte und Fangemeinde.	Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	Rema	Musik, Konzerte und Fangemeinde.	Rema|Divine Ikubor|Rema music
-oz:concept:rosalia	Rosalía	Musik, Konzerte und Fangemeinde.	Rosalía|Rosalia Vila|Rosalia music
-oz:concept:sabrina-carpenter	Sabrina Carpenter	Musik, Konzerte und Fangemeinde.	Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
-oz:concept:sleep-token	Sleep Token	Musik, Konzerte und Fangemeinde.	Sleep Token|Vessel band|Sleep Token music
-oz:concept:sza	SZA	Musik, Konzerte und Fangemeinde.	SZA|Solána Rowe|SZA music
-oz:concept:tame-impala	Tame Impala	Musik, Konzerte und Fangemeinde.	Tame Impala|Kevin Parker|Tame Impala music
-oz:concept:taylor-swift	Taylor Swift	Musik, Konzerte und Fangemeinde.	Taylor Swift|Swifties|Taylor Alison Swift
-oz:concept:the-weeknd	The Weeknd	Musik, Konzerte und Fangemeinde.	The Weeknd|Abel Tesfaye|XO fandom
-oz:concept:tyla	Tyla	Musik, Konzerte und Fangemeinde.	Tyla|Tyla Seethal|Tygers fandom
-oz:concept:yoasobi	YOASOBI	Musik, Konzerte und Fangemeinde.	YOASOBI|Ayase and Ikura|Yoasobi duo
-oz:concept:barbara-strozzi	Barbara Strozzi	Klassische Komponistin und ihre Werke.	Klassische Komponistin und ihre Werke|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
+oz:concept:ariana-grande	Ariana Grande	US-Popsängerin mit großem Stimmumfang.	Ariana Grande|Arianators|Ariana Grande music
+oz:concept:arijit-singh	Arijit Singh	Indischer Filmsänger, bekannt für mehrsprachige Liebeslieder.	Arijit Singh|Arijit songs|Bollywood playback singer
+oz:concept:bad-bunny	Bad Bunny	Reggaeton und Latin Trap aus Puerto Rico.	Bad Bunny|Benito Martínez|El Conejo Malo
+oz:concept:beyonce	Beyoncé	US-Sängerin zwischen R&B, Pop, Dance und Country.	Beyoncé|Beyonce Knowles|Beyhive
+oz:concept:billie-eilish	Billie Eilish	US-Songwriterin mit leiser, eindringlicher Stimme.	Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
+oz:concept:blackpink	BLACKPINK	Südkoreanische Girlgroup mit Dance-Pop und Hip-Hop.	BLACKPINK|Blink fandom|Black Pink K-pop
+oz:concept:bruno-mars	Bruno Mars	US-Showman, der Funk, Soul und Pop auf die Bühne bringt.	Bruno Mars|Peter Hernandez|Hooligans fandom
+oz:concept:bts	BTS	Südkoreanische Band, bekannt für Pop, Rap und synchrone Choreografien.	BTS|Bangtan Sonyeondan|BTS Army
+oz:concept:burna-boy	Burna Boy	Nigerianischer Musiker zwischen Afrobeats, Dancehall und Afropop.	Burna Boy|Damini Ogulu|African Giant
+oz:concept:chappell-roan	Chappell Roan	US-Popsängerin, bekannt für queere Geschichten und aufwendige Bühnenkostüme.	Chappell Roan|Kayleigh Amstutz|Midwest Princess
+oz:concept:charli-xcx	Charli XCX	Britische Sängerin und Produzentin mit experimentellem Clubsound.	Charli XCX|Charli Aitchison|Brat pop
+oz:concept:coldplay	Coldplay	Britische Rockband mit eingängigen Melodien und großen Stadionshows.	Coldplay|Chris Martin band|Coldplay music
+oz:concept:djo	Djo	Psychedelisches Synthpop-Soloprojekt von Joe Keery.	Djo|Joe Keery music|Djo band
+oz:concept:drake	Drake	Rapper und Sänger aus Toronto, bekannt für melodischen Hip-Hop.	Drake|Aubrey Graham|Drizzy
+oz:concept:dua-lipa	Dua Lipa	Britisch-albanische Sängerin mit Disco-Einflüssen im Dance-Pop.	Dua Lipa|Dua Lipa music|Future Nostalgia artist
+oz:concept:ella-langley	Ella Langley	Countrysängerin aus Alabama mit Einflüssen aus dem Southern Rock.	Ella Langley|Ella Langley country|Ella Langley music
+oz:concept:fred-again	Fred again..	Britischer Produzent, der Alltagsstimmen in elektronische Musik verwandelt.	Fred again..|Fred Gibson|Fred Again music
+oz:concept:karol-g	Karol G	Kolumbianische Sängerin zwischen Reggaeton und Latin Pop.	Karol G|Carolina Giraldo|La Bichota
+oz:concept:katseye	KATSEYE	Internationale Popgruppe aus einer Castingshow.	KATSEYE|EYEKONS|Katseye group
+oz:concept:kendrick-lamar	Kendrick Lamar	Rapper aus Compton, bekannt für gesellschaftskritische Erzählungen.	Kendrick Lamar|K-Dot|Kendrick Duckworth
+oz:concept:laufey	Laufey	Isländische Sängerin zwischen Jazz, Klassik und Pop.	Laufey|Laufey Lín Jónsdóttir|Laufey jazz
+oz:concept:linkin-park	Linkin Park	US-Rockband mit Rap, Elektronik und harten Gitarrenriffs.	Linkin Park|LP band|Linkin Park music
+oz:concept:olivia-rodrigo	Olivia Rodrigo	US-Songwriterin zwischen Popballaden und Punkrock.	Olivia Rodrigo|Livies|Olivia Rodrigo music
+oz:concept:peso-pluma	Peso Pluma	Mexikanischer Sänger, der Corridos Tumbados bekannt machte.	Peso Pluma|Hassan Kabande|La Doble P
+oz:concept:rema	Rema	Nigerianischer Sänger zwischen Afrobeats, Pop und Elektronik.	Rema|Divine Ikubor|Rema music
+oz:concept:rosalia	Rosalía	Spanische Sängerin, die Flamenco mit experimentellem Pop verbindet.	Rosalía|Rosalia Vila|Rosalia music
+oz:concept:sabrina-carpenter	Sabrina Carpenter	US-Popsängerin mit verspielten Texten und theatralischen Auftritten.	Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
+oz:concept:sleep-token	Sleep Token	Maskierte britische Band zwischen harten Gitarren und atmosphärischem Pop.	Sleep Token|Vessel band|Sleep Token music
+oz:concept:sza	SZA	US-amerikanische R&B-Sängerin mit offenen, alltagsnahen Texten.	SZA|Solána Rowe|SZA music
+oz:concept:tame-impala	Tame Impala	Kevin Parkers psychedelisches Projekt zwischen Rock und Dance-Pop.	Tame Impala|Kevin Parker|Tame Impala music
+oz:concept:taylor-swift	Taylor Swift	US-Songwriterin zwischen Country, Pop und Folk.	Taylor Swift|Swifties|Taylor Alison Swift
+oz:concept:the-weeknd	The Weeknd	Kanadischer Sänger, der atmosphärischen R&B mit Elektropop verbindet.	The Weeknd|Abel Tesfaye|XO fandom
+oz:concept:tyla	Tyla	Südafrikanische Popsängerin mit Amapiano-Rhythmen.	Tyla|Tyla Seethal|Tygers fandom
+oz:concept:yoasobi	YOASOBI	Japanisches Popduo, das Kurzgeschichten vertont.	YOASOBI|Ayase and Ikura|Yoasobi duo
+oz:concept:barbara-strozzi	Barbara Strozzi	Venezianische Sängerin und Komponistin weltlicher Vokalmusik.	Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
 oz:concept:the-beatles-anthology	The Beatles Anthology	Archivaufnahmen der Beatles.	Archivaufnahmen der Beatles|The Beatles Anthology|Beatles documentary|Beatles Anthology series
 oz:activity:aerial-silks	Vertikaltuchakrobatik	Luftakrobatik an Tüchern.	Luftakrobatik an Tüchern|Aerial Silks|aerial fabric|tissu acrobatics
 oz:activity:cyr-wheel	Cyr-Rad	Akrobatik im Metallreifen.	Akrobatik im Metallreifen|Cyr Wheel|roue Cyr|single wheel acrobatics
@@ -404,7 +404,7 @@ oz:concept:contemporary-classical-music	Zeitgenössische Klassik	Neue Konzertmus
 oz:concept:film-concerts	Filmkonzerte	Kino mit Live-Orchester.	Kino mit Live-Orchester|Film Concerts|live to picture|movies with live orchestra
 oz:activity:orchestral-sight-reading	Blattspiel im Orchester	Ohne Probe musizieren.	Ohne Probe musizieren|Orchestral Sight-Reading|orchestra reading session|symphonic read through
 oz:concept:video-game-concerts	Videospielkonzerte	Gaming-Soundtracks live.	Gaming-Soundtracks live|Video Game Concerts|game music concerts|symphonic game soundtracks
-oz:concept:joseph-bologne	Joseph Bologne	Klassischer Komponist und seine Werke.	Klassischer Komponist und seine Werke|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
+oz:concept:joseph-bologne	Joseph Bologne	Auf Guadeloupe geborener Geiger und Komponist der französischen Klassik.	Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
 oz:activity:join-a-random-play-dance	K-Pop Random Play Dance	K-Pop-Choreos spontan mittanzen.	K-Pop-Choreos spontan mittanzen|K-Pop Random Play Dance|Kpop RPD|random dance challenge
 oz:activity:shuffle-dance	Shuffle Dance	Schnelle gleitende Tanzschritte.	Schnelle gleitende Tanzschritte|Shuffle Dance|Melbourne shuffle|shuffling dance
 oz:activity:tiktok-dance-challenges	TikTok-Tanzchallenges	Virale Choreografien nachtanzen.	Virale Choreografien nachtanzen|TikTok Dance Challenges|viral choreography|TikTok dances|dance trends
@@ -427,24 +427,24 @@ oz:concept:reggaeton	Reggaeton	Lateinamerikanische Tanzmusik mit Dembow.	Lateina
 oz:activity:contact-improvisation	Kontaktimprovisation	Paartanz mit Gewichtsverlagerung.	Paartanz mit Gewichtsverlagerung|Contact Improvisation|contact improv|partner improvisation
 oz:concept:drag-performance	Drag-Auftritte	Kostümierte Bühnenfiguren.	Kostümierte Bühnenfiguren|Drag Performance|drag shows|drag artistry
 oz:activity:spoken-word	Spoken Word	Rhythmischer Textvortrag.	Rhythmischer Textvortrag|Spoken Word|performance poetry|spoken poetry
-oz:concept:lang-lang	Lang Lang	Klassisches Klavierspiel.	Klassisches Klavierspiel|Lang Lang|Lang Lang piano|Lang Lang pianist
-oz:concept:yuja-wang	Yuja Wang	Klassisches Klavierspiel.	Klassisches Klavierspiel|Yuja Wang|Wang Yuja|Yuja Wang piano
+oz:concept:lang-lang	Lang Lang	Chinesischer Pianist, der sich für musikalische Bildung einsetzt.	Lang Lang|Lang Lang piano|Lang Lang pianist
+oz:concept:yuja-wang	Yuja Wang	Chinesische Pianistin, bekannt für virtuose Soloabende und Orchesterkonzerte.	Yuja Wang|Wang Yuja|Yuja Wang piano
 oz:concept:hyperpop	Hyperpop	Digital überzeichneter Pop.	Digital überzeichneter Pop|Hyperpop|glitch pop|experimental internet pop
 oz:concept:synthpop	Synthpop	Pop mit Synthesizern.	Pop mit Synthesizern|Synthpop|synth pop|synthesizer pop
 oz:concept:internet-radio	Internetradio	Radiosender im Netz.	Radiosender im Netz|Internet Radio|web radio|online radio stations
 oz:activity:podcasting	Podcasting	Podcasts produzieren und veröffentlichen.	Podcasts produzieren und veröffentlichen|Podcasting|podcast recording|podcast production
 oz:concept:metalcore	Metalcore	Metal mit Hardcore-Punk.	Metal mit Hardcore-Punk|Metalcore|metallic hardcore|modern metalcore
 oz:concept:shoegaze	Shoegaze	Rock mit viel Gitarrenhall.	Rock mit viel Gitarrenhall|Shoegaze|shoegazing|dreamy guitar rock
-oz:concept:antonin-dvorak	Antonín Dvořák	Klassischer Komponist und seine Werke.	Klassischer Komponist und seine Werke|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
-oz:concept:clara-schumann	Clara Schumann	Klassische Komponistin und ihre Werke.	Klassische Komponistin und ihre Werke|Clara Schumann|Clara Wieck|Schumann pianist
-oz:concept:fanny-hensel	Fanny Hensel	Klassische Komponistin und ihre Werke.	Klassische Komponistin und ihre Werke|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
-oz:concept:hadestown	Hadestown	Musical und Bühneninszenierungen.	Musical und Bühneninszenierungen|Hadestown|Hadestown musical|Orpheus musical
-oz:concept:hamilton	Hamilton	Musical und Bühneninszenierungen.	Musical und Bühneninszenierungen|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
-oz:concept:schmigadoon	Schmigadoon!	Musical und Bühneninszenierungen.	Musical und Bühneninszenierungen|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
-oz:concept:six-the-musical	Six the Musical	Musical und Bühneninszenierungen.	Musical und Bühneninszenierungen|Six the Musical|SIX musical|Tudor queens musical
-oz:concept:wicked	Wicked	Musical und Bühneninszenierungen.	Musical und Bühneninszenierungen|Wicked|Wicked musical|Oz musical
-oz:concept:lise-davidsen	Lise Davidsen	Opernsopran und Repertoire.	Opernsopran und Repertoire|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
-oz:concept:pretty-yende	Pretty Yende	Opernsopran und Repertoire.	Opernsopran und Repertoire|Pretty Yende|Yende soprano|Pretty Yende opera
+oz:concept:antonin-dvorak	Antonín Dvořák	Tschechischer Komponist, der Volksmusik in seine Orchesterwerke einfließen ließ.	Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
+oz:concept:clara-schumann	Clara Schumann	Deutsche Pianistin und Komponistin der Romantik.	Clara Schumann|Clara Wieck|Schumann pianist
+oz:concept:fanny-hensel	Fanny Hensel	Komponistin der Romantik, bekannt für Lieder, Klavier- und Kammermusik.	Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
+oz:concept:hadestown	Hadestown	Orpheus und Eurydike als Folk- und Jazzmusical.	Hadestown|Hadestown musical|Orpheus musical
+oz:concept:hamilton	Hamilton	Alexander Hamiltons Leben als Rap-Musical.	Hamilton|Hamilton musical|Lin-Manuel Miranda musical
+oz:concept:schmigadoon	Schmigadoon!	Komödie über eine Stadt, in der das Leben wie im Musical abläuft.	Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
+oz:concept:six-the-musical	Six the Musical	Die sechs Ehefrauen Heinrichs VIII. in einem Popmusical.	Six the Musical|SIX musical|Tudor queens musical
+oz:concept:wicked	Wicked	Musical über die Freundschaft zweier Hexen im Land Oz.	Wicked|Wicked musical|Oz musical
+oz:concept:lise-davidsen	Lise Davidsen	Norwegische Sopranistin, bekannt für Wagner und Strauss.	Lise Davidsen|Davidsen soprano|Lise Davidsen opera
+oz:concept:pretty-yende	Pretty Yende	Südafrikanische Sopranistin mit Schwerpunkt Belcanto.	Pretty Yende|Yende soprano|Pretty Yende opera
 oz:concept:community-radio	Bürgerradio	Lokaler Mitmachsender.	Lokaler Mitmachsender|Community Radio|local independent radio|community broadcasting
 oz:concept:jonas-kaufmann	Jonas Kaufmann	Deutscher Operntenor.	Deutscher Operntenor|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
 oz:activity:improv-comedy	Impro-Comedy	Komische Szenen improvisieren.	Komische Szenen improvisieren|Improv Comedy|improvisational comedy|improv jam
@@ -467,16 +467,16 @@ oz:concept:silent-reading-club	Stille Leseabende	In Gesellschaft für sich lesen
 oz:concept:tiktok-trends	TikTok-Trends	Virale Kurzvideoformate.	Trendvideos|TikTok-Challenges|TikTok Trends|viral TikTok formats|TikTok challenges
 oz:concept:video-essays	Videoessays	Analysen im Videoformat.	Analysen im Videoformat|Video Essays|long form video commentary|YouTube essays
 oz:concept:shared-screen-viewing	Gemeinsame Filmabende	Filme zeitgleich ansehen.	Filme zeitgleich ansehen|Watch Parties|group streaming|watchalong
-oz:concept:anne-hathaway	Anne Hathaway	Filmrollen und Schauspielkunst.	Anne Hathaway|Anne Hathaway films|Hathaway actress
-oz:concept:florence-pugh	Florence Pugh	Filmrollen und Schauspielkunst.	Florence Pugh|Florence Pugh films|Pugh actress
-oz:concept:jenna-ortega	Jenna Ortega	Filmrollen und Schauspielkunst.	Jenna Ortega|Ortega actress|Wednesday actress
-oz:concept:michael-b-jordan	Michael B. Jordan	Filmrollen und Schauspielkunst.	Michael B. Jordan|Michael Bakari Jordan|Creed actor
-oz:concept:michelle-yeoh	Michelle Yeoh	Filmrollen und Schauspielkunst.	Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
-oz:concept:pedro-pascal	Pedro Pascal	Filmrollen und Schauspielkunst.	Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
-oz:concept:shah-rukh-khan	Shah Rukh Khan	Filmrollen und Schauspielkunst.	Shah Rukh Khan|SRK|Shahrukh Khan
-oz:concept:timothee-chalamet	Timothée Chalamet	Filmrollen und Schauspielkunst.	Timothée Chalamet|Timothee Chalamet|Chalamet films
-oz:concept:tom-holland	Tom Holland	Filmrollen und Schauspielkunst.	Tom Holland|Tom Holland actor|Spider-Man actor
-oz:concept:zendaya	Zendaya	Filmrollen und Schauspielkunst.	Zendaya|Zendaya Coleman|Zendaya movies
+oz:concept:anne-hathaway	Anne Hathaway	US-Schauspielerin aus „Der Teufel trägt Prada“.	Anne Hathaway|Anne Hathaway films|Hathaway actress
+oz:concept:florence-pugh	Florence Pugh	Britische Schauspielerin aus „Midsommar“ und „Little Women“.	Florence Pugh|Florence Pugh films|Pugh actress
+oz:concept:jenna-ortega	Jenna Ortega	Hauptdarstellerin aus „Wednesday“ und Gesicht des modernen Horrorfilms.	Jenna Ortega|Ortega actress|Wednesday actress
+oz:concept:michael-b-jordan	Michael B. Jordan	US-Schauspieler und Regisseur, bekannt aus „Creed“ und „Blood & Sinners“.	Michael B. Jordan|Michael Bakari Jordan|Creed actor
+oz:concept:michelle-yeoh	Michelle Yeoh	Malaysische Schauspielerin in Martial-Arts-Filmen und Dramen.	Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
+oz:concept:pedro-pascal	Pedro Pascal	Chilenisch-amerikanischer Schauspieler aus „The Last of Us“ und „The Mandalorian“.	Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
+oz:concept:shah-rukh-khan	Shah Rukh Khan	Bollywoodstar aus Liebesdramen und Actionfilmen.	Shah Rukh Khan|SRK|Shahrukh Khan
+oz:concept:timothee-chalamet	Timothée Chalamet	Schauspieler aus „Dune“ und „Like A Complete Unknown“.	Timothée Chalamet|Timothee Chalamet|Chalamet films
+oz:concept:tom-holland	Tom Holland	Britischer Schauspieler, bekannt als Spider-Man.	Tom Holland|Tom Holland actor|Spider-Man actor
+oz:concept:zendaya	Zendaya	US-Schauspielerin aus „Euphoria“ und den „Dune“-Filmen.	Zendaya|Zendaya Coleman|Zendaya movies
 oz:concept:euripides	Euripides	Griechische Tragödien.	Griechische Tragödien|Euripides|Greek tragedy|Medea playwright
 oz:activity:odyssey-read-alongs	Odyssee-Leserunden	Homer gemeinsam lesen.	Homer gemeinsam lesen|Odyssey Read-Alongs|Homer reading group|The Odyssey readalong
 oz:concept:analog-horror	Analoghorror	Grusel aus alten Medienformaten.	Grusel aus alten Medienformaten|Analog Horror|analogue horror|VHS horror
@@ -484,23 +484,23 @@ oz:concept:dreamcore	Dreamcore	Surreale Traumästhetik.	Surreale Traumästhetik|
 oz:concept:found-footage	Found Footage	Vermeintlich gefundene Filmaufnahmen.	Vermeintlich gefundene Filmaufnahmen|Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	Liminale Räume	Unheimliche Übergangsorte.	Unheimliche Übergangsorte|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	Slow Burn	Langsam wachsende Spannung.	Langsam wachsende Spannung|Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	Unzuverlässige Erzähler	Zweifelhafte Erzählperspektiven.	Zweifelhafte Erzählperspektiven|Unreliable Narrators|unreliable narration|deceptive storyteller
-oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Romane und literarisches Werk.	Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
-oz:concept:stephen-graham-jones	Stephen Graham Jones	Romane und literarisches Werk.	Stephen Graham Jones|SGJ author|The Only Good Indians author
-oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Romane und literarisches Werk.	Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
-oz:concept:elena-ferrante	Elena Ferrante	Romane und literarisches Werk.	Elena Ferrante|Neapolitan novels|My Brilliant Friend author
-oz:concept:emily-henry	Emily Henry	Romane und literarisches Werk.	Emily Henry|Emily Henry books|Beach Read author
-oz:concept:han-kang	Han Kang	Romane und literarisches Werk.	Han Kang|The Vegetarian author|Korean Nobel novelist
-oz:concept:haruki-murakami	Haruki Murakami	Romane und literarisches Werk.	Haruki Murakami|Murakami fiction|Norwegian Wood author
-oz:concept:ocean-vuong	Ocean Vuong	Romane und literarisches Werk.	Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
-oz:concept:percival-everett	Percival Everett	Romane und literarisches Werk.	Percival Everett|James author|Erasure author
-oz:concept:rachel-reid	Rachel Reid	Romane und literarisches Werk.	Rachel Reid|Game Changers author|Heated Rivalry author
-oz:concept:sally-rooney	Sally Rooney	Romane und literarisches Werk.	Sally Rooney|Normal People author|Intermezzo author
-oz:concept:freida-mcfadden	Freida McFadden	Romane und literarisches Werk.	Freida McFadden|The Housemaid author|McFadden thrillers
-oz:concept:richard-osman	Richard Osman	Romane und literarisches Werk.	Richard Osman|Thursday Murder Club author|Osman mysteries
-oz:concept:brandon-sanderson	Brandon Sanderson	Romane und literarisches Werk.	Brandon Sanderson|Cosmere author|Mistborn author
-oz:concept:n-k-jemisin	N. K. Jemisin	Romane und literarisches Werk.	N. K. Jemisin|NK Jemisin|Broken Earth author
-oz:concept:rebecca-yarros	Rebecca Yarros	Romane und literarisches Werk.	Rebecca Yarros|Fourth Wing author|Empyrean author
+oz:concept:unreliable-narrators	Unzuverlässige Erzähler	Eine Erzählstimme, die Zweifel daran weckt, wie sich alles wirklich abgespielt hat.	Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Mexikanisch-kanadische Autorin von Schauerromanen und Fantastik.	Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
+oz:concept:stephen-graham-jones	Stephen Graham Jones	Blackfeet-Autor von Horrorromanen und Slashern.	Stephen Graham Jones|SGJ author|The Only Good Indians author
+oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Nigerianische Autorin über Identität, Migration und Geschlechterrollen.	Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
+oz:concept:elena-ferrante	Elena Ferrante	Italienische Schriftstellerin, die über Freundschaft, Ehrgeiz und Familie schreibt.	Elena Ferrante|Neapolitan novels|My Brilliant Friend author
+oz:concept:emily-henry	Emily Henry	US-Autorin zeitgenössischer Liebesromane.	Emily Henry|Emily Henry books|Beach Read author
+oz:concept:han-kang	Han Kang	Südkoreanische Schriftstellerin über Gewalt, Erinnerung und Körperlichkeit.	Han Kang|The Vegetarian author|Korean Nobel novelist
+oz:concept:haruki-murakami	Haruki Murakami	Japanischer Autor, in dessen Romanen der Alltag ins Surreale kippt.	Haruki Murakami|Murakami fiction|Norwegian Wood author
+oz:concept:ocean-vuong	Ocean Vuong	Vietnamesisch-amerikanischer Dichter und Romanautor über Familie und Verlust.	Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
+oz:concept:percival-everett	Percival Everett	US-Autor, der literarische Klassiker satirisch neu erzählt.	Percival Everett|James author|Erasure author
+oz:concept:rachel-reid	Rachel Reid	Kanadische Autorin queerer Liebesromane aus der Eishockeywelt.	Rachel Reid|Game Changers author|Heated Rivalry author
+oz:concept:sally-rooney	Sally Rooney	Irische Schriftstellerin, die sich mit Freundschaft, sozialer Herkunft und Liebe beschäftigt.	Sally Rooney|Normal People author|Intermezzo author
+oz:concept:freida-mcfadden	Freida McFadden	Psychothriller voller Geheimnisse und überraschender Wendungen.	Freida McFadden|The Housemaid author|McFadden thrillers
+oz:concept:richard-osman	Richard Osman	Britischer Krimiautor, bei dem Amateure ermitteln.	Richard Osman|Thursday Murder Club author|Osman mysteries
+oz:concept:brandon-sanderson	Brandon Sanderson	Fantasyautor, bekannt für verknüpfte Welten und ausgefeilte Magiesysteme.	Brandon Sanderson|Cosmere author|Mistborn author
+oz:concept:n-k-jemisin	N. K. Jemisin	Fantastische Literatur über Macht, Identität und Umweltkatastrophen.	N. K. Jemisin|NK Jemisin|Broken Earth author
+oz:concept:rebecca-yarros	Rebecca Yarros	US-Autorin romantischer Fantasy über Drachenreiter.	Rebecca Yarros|Fourth Wing author|Empyrean author
 oz:concept:manga-readers	Manga	Japanische Comics.	Japanische Comics|Manga|Japanese comics|manga series
 oz:concept:manhwa	Manhwa	Koreanische Comics.	Koreanische Comics|Manhwa|Korean comics|manhwa series
 oz:activity:fanfic-exchanges	Fanfiction-Tausch	Fangeschichten füreinander schreiben.	Fangeschichten füreinander schreiben|Fanfic Exchanges|fic exchange|fanfiction gift exchange
@@ -508,8 +508,8 @@ oz:activity:fanfic-writing-sprints	Fanfiction-Schreibsprints	Kurze Schreibphasen
 oz:activity:mobile-filmmaking	Handyfilme	Mit dem Smartphone filmen.	Mit dem Smartphone filmen|Mobile Filmmaking|smartphone filmmaking|phone cinema
 oz:concept:virtual-production	Virtuelle Produktion	Filmen vor digitalen Kulissen.	Filmen vor digitalen Kulissen|Virtual Production|LED volume|in camera VFX
 oz:concept:brainrot-memes	Brainrot-Memes	Absurde repetitive Internetwitze.	Absurde repetitive Internetwitze|Brainrot Memes|brain rot humor|absurd viral memes
-oz:concept:crowd-work	Crowd Work	Spontane Comedy mit dem Publikum.	Spontane Comedy mit dem Publikum|Crowd Work|audience banter|improvised standup
-oz:activity:roast-battles	Roast Battles	Einvernehmliche Spottduelle.	Einvernehmliche Spottduelle|Roast Battles|comedy roast|roast comedy
+oz:concept:crowd-work	Mit dem Publikum improvisieren	Aus spontanen Gesprächen mit dem Publikum entstehen die Pointen.	Spontane Comedy mit dem Publikum|Crowd Work|audience banter|improvised standup
+oz:activity:roast-battles	Roast-Duelle	Auf der Bühne im gegenseitigen Einvernehmen bissige Witze übereinander machen.	Einvernehmliche Spottduelle|Roast Battles|comedy roast|roast comedy
 oz:activity:sketch-comedy	Sketch-Comedy	Kurze komische Szenen.	Kurze komische Szenen|Sketch Comedy|comedy skits|short comedy scenes
 oz:concept:alternate-timelines	Alternative Zeitlinien	Andere Verläufe derselben Geschichte.	Andere Verläufe derselben Geschichte|Alternate Timelines|alternate histories|branching realities
 oz:concept:isekai	Isekai	Geschichten vom Wechsel in fremde Welten.	Geschichten vom Wechsel in fremde Welten|Isekai|transported to another world|otherworld fantasy
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	Taschenuniversen	Verborgene eigenständige Welten.	V
 oz:concept:the-backrooms	The Backrooms	Fiktives Labyrinth unheimlicher Räume.	Fiktives Labyrinth unheimlicher Räume|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	IMAX	Großformatfilme und Vorführungen auf besonders großen Leinwänden.	Großformatkino|IMAX-Filme|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	Independentkino	Filme abseits der Großstudios.	Filme abseits der Großstudios|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	Flachwitzduelle	Alberne Witze ohne Lachen.	Alberne Witze ohne Lachen|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	Flachwitzduelle	Abwechselnd Flachwitze erzählen und versuchen, nicht zu lachen.	Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	Meme-Duelle	Mit Memes um die Wette witzeln.	Mit Memes um die Wette witzeln|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	Klimafiktion	Erzählungen über den Klimawandel.	Erzählungen über den Klimawandel|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	Cozy Fantasy	Wohlfühlfantasy mit kleinen Abenteuern.	Wohlfühlfantasy mit kleinen Abenteuern|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -527,7 +527,7 @@ oz:concept:spicy-romance	Erotische Liebesromane	Romantik für Erwachsene.	Romant
 oz:concept:audiobooks	Hörbücher	Eingesprochene Bücher.	Eingesprochene Bücher|Audiobooks|audio books|narrated books
 oz:activity:beta-reading	Testlesen	Feedback zu Manuskripten.	Feedback zu Manuskripten|Beta Reading|beta readers|manuscript feedback
 oz:activity:book-annotation	Bücher annotieren	Randnotizen beim Lesen.	Randnotizen beim Lesen|Book Annotation|book tabbing|annotating books
-oz:concept:inside-jokes	Insiderwitze	Humor aus gemeinsamen Erlebnissen.	Humor aus gemeinsamen Erlebnissen|Inside Jokes|private joke|shared references
+oz:concept:inside-jokes	Insiderwitze	Witze, die man nur versteht, wenn man die gemeinsame Geschichte kennt.	Humor aus gemeinsamen Erlebnissen|Inside Jokes|private joke|shared references
 oz:activity:meme-remixes	Meme-Remixe	Bekannte Memes abwandeln.	Bekannte Memes abwandeln|Meme Remixes|meme editing|remixing memes
 oz:concept:running-gags	Running Gags	Wiederkehrende Witze.	Wiederkehrende Witze|Running Gags|recurring jokes|comedy callbacks
 oz:concept:self-deprecating-humor	Selbstironie	Über sich selbst lachen.	Über sich selbst lachen|Self-Deprecating Humor|self mockery|self deprecating comedy
@@ -540,36 +540,36 @@ oz:concept:everything-everywhere-all-at-once	Everything Everywhere All at Once	A
 oz:concept:project-hail-mary	Der Astronaut	Science-Fiction nach Andy Weir.	Science-Fiction nach Andy Weir|Project Hail Mary|Project Hail Mary movie|Hail Mary film
 oz:concept:sinners	Sinners	Horrorfilm von Ryan Coogler.	Horrorfilm von Ryan Coogler|Sinners|Sinners movie|Ryan Coogler Sinners
 oz:concept:the-odyssey	Die Odyssee	Homer-Verfilmung von Christopher Nolan.	Homer-Verfilmung von Christopher Nolan|The Odyssey|The Odyssey film|Christopher Nolan Odyssey
-oz:concept:korean-mythology	Koreanische Mythologie	Traditionelle Mythen und Gottheiten.	Traditionelle Mythen und Gottheiten|Korean Mythology|Korean folklore|Korean legends
-oz:concept:maori-mythology	Māori-Mythologie	Traditionelle Mythen und Gottheiten.	Traditionelle Mythen und Gottheiten|Māori Mythology|Maori legends|Māori stories
-oz:concept:yoruba-mythology	Yoruba-Mythologie	Traditionelle Mythen und Gottheiten.	Traditionelle Mythen und Gottheiten|Yoruba Mythology|Yoruba legends|orisha stories
+oz:concept:korean-mythology	Koreanische Mythologie	Koreanische Sagen über Geister, Gottheiten und legendäre Gestalten.	Korean Mythology|Korean folklore|Korean legends
+oz:concept:maori-mythology	Māori-Mythologie	Māori-Erzählungen über Schöpfung, Ahnen und Natur.	Māori Mythology|Maori legends|Māori stories
+oz:concept:yoruba-mythology	Yoruba-Mythologie	Yoruba-Erzählungen über Gottheiten, Schöpfung und menschliches Leben.	Yoruba Mythology|Yoruba legends|orisha stories
 oz:concept:webtoons	Webtoons	Vertikal scrollbare Comics.	Vertikal scrollbare Comics|Webtoons|vertical comics|scrolling comics
 oz:activity:digital-zine-making	Digitale Zines gestalten	Eigene Online-Magazine erstellen.	Eigene Online-Magazine erstellen|Digital Zine Making|e-zines|online zine publishing
 oz:concept:substack-newsletters	Substack-Newsletter	Unabhängige Rundbriefe.	Unabhängige Rundbriefe|Substack Newsletters|Substack publications|newsletter writers
 oz:activity:blackout-poetry	Blackout Poetry	Gedichte durch Schwärzen von Text.	Gedichte durch Schwärzen von Text|Blackout Poetry|erasure poems|found text poetry
 oz:concept:instapoetry	Instapoesie	Kurzgedichte auf Instagram.	Kurzgedichte auf Instagram|Instapoetry|Instagram poetry|social media poems
 oz:activity:poetry-slams	Poetry Slams	Dichterwettstreit auf der Bühne.	Dichterwettstreit auf der Bühne|Poetry Slams|slam poetry|spoken word competition
-oz:concept:amanda-gorman	Amanda Gorman	Zeitgenössische Lyrik.	Zeitgenössische Lyrik|Amanda Gorman|The Hill We Climb poet|Gorman poetry
-oz:concept:mary-oliver	Mary Oliver	Zeitgenössische Lyrik.	Zeitgenössische Lyrik|Mary Oliver|Wild Geese poet|Mary Oliver poetry
-oz:concept:rupi-kaur	Rupi Kaur	Zeitgenössische Lyrik.	Zeitgenössische Lyrik|Rupi Kaur|Milk and Honey poet|Kaur poetry
-oz:concept:warsan-shire	Warsan Shire	Zeitgenössische Lyrik.	Zeitgenössische Lyrik|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	Horaz	Römischer Dichter.	Römischer Dichter|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:amanda-gorman	Amanda Gorman	US-Lyrikerin, bekannt für Gedichtvorträge bei öffentlichen Anlässen.	Amanda Gorman|The Hill We Climb poet|Gorman poetry
+oz:concept:mary-oliver	Mary Oliver	US-Dichterin mit einem genauen Blick für die Natur.	Mary Oliver|Wild Geese poet|Mary Oliver poetry
+oz:concept:rupi-kaur	Rupi Kaur	Kanadische Lyrikerin, bekannt für kurze illustrierte Gedichte.	Rupi Kaur|Milk and Honey poet|Kaur poetry
+oz:concept:warsan-shire	Warsan Shire	Britisch-somalische Lyrikerin über Flucht, Familie und Zugehörigkeit.	Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
+oz:concept:horace	Horaz	Römischer Dichter, der in Oden und Satiren über Freundschaft und Zeit schrieb.	Römischer Dichter|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	Lukrez	Römischer Dichter und Philosoph.	Römischer Dichter und Philosoph|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	Miniserien	Abgeschlossene Fernsehgeschichten.	Abgeschlossene Fernsehgeschichten|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	Dating-Shows	Partnersuche im Reality-TV.	Partnersuche im Reality-TV|Reality Dating Shows|dating reality TV|dating competition series
 oz:concept:true-crime-documentaries	True-Crime-Dokus	Dokumentationen über reale Verbrechen.	Dokumentationen über reale Verbrechen|True Crime Documentaries|true crime TV|crime docuseries
-oz:concept:arabic-literature	Arabische Literatur	Romane, Erzählungen und Lyrik.	Romane, Erzählungen und Lyrik|Arabic Literature|Arabic fiction|Arabic poetry
-oz:concept:korean-literature	Koreanische Literatur	Romane, Erzählungen und Lyrik.	Romane, Erzählungen und Lyrik|Korean Literature|K-lit|Korean fiction
-oz:concept:nigerian-literature	Nigerianische Literatur	Romane, Erzählungen und Lyrik.	Romane, Erzählungen und Lyrik|Nigerian Literature|Nigerian novels|Nigerian writers
+oz:concept:arabic-literature	Arabische Literatur	Arabischsprachige Literatur aus verschiedenen Regionen und Epochen.	Arabic Literature|Arabic fiction|Arabic poetry
+oz:concept:korean-literature	Koreanische Literatur	Koreanische Literatur im Original und in Übersetzung.	Korean Literature|K-lit|Korean fiction
+oz:concept:nigerian-literature	Nigerianische Literatur	Literatur aus Nigeria und der nigerianischen Diaspora.	Nigerian Literature|Nigerian novels|Nigerian writers
 oz:activity:air-dry-clay-crafts	Lufttrocknender Ton	Modellieren ohne Brennen.	Modellieren ohne Brennen|Air-Dry Clay Crafts|air dry pottery|no kiln clay
 oz:concept:cyanotype-printing	Cyanotypie	Blaudruck mit Sonnenlicht.	Blaudruck mit Sonnenlicht|Cyanotype Printing|sun prints|blueprint art
-oz:activity:gallery-hopping	Galerierundgänge	Mehrere Ausstellungen besuchen.	Mehrere Ausstellungen besuchen|Gallery Hopping|art crawl|gallery crawl
+oz:activity:gallery-hopping	Galerierundgänge	Bei einem Rundgang mehrere Galerien besuchen.	Mehrere Ausstellungen besuchen|Gallery Hopping|art crawl|gallery crawl
 oz:activity:junk-journaling	Junk Journaling	Tagebuch aus Fundstücken.	Tagebuch aus Fundstücken|Junk Journaling|collage journals|scrap journaling
 oz:activity:linocut-printing	Linolschnitt	Handdruck mit Linolplatten.	Handdruck mit Linolplatten|Linocut Printing|linocut|linoleum block printing
 oz:activity:urban-sketching	Urban Sketching	Stadtszenen vor Ort zeichnen.	Stadtszenen vor Ort zeichnen|Urban Sketching|location drawing|sketch walks
 oz:activity:architect-studio-tours	Architekturbüros besuchen	Einblicke in Entwürfe und Modelle.	Einblicke in Entwürfe und Modelle|Architect Studio Tours|architecture open studios|architect office tour
-oz:concept:francis-kere	Francis Kéré	Architektur und Bauwerke.	Architektur und Bauwerke|Francis Kéré|Diébédo Francis Kéré|Kere architecture
-oz:concept:zaha-hadid	Zaha Hadid	Architektur und Bauwerke.	Architektur und Bauwerke|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
+oz:concept:francis-kere	Francis Kéré	Architekt aus Burkina Faso, der mit Gemeinden und lokalen Baustoffen arbeitet.	Francis Kéré|Diébédo Francis Kéré|Kere architecture
+oz:concept:zaha-hadid	Zaha Hadid	Britisch-irakische Architektin, bekannt für fließende Formen.	Zaha Hadid|Hadid architecture|Zaha Hadid buildings
 oz:concept:adaptive-reuse	Umnutzung	Bestehenden Gebäuden neue Funktionen geben.	Bestehenden Gebäuden neue Funktionen geben|Adaptive Reuse|building conversion|repurposed buildings
 oz:concept:passive-house	Passivhaus	Energiesparendes Bauen.	Energiesparendes Bauen|Passive House|Passivhaus|passive house design
 oz:concept:african-art-history	Afrikanische Kunstgeschichte	Bildtraditionen Afrikas.	Bildtraditionen Afrikas|African Art History|African visual traditions|African art scholarship
@@ -579,17 +579,17 @@ oz:concept:floating-homes	Schwimmende Häuser	Wohnen auf dem Wasser.	Wohnen auf 
 oz:concept:kinetic-typography	Kinetische Typografie	Animierte Schrift.	Animierte Schrift|Kinetic Typography|animated text|moving type
 oz:concept:motion-design	Motion Design	Animierte Grafik.	Animierte Grafik|Motion Design|motion graphics|animated graphic design
 oz:concept:variable-fonts	Variable Schriftarten	Stufenlos anpassbare Schriften.	Stufenlos anpassbare Schriften|Variable Fonts|variable type|font axes
-oz:concept:ai-weiwei	Ai Weiwei	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
-oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
-oz:concept:kara-walker	Kara Walker	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Kara Walker|Walker silhouettes|Kara Walker art
-oz:concept:marina-abramovic	Marina Abramović	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Marina Abramović|Marina Abramovic|Abramovic performance art
-oz:concept:takashi-murakami	Takashi Murakami	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Takashi Murakami|Murakami flowers|Superflat artist
-oz:concept:yayoi-kusama	Yayoi Kusama	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
-oz:concept:amy-sherald	Amy Sherald	Malerei und ausgewählte Werke.	Malerei und ausgewählte Werke|Amy Sherald|Sherald portraits|Amy Sherald paintings
-oz:concept:david-hockney	David Hockney	Malerei und ausgewählte Werke.	Malerei und ausgewählte Werke|David Hockney|Hockney paintings|Hockney iPad art
-oz:concept:hilma-af-klint	Hilma af Klint	Malerei und ausgewählte Werke.	Malerei und ausgewählte Werke|Hilma af Klint|af Klint paintings|Swedish abstract painter
-oz:concept:jenny-saville	Jenny Saville	Malerei und ausgewählte Werke.	Malerei und ausgewählte Werke|Jenny Saville|Saville paintings|Jenny Saville portraits
-oz:concept:kehinde-wiley	Kehinde Wiley	Malerei und ausgewählte Werke.	Malerei und ausgewählte Werke|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
+oz:concept:ai-weiwei	Ai Weiwei	Chinesischer Künstler, der Skulptur und Installation mit politischer Kritik verbindet.	Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
+oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	New Yorker Maler, der Wörter und Symbole übereinanderschichtete.	Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
+oz:concept:kara-walker	Kara Walker	Silhouetten und große Installationen über Macht und Rassismus.	Kara Walker|Walker silhouettes|Kara Walker art
+oz:concept:marina-abramovic	Marina Abramović	Performancekunst an der Grenze der Ausdauer, oft im direkten Kontakt mit dem Publikum.	Marina Abramović|Marina Abramovic|Abramovic performance art
+oz:concept:takashi-murakami	Takashi Murakami	Japanischer Künstler zwischen Malerei, Popkultur und Design.	Takashi Murakami|Murakami flowers|Superflat artist
+oz:concept:yayoi-kusama	Yayoi Kusama	Japanische Künstlerin, bekannt für Spiegelräume und Punktmuster.	Yayoi Kusama|Kusama art|Infinity Mirror Rooms
+oz:concept:amy-sherald	Amy Sherald	US-Malerin, bekannt für Figuren in Grautönen vor farbigen Flächen.	Amy Sherald|Sherald portraits|Amy Sherald paintings
+oz:concept:david-hockney	David Hockney	Britischer Maler, bekannt für Poolbilder, Landschaften und digitale Zeichnungen.	David Hockney|Hockney paintings|Hockney iPad art
+oz:concept:hilma-af-klint	Hilma af Klint	Schwedische Pionierin der abstrakten Malerei mit spirituellen Motiven.	Hilma af Klint|af Klint paintings|Swedish abstract painter
+oz:concept:jenny-saville	Jenny Saville	Britische Malerin großformatiger Figurenbilder mit ausdrucksstarkem Pinselstrich.	Jenny Saville|Saville paintings|Jenny Saville portraits
+oz:concept:kehinde-wiley	Kehinde Wiley	US-Maler, der Schwarze Menschen von heute wie auf historischen Porträts inszeniert.	Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
 oz:activity:paint-and-sip	Paint and Sip	Malen mit Getränken.	Malen mit Getränken|Paint and Sip|paint night|sip and paint
 oz:activity:plein-air-painting	Freilichtmalerei	Draußen nach der Natur malen.	Draußen nach der Natur malen|Plein Air Painting|outdoor painting|painting en plein air
 oz:concept:lowbrow-art	Lowbrow Art	Pop-Surrealismus und Comics.	Pop-Surrealismus und Comics|Lowbrow Art|pop surrealism|lowbrow painting
@@ -597,13 +597,13 @@ oz:concept:neo-expressionism	Neoexpressionismus	Expressive gegenständliche Male
 oz:concept:photorealism	Fotorealismus	Fotogenaue Malerei.	Fotogenaue Malerei|Photorealism|photorealist painting|photo realism
 oz:concept:bauhaus	Bauhaus	Moderne Gestaltung, Handwerk und Architektur.	Moderne Gestaltung, Handwerk und Architektur|Bauhaus|Bauhaus school|Bauhaus movement
 oz:concept:harlem-renaissance	Harlem-Renaissance	Blütezeit schwarzer Kultur in Harlem.	Blütezeit schwarzer Kultur in Harlem|Harlem Renaissance|New Negro Movement|Harlem art movement
-oz:concept:cindy-sherman	Cindy Sherman	Fotografie und Bildserien.	Fotografie und Bildserien|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
-oz:concept:sebastiao-salgado	Sebastião Salgado	Fotografie und Bildserien.	Fotografie und Bildserien|Sebastião Salgado|Sebastiao Salgado|Salgado photography
-oz:concept:zanele-muholi	Zanele Muholi	Fotografie und Bildserien.	Fotografie und Bildserien|Zanele Muholi|Muholi portraits|visual activism
+oz:concept:cindy-sherman	Cindy Sherman	Inszenierte Fotografie über Identität und Rollenbilder.	Cindy Sherman|Sherman self portraits|Cindy Sherman photography
+oz:concept:sebastiao-salgado	Sebastião Salgado	Brasilianischer Fotograf, bekannt für Schwarz-Weiß-Aufnahmen von Arbeit und Landschaften.	Sebastião Salgado|Sebastiao Salgado|Salgado photography
+oz:concept:zanele-muholi	Zanele Muholi	Fotoporträts Schwarzer LGBTQ+-Menschen in Südafrika.	Zanele Muholi|Muholi portraits|visual activism
 oz:concept:digicam-photography	Digicam-Fotografie	Fotografieren mit älteren Kompaktkameras.	Fotografieren mit älteren Kompaktkameras|Digicam Photography|retro digital cameras|compact camera aesthetic
 oz:activity:photo-walks	Fotospaziergänge	Mit der Kamera unterwegs.	Mit der Kamera unterwegs|Photo Walks|photowalk|photography walks
-oz:concept:el-anatsui	El Anatsui	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
-oz:concept:louise-bourgeois	Louise Bourgeois	Bildende Kunst und Ausstellungen.	Bildende Kunst und Ausstellungen|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
+oz:concept:el-anatsui	El Anatsui	Ghanaischer Künstler, der Altmetall in monumentale Hängeskulpturen verwandelt.	El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
+oz:concept:louise-bourgeois	Louise Bourgeois	Französisch-amerikanische Bildhauerin mit den Themen Erinnerung, Familie und Körper.	Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
 oz:concept:computational-photography	Computergestützte Fotografie	Bilder aus mehreren Aufnahmen berechnen.	Bilder aus mehreren Aufnahmen berechnen|Computational Photography|algorithmic imaging|smartphone image processing
 oz:activity:light-painting	Lichtmalerei	Langzeitbelichtung mit bewegten Lichtern.	Langzeitbelichtung mit bewegten Lichtern|Light Painting|long exposure drawing|light trail photography
 oz:concept:generative-art	Generative Kunst	Kunst aus Regeln und Code.	Kunst aus Regeln und Code|Generative Art|algorithmic art|creative coding art
@@ -623,31 +623,31 @@ oz:concept:couples-boudoir	Boudoirfotografie für Paare	Einvernehmliche intime P
 oz:concept:fine-art-nudes	Künstlerischer Akt	Kunstfotografie erwachsener Körper.	Kunstfotografie erwachsener Körper|Fine Art Nudes|fine art nude photography|artistic nude galleries
 oz:concept:pin-up-photography	Pin-up-Fotografie	Glamourporträts Erwachsener im Retro-Stil.	Pin-up-Bilder|Pin-Up Photography|modern pinups|vintage pin up portraits
 oz:concept:cozy-games	Cozy Games	Entspannte Wohlfühlspiele.	Entspannte Wohlfühlspiele|Cozy Games|cosy games|wholesome games
-oz:activity:game-jams	Game Jams	Spiele in kurzer Zeit entwickeln.	Spiele in kurzer Zeit entwickeln|Game Jams|gamejam|game development marathon
+oz:activity:game-jams	Game Jams	Bei einem Treffen in kurzer Zeit ein eigenes Spiel entwickeln.	Spiele in kurzer Zeit entwickeln|Game Jams|gamejam|game development marathon
 oz:activity:social-deduction-games	Soziale Deduktionsspiele	Verborgene Rollen erraten.	Verborgene Rollen erraten|Social Deduction Games|hidden role games|party deduction
 oz:activity:speedrunning	Speedrunning	Spiele auf Bestzeit durchspielen.	Spiele auf Bestzeit durchspielen|Speedrunning|speed runs|speedrun races
-oz:concept:call-of-duty	Call of Duty	Videospiel und Spielgemeinschaft.	Call of Duty|COD games|Warzone
-oz:concept:fortnite	Fortnite	Videospiel und Spielgemeinschaft.	Fortnite|Fortnite Battle Royale|Fortnite Creative
-oz:concept:grand-theft-auto	Grand Theft Auto	Videospiel und Spielgemeinschaft.	Grand Theft Auto|GTA|GTA Online
-oz:concept:marvel-rivals	Marvel Rivals	Videospiel und Spielgemeinschaft.	Marvel Rivals|Rivals game|Marvel hero shooter
-oz:concept:hollow-knight	Hollow Knight	Videospiel und Spielgemeinschaft.	Hollow Knight|Hollow Knight Silksong|Hallownest
-oz:concept:split-fiction	Split Fiction	Videospiel und Spielgemeinschaft.	Split Fiction|Hazelight co-op|Split Fiction game
-oz:concept:the-last-of-us	The Last of Us	Videospiel und Spielgemeinschaft.	The Last of Us|TLOU|Last of Us games
-oz:concept:azul	Azul	Brettspiel und Spielrunden.	Brettspiel und Spielrunden|Azul|Azul board game|tile drafting game
-oz:concept:catan	Catan	Brettspiel und Spielrunden.	Brettspiel und Spielrunden|Catan|Settlers of Catan|Catan board game
-oz:concept:wingspan	Wingspan	Brettspiel und Spielrunden.	Brettspiel und Spielrunden|Wingspan|Wingspan board game|bird card game
+oz:concept:call-of-duty	Call of Duty	Militärshooter-Reihe mit Kampagnen und Mehrspielermodi.	Call of Duty|COD games|Warzone
+oz:concept:fortnite	Fortnite	Onlineplattform für Battle Royale und selbst gestaltete Inseln.	Fortnite|Fortnite Battle Royale|Fortnite Creative
+oz:concept:grand-theft-auto	Grand Theft Auto	Spielreihe über das Verbrechen in frei erkundbaren Großstädten.	Grand Theft Auto|GTA|GTA Online
+oz:concept:marvel-rivals	Marvel Rivals	Teamkämpfe mit Helden und Schurken aus den Marvel-Comics.	Marvel Rivals|Rivals game|Marvel hero shooter
+oz:concept:hollow-knight	Hollow Knight	Gezeichnete Abenteuer in verschlungenen Insektenreichen.	Hollow Knight|Hollow Knight Silksong|Hallownest
+oz:concept:split-fiction	Split Fiction	Koop-Abenteuer für zwei in miteinander verwobenen Fantasy- und Science-Fiction-Welten.	Split Fiction|Hazelight co-op|Split Fiction game
+oz:concept:the-last-of-us	The Last of Us	Abenteuer ums Überleben nach einer weltweiten Seuche.	The Last of Us|TLOU|Last of Us games
+oz:concept:azul	Azul	Brettspiel, bei dem bunte Fliesen die Wände eines Palasts schmücken.	Azul|Azul board game|tile drafting game
+oz:concept:catan	Catan	Brettspiel um Rohstoffhandel, Straßenbau und Siedlungen.	Catan|Settlers of Catan|Catan board game
+oz:concept:wingspan	Wingspan	Brettspiel, bei dem man Vögel in passende Lebensräume lockt.	Wingspan|Wingspan board game|bird card game
 oz:concept:pokemon-tcg	Pokémon-Sammelkartenspiel	Kartenduelle mit Pokémon.	Kartenduelle mit Pokémon|Pokémon TCG|Pokemon trading card game|Pokémon cards
 oz:concept:texas-holdem	Texas Hold’em	Pokervariante mit Gemeinschaftskarten.	Pokervariante mit Gemeinschaftskarten|Texas Hold’em|Texas holdem|hold em poker
 oz:activity:blitz-chess	Blitzschach	Schach mit wenigen Minuten Bedenkzeit.	Schach mit wenigen Minuten Bedenkzeit|Blitz Chess|speed chess|blitz tournament
 oz:activity:chess960	Schach960	Zufällige Grundaufstellung.	Zufällige Grundaufstellung|Chess960|Fischer random chess|Freestyle Chess
-oz:concept:among-us	Among Us	Videospiel und Spielgemeinschaft.	Among Us|Among Us game|crewmates and impostors
-oz:concept:arc-raiders	ARC Raiders	Videospiel und Spielgemeinschaft.	ARC Raiders|Arc Raiders game|Embark extraction game
-oz:concept:counter-strike-2	Counter-Strike 2	Videospiel und Spielgemeinschaft.	Counter-Strike 2|CS2|Counter Strike esports
-oz:concept:league-of-legends	League of Legends	Videospiel und Spielgemeinschaft.	League of Legends|LoL esports|Summoner’s Rift
-oz:concept:minecraft	Minecraft	Videospiel und Spielgemeinschaft.	Minecraft|Minecraft Java|Minecraft Bedrock
-oz:concept:rocket-league	Rocket League	Videospiel und Spielgemeinschaft.	Rocket League|car soccer|Rocket League esports
-oz:concept:nintendo-switch-2	Nintendo Switch 2	Tragbare Spielkonsole.	Tragbare Spielkonsole|Nintendo Switch 2|Switch 2|Nintendo hybrid console
-oz:concept:steam-deck	Steam Deck	Tragbare Spielkonsole.	Tragbare Spielkonsole|Steam Deck|Valve handheld|SteamOS handheld
+oz:concept:among-us	Among Us	Die Crew muss herausfinden, wer an Bord ein falsches Spiel treibt.	Among Us|Among Us game|crewmates and impostors
+oz:concept:arc-raiders	ARC Raiders	Auf einer von Maschinen beherrschten Erde Beute bergen und entkommen.	ARC Raiders|Arc Raiders game|Embark extraction game
+oz:concept:counter-strike-2	Counter-Strike 2	Taktischer Teamshooter mit kurzen Runden.	Counter-Strike 2|CS2|Counter Strike esports
+oz:concept:league-of-legends	League of Legends	Zwei Teams aus Champions kämpfen darum, die gegnerische Basis zu zerstören.	League of Legends|LoL esports|Summoner’s Rift
+oz:concept:minecraft	Minecraft	In einer Welt aus Blöcken bauen, forschen und überleben.	Minecraft|Minecraft Java|Minecraft Bedrock
+oz:concept:rocket-league	Rocket League	Fußball mit raketengetriebenen Autos.	Rocket League|car soccer|Rocket League esports
+oz:concept:nintendo-switch-2	Nintendo Switch 2	Nintendos zweite Hybridkonsole zum Spielen unterwegs und am Fernseher.	Nintendo Switch 2|Switch 2|Nintendo hybrid console
+oz:concept:steam-deck	Steam Deck	Valves tragbarer Spiele-PC.	Steam Deck|Valve handheld|SteamOS handheld
 oz:activity:retro-handheld-setup	Retro-Handhelds einrichten	Tragbare Konsolen konfigurieren.	Tragbare Konsolen konfigurieren|Retro Handheld Setup|retro gaming handhelds|handheld emulation
 oz:concept:retroarch	RetroArch	Oberfläche für Emulatoren.	Oberfläche für Emulatoren|RetroArch|libretro frontend|retro game emulation
 oz:concept:esports-betting	E-Sport-Wetten	Wetten auf Videospielturniere.	Wetten auf Videospielturniere|Esports Betting|esports wagering|competitive gaming odds
@@ -655,26 +655,26 @@ oz:concept:in-play-betting	Livewetten	Wetten während des Spiels.	Wetten währen
 oz:concept:battle-royale-games	Battle-Royale-Spiele	Überlebenswettkampf bis zum Schluss.	Überlebenswettkampf bis zum Schluss|Battle Royale Games|last player standing|battle royale genre
 oz:concept:extraction-shooters	Extraction Shooters	Shooter mit Beute und Fluchtziel.	Shooter mit Beute und Fluchtziel|Extraction Shooters|extraction games|extraction FPS
 oz:concept:roguelites	Roguelites	Neue Spieldurchläufe mit bleibendem Fortschritt.	Neue Spieldurchläufe mit bleibendem Fortschritt|Roguelites|rogue lite games|run based games
-oz:concept:nyt-connections	NYT Connections	Tägliches Worträtsel.	Tägliches Worträtsel|NYT Connections|Connections puzzle|New York Times word groups
-oz:concept:wordle	Wordle	Tägliches Worträtsel.	Tägliches Worträtsel|Wordle|daily five letter puzzle|Wordle streak
-oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Brettspiel und Spielrunden.	Brettspiel und Spielrunden|Blood on the Clocktower|BOTC|Clocktower game nights
+oz:concept:nyt-connections	NYT Connections	Jeden Tag Wörter nach versteckten Gemeinsamkeiten gruppieren.	NYT Connections|Connections puzzle|New York Times word groups
+oz:concept:wordle	Wordle	Jeden Tag ein Wort mit fünf Buchstaben erraten.	Wordle|daily five letter puzzle|Wordle streak
+oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Deduktionsspiel mit geheimen Rollen und einer Erzählerfigur.	Blood on the Clocktower|BOTC|Clocktower game nights
 oz:activity:miniature-painting	Miniaturen bemalen	Modellfiguren gestalten.	Modellfiguren gestalten|Miniature Painting|mini painting|tabletop figure painting
 oz:activity:puzzle-hunts	Rätseljagden	Verknüpfte Rätsel lösen.	Verknüpfte Rätsel lösen|Puzzle Hunts|team puzzle hunt|metapuzzles
-oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Videospiel und Spielgemeinschaft.	Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
+oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Fantasy-Rollenspiel mit rundenbasierten Kämpfen, bei denen Timing zählt.	Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
 oz:concept:daggerheart	Daggerheart	Fantasy-Rollenspiel mit Würfeln für Hoffnung und Furcht.	Pen-and-Paper-Rollenspiel|Hoffnungswürfel|Daggerheart|Daggerheart RPG|hope and fear dice
-oz:concept:genshin-impact	Genshin Impact	Videospiel und Spielgemeinschaft.	Genshin Impact|Genshin|Teyvat
-oz:concept:hades-ii	Hades II	Videospiel und Spielgemeinschaft.	Hades II|Hades 2|Melinoe game
-oz:concept:stardew-valley	Stardew Valley	Videospiel und Spielgemeinschaft.	Stardew Valley|Stardew|Pelican Town
+oz:concept:genshin-impact	Genshin Impact	Rollenspiel mit einer offenen Welt und der Macht der Elemente.	Genshin Impact|Genshin|Teyvat
+oz:concept:hades-ii	Hades II	Actionspiel mit immer neuen Streifzügen durch die griechische Mythologie.	Hades II|Hades 2|Melinoe game
+oz:concept:stardew-valley	Stardew Valley	Einen alten Hof wieder aufbauen und das Dorfleben kennenlernen.	Stardew Valley|Stardew|Pelican Town
 oz:concept:the-sims-4	Die Sims 4	Alltag virtueller Figuren.	Alltag virtueller Figuren|The Sims 4|Sims 4|TS4
 oz:concept:life-simulation	Lebenssimulation	Virtuellen Alltag gestalten.	Virtuellen Alltag gestalten|Life Simulation|life sims|life simulators
 oz:activity:sim-racing	Sim Racing	Virtueller Motorsport.	Virtueller Motorsport|Sim Racing|simulation racing|racing simulators
-oz:concept:balatro	Balatro	Videospiel und Spielgemeinschaft.	Balatro|Balatro game|joker deckbuilder
-oz:concept:slay-the-spire	Slay the Spire	Videospiel und Spielgemeinschaft.	Slay the Spire|STS deckbuilder|Spire deckbuilding
-oz:concept:teamfight-tactics	Teamfight Tactics	Videospiel und Spielgemeinschaft.	Teamfight Tactics|TFT game|Riot auto battler
-oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Videospiel und Spielgemeinschaft.	Animal Crossing: New Horizons|ACNH|New Horizons island
-oz:concept:astro-bot	Astro Bot	Videospiel und Spielgemeinschaft.	Astro Bot|Astro Bot game|PlayStation platformer
-oz:concept:cyberpunk-2077	Cyberpunk 2077	Videospiel und Spielgemeinschaft.	Cyberpunk 2077|Night City game|Cyberpunk RPG
-oz:concept:mario-kart-world	Mario Kart World	Videospiel und Spielgemeinschaft.	Mario Kart World|Mario Kart World racing|MKW game
+oz:concept:balatro	Balatro	Kartenspiel, bei dem Joker und Pokerhände zusammen hohe Punktzahlen bringen.	Balatro|Balatro game|joker deckbuilder
+oz:concept:slay-the-spire	Slay the Spire	Auf dem Weg zur Turmspitze im Kampf ein Kartendeck zusammenstellen.	Slay the Spire|STS deckbuilder|Spire deckbuilding
+oz:concept:teamfight-tactics	Teamfight Tactics	Champions zusammenstellen und für automatische Kämpfe positionieren.	Teamfight Tactics|TFT game|Riot auto battler
+oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Lebenssimulation, in der auf einer Insel eine Gemeinschaft entsteht.	Animal Crossing: New Horizons|ACNH|New Horizons island
+oz:concept:astro-bot	Astro Bot	Jump ’n’ Run zur Rettung von Robotern auf fantasievollen Planeten.	Astro Bot|Astro Bot game|PlayStation platformer
+oz:concept:cyberpunk-2077	Cyberpunk 2077	Rollenspiel in einer von Konzernen und Technik beherrschten Metropole.	Cyberpunk 2077|Night City game|Cyberpunk RPG
+oz:concept:mario-kart-world	Mario Kart World	Kartrennen auf verbundenen Strecken und freie Fahrt abseits der Rennkurse.	Mario Kart World|Mario Kart World racing|MKW game
 oz:concept:cloud-gaming	Cloud Gaming	Spiele aus der Cloud streamen.	Spiele aus der Cloud streamen|Cloud Gaming|game streaming services|cloud games
 oz:concept:cross-platform-play	Plattformübergreifendes Spielen	Mehrspieler auf verschiedenen Geräten.	Mehrspieler auf verschiedenen Geräten|Cross-Platform Play|crossplay|cross play
 oz:activity:esports-watch-parties	E-Sport gemeinsam schauen	Turniere als Gruppe verfolgen.	Turniere als Gruppe verfolgen|Esports Watch Parties|esports viewing party|tournament watchalong
@@ -686,7 +686,7 @@ oz:activity:speedcubing	Speedcubing	Zauberwürfel auf Zeit lösen.	Zauberwürfel
 oz:concept:terrarium-making	Terrarien gestalten	Miniaturlandschaften im Glas.	Miniaturlandschaften im Glas|Terrarium Making|terrarium building|bottle gardens
 oz:activity:parks-on-the-air	Parks on the Air	Amateurfunk aus Naturparks.	Amateurfunk aus Naturparks|Parks on the Air|POTA|portable ham radio
 oz:concept:software-defined-radio	Softwaredefinierter Funk	Funkverarbeitung per Software.	Funkverarbeitung per Software|Software-Defined Radio|SDR|software radio
-oz:concept:rivian	Rivian	Automarke und Modelle.	Automarke und Modelle|Rivian|Rivian R1T|Rivian R1S
+oz:concept:rivian	Rivian	US-Hersteller elektrischer Pick-ups und SUVs.	Rivian|Rivian R1T|Rivian R1S
 oz:activity:plane-spotting	Plane Spotting	Flugzeuge beobachten und fotografieren.	Flugzeuge beobachten und fotografieren|Plane Spotting|planespotting|aircraft spotting
 oz:concept:blind-boxes	Überraschungsboxen	Sammelfiguren mit Zufallsinhalt.	Sammelfiguren mit Zufallsinhalt|Blind Boxes|blind box collectibles|mystery figures
 oz:concept:enamel-pins	Emaille-Pins	Emaillierte Anstecker.	Emaillierte Anstecker|Enamel Pins|lapel pins|pin trading
@@ -694,14 +694,14 @@ oz:concept:k-pop-photocards	K-Pop-Fotokarten	Sammelkarten von Idols.	Sammelkarte
 oz:concept:labubu	Labubu	Sammelfigur aus The Monsters.	Sammelfigur aus The Monsters|Labubu|The Monsters figures|Pop Mart Labubu
 oz:concept:vinyl-toys	Vinylfiguren	Designspielzeug aus Vinyl.	Designspielzeug aus Vinyl|Vinyl Toys|designer toys|art toys
 oz:concept:whisky-collecting	Whisky sammeln	Whiskyflaschen als Sammlerobjekte.	Whiskyflaschen als Sammlerobjekte|Whisky Collecting|whiskey collecting|rare whisky bottles
-oz:concept:polestar	Polestar	Automarke und Modelle.	Automarke und Modelle|Polestar|Polestar EV|Polestar cars
-oz:concept:volvo	Volvo	Automarke und Modelle.	Automarke und Modelle|Volvo|Volvo Cars|Volvo EV
-oz:concept:skoda	Škoda	Automarke und Modelle.	Automarke und Modelle|Škoda|Skoda Auto|Skoda cars
-oz:concept:acura	Acura	Automarke und Modelle.	Automarke und Modelle|Acura|Acura cars|Acura performance
-oz:concept:lexus	Lexus	Automarke und Modelle.	Automarke und Modelle|Lexus|Lexus cars|Lexus hybrids
-oz:concept:ktm-duke	KTM Duke	Motorräder und Fahrkultur.	Motorräder und Fahrkultur|KTM Duke|Duke 390|KTM naked bikes
-oz:concept:royal-enfield-himalayan	Royal Enfield Himalayan	Motorräder und Fahrkultur.	Motorräder und Fahrkultur|Royal Enfield Himalayan|Himalayan 450|Royal Enfield adventure bike
-oz:concept:zero-motorcycles	Zero Motorcycles	Motorräder und Fahrkultur.	Motorräder und Fahrkultur|Zero Motorcycles|Zero electric motorcycles|Zero EV bikes
+oz:concept:polestar	Polestar	Schwedische Elektroautomarke mit Schwerpunkt Design und Leistung.	Polestar|Polestar EV|Polestar cars
+oz:concept:volvo	Volvo	Schwedische Automarke, bekannt für Sicherheit und skandinavisches Design.	Volvo|Volvo Cars|Volvo EV
+oz:concept:skoda	Škoda	Tschechischer Hersteller von Familienautos und Elektromodellen.	Škoda|Skoda Auto|Skoda cars
+oz:concept:acura	Acura	Hondas Premiummarke für Limousinen und SUVs.	Acura|Acura cars|Acura performance
+oz:concept:lexus	Lexus	Japanische Luxusmarke, bekannt für Hybridlimousinen und SUVs.	Lexus|Lexus cars|Lexus hybrids
+oz:concept:ktm-duke	KTM Duke	Leichte Straßenmotorräder mit aufrechter Sitzposition.	KTM Duke|Duke 390|KTM naked bikes
+oz:concept:royal-enfield-himalayan	Royal Enfield Himalayan	Reiseenduro für Asphalt und Schotterwege.	Royal Enfield Himalayan|Himalayan 450|Royal Enfield adventure bike
+oz:concept:zero-motorcycles	Zero Motorcycles	US-Marke für elektrische Straßen- und Geländemotorräder.	Zero Motorcycles|Zero electric motorcycles|Zero EV bikes
 oz:activity:3d-printed-models	3D-Druckmodelle	Gedruckte Miniaturen.	Gedruckte Miniaturen|3D Printed Models|3D model printing|printed scale models
 oz:activity:gunpla	Gunpla	Gundam-Modelle bauen und ausstellen.	Gundam-Modellbausätze|Gundam-Modellbau|Gunpla|Gundam model kits|Gundam plastic models
 oz:concept:electric-campervans	Elektro-Camper	Elektrische Campingbusse.	Elektrische Campingbusse|Electric Campervans|EV campers|electric motorhomes
@@ -726,69 +726,69 @@ oz:concept:womens-premier-league-cricket	Women’s Premier League Cricket	Indisc
 oz:concept:college-football-playoff	College Football Playoff	Endrunde im US-College-Football.	Endrunde im US-College-Football|College Football Playoff|CFP football|FBS playoffs
 oz:activity:flag-football	Flag Football	American Football mit Flaggen.	American Football mit Flaggen|Flag Football|non tackle football|five on five flag
 oz:concept:nfl-draft	NFL Draft	Spielerauswahl der NFL.	Spielerauswahl der NFL|NFL Draft|pro football draft|NFL prospects
-oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Footballmannschaft der University of Alabama.	US-College-Footballteam|University of Alabama|Alabama Crimson Tide Football|Alabama football|Bama football
-oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Footballmannschaft der University of Georgia.	US-College-Footballteam|University of Georgia|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Footballteam der University of Alabama.	US-College-Footballteam|University of Alabama|Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Footballteam der University of Georgia.	US-College-Footballteam|University of Georgia|Georgia Bulldogs Football|UGA football|Dawgs football
 oz:concept:houston-texans	Houston Texans	NFL-Team aus Houston.	NFL-Team aus Houston|Houston Texans|Texans football|Houston NFL
-oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Footballmannschaft der University of Michigan.	US-College-Footballteam|University of Michigan|Michigan Wolverines Football|Michigan football|U of M football
-oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Footballmannschaft der University of Notre Dame.	US-College-Footballteam|University of Notre Dame|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
-oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Footballmannschaft der Ohio State University.	US-College-Footballteam|Ohio State University|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
-oz:concept:oregon-ducks-football	Oregon Ducks Football	Footballmannschaft der University of Oregon.	US-College-Footballteam|University of Oregon|Oregon Ducks Football|Oregon football|Ducks football
-oz:concept:texas-longhorns-football	Texas Longhorns Football	Footballmannschaft der University of Texas at Austin.	US-College-Footballteam|University of Texas at Austin|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Footballteam der University of Michigan.	US-College-Footballteam|University of Michigan|Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Footballteam der University of Notre Dame.	US-College-Footballteam|University of Notre Dame|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Footballteam der Ohio State University.	US-College-Footballteam|Ohio State University|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	Oregon Ducks Football	Footballteam der University of Oregon.	US-College-Footballteam|University of Oregon|Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	Texas Longhorns Football	Footballteam der University of Texas at Austin.	US-College-Footballteam|University of Texas at Austin|Texas Longhorns Football|Texas football|UT Austin football
 oz:concept:banana-ball	Banana Ball	Baseball mit Showeinlagen.	Baseball mit Showeinlagen|Banana Ball|Savannah Bananas baseball|show baseball
 oz:concept:womens-pro-baseball-league	Women’s Pro Baseball League	US-Profiliga im Frauenbaseball.	US-Profiliga im Frauenbaseball|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
 oz:concept:world-baseball-classic	World Baseball Classic	Internationales Baseballturnier.	Internationales Baseballturnier|World Baseball Classic|WBC baseball|international baseball classic
-oz:concept:colorado-rockies	Colorado Rockies	Baseballteam der MLB.	Baseballteam der MLB|Colorado Rockies|Rockies baseball|Denver MLB
-oz:concept:kansas-city-royals	Kansas City Royals	Baseballteam der MLB.	Baseballteam der MLB|Kansas City Royals|Royals baseball|Kansas City MLB
-oz:concept:milwaukee-brewers	Milwaukee Brewers	Baseballteam der MLB.	Baseballteam der MLB|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
-oz:concept:minnesota-twins	Minnesota Twins	Baseballteam der MLB.	Baseballteam der MLB|Minnesota Twins|Twins baseball|Minnesota MLB
-oz:concept:tampa-bay-rays	Tampa Bay Rays	Baseballteam der MLB.	Baseballteam der MLB|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
-oz:concept:washington-nationals	Washington Nationals	Baseballteam der MLB.	Baseballteam der MLB|Washington Nationals|Nats baseball|Washington DC MLB
+oz:concept:colorado-rockies	Colorado Rockies	Baseballteam aus Denver in der MLB.	Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	Kansas City Royals	Baseballteam aus Kansas City in der MLB.	Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	Milwaukee Brewers	Baseballteam aus Milwaukee in der MLB.	Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	Minnesota Twins	Baseballteam aus Minneapolis und Saint Paul in der MLB.	Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	Tampa Bay Rays	Baseballteam aus der Region Tampa Bay in der MLB.	Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	Washington Nationals	Baseballteam aus Washington, D.C. in der MLB.	Washington Nationals|Nats baseball|Washington DC MLB
 oz:activity:3x3-basketball	3x3-Basketball	Drei gegen drei auf einen Korb.	Drei gegen drei auf einen Korb|3x3 Basketball|three on three basketball|half court basketball
 oz:concept:euroleague	EuroLeague	Europäischer Spitzenbasketball.	Europäischer Spitzenbasketball|EuroLeague|Euroleague basketball|European club basketball
 oz:concept:unrivaled-basketball	Unrivaled Basketball	Frauenbasketball im Dreierteam.	Frauenbasketball im Dreierteam|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
 oz:concept:wnba	WNBA	US-Profiliga im Frauenbasketball.	US-Profiliga im Frauenbasketball|WNBA|Women’s National Basketball Association|WNBA basketball
-oz:concept:denver-nuggets	Denver Nuggets	Basketballteam der NBA.	Basketballteam der NBA|Denver Nuggets|Nuggets basketball|Denver NBA
-oz:concept:golden-state-valkyries	Golden State Valkyries	Frauenbasketballteam der WNBA.	Frauenbasketballteam der WNBA|Golden State Valkyries|Valkyries basketball|Golden State WNBA
-oz:concept:indiana-fever	Indiana Fever	Frauenbasketballteam der WNBA.	Frauenbasketballteam der WNBA|Indiana Fever|Fever basketball|Indiana WNBA
-oz:concept:las-vegas-aces	Las Vegas Aces	Frauenbasketballteam der WNBA.	Frauenbasketballteam der WNBA|Las Vegas Aces|Aces basketball|Las Vegas WNBA
-oz:concept:memphis-grizzlies	Memphis Grizzlies	Basketballteam der NBA.	Basketballteam der NBA|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
-oz:concept:new-york-liberty	New York Liberty	Frauenbasketballteam der WNBA.	Frauenbasketballteam der WNBA|New York Liberty|Liberty basketball|NY Liberty
+oz:concept:denver-nuggets	Denver Nuggets	Basketballteam aus Denver in der NBA.	Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	Golden State Valkyries	Frauenbasketballteam aus San Francisco in der WNBA.	Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	Indiana Fever	Frauenbasketballteam aus Indianapolis in der WNBA.	Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	Las Vegas Aces	Frauenbasketballteam aus Las Vegas in der WNBA.	Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	Memphis Grizzlies	Basketballteam aus Memphis in der NBA.	Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	New York Liberty	Frauenbasketballteam aus New York in der WNBA.	New York Liberty|Liberty basketball|NY Liberty
 oz:activity:cyclocross	Querfeldeinrennen	Radsport auf Hinderniskursen.	Radsport auf Hinderniskursen|Cyclocross|cyclo cross|CX racing
 oz:activity:gravel-cycling	Gravelbiken	Radfahren auf Schotter.	Radfahren auf Schotter|Gravel Cycling|gravel biking|gravel riding
 oz:activity:indoor-cycling	Indoor-Cycling	Radtraining im Studio.	Radtraining im Studio|Indoor Cycling|virtual cycling|smart trainer rides
 oz:concept:equestrian-vaulting	Voltigieren	Akrobatik zu Pferd.	Akrobatik zu Pferd|Equestrian Vaulting|horse vaulting|gymnastics on horseback
 oz:concept:eventing	Vielseitigkeitsreiten	Dressur, Gelände und Springen.	Dressur, Gelände und Springen|Eventing|three day eventing|equestrian triathlon
-oz:concept:al-nassr-fc	Al Nassr FC	Profifußballverein und Fans.	Al Nassr FC|Al Nassr|Riyadh football club
-oz:concept:angel-city-fc	Angel City FC	Profifußballverein und Fans.	Angel City FC|Angel City|Los Angeles NWSL
-oz:concept:atletico-madrid	Atlético Madrid	Profifußballverein und Fans.	Atlético Madrid|Atletico Madrid|Atleti
-oz:concept:bayer-leverkusen	Bayer Leverkusen	Profifußballverein und Fans.	Bayer Leverkusen|Bayer 04|Leverkusen football
-oz:concept:bundesliga	Bundesliga	Profiliga im Fußball.	Profiliga im Fußball|Bundesliga|German Bundesliga|German first division football
-oz:concept:inter-miami-cf	Inter Miami CF	Profifußballverein und Fans.	Inter Miami CF|Inter Miami|Miami MLS
-oz:concept:la-liga	La Liga	Profiliga im Fußball.	Profiliga im Fußball|La Liga|LaLiga|Spanish primera division
-oz:concept:los-angeles-fc	Los Angeles FC	Profifußballverein und Fans.	Los Angeles FC|LAFC|Los Angeles Football Club
-oz:concept:major-league-soccer	Major League Soccer	Profiliga im Fußball.	Profiliga im Fußball|Major League Soccer|MLS soccer|US Canadian soccer league
-oz:concept:national-womens-soccer-league	National Women’s Soccer League	Profiliga im Fußball.	Profiliga im Fußball|National Women’s Soccer League|NWSL|US women’s soccer league
-oz:concept:premier-league	Premier League	Profiliga im Fußball.	Profiliga im Fußball|Premier League|English Premier League|EPL football
-oz:concept:saudi-pro-league	Saudi Pro League	Profiliga im Fußball.	Profiliga im Fußball|Saudi Pro League|Roshn Saudi League|Saudi football league
-oz:concept:serie-a	Serie A	Profiliga im Fußball.	Profiliga im Fußball|Serie A|Italian Serie A|Italian football league
+oz:concept:al-nassr-fc	Al Nassr FC	Fußballclub aus Riad in Saudi-Arabien.	Al Nassr FC|Al Nassr|Riyadh football club
+oz:concept:angel-city-fc	Angel City FC	Frauenfußballteam aus Los Angeles in der NWSL.	Angel City FC|Angel City|Los Angeles NWSL
+oz:concept:atletico-madrid	Atlético Madrid	Madrider Fußballclub mit rot-weiß gestreiften Trikots.	Atlético Madrid|Atletico Madrid|Atleti
+oz:concept:bayer-leverkusen	Bayer Leverkusen	Fußballverein aus Leverkusen im Rheinland.	Bayer Leverkusen|Bayer 04|Leverkusen football
+oz:concept:bundesliga	Bundesliga	Höchste Spielklasse im deutschen Männerfußball.	Bundesliga|German Bundesliga|German first division football
+oz:concept:inter-miami-cf	Inter Miami CF	Fußballclub aus Südflorida in der Major League Soccer.	Inter Miami CF|Inter Miami|Miami MLS
+oz:concept:la-liga	La Liga	Höchste Spielklasse im spanischen Männerfußball.	La Liga|LaLiga|Spanish primera division
+oz:concept:los-angeles-fc	Los Angeles FC	Fußballclub aus Los Angeles in der Major League Soccer.	Los Angeles FC|LAFC|Los Angeles Football Club
+oz:concept:major-league-soccer	Major League Soccer	Männerprofiliga für Fußballclubs aus den USA und Kanada.	Major League Soccer|MLS soccer|US Canadian soccer league
+oz:concept:national-womens-soccer-league	National Women’s Soccer League	Profiliga im US-amerikanischen Frauenfußball.	National Women’s Soccer League|NWSL|US women’s soccer league
+oz:concept:premier-league	Premier League	Höchste Spielklasse im englischen Männerfußball.	Premier League|English Premier League|EPL football
+oz:concept:saudi-pro-league	Saudi Pro League	Höchste Spielklasse im saudischen Männerfußball.	Saudi Pro League|Roshn Saudi League|Saudi football league
+oz:concept:serie-a	Serie A	Höchste Spielklasse im italienischen Männerfußball.	Serie A|Italian Serie A|Italian football league
 oz:concept:uefa-champions-league	UEFA Champions League	Europäischer Vereinsfußball der Männer.	Europäischer Vereinsfußball der Männer|UEFA Champions League|UCL football|Champions League soccer
 oz:concept:uefa-womens-champions-league	UEFA Women’s Champions League	Europäischer Vereinsfußball der Frauen.	Europäischer Vereinsfußball der Frauen|UEFA Women’s Champions League|UWCL|women’s European club football
-oz:concept:womens-super-league	Women’s Super League	Profiliga im Fußball.	Profiliga im Fußball|Women’s Super League|WSL football|English women’s football
+oz:concept:womens-super-league	Women’s Super League	Höchste Spielklasse im englischen Frauenfußball.	Women’s Super League|WSL football|English women’s football
 oz:concept:disc-golf	Discgolf	Wurfscheiben in Körbe spielen.	Wurfscheiben in Körbe spielen|Disc Golf|frisbee golf|flying disc golf
 oz:activity:night-golf	Nachtgolf	Golfen im Dunkeln.	Golfen im Dunkeln|Night Golf|glow golf|floodlit golf
 oz:activity:simulator-golf	Simulatorgolf	Golf auf virtuellen Plätzen.	Golf auf virtuellen Plätzen|Simulator Golf|indoor golf|golf simulator
 oz:concept:professional-womens-hockey-league	Professional Women’s Hockey League	Professionelle Fraueneishockeyliga.	Professionelle Fraueneishockeyliga|Professional Women’s Hockey League|PWHL|women’s pro hockey
 oz:concept:stanley-cup	Stanley Cup	Meisterpokal der NHL.	Meisterpokal der NHL|Stanley Cup|NHL playoffs|Stanley Cup Final
-oz:concept:florida-panthers	Florida Panthers	Eishockeyteam der NHL.	Eishockeyteam der NHL|Florida Panthers|Panthers hockey|Florida NHL
-oz:concept:seattle-kraken	Seattle Kraken	Eishockeyteam der NHL.	Eishockeyteam der NHL|Seattle Kraken|Kraken hockey|Seattle NHL
-oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Eishockeyteam der NHL.	Eishockeyteam der NHL|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
-oz:concept:utah-mammoth	Utah Mammoth	Eishockeyteam der NHL.	Eishockeyteam der NHL|Utah Mammoth|Mammoth hockey|Utah NHL
-oz:concept:vegas-golden-knights	Vegas Golden Knights	Eishockeyteam der NHL.	Eishockeyteam der NHL|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:concept:florida-panthers	Florida Panthers	Eishockeyteam aus Südflorida in der NHL.	Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	Seattle Kraken	Eishockeyteam aus Seattle in der NHL.	Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Eishockeyteam aus der Region Tampa Bay in der NHL.	Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	Utah Mammoth	Eishockeyteam aus Salt Lake City in der NHL.	Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	Vegas Golden Knights	Eishockeyteam aus Las Vegas in der NHL.	Vegas Golden Knights|Golden Knights hockey|Vegas NHL
 oz:activity:pond-hockey	Teichhockey	Eishockey auf Natureis.	Eishockey auf Natureis|Pond Hockey|outdoor hockey|shinny hockey
-oz:concept:afc-bournemouth	AFC Bournemouth	Profifußballverein und Fans.	AFC Bournemouth|Bournemouth football|The Cherries football
-oz:concept:brentford-fc	Brentford FC	Profifußballverein und Fans.	Brentford FC|Brentford football|The Bees football
-oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Profifußballverein und Fans.	Brighton & Hove Albion|Brighton football|BHAFC
-oz:concept:crystal-palace-fc	Crystal Palace FC	Profifußballverein und Fans.	Crystal Palace FC|Crystal Palace football|CPFC
+oz:concept:afc-bournemouth	AFC Bournemouth	Englischer Fußballclub aus Bournemouth, bekannt als „The Cherries“.	AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	Brentford FC	Westlondoner Fußballclub mit dem Spitznamen „The Bees“.	Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Fußballclub aus Brighton an Englands Südküste.	Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	Crystal Palace FC	Südlondoner Fußballclub mit Heimspielen im Selhurst Park.	Crystal Palace FC|Crystal Palace football|CPFC
 oz:activity:brazilian-jiu-jitsu	Brasilianisches Jiu-Jitsu	Position und Kontrolle im Bodenkampf trainieren.	BJJ|Bodenkampf|Brazilian Jiu-Jitsu|Brazilian jujitsu
 oz:activity:krav-maga	Krav Maga	Israelische Selbstverteidigung.	Israelische Selbstverteidigung|Krav Maga|Krav Maga classes|Israeli self defense
 oz:activity:mixed-martial-arts	Mixed Martial Arts	Kampfsport mit Schlägen, Ringen und Aufgabegriffen.	MMA|gemischte Kampfkünste|Mixed Martial Arts|mixed martial arts training
@@ -833,7 +833,7 @@ oz:concept:pollinators	Bestäuber	Tiere, die Pollen übertragen.	Tiere, die Poll
 oz:concept:urban-foxes	Stadtfüchse	Füchse in Siedlungsgebieten.	Füchse in Siedlungsgebieten|Urban Foxes|city foxes|foxes in cities
 oz:concept:geocaching	Geocaching	Schatzsuche mit GPS.	Schatzsuche mit GPS|Geocaching|GPS treasure hunt|geocache
 oz:activity:paramotoring	Motorschirmfliegen	Gleitschirm mit Motor.	Gleitschirm mit Motor|Paramotoring|powered paragliding|paramotor flying
-oz:activity:tandem-paragliding	Tandem-Gleitschirmfliegen	Gleitschirmflug zu zweit.	Gleitschirmflug zu zweit|Tandem Paragliding|tandem flight|two seater paragliding
+oz:activity:tandem-paragliding	Tandem-Gleitschirmfliegen	Als Passagier mit einem Piloten unter einem Gleitschirm fliegen.	Gleitschirmflug zu zweit|Tandem Paragliding|tandem flight|two seater paragliding
 oz:activity:freediving	Apnoetauchen	Tauchen mit angehaltenem Atem.	Tauchen mit angehaltenem Atem|Freediving|free diving|breath hold diving
 oz:activity:catch-and-release-fishing	Catch and Release	Fische fangen und zurücksetzen.	Fische fangen und zurücksetzen|Catch and Release Fishing|catch and release|release angling
 oz:activity:kayak-fishing	Kajakangeln	Angeln vom Kajak.	Angeln vom Kajak|Kayak Fishing|angling from kayaks|fishing kayak
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	Multiagentensysteme	Zusammenarbeit mehrerer Agent
 oz:concept:open-source-ai	Open-Source-KI	Offene KI-Modelle und Werkzeuge.	Offene KI-Modelle und Werkzeuge|Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	Prompt Engineering	Anweisungen für KI-Modelle entwerfen.	Anweisungen für KI-Modelle entwerfen|Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	Vektordatenbanken	Datenbanken zur Ähnlichkeitssuche mit Zahlenvektoren.	Datenbanken|Datenbank|Vektordatenbank|Vektorsuche|Vektorspeicher|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	Vibe Coding	Software durch Beschreiben und Ausprobieren mit KI entwickeln.	Vibecoding|KI-Programmierung|Programmieren mit KI|Apps per Prompt|KI-gestützte Programmierung|Vibe Coding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	Vibe Coding	Einer KI beschreiben, was ein Programm können soll, und das Ergebnis ausprobieren.	Vibecoding|KI-Programmierung|Programmieren mit KI|Apps per Prompt|KI-gestützte Programmierung|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	Workflow-Automatisierung	Arbeitsschritte automatisch verknüpfen.	Arbeitsschritte automatisch verknüpfen|Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	Quantisierung	Modellwerte mit weniger Bits speichern.	Modellwerte mit weniger Bits speichern|Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	Retrieval-Augmented Generation	Antworten mit Informationen aus abgerufenen Quellen erzeugen.	RAG|abrufgestützte Textgenerierung|Retrieval-Augmented Generation|retrieval augmented AI|grounded generation
@@ -917,7 +917,7 @@ oz:concept:github-copilot	GitHub Copilot	KI-Assistent von GitHub für Programmie
 oz:concept:openai-codex	OpenAI Codex	KI-Agent von OpenAI für Aufgaben in der Softwareentwicklung.	Codex-Programmieragent|Programmieren mit Codex|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	Agent2Agent-Protokoll	Offener Standard für die Zusammenarbeit von KI-Agenten.	A2A|Agentenkommunikation|Agent2Agent Protocol|agent to agent|agent interoperability
 oz:concept:model-context-protocol	Model Context Protocol	Standard für die Anbindung von KI-Anwendungen an Werkzeuge und Daten.	MCP-Server|MCP-Werkzeuge|Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	Leichtes Nachrichtenprotokoll für vernetzte Geräte.	Leichtes Nachrichtenprotokoll für vernetzte Geräte|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	Schlankes Protokoll, mit dem Geräte Nachrichten zu Themen veröffentlichen und abonnieren.	Leichtes Nachrichtenprotokoll für vernetzte Geräte|MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	Newsletter veröffentlichen	Rundbriefe schreiben und versenden.	Rundbriefe schreiben und versenden|Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	KI-Suche	Mit KI suchen und zusammenfassen.	Mit KI suchen und zusammenfassen|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	Semantische Suche	Nach Bedeutung suchen.	Nach Bedeutung suchen|Semantic Search|vector search|similarity search|meaning based search
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	Posthumanismus	Kritik am Vorrang des Menschen.	Kritik am
 oz:concept:choice-overload	Auswahlüberlastung	Zu viele Wahlmöglichkeiten.	Zu viele Wahlmöglichkeiten|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	Kognitive Überlastung	Zu viele Informationen gleichzeitig.	Zu viele Informationen gleichzeitig|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	Entscheidungsmüdigkeit	Erschöpfung durch ständiges Entscheiden.	Erschöpfung durch ständiges Entscheiden|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	Spielerfehlschluss	Früheren Zufällen Einfluss auf neue zuschreiben.	Früheren Zufällen Einfluss auf neue zuschreiben|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	Spielerfehlschluss	Der Irrtum, dass nach fünfmal Kopf beim Münzwurf Zahl wahrscheinlicher wird.	Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	Opportunitätskosten	Wert der besten entgangenen Alternative.	Wert der besten entgangenen Alternative|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	Risikowahrnehmung	Gefahren einschätzen.	Gefahren einschätzen|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	Epistemische Blasen	Informationsräume ohne wichtige Gegenstimmen.	Informationsräume ohne wichtige Gegenstimmen|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1084,12 +1084,12 @@ oz:concept:change-blindness	Veränderungsblindheit	Sichtbare Veränderungen übe
 oz:concept:inattentional-blindness	Unaufmerksamkeitsblindheit	Durch Konzentration etwas übersehen.	Durch Konzentration etwas übersehen|Inattentional Blindness|invisible gorilla|selective attention
 oz:concept:mandela-effect	Mandela-Effekt	Geteilte falsche Erinnerungen.	Geteilte falsche Erinnerungen|Mandela Effect|collective false memory|shared false memories
 oz:concept:optical-illusions	Optische Täuschungen	Bilder, die unsere visuelle Wahrnehmung täuschen.	Sehtäuschungen|Wahrnehmungstäuschungen|Optical Illusions|visual illusions|perceptual illusions
-oz:concept:bell-hooks	bell hooks	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|bell hooks|Gloria Jean Watkins|all about love
-oz:concept:byung-chul-han	Byung-Chul Han	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|Byung-Chul Han|burnout society|Han philosophy
-oz:concept:hannah-arendt	Hannah Arendt	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|Hannah Arendt|Arendt philosophy|the human condition
-oz:concept:judith-butler	Judith Butler	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|Judith Butler|Butler philosophy|gender trouble
-oz:concept:martha-nussbaum	Martha Nussbaum	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|Martha Nussbaum|Nussbaum philosophy|capabilities approach
-oz:concept:simone-de-beauvoir	Simone de Beauvoir	Philosophische Schriften und Ideen.	Philosophische Schriften und Ideen|Simone de Beauvoir|Beauvoir|the second sex
+oz:concept:bell-hooks	bell hooks	Texte über Liebe, Bildung, Feminismus und Rassismus.	bell hooks|Gloria Jean Watkins|all about love
+oz:concept:byung-chul-han	Byung-Chul Han	Kritik am digitalen Alltag und am Zwang, ständig Leistung zu bringen.	Byung-Chul Han|burnout society|Han philosophy
+oz:concept:hannah-arendt	Hannah Arendt	Politisches Denken über Macht, Verantwortung und öffentliches Leben.	Hannah Arendt|Arendt philosophy|the human condition
+oz:concept:judith-butler	Judith Butler	Philosophie der Identität, Geschlechterrollen und sozialen Normen.	Judith Butler|Butler philosophy|gender trouble
+oz:concept:martha-nussbaum	Martha Nussbaum	Arbeiten über menschliche Fähigkeiten, Gefühle und Gerechtigkeit.	Martha Nussbaum|Nussbaum philosophy|capabilities approach
+oz:concept:simone-de-beauvoir	Simone de Beauvoir	Existenzialistische und feministische Texte über Freiheit und gesellschaftliche Rollen.	Simone de Beauvoir|Beauvoir|the second sex
 oz:concept:animal-ethics	Tierethik	Verantwortung gegenüber Tieren.	Verantwortung gegenüber Tieren|Animal Ethics|animal moral status|animal philosophy
 oz:concept:digital-ethics	Digitale Ethik	Moralische Fragen der Digitalisierung.	Moralische Fragen der Digitalisierung|Digital Ethics|technology ethics|ethics of technology
 oz:concept:environmental-ethics	Umweltethik	Verantwortung für die Natur.	Verantwortung für die Natur|Environmental Ethics|ecological ethics|ethics of nature
@@ -1101,7 +1101,7 @@ oz:concept:online-vigilantism	Digitale Selbstjustiz	Eigenmächtige Bestrafung im
 oz:activity:active-recall	Aktives Abrufen	Wissen aus dem Gedächtnis holen.	Wissen aus dem Gedächtnis holen|Active Recall|retrieval practice|self quizzing
 oz:activity:flashcard-practice	Karteikartentraining	Mit Lernkarten üben.	Mit Lernkarten üben|Flashcard Practice|study cards|flashcard decks
 oz:activity:language-immersion	Sprachbad	Im Alltag in eine Sprache eintauchen.	Im Alltag in eine Sprache eintauchen|Language Immersion|immersive language learning|immersion practice
-oz:activity:language-shadowing	Language Shadowing	Nachsprechen mit kurzem Zeitversatz.	Nachsprechen mit kurzem Zeitversatz|Language Shadowing|speech shadowing|pronunciation practice
+oz:activity:language-shadowing	Mitsprechen beim Sprachenlernen	Einen gehörten Satz mit ganz kurzer Verzögerung nachsprechen und den Sprechrhythmus nachahmen.	Nachsprechen mit kurzem Zeitversatz|Language Shadowing|speech shadowing|pronunciation practice
 oz:concept:microlearning	Mikrolernen	Kurze Lerneinheiten.	Kurze Lerneinheiten|Microlearning|bite sized learning|micro lessons
 oz:activity:source-checking	Quellenprüfung	Unabhängige Quellen vergleichen.	Unabhängige Quellen vergleichen|Source Checking|lateral reading|source verification
 oz:activity:spaced-repetition	Verteiltes Wiederholen	Lernen in wachsenden Abständen.	Lernen in wachsenden Abständen|Spaced Repetition|flashcard review|Anki|spaced practice
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	Kontinuierliche Glukosemessgeräte	Tragba
 oz:concept:remote-patient-monitoring	Telemonitoring	Messwerte von zu Hause ans Behandlungsteam übermitteln.	Messwerte von zu Hause ans Behandlungsteam übermitteln|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	Telemedizin	Medizinische Versorgung aus der Ferne.	Videosprechstunde|Fernbehandlung|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	Kunsttherapie	Künstlerisches Gestalten in der Therapie.	Künstlerisches Gestalten in der Therapie|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	Body Doubling	Konzentriert in Gesellschaft arbeiten.	Konzentriert in Gesellschaft arbeiten|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	Body Doubling	Neben jemandem arbeiten, damit es leichter fällt, bei der Sache zu bleiben.	Konzentriert in Gesellschaft arbeiten|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	Digital Detox	Bewusste Pause von digitalen Geräten.	Bewusste Pause von digitalen Geräten|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	Dankbarkeitstagebuch	Festhalten, wofür man dankbar ist.	Festhalten, wofür man dankbar ist|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	Stimmungstagebuch	Stimmungsveränderungen aufzeichnen.	Stimmungsveränderungen aufzeichnen|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	Emotionale Taubheit	Fehlender Zugang zu eigenen Ge
 oz:concept:survivor-guilt	Überlebensschuld	Schuldgefühle, weil andere nicht überlebt haben.	Schuldgefühle, weil andere nicht überlebt haben|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	Hochstapler-Syndrom	Selbstzweifel trotz eigener Erfolge.	Selbstzweifel trotz eigener Erfolge|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	Soziales Maskieren	Eigene Reaktionen zur Anpassung verbergen.	Eigene Reaktionen zur Anpassung verbergen|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	People Pleasing	Anderen auf eigene Kosten gefallen wollen.	Anderen auf eigene Kosten gefallen wollen|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	Es allen recht machen wollen	Die eigenen Bedürfnisse zurückstellen, um anderen zu gefallen.	People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	Perfektionismus	Überhöhte Ansprüche an sich oder andere.	Überhöhte Ansprüche an sich oder andere|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	Adrenalinschub	Plötzlicher Energieschub und erhöhte Wachheit.	Plötzlicher Energieschub und erhöhte Wachheit|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	Katharsis	Erleichterung nach starkem Gefühlsausdruck.	Erleichterung nach starkem Gefühlsausdruck|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	Expat-Netzwerke	Kontakte für Menschen im Ausland.	Kon
 oz:activity:interfaith-dialogue	Interreligiöser Dialog	Gespräche zwischen Menschen verschiedener Religionen.	Gespräche zwischen Menschen verschiedener Religionen|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	Sprachcafés	Sprachen in lockerer Runde üben.	Sprachen in lockerer Runde üben|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	Stadtteilgeschichten	Persönliche Geschichten aus dem Viertel erzählen.	Persönliche Geschichten aus dem Viertel erzählen|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	Fußverkehrschecks	Wege im Viertel auf Hindernisse und Ausstattung prüfen.	Wege im Viertel auf Hindernisse und Ausstattung prüfen|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	Fußverkehrschecks	Zu Fuß im Viertel festhalten, wo man gut durchkommt und wo es Hindernisse gibt.	Wege im Viertel auf Hindernisse und Ausstattung prüfen|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	Porchfest	Nachbarschaftsfestival mit Musik auf Veranden.	Nachbarschaftsfestival mit Musik auf Veranden|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	Säkulare Gemeinschaften	Gemeinschaftsleben außerhalb religiöser Institutionen.	Gemeinschaftsleben außerhalb religiöser Institutionen|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	Fähigkeitentausch	Sich gegenseitig etwas beibringen.	Sich gegenseitig etwas beibringen|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	Fähigkeitentausch	Sich gegenseitig etwas beibringen, das man selbst gut kann.	Sich gegenseitig etwas beibringen|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	Urbane Gemeingüter	Gemeinsam verwaltete städtische Räume und Ressourcen.	Gemeinsam verwaltete städtische Räume und Ressourcen|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	Juneteenth	US-Feiertag zur Befreiung aus der Sklaverei.	US-Feiertag zur Befreiung aus der Sklaverei|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	Cajun-Kultur	Traditionen Louisianas mit akadischen Wurzeln.	Traditionen Louisianas mit akadischen Wurzeln|Cajun Culture|Acadian Louisiana|Cajun heritage

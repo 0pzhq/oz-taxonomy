@@ -1,20 +1,20 @@
 id	name	definition	search
-oz:activity:double-dating	Двойное свидание	Встреча двух пар.	двойное|свидание|встреча|двух|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	Открытая симпатия	Искренний интерес с первого свидания.	открытая|симпатия|искренний|интерес|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	Флирт в личке	Намёки в переписке.	флирт|личке|намёки|переписке|Flirty DMs|DM flirting|sliding into DMs
+oz:activity:double-dating	Двойное свидание	Свидание, на которое идут сразу две пары.	двойное|свидание|встреча|двух|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	Симпатия без игр	Сразу дать человеку понять, что он тебе нравится.	Открытая симпатия|открытая|симпатия|искренний|интерес|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	Флирт в личке	Личные сообщения с игривыми намёками на симпатию.	флирт|личке|намёки|переписке|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	Микрофлирт	Едва заметные знаки внимания.	Едва заметные знаки внимания|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	Маленькие знаки любви	Романтика в мелочах.	маленькие|знаки|романтика|мелочах|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	Маленькие знаки любви	Мелочи, которые помогают сохранить романтику в повседневной жизни.	маленькие|знаки|романтика|мелочах|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	Ужин с незнакомцами	Знакомства за общим столом.	ужин|незнакомцами|знакомства|общим|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	Прогулки для знакомств	Новые друзья на прогулке.	прогулки|знакомств|новые|друзья|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	Дружеские объятия	Несексуальный контакт по взаимному согласию.	дружеские|объятия|несексуальный|контакт|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	Быстрые знакомства для дружбы	Поиск друзей через короткие беседы.	быстрые|знакомства|друзей|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	Дружеские объятия	Объятия между взрослыми по взаимному согласию, без сексуального подтекста.	дружеские|объятия|несексуальный|контакт|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	Знакомства для дружбы	Найти новых друзей в серии коротких бесед, каждый раз с новым собеседником.	Быстрые знакомства для дружбы|быстрые|знакомства|друзей|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	Усталость от приложений знакомств	Выгорание от поиска пары онлайн.	усталость|приложений|выгорание|поиска|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	Этичная немоногамия	Несколько партнёров по общему согласию.	этичная|немоногамия|несколько|партнёров|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	Гостевой брак	Постоянная пара живёт раздельно.	гостевой|брак|постоянная|пара|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	Презентация друга для знакомств	Друзья представляют друг друга возможным партнёрам.	презентация|друга|друзья|представляют|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	Знакомства через друзей	На вечере знакомств друзья рассказывают, почему с вами стоит пойти на свидание.	Презентация друга для знакомств|презентация|друга|друзья|представляют|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	Анархия отношений	Отношения без заданной иерархии.	анархия|отношений|отношения|заданной|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	Отношения без статуса	Роман без ясных ожиданий.	отношения|статуса|роман|ясных|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	Парный массаж	Взаимный массаж партнёров.	парный|массаж|взаимный|партнёров|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	Отношения без статуса	Двое встречаются, но так и не договорились, чего ждут от отношений.	отношения|статуса|роман|ясных|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	Парный массаж	Взрослые партнёры по взаимному согласию делают друг другу массаж.	парный|массаж|взаимный|партнёров|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	Разговоры о близости	Обсуждение желаний и границ в паре.	разговоры|близости|обсуждение|желаний|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	Встречи БДСМ-сообщества	Неформальное общение взрослых в общественном месте.	встречи|бдсм-сообщества|неформальное|общение|Kink Munches|BDSM munch|kink social
 oz:concept:aftercare	Забота после сессии	Поддержка после интимной игры.	забота|сессии|поддержка|интимной|Aftercare|BDSM aftercare|post-scene care
@@ -44,31 +44,31 @@ oz:concept:blindfold-play	Игры с повязкой на глазах	Сог�
 oz:concept:feather-play	Игры с перьями	Лёгкие касания пером.	игры|перьями|лёгкие|касания|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	Фокус на ощущениях	Внимание к ощущениям при взаимных прикосновениях.	фокус|ощущениях|внимание|ощущениям|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	Температурные игры	Контраст тепла и холода.	температурные|игры|контраст|тепла|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	Обмен комплиментами	Взаимная похвала.	комплиментами|взаимная|похвала|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:compliment-exchange	Обмен комплиментами	По очереди рассказывать, что вы цените в собеседнике.	комплиментами|взаимная|похвала|Compliment Exchange|compliment circle|appreciation circle
 oz:activity:confession-night	Вечер признаний	Откровения в компании.	вечер|признаний|откровения|компании|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	Спорные мнения	Высказывания, вызывающие споры.	спорные|мнения|высказывания|вызывающие|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	Встречи без телефонов	Общение без экранов.	встречи|телефонов|общение|экранов|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	Вечер PowerPoint	Весёлые презентации для друзей.	вечер|powerpoint|весёлые|презентации|PowerPoint Night|slide night|presentation party
+oz:activity:hot-takes	Спорные мнения	Обмен резкими мнениями, которые наверняка вызовут спор.	спорные|мнения|высказывания|вызывающие|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	Встречи без телефонов	Встречаться вживую, отложив телефоны в сторону.	встречи|телефонов|общение|экранов|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	Вечер PowerPoint	Вечер, где друзья по очереди показывают смешные презентации о своих увлечениях.	вечер|powerpoint|весёлые|презентации|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	Слэм рассказчиков	Личные истории со сцены.	слэм|рассказчиков|личные|истории|Story Slams|storytelling slam|live storytelling
-oz:concept:benching	Бенчинг	Партнёр как запасной вариант.	Партнёр как запасной вариант|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	Бредкрамбинг	Редкие знаки внимания ради сохранения интереса.	редкие|знаки|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	Бенчинг	Поддерживать у человека интерес, оставляя его в запасе и избегая обязательств.	Benching|dating bench|backup dating
+oz:concept:breadcrumbing	Бредкрамбинг	Изредка проявлять симпатию, чтобы человек продолжал надеяться на отношения.	редкие|знаки|Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	Объявление о расставании	Публичное сообщение о разрыве.	объявление|расставании|публичное|сообщение|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	Лимеренция	Навязчивая жажда взаимности.	Навязчивая жажда взаимности|Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	Правило нулевого контакта	Пауза в общении после разрыва.	правило|нулевого|пауза|общении|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	Орбитинг	Наблюдение в соцсетях после разрыва.	наблюдение|соцсетях|Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	Фоновая близость	Связь через повседневные публикации.	фоновая|близость|связь|повседневные|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:ambient-intimacy	Фоновая близость	Чувство близости, которое возникает, когда узнаёшь мелочи из повседневной жизни другого человека.	фоновая|близость|связь|повседневные|Ambient Intimacy|ambient awareness|everyday updates
 oz:concept:digital-body-language	Цифровой язык тела	Невербальные сигналы в переписке.	цифровой|невербальные|сигналы|Digital Body Language|texting cues|online nonverbal cues
-oz:concept:friendship-breakups	Конец дружбы	Расставание с близким другом.	конец|дружбы|расставание|близким|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-breakups	Конец дружбы	Расставание с близким другом и переживания, которые его сопровождают.	конец|дружбы|расставание|близким|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	Кризис дружбы	Сокращение круга близких друзей.	кризис|дружбы|сокращение|круга|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	Синдром главного героя	Окружающие в роли статистов.	синдром|главного|окружающие|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	Параллельные занятия	Вместе, но каждый за своим делом.	параллельные|занятия|вместе|каждый|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	Вместе, но каждый занят своим	Получать удовольствие от того, что вы рядом, даже если у каждого своё занятие.	Параллельные занятия|параллельные|занятия|вместе|каждый|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	Социальная батарейка	Запас сил для общения.	социальная|батарейка|запас|общения|Social Battery|social energy|social recharge
-oz:concept:social-fitness	Социальная форма	Привычки, укрепляющие связи.	социальная|форма|привычки|укрепляющие|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	Как поддерживать дружбу	Повседневные привычки, которые помогают знакомиться и оставаться на связи.	Социальная форма|социальная|форма|привычки|укрепляющие|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	Слабые связи	Контакты за пределами близкого круга.	слабые|связи|контакты|пределами|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	Стили привязанности	Способы поиска близости и безопасности.	стили|привязанности|способы|поиска|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	Попытки сблизиться	Маленькие просьбы о внимании.	попытки|сблизиться|маленькие|просьбы|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	Попытки сблизиться	Взгляд или короткая фраза, которыми мы пытаемся привлечь внимание близкого человека.	попытки|сблизиться|маленькие|просьбы|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	Корегуляция	Взаимная помощь в успокоении.	Взаимная помощь в успокоении|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	Комперсия	Радость от счастья партнёра с другим человеком.	радость|счастья|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	Комперсия	Радость за партнёра, который счастлив в отношениях с кем-то ещё.	радость|счастья|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	Эмоциональная доступность	Готовность откликаться на чувства.	эмоциональная|доступность|готовность|откликаться|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	Эмоциональное заражение	Передача настроения между людьми.	эмоциональное|заражение|передача|настроения|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	Эмоциональный труд	Управление выражением чувств ради окружающих.	эмоциональный|труд|управление|выражением|Emotional Labor|emotion work|managing emotions
@@ -76,13 +76,13 @@ oz:concept:empathy-fatigue	Усталость от эмпатии	Истощен
 oz:concept:love-languages	Языки любви	Разные способы проявить любовь.	языки|любви|разные|способы|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	Токсичный позитив	Навязанный оптимизм вопреки переживаниям.	токсичный|позитив|навязанный|оптимизм|Toxic Positivity|forced optimism|dismissive positivity
 oz:concept:dogpiling	Массовая травля в сети	Коллективные нападки на одного человека.	массовая|травля|коллективные|нападки|Dogpiling|online dogpiling|social media pile-on
-oz:concept:doomscrolling	Думскроллинг	Навязчивое чтение плохих новостей.	Навязчивое чтение плохих новостей|Doomscrolling|doom scrolling|doom surfing
+oz:concept:doomscrolling	Думскроллинг	Бесконечно листать ленту плохих новостей, не в силах остановиться.	Навязчивое чтение плохих новостей|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	Бесконечная прокрутка	Лента без разрывов страниц.	бесконечная|прокрутка|лента|разрывов|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	JoMO	Радость от пропущенных событий.	Радость от пропущенных событий|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	JoMO	Удовольствие от того, что можно отказаться от встречи и провести вечер по-своему.	JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	Паузы без уведомлений	Временное отключение оповещений.	паузы|уведомлений|временное|отключение|Notification Breaks|notification detox|muting alerts|notification fasting
-oz:concept:phubbing	Фаббинг	Игнорирование собеседника из-за телефона.	Игнорирование собеседника из-за телефона|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	Приманка для гнева	Публикации, рассчитанные на возмущение.	приманка|гнева|публикации|рассчитанные|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	Слив травматичных переживаний	Тяжёлый рассказ без согласия слушателя.	слив|травматичных|тяжёлый|рассказ|Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:phubbing	Фаббинг	Уткнуться в телефон и не замечать собеседника.	Игнорирование собеседника из-за телефона|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	Провокации ради реакций	Публикации, которые специально злят людей ради откликов и репостов.	Приманка для гнева|приманка|гнева|публикации|рассчитанные|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	Тяжёлые признания без предупреждения	Рассказывать о болезненных переживаниях, не спросив, готов ли собеседник слушать.	Слив травматичных переживаний|слив|травматичных|тяжёлый|рассказ|Trauma Dumping|emotional dumping|unsolicited oversharing
 oz:concept:darvo	DARVO	Отрицание, нападение и подмена ролей жертвы и обидчика.	отрицание|нападение|DARVO|deny attack reverse victim and offender|blame reversal
 oz:concept:emotional-blackmail	Эмоциональный шантаж	Давление через страх или вину.	эмоциональный|шантаж|давление|страх|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	Навязывание вины	Манипуляция чувством вины.	навязывание|вины|манипуляция|чувством|Guilt Tripping|guilt trips|inducing guilt
@@ -91,7 +91,7 @@ oz:concept:love-bombing	Бомбардировка любовью	Чрезмер
 oz:concept:negging	Неггинг	Комплименты со скрытым унижением.	Комплименты со скрытым унижением|Negging|backhanded compliments|insult flirting
 oz:concept:peer-pressure	Давление сверстников	Принуждение к групповым нормам.	давление|сверстников|принуждение|групповым|Peer Pressure|group pressure|peer influence
 oz:concept:reciprocity	Взаимность	Ответное действие или услуга.	Ответное действие или услуга|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	Наказание молчанием	Намеренный отказ от общения.	наказание|молчанием|намеренный|отказ|Silent Treatment|punitive silence|withholding communication
+oz:concept:silent-treatment	Наказание молчанием	Намеренно перестать разговаривать с человеком, чтобы его наказать.	наказание|молчанием|намеренный|отказ|Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	Триангуляция	Вовлечение третьего лица в конфликт.	вовлечение|третьего|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	BATNA	Лучшая альтернатива при срыве переговоров.	лучшая|альтернатива|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	Коопетиция	Сотрудничество конкурентов.	Сотрудничество конкурентов|Coopetition|co-opetition|competitive collaboration
@@ -100,7 +100,7 @@ oz:concept:negotiation-anchoring	Якорь в переговорах	Влиян
 oz:activity:negotiation-role-play	Переговоры по ролям	Ролевая тренировка переговоров.	переговоры|ролям|ролевая|тренировка|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	Принципиальные переговоры	Поиск общих интересов и критериев.	принципиальные|переговоры|общих|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	ZOPA	Зона возможного соглашения.	Зона возможного соглашения|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	Измена с ИИ	Нарушение верности в отношениях с чат-ботом.	измена|нарушение|верности|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	Измена с ИИ	Разногласия в паре о том, считать ли интимную переписку с ИИ изменой.	измена|нарушение|верности|AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	Эмоциональная измена	Тайная связь в нарушение договорённостей.	эмоциональная|измена|тайная|связь|Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	Финансовая неверность	Скрытые расходы или долги партнёра.	финансовая|неверность|скрытые|расходы|Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	Микроизмена	Мелкие нарушения границ верности.	Мелкие нарушения границ верности|Micro-Cheating|microcheating|small betrayals
@@ -111,7 +111,7 @@ oz:activity:brand-audits	Аудит бренда	Оценка образа бр�
 oz:concept:digital-accessibility-audits	Аудит цифровой доступности	Выявление препятствий для пользователей.	аудит|цифровой|выявление|препятствий|Digital Accessibility Audits|web accessibility review|WCAG audit
 oz:activity:podcast-editing	Монтаж подкастов	Обработка аудиозаписей.	монтаж|подкастов|обработка|аудиозаписей|Podcast Editing|audio post production|podcast production
 oz:activity:portfolio-reviews	Разбор портфолио	Отзывы о примерах работ.	разбор|портфолио|отзывы|примерах|Portfolio Reviews|portfolio critique|creative portfolio feedback
-oz:concept:prompt-engineering-services	Разработка промптов на заказ	Подготовка инструкций для ИИ.	разработка|промптов|подготовка|инструкций|Prompt Engineering Services|prompt consulting|AI prompt design
+oz:concept:prompt-engineering-services	Разработка промптов на заказ	Помощь в составлении и проверке запросов к ИИ.	разработка|промптов|подготовка|инструкций|Prompt Engineering Services|prompt consulting|AI prompt design
 oz:activity:short-form-video-editing	Монтаж коротких видео	Подготовка роликов для соцсетей.	монтаж|коротких|подготовка|роликов|Short-Form Video Editing|reels editing|shorts editing|TikTok editing
 oz:concept:ux-research	UX-исследования	Изучение пользовательского опыта.	Изучение пользовательского опыта|UX Research|user research|user experience research
 oz:concept:virtual-assistants	Виртуальные помощники	Удалённая административная поддержка.	виртуальные|помощники|удалённая|административная|Virtual Assistants|remote assistant|virtual admin
@@ -121,10 +121,10 @@ oz:concept:ai-readiness-assessments	Оценка готовности к ИИ	П
 oz:concept:sustainability-reporting	Отчётность об устойчивом развитии	Социальное и экологическое влияние бизнеса.	отчётность|устойчивом|социальное|экологическое|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	Сотрудничество с авторами	Совместные проекты брендов и блогеров.	сотрудничество|авторами|совместные|проекты|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	Мониторинг соцсетей	Анализ упоминаний бренда.	мониторинг|соцсетей|анализ|упоминаний|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	Семинары о согласии	Обсуждение личных границ взрослыми.	семинары|согласии|обсуждение|личных|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	Семинары о согласии	Занятия с ведущим, где взрослые учатся выражать согласие и обозначать личные границы.	семинары|согласии|обсуждение|личных|Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	Координация интимных сцен	Согласование границ и движений актёров.	координация|интимных|согласование|границ|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	Старение дома	Самостоятельная жизнь в привычной обстановке.	старение|дома|самостоятельная|жизнь|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	Доставка обедов по очереди	График помощи с питанием.	доставка|обедов|график|помощи|Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	Доставка обедов по очереди	Договориться, кто и когда принесёт еду человеку, которому сейчас тяжело.	доставка|обедов|график|помощи|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	Кафе памяти	Встречи людей с потерей памяти и их близких.	кафе|памяти|встречи|людей|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	Передышка для опекунов	Временная замена ухаживающего.	передышка|опекунов|временная|замена|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	Поход в котокафе	Общение с кошками в кафе.	поход|котокафе|общение|кошками|Cat Café Visits|cat cafe|cat lounge
@@ -136,14 +136,14 @@ oz:activity:pet-fostering	Передержка животных	Временны
 oz:activity:pet-sitting-swaps	Взаимный присмотр за питомцами	Хозяева по очереди ухаживают за животными.	взаимный|присмотр|хозяева|очереди|Pet Sitting Swaps|pet care exchange|pet sitting exchange|reciprocal pet sitting
 oz:concept:pet-wearables	Носимые устройства для питомцев	Умные ошейники и трекеры.	носимые|устройства|умные|ошейники|Pet Wearables|smart collars|pet fitness trackers
 oz:concept:pet-friendly-workplaces	Офисы с питомцами	Возможность брать животных на работу.	офисы|питомцами|возможность|брать|Pet-Friendly Workplaces|dogs at work|pet friendly offices
-oz:concept:bengal-cats	Бенгальская кошка	Порода домашних кошек.	бенгальская|кошка|порода|домашних|Bengal Cats|bengal breed|bengal cat breed
-oz:concept:ragdoll-cats	Рэгдолл	Порода домашних кошек.	Порода домашних кошек|Ragdoll Cats|ragdoll breed|ragdoll cat breed
-oz:concept:australian-shepherds	Австралийская овчарка	Порода собак.	австралийская|овчарка|порода|собак|Australian Shepherds|Aussie dogs|Australian shepherd breed
-oz:concept:bernese-mountain-dogs	Бернский зенненхунд	Порода собак.	бернский|зенненхунд|порода|собак|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
-oz:concept:french-bulldogs	Французский бульдог	Порода собак.	французский|бульдог|порода|собак|French Bulldogs|Frenchies|French bulldog breed
-oz:concept:golden-retrievers	Золотистый ретривер	Порода собак.	золотистый|ретривер|порода|собак|Golden Retrievers|golden retriever breed|goldens
-oz:concept:labrador-retrievers	Лабрадор-ретривер	Порода собак.	Порода собак|Labrador Retrievers|Labradors|Labrador breed|labs
-oz:concept:pembroke-welsh-corgis	Вельш-корги пемброк	Порода собак.	вельш-корги|пемброк|порода|собак|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
+oz:concept:bengal-cats	Бенгальская кошка	Домашняя кошка с пятнистым или мраморным окрасом.	бенгальская|кошка|порода|домашних|Bengal Cats|bengal breed|bengal cat breed
+oz:concept:ragdoll-cats	Рэгдолл	Крупная голубоглазая кошка с тёмными ушами, лапами и хвостом.	Ragdoll Cats|ragdoll breed|ragdoll cat breed
+oz:concept:australian-shepherds	Австралийская овчарка	Энергичная пастушья собака, часто выступает в аджилити.	австралийская|овчарка|порода|собак|Australian Shepherds|Aussie dogs|Australian shepherd breed
+oz:concept:bernese-mountain-dogs	Бернский зенненхунд	Крупная трёхцветная рабочая собака родом из Швейцарии.	бернский|зенненхунд|порода|собак|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
+oz:concept:french-bulldogs	Французский бульдог	Коренастая собака-компаньон с большими стоячими ушами.	французский|бульдог|порода|собак|French Bulldogs|Frenchies|French bulldog breed
+oz:concept:golden-retrievers	Золотистый ретривер	Охотничья собака с густой золотистой шерстью.	золотистый|ретривер|порода|собак|Golden Retrievers|golden retriever breed|goldens
+oz:concept:labrador-retrievers	Лабрадор-ретривер	Короткошёрстная охотничья собака с толстым у основания хвостом.	Labrador Retrievers|Labradors|Labrador breed|labs
+oz:concept:pembroke-welsh-corgis	Вельш-корги пемброк	Коротколапая пастушья собака из Уэльса.	вельш-корги|пемброк|порода|собак|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
 oz:activity:canicross	Каникросс	Бег с собакой по пересечённой местности.	собакой|пересечённой|Canicross|dog running|cross country with dogs
 oz:activity:dog-agility	Аджилити	Полоса препятствий для собак.	Полоса препятствий для собак|Dog Agility|agility training|dog obstacle course
 oz:activity:scent-work	Ноузворк	Поиск запахов с собакой.	Поиск запахов с собакой|Scent Work|nose work|dog scent training
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	Обратное наставничество	Мл
 oz:activity:workations	Воркейшн	Удалённая работа на отдыхе.	Удалённая работа на отдыхе|Workations|workcation|working holiday
 oz:concept:ghost-jobs	Вакансии-призраки	Объявления без намерения нанять.	Объявления без намерения нанять|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	Информационные интервью	Беседы о профессии.	информационные|интервью|беседы|профессии|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	Стажировки после перерыва	Возвращение к работе.	стажировки|перерыва|возвращение|работе|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	Стажировки после перерыва	Программы возвращения к работе после перерыва в карьере.	стажировки|перерыва|возвращение|работе|Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	Асинхронная работа	Сотрудничество в разное время.	асинхронная|работа|сотрудничество|разное|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	Усталость от совещаний	Избыток рабочих встреч.	усталость|совещаний|избыток|рабочих|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	Дни без совещаний	Время для сосредоточенной работы.	совещаний|сосредоточенной|работы|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	Тихое увольнение	Вытеснение сотрудника из компании.	тихое|увольнение|вытеснение|сотрудника|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	Тихое увольнение	Сотрудника лишают поддержки и возможностей для роста, чтобы он ушёл сам.	тихое|увольнение|вытеснение|сотрудника|Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	Инженеры ИИ	Создание интеллектуальных систем.	инженеры|интеллектуальных|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	Специалисты по защите данных	Надзор за обработкой личных данных.	специалисты|защите|надзор|обработкой|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	Работа в сфере безопасности платформ	Защита пользователей онлайн.	работа|сфере|защита|пользователей|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	Электрогрузовики	Грузовой т�
 oz:concept:robotaxis	Роботакси	Такси без водителя.	Такси без водителя|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	Городская воздушная мобильность	Короткие полёты в городе.	городская|воздушная|короткие|полёты|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	Метод конвертов	Распределение наличных по расходам.	метод|конвертов|распределение|наличных|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	Открытое обсуждение бюджета	Разговор о пределах расходов.	открытое|обсуждение|разговор|пределах|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	Открытое обсуждение бюджета	Открыто говорить о том, какие траты тебе по карману.	открытое|обсуждение|разговор|пределах|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	Челлендж без покупок	Временный отказ от покупок.	челлендж|покупок|временный|отказ|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	Проверка подписок	Анализ регулярных списаний.	подписок|анализ|регулярных|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	Цифровой банкинг	Банковские услуги онлайн.	цифровой|банкинг|банковские|услуги|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	Покупки в прямом эфире	Продаж
 oz:concept:peer-to-peer-rentals	Аренда у частных лиц	Прокат личных вещей.	аренда|частных|прокат|личных|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	Повторная торговля	Перепродажа подержанных вещей.	повторная|торговля|перепродажа|подержанных|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	Восстановленная техника	Проверенные устройства после ремонта.	восстановленная|техника|проверенные|устройства|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	Переделка вещей из секонд-хенда	Новая жизнь старых находок.	переделка|вещей|новая|жизнь|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	Переделка вещей из секонд-хенда	Придать новый вид вещам, купленным с рук или на барахолке.	переделка|вещей|новая|жизнь|Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	Корейская косметика	Уход за кожей и макияж из Кореи.	корейская|косметика|уход|кожей|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	Подарки-впечатления	События и занятия в подарок.	события|занятия|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	Коробки по подписке	Регулярные наборы товаров.	коробки|подписке|регулярные|наборы|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	Электромобили	Транспорт с э
 oz:concept:plug-in-hybrids	Подзаряжаемые гибриды	Гибридные автомобили с зарядкой от сети.	подзаряжаемые|гибриды|гибридные|автомобили|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	Камерные свадьбы	Свадьбы в узком кругу.	камерные|свадьбы|узком|кругу|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	Обмен фанатским мерчем	Обмен коллекционными сувенирами.	фанатским|коллекционными|сувенирами|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	Обзоры покупок из секонд-хенда	Демонстрация недавних находок.	обзоры|покупок|демонстрация|недавних|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:activity:thrift-hauls	Обзоры покупок из секонд-хенда	Показывать свои недавние находки из секонд-хендов и с барахолок.	обзоры|покупок|демонстрация|недавних|Thrift Hauls|thrift haul videos|secondhand hauls
 oz:concept:punch-needle-kits	Наборы для ковровой вышивки	Вышивка петлями из пряжи.	наборы|ковровой|вышивка|петлями|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	Ризографические отпечатки	Многослойные цветные оттиски.	ризографические|отпечатки|многослойные|цветные|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	Туровый мерч	Сувениры с концертного тура.	туровый|мерч|сувениры|концертного|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	Варианты виниловых изданий	Пластинки разных цветов и дизайнов.	варианты|виниловых|пластинки|разных|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	Свидание вслепую с книгой	Выбор завёрнутой книги по подсказкам.	свидание|вслепую|выбор|завёрнутой|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	Свидание вслепую с книгой	Выбрать книгу в обёртке по подсказкам о содержании, не зная названия.	свидание|вслепую|выбор|завёрнутой|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	Цветные обрезы книг	Рисунки и краска на краях страниц.	цветные|обрезы|рисунки|краска|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	Капсульный гардероб	Небольшой набор сочетаемых вещей.	капсульный|гардероб|небольшой|набор|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	GRWM	Видео «Собирайся со мной».	Видео «Собирайся со мной»|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -265,8 +265,8 @@ oz:concept:tiktok-fashion-trends	Модные тренды TikTok	Стили о�
 oz:concept:bag-charms	Подвески для сумок	Декоративные брелоки на сумках.	подвески|сумок|декоративные|брелоки|Bag Charms|handbag charms|purse charms
 oz:concept:sneaker-loafers	Кроссовки-лоферы	Лоферы на спортивной подошве.	Лоферы на спортивной подошве|Sneaker Loafers|snoafers|loafer sneakers
 oz:concept:digital-pianos	Цифровые пианино	Электронные клавишные со звучанием фортепиано.	цифровые|пианино|электронные|клавишные|Digital Pianos|electronic piano|digital keyboard piano
-oz:concept:alex-consani	Alex Consani	Подиум и модные кампании.	alex|consani|подиум|модные|Alex Consani|Alex Consani runway|Alex Consani modeling
-oz:concept:anok-yai	Anok Yai	Подиум и модные кампании.	anok|подиум|модные|Anok Yai|Anok Yai runway|Anok Yai fashion
+oz:concept:alex-consani	Alex Consani	Модель на подиуме и на страницах модных изданий.	alex|consani|подиум|модные|Alex Consani|Alex Consani runway|Alex Consani modeling
+oz:concept:anok-yai	Anok Yai	Модель, известная по модным показам, рекламе и журнальным съёмкам.	anok|подиум|модные|Anok Yai|Anok Yai runway|Anok Yai fashion
 oz:activity:eclipse-chasing	Охота за затмениями	Поездки ради наблюдения затмений.	охота|затмениями|поездки|ради|Eclipse Chasing|eclipse tourism|solar eclipse travel
 oz:activity:set-jetting	Кинотуризм	Путешествия по местам съёмок.	Путешествия по местам съёмок|Set-Jetting|film tourism|screen tourism|set jetting
 oz:concept:akagera-national-park	Национальный парк Акагера	Саванна и озёра Руанды.	национальный|парк|саванна|озёра|Akagera National Park|Akagera Rwanda|Akagera safari
@@ -350,52 +350,52 @@ oz:concept:orange-wine	Оранжевое вино	Белый виноград, 
 oz:concept:specialty-coffee	Спешелти-кофе	Отборные зёрна и тонкости заваривания.	отборные|зёрна|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	Откровенные тексты песен	Ненормативная лексика в музыке.	откровенные|тексты|ненормативная|лексика|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	Живой лупинг	Наслоение повторяющихся фраз.	живой|лупинг|наслоение|повторяющихся|Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	Открытые диджейские сеты	Сцена для желающих диджеев.	открытые|диджейские|сцена|желающих|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	Открытые диджейские сеты	Вечер, когда диджеи сменяют друг друга за пультом и играют короткие сеты.	открытые|диджейские|сцена|желающих|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	Хор на один вечер	Совместное пение без постоянной группы.	один|вечер|пение|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	Вечера винила	Совместное прослушивание пластинок.	вечера|винила|прослушивание|Vinyl Listening Parties|record night|vinyl night|album listening party
-oz:concept:arvo-part	Arvo Pärt	Классические сочинения и их исполнение.	arvo|pärt|классические|сочинения|Arvo Pärt|Arvo Part|tintinnabuli
-oz:concept:florence-price	Florence Price	Классические сочинения и их исполнение.	florence|price|классические|сочинения|Florence Price|Florence Beatrice Price|Price symphonies
-oz:concept:philip-glass	Philip Glass	Классические сочинения и их исполнение.	philip|glass|классические|сочинения|Philip Glass|Glass operas|minimalist composer
+oz:concept:arvo-part	Arvo Pärt	Эстонский композитор, в чьей музыке слышны отголоски колокольного звона.	arvo|pärt|классические|сочинения|Arvo Pärt|Arvo Part|tintinnabuli
+oz:concept:florence-price	Florence Price	Американская композиторка, в оркестровой музыке которой звучат спиричуэлс и танцевальные ритмы.	florence|price|классические|сочинения|Florence Price|Florence Beatrice Price|Price symphonies
+oz:concept:philip-glass	Philip Glass	Американский композитор, мастер повторяющихся мотивов в опере и киномузыке.	philip|glass|классические|сочинения|Philip Glass|Glass operas|minimalist composer
 oz:concept:hilary-hahn	Hilary Hahn	Скрипичные концерты и записи.	hilary|hahn|скрипичные|концерты|Hilary Hahn|Hilary Hahn violinist|Hahn violin
 oz:concept:yo-yo-ma	Yo-Yo Ma	Виолончельные концерты и записи.	yo-yo|виолончельные|концерты|Yo-Yo Ma|Yo Yo Ma|Silkroad cellist
 oz:activity:adult-ballet-classes	Балет для взрослых	Занятия классическим танцем.	балет|занятия|классическим|Adult Ballet Classes|beginner ballet|adult ballet|ballet for adults
 oz:concept:bachata-dancing	Бачата	Доминиканский парный танец.	Доминиканский парный танец|Bachata|bachata dancing|Dominican bachata
 oz:activity:west-coast-swing	West Coast Swing	Парный танец в стиле свинг.	west|coast|парный|танец|West Coast Swing|WCS dance|westie dance
-oz:concept:ariana-grande	Ariana Grande	Песни, альбомы и концерты.	ariana|grande|Ariana Grande|Arianators|Ariana Grande music
+oz:concept:ariana-grande	Ariana Grande	Американская поп-певица с широким вокальным диапазоном.	ariana|grande|Ariana Grande|Arianators|Ariana Grande music
 oz:concept:arijit-singh	Arijit Singh	Песни индийского кино.	arijit|singh|индийского|Arijit Singh|Arijit songs|Bollywood playback singer
-oz:concept:bad-bunny	Bad Bunny	Латиноамериканская музыка и концерты.	bunny|латиноамериканская|музыка|Bad Bunny|Benito Martínez|El Conejo Malo
-oz:concept:beyonce	Beyoncé	Песни, альбомы и концерты.	Песни, альбомы и концерты|Beyoncé|Beyonce Knowles|Beyhive
-oz:concept:billie-eilish	Billie Eilish	Песни, альбомы и концерты.	billie|eilish|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
-oz:concept:blackpink	BLACKPINK	Южнокорейская поп-группа.	Южнокорейская поп-группа|BLACKPINK|Blink fandom|Black Pink K-pop
-oz:concept:bruno-mars	Bruno Mars	Песни, альбомы и концерты.	bruno|mars|Bruno Mars|Peter Hernandez|Hooligans fandom
-oz:concept:bts	BTS	Южнокорейская поп-группа.	Южнокорейская поп-группа|BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	Burna Boy	Нигерийская музыка и афробитс.	burna|нигерийская|музыка|Burna Boy|Damini Ogulu|African Giant
-oz:concept:chappell-roan	Chappell Roan	Песни, альбомы и концерты.	chappell|roan|Chappell Roan|Kayleigh Amstutz|Midwest Princess
-oz:concept:charli-xcx	Charli XCX	Песни, альбомы и концерты.	charli|Charli XCX|Charli Aitchison|Brat pop
-oz:concept:coldplay	Coldplay	Рок-группа, альбомы и выступления.	Рок-группа, альбомы и выступления|Coldplay|Chris Martin band|Coldplay music
-oz:concept:djo	Djo	Песни, альбомы и концерты.	Песни, альбомы и концерты|Djo|Joe Keery music|Djo band
-oz:concept:drake	Drake	Рэп, альбомы и концерты.	Рэп, альбомы и концерты|Drake|Aubrey Graham|Drizzy
-oz:concept:dua-lipa	Dua Lipa	Песни, альбомы и концерты.	lipa|Dua Lipa|Dua Lipa music|Future Nostalgia artist
-oz:concept:ella-langley	Ella Langley	Песни, альбомы и концерты.	ella|langley|Ella Langley|Ella Langley country|Ella Langley music
+oz:concept:bad-bunny	Bad Bunny	Пуэрто-риканский исполнитель реггетона и латиноамериканского трэпа.	bunny|латиноамериканская|музыка|Bad Bunny|Benito Martínez|El Conejo Malo
+oz:concept:beyonce	Beyoncé	Американская певица, в чьём репертуаре есть и R&B, и поп, и кантри.	Beyoncé|Beyonce Knowles|Beyhive
+oz:concept:billie-eilish	Billie Eilish	Американская певица и автор песен с тихой, доверительной манерой пения.	billie|eilish|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
+oz:concept:blackpink	BLACKPINK	Женская группа из Южной Кореи на стыке танцевальной поп-музыки и хип-хопа.	BLACKPINK|Blink fandom|Black Pink K-pop
+oz:concept:bruno-mars	Bruno Mars	Американский певец, сочетающий на сцене фанк, соул и поп.	bruno|mars|Bruno Mars|Peter Hernandez|Hooligans fandom
+oz:concept:bts	BTS	Южнокорейская группа, известная сочетанием поп-музыки, рэпа и синхронного танца.	BTS|Bangtan Sonyeondan|BTS Army
+oz:concept:burna-boy	Burna Boy	Нигерийский музыкант, сочетающий афробитс, дэнсхолл и афропоп.	burna|нигерийская|музыка|Burna Boy|Damini Ogulu|African Giant
+oz:concept:chappell-roan	Chappell Roan	Американская поп-певица, известная яркими костюмами и квир-историями в песнях.	chappell|roan|Chappell Roan|Kayleigh Amstutz|Midwest Princess
+oz:concept:charli-xcx	Charli XCX	Британская певица и продюсер, экспериментирующая с клубным звучанием.	charli|Charli XCX|Charli Aitchison|Brat pop
+oz:concept:coldplay	Coldplay	Британская группа, известная мелодичным роком и стадионными шоу.	Coldplay|Chris Martin band|Coldplay music
+oz:concept:djo	Djo	Сольный проект Джо Кири в жанре психоделического синти-попа.	Djo|Joe Keery music|Djo band
+oz:concept:drake	Drake	Рэпер и певец из Торонто, известный мелодичным хип-хопом.	Drake|Aubrey Graham|Drizzy
+oz:concept:dua-lipa	Dua Lipa	Британско-албанская певица, соединяющая танцевальный поп и диско.	lipa|Dua Lipa|Dua Lipa music|Future Nostalgia artist
+oz:concept:ella-langley	Ella Langley	Кантри-певица из Алабамы, в чьих песнях слышен южный рок.	ella|langley|Ella Langley|Ella Langley country|Ella Langley music
 oz:concept:fred-again	Fred again..	Электронная музыка и живые сеты.	fred|again|электронная|музыка|Fred again..|Fred Gibson|Fred Again music
-oz:concept:karol-g	Karol G	Латиноамериканская музыка и концерты.	karol|латиноамериканская|музыка|Karol G|Carolina Giraldo|La Bichota
-oz:concept:katseye	KATSEYE	Песни, альбомы и концерты.	Песни, альбомы и концерты|KATSEYE|EYEKONS|Katseye group
-oz:concept:kendrick-lamar	Kendrick Lamar	Рэп, альбомы и концерты.	kendrick|lamar|концерты|Kendrick Lamar|K-Dot|Kendrick Duckworth
-oz:concept:laufey	Laufey	Песни, альбомы и концерты.	Песни, альбомы и концерты|Laufey|Laufey Lín Jónsdóttir|Laufey jazz
-oz:concept:linkin-park	Linkin Park	Рок-группа, альбомы и выступления.	linkin|park|рок-группа|Linkin Park|LP band|Linkin Park music
-oz:concept:olivia-rodrigo	Olivia Rodrigo	Песни, альбомы и концерты.	olivia|rodrigo|Olivia Rodrigo|Livies|Olivia Rodrigo music
-oz:concept:peso-pluma	Peso Pluma	Латиноамериканская музыка и концерты.	peso|pluma|латиноамериканская|музыка|Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	Rema	Нигерийская музыка и афробитс.	Нигерийская музыка и афробитс|Rema|Divine Ikubor|Rema music
-oz:concept:rosalia	Rosalía	Песни, альбомы и концерты.	Песни, альбомы и концерты|Rosalía|Rosalia Vila|Rosalia music
-oz:concept:sabrina-carpenter	Sabrina Carpenter	Песни, альбомы и концерты.	sabrina|carpenter|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
-oz:concept:sleep-token	Sleep Token	Рок-группа, альбомы и выступления.	sleep|token|рок-группа|Sleep Token|Vessel band|Sleep Token music
-oz:concept:sza	SZA	Песни, альбомы и концерты.	Песни, альбомы и концерты|SZA|Solána Rowe|SZA music
+oz:concept:karol-g	Karol G	Колумбийская исполнительница реггетона и латиноамериканского попа.	karol|латиноамериканская|музыка|Karol G|Carolina Giraldo|La Bichota
+oz:concept:katseye	KATSEYE	Поп-группа, собранная по итогам международного кастинга.	KATSEYE|EYEKONS|Katseye group
+oz:concept:kendrick-lamar	Kendrick Lamar	Рэпер из Комптона, сочетающий сложные сюжеты с социальной критикой.	kendrick|lamar|концерты|Kendrick Lamar|K-Dot|Kendrick Duckworth
+oz:concept:laufey	Laufey	Исландская певица на стыке джаза, классики и поп-музыки.	Laufey|Laufey Lín Jónsdóttir|Laufey jazz
+oz:concept:linkin-park	Linkin Park	Американская рок-группа, соединяющая рэп, электронику и тяжёлые гитарные риффы.	linkin|park|рок-группа|Linkin Park|LP band|Linkin Park music
+oz:concept:olivia-rodrigo	Olivia Rodrigo	Американская певица, в чьём репертуаре поп-баллады соседствуют с панк-роком.	olivia|rodrigo|Olivia Rodrigo|Livies|Olivia Rodrigo music
+oz:concept:peso-pluma	Peso Pluma	Мексиканский певец, популяризировавший жанр corridos tumbados.	peso|pluma|латиноамериканская|музыка|Peso Pluma|Hassan Kabande|La Doble P
+oz:concept:rema	Rema	Нигерийский исполнитель на стыке афробитс, поп-музыки и электроники.	Rema|Divine Ikubor|Rema music
+oz:concept:rosalia	Rosalía	Испанская певица, соединяющая фламенко с экспериментальной поп-музыкой.	Rosalía|Rosalia Vila|Rosalia music
+oz:concept:sabrina-carpenter	Sabrina Carpenter	Американская поп-певица с озорными текстами и театрализованными шоу.	sabrina|carpenter|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
+oz:concept:sleep-token	Sleep Token	Британская группа в масках, сочетающая тяжёлые риффы и атмосферный поп.	sleep|token|рок-группа|Sleep Token|Vessel band|Sleep Token music
+oz:concept:sza	SZA	Американская R&B-певица с откровенными текстами в разговорном стиле.	SZA|Solána Rowe|SZA music
 oz:concept:tame-impala	Tame Impala	Психоделический музыкальный проект.	tame|impala|психоделический|музыкальный|Tame Impala|Kevin Parker|Tame Impala music
-oz:concept:taylor-swift	Taylor Swift	Песни, альбомы и концерты.	taylor|swift|Taylor Swift|Swifties|Taylor Alison Swift
-oz:concept:the-weeknd	The Weeknd	Песни, альбомы и концерты.	weeknd|The Weeknd|Abel Tesfaye|XO fandom
-oz:concept:tyla	Tyla	Песни, альбомы и концерты.	Песни, альбомы и концерты|Tyla|Tyla Seethal|Tygers fandom
+oz:concept:taylor-swift	Taylor Swift	Американская певица и автор песен в жанрах кантри, поп и фолк.	taylor|swift|Taylor Swift|Swifties|Taylor Alison Swift
+oz:concept:the-weeknd	The Weeknd	Канадский певец, сочетающий атмосферный R&B и электропоп.	weeknd|The Weeknd|Abel Tesfaye|XO fandom
+oz:concept:tyla	Tyla	Южноафриканская певица, привнесшая в поп-музыку ритмы амапиано.	Tyla|Tyla Seethal|Tygers fandom
 oz:concept:yoasobi	YOASOBI	Японский поп-дуэт.	Японский поп-дуэт|YOASOBI|Ayase and Ikura|Yoasobi duo
-oz:concept:barbara-strozzi	Barbara Strozzi	Классические сочинения и их исполнение.	barbara|strozzi|классические|сочинения|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
+oz:concept:barbara-strozzi	Barbara Strozzi	Венецианская певица и автор светской вокальной музыки.	barbara|strozzi|классические|сочинения|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
 oz:concept:the-beatles-anthology	The Beatles Anthology	История группы The Beatles.	beatles|anthology|история|группы|The Beatles Anthology|Beatles documentary|Beatles Anthology series
 oz:activity:aerial-silks	Воздушные полотна	Акробатика на ткани.	воздушные|полотна|акробатика|ткани|Aerial Silks|aerial fabric|tissu acrobatics
 oz:activity:cyr-wheel	Колесо Сира	Акробатика внутри обруча.	колесо|сира|акробатика|внутри|Cyr Wheel|roue Cyr|single wheel acrobatics
@@ -404,7 +404,7 @@ oz:concept:contemporary-classical-music	Современная классиче�
 oz:concept:film-concerts	Киноконцерты	Показы фильмов с оркестром.	Показы фильмов с оркестром|Film Concerts|live to picture|movies with live orchestra
 oz:activity:orchestral-sight-reading	Чтение с листа в оркестре	Игра по незнакомым нотам.	чтение|листа|незнакомым|Orchestral Sight-Reading|orchestra reading session|symphonic read through
 oz:concept:video-game-concerts	Концерты игровой музыки	Саундтреки видеоигр вживую.	концерты|игровой|саундтреки|видеоигр|Video Game Concerts|game music concerts|symphonic game soundtracks
-oz:concept:joseph-bologne	Joseph Bologne	Классические сочинения и их исполнение.	joseph|bologne|классические|сочинения|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
+oz:concept:joseph-bologne	Joseph Bologne	Французский скрипач и композитор эпохи классицизма родом с Гваделупы.	joseph|bologne|классические|сочинения|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
 oz:activity:join-a-random-play-dance	K-Pop Random Play Dance	Спонтанные танцы под случайные треки K-pop.	k-pop|random|спонтанные|танцы|K-Pop Random Play Dance|Kpop RPD|random dance challenge
 oz:activity:shuffle-dance	Шаффл	Танец со скользящими шагами.	Танец со скользящими шагами|Shuffle Dance|Melbourne shuffle|shuffling dance
 oz:activity:tiktok-dance-challenges	Танцевальные челленджи TikTok	Повторение популярной хореографии.	танцевальные|челленджи|повторение|популярной|TikTok Dance Challenges|viral choreography|TikTok dances|dance trends
@@ -427,26 +427,26 @@ oz:concept:reggaeton	Реггетон	Латиноамериканский та�
 oz:activity:contact-improvisation	Контактная импровизация	Танец с переносом веса.	контактная|импровизация|танец|переносом|Contact Improvisation|contact improv|partner improvisation
 oz:concept:drag-performance	Дрэг-шоу	Сценическая игра с гендерными образами.	сценическая|Drag Performance|drag shows|drag artistry
 oz:activity:spoken-word	Spoken Word	Сценическое исполнение текстов и стихов.	spoken|word|сценическое|исполнение|Spoken Word|performance poetry|spoken poetry
-oz:concept:lang-lang	Lang Lang	Фортепианные концерты и записи.	lang|фортепианные|концерты|Lang Lang|Lang Lang piano|Lang Lang pianist
-oz:concept:yuja-wang	Yuja Wang	Фортепианные концерты и записи.	yuja|wang|фортепианные|концерты|Yuja Wang|Wang Yuja|Yuja Wang piano
+oz:concept:lang-lang	Lang Lang	Китайский пианист и популяризатор музыкального образования.	lang|фортепианные|концерты|Lang Lang|Lang Lang piano|Lang Lang pianist
+oz:concept:yuja-wang	Yuja Wang	Китайская пианистка, известная виртуозными выступлениями соло и с оркестром.	yuja|wang|фортепианные|концерты|Yuja Wang|Wang Yuja|Yuja Wang piano
 oz:concept:hyperpop	Гиперпоп	Экспериментальная электронная поп-музыка.	Экспериментальная электронная поп-музыка|Hyperpop|glitch pop|experimental internet pop
 oz:concept:synthpop	Синти-поп	Поп-музыка на синтезаторах.	Поп-музыка на синтезаторах|Synthpop|synth pop|synthesizer pop
 oz:concept:internet-radio	Интернет-радио	Радиовещание онлайн.	Радиовещание онлайн|Internet Radio|web radio|online radio stations
 oz:activity:podcasting	Подкастинг	Создание серий аудиовыпусков.	Создание серий аудиовыпусков|Podcasting|podcast recording|podcast production
 oz:concept:metalcore	Металкор	Сочетание метала и хардкор-панка.	Сочетание метала и хардкор-панка|Metalcore|metallic hardcore|modern metalcore
 oz:concept:shoegaze	Шугейз	Рок с многослойным гитарным звуком.	многослойным|гитарным|Shoegaze|shoegazing|dreamy guitar rock
-oz:concept:antonin-dvorak	Antonín Dvořák	Классические сочинения и их исполнение.	antonín|dvořák|классические|сочинения|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
-oz:concept:clara-schumann	Clara Schumann	Классические сочинения и их исполнение.	clara|schumann|классические|сочинения|Clara Schumann|Clara Wieck|Schumann pianist
-oz:concept:fanny-hensel	Fanny Hensel	Классические сочинения и их исполнение.	fanny|hensel|классические|сочинения|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
-oz:concept:hadestown	Hadestown	Мюзикл, песни и постановки.	Мюзикл, песни и постановки|Hadestown|Hadestown musical|Orpheus musical
-oz:concept:hamilton	Hamilton	Мюзикл, песни и постановки.	Мюзикл, песни и постановки|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
-oz:concept:schmigadoon	Schmigadoon!	Театральная музыкальная комедия.	Театральная музыкальная комедия|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
-oz:concept:six-the-musical	Six the Musical	Мюзикл, песни и постановки.	musical|мюзикл|Six the Musical|SIX musical|Tudor queens musical
-oz:concept:wicked	Wicked	Мюзикл, песни и постановки.	Мюзикл, песни и постановки|Wicked|Wicked musical|Oz musical
-oz:concept:lise-davidsen	Lise Davidsen	Оперные партии и концерты.	lise|davidsen|оперные|партии|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
-oz:concept:pretty-yende	Pretty Yende	Оперные партии и концерты.	pretty|yende|оперные|партии|Pretty Yende|Yende soprano|Pretty Yende opera
+oz:concept:antonin-dvorak	Antonín Dvořák	Чешский композитор, вплетавший народные мотивы в оркестровую музыку.	antonín|dvořák|классические|сочинения|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
+oz:concept:clara-schumann	Clara Schumann	Немецкая пианистка и композитор эпохи романтизма.	clara|schumann|классические|сочинения|Clara Schumann|Clara Wieck|Schumann pianist
+oz:concept:fanny-hensel	Fanny Hensel	Композитор эпохи романтизма, автор песен, фортепианной и камерной музыки.	fanny|hensel|классические|сочинения|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
+oz:concept:hadestown	Hadestown	Мюзикл об Орфее и Эвридике с элементами фолка и джаза.	Hadestown|Hadestown musical|Orpheus musical
+oz:concept:hamilton	Hamilton	Мюзикл о жизни Александра Гамильтона в ритме рэпа.	Hamilton|Hamilton musical|Lin-Manuel Miranda musical
+oz:concept:schmigadoon	Schmigadoon!	Комедия о городке, где все живут по законам мюзикла.	Театральная музыкальная комедия|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
+oz:concept:six-the-musical	Six the Musical	Поп-мюзикл о шести жёнах Генриха VIII.	musical|мюзикл|Six the Musical|SIX musical|Tudor queens musical
+oz:concept:wicked	Wicked	Мюзикл о дружбе двух ведьм в стране Оз.	Wicked|Wicked musical|Oz musical
+oz:concept:lise-davidsen	Lise Davidsen	Норвежская оперная певица, известная партиями в операх Вагнера и Штрауса.	lise|davidsen|оперные|партии|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
+oz:concept:pretty-yende	Pretty Yende	Оперная певица из ЮАР, мастер бельканто.	pretty|yende|оперные|партии|Pretty Yende|Yende soprano|Pretty Yende opera
 oz:concept:community-radio	Общественное радио	Местные станции волонтёров.	общественное|радио|местные|станции|Community Radio|local independent radio|community broadcasting
-oz:concept:jonas-kaufmann	Jonas Kaufmann	Оперные партии и концерты.	jonas|kaufmann|оперные|партии|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
+oz:concept:jonas-kaufmann	Jonas Kaufmann	Немецкий тенор, исполняющий партии в итальянских, французских и немецких операх.	jonas|kaufmann|оперные|партии|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
 oz:activity:improv-comedy	Комедийная импровизация	Смешные сценки без сценария.	комедийная|импровизация|смешные|сценки|Improv Comedy|improvisational comedy|improv jam
 oz:concept:playback-theatre	Плейбек-театр	Постановка историй зрителей.	Постановка историй зрителей|Playback Theatre|playback theater|personal story improvisation
 oz:activity:table-reads	Совместная читка	Чтение сценария по ролям.	совместная|читка|чтение|сценария|Table Reads|script reading|cold reading
@@ -467,16 +467,16 @@ oz:concept:silent-reading-club	Вечера тихого чтения	Чтени
 oz:concept:tiktok-trends	Тренды TikTok	Вирусные звуки и форматы.	тренды|tiktok|вирусные|звуки|TikTok Trends|viral TikTok formats|TikTok challenges
 oz:concept:video-essays	Видеоэссе	Анализ в форме видеорассказа.	Анализ в форме видеорассказа|Video Essays|long form video commentary|YouTube essays
 oz:concept:shared-screen-viewing	Совместные просмотры	Одновременный просмотр с обсуждением.	совместные|просмотры|одновременный|просмотр|Watch Parties|group streaming|watchalong
-oz:concept:anne-hathaway	Anne Hathaway	Фильмы, роли и актёрское мастерство.	anne|hathaway|Anne Hathaway|Anne Hathaway films|Hathaway actress
-oz:concept:florence-pugh	Florence Pugh	Фильмы, роли и актёрское мастерство.	florence|pugh|Florence Pugh|Florence Pugh films|Pugh actress
-oz:concept:jenna-ortega	Jenna Ortega	Фильмы, роли и актёрское мастерство.	jenna|ortega|Jenna Ortega|Ortega actress|Wednesday actress
-oz:concept:michael-b-jordan	Michael B. Jordan	Фильмы, роли и актёрское мастерство.	michael|jordan|Michael B. Jordan|Michael Bakari Jordan|Creed actor
-oz:concept:michelle-yeoh	Michelle Yeoh	Фильмы, роли и актёрское мастерство.	michelle|yeoh|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
-oz:concept:pedro-pascal	Pedro Pascal	Фильмы, роли и актёрское мастерство.	pedro|pascal|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
-oz:concept:shah-rukh-khan	Shah Rukh Khan	Фильмы, роли и актёрское мастерство.	shah|rukh|Shah Rukh Khan|SRK|Shahrukh Khan
-oz:concept:timothee-chalamet	Timothée Chalamet	Фильмы, роли и актёрское мастерство.	timothée|chalamet|Timothée Chalamet|Timothee Chalamet|Chalamet films
-oz:concept:tom-holland	Tom Holland	Фильмы, роли и актёрское мастерство.	holland|Tom Holland|Tom Holland actor|Spider-Man actor
-oz:concept:zendaya	Zendaya	Фильмы, роли и актёрское мастерство.	Zendaya|Zendaya Coleman|Zendaya movies
+oz:concept:anne-hathaway	Anne Hathaway	Американская актриса из фильма «Дьявол носит Prada».	anne|hathaway|Anne Hathaway|Anne Hathaway films|Hathaway actress
+oz:concept:florence-pugh	Florence Pugh	Британская актриса из фильмов «Солнцестояние» и «Маленькие женщины».	florence|pugh|Florence Pugh|Florence Pugh films|Pugh actress
+oz:concept:jenna-ortega	Jenna Ortega	Исполнительница роли Уэнсдэй Аддамс и звезда современных хорроров.	jenna|ortega|Jenna Ortega|Ortega actress|Wednesday actress
+oz:concept:michael-b-jordan	Michael B. Jordan	Американский актёр и режиссёр, известный по фильмам «Крид» и «Грешники».	michael|jordan|Michael B. Jordan|Michael Bakari Jordan|Creed actor
+oz:concept:michelle-yeoh	Michelle Yeoh	Малайзийская актриса, известная по драмам и фильмам о боевых искусствах.	michelle|yeoh|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
+oz:concept:pedro-pascal	Pedro Pascal	Чилийско-американский актёр из сериалов «Одни из нас» и «Мандалорец».	pedro|pascal|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
+oz:concept:shah-rukh-khan	Shah Rukh Khan	Звезда болливудских мелодрам и боевиков.	shah|rukh|Shah Rukh Khan|SRK|Shahrukh Khan
+oz:concept:timothee-chalamet	Timothée Chalamet	Актёр, сыгравший Пола Атрейдеса в «Дюне» и Боба Дилана в кино.	timothée|chalamet|Timothée Chalamet|Timothee Chalamet|Chalamet films
+oz:concept:tom-holland	Tom Holland	Британский актёр, сыгравший Человека-паука.	holland|Tom Holland|Tom Holland actor|Spider-Man actor
+oz:concept:zendaya	Zendaya	Американская актриса из сериала «Эйфория» и фильмов «Дюна».	Zendaya|Zendaya Coleman|Zendaya movies
 oz:concept:euripides	Еврипид	Древнегреческий драматург.	Древнегреческий драматург|Euripides|Greek tragedy|Medea playwright
 oz:activity:odyssey-read-alongs	Чтения «Одиссеи»	Сравнение переводов Гомера.	чтения|одиссеи|сравнение|переводов|Odyssey Read-Alongs|Homer reading group|The Odyssey readalong
 oz:concept:analog-horror	Аналоговый хоррор	Ужасы в стилистике старых записей.	аналоговый|хоррор|ужасы|стилистике|Analog Horror|analogue horror|VHS horror
@@ -484,23 +484,23 @@ oz:concept:dreamcore	Дримкор	Эстетика полузабытых сн
 oz:concept:found-footage	Найденная плёнка	Вымысел под видом найденных записей.	найденная|плёнка|вымысел|видом|Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	Лиминальные пространства	Пустынные переходные места.	лиминальные|пространства|пустынные|переходные|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	Медленное развитие сюжета	Постепенное нарастание напряжения.	медленное|развитие|постепенное|нарастание|Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	Ненадёжный рассказчик	Сомнения в правдивости повествования.	ненадёжный|рассказчик|сомнения|правдивости|Unreliable Narrators|unreliable narration|deceptive storyteller
-oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Романы и рассказы ужасов.	silvia|moreno-garcia|романы|рассказы|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
-oz:concept:stephen-graham-jones	Stephen Graham Jones	Романы и рассказы ужасов.	stephen|graham|романы|рассказы|Stephen Graham Jones|SGJ author|The Only Good Indians author
-oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Книги и литературное творчество.	chimamanda|ngozi|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
-oz:concept:elena-ferrante	Elena Ferrante	Книги и литературное творчество.	elena|ferrante|Elena Ferrante|Neapolitan novels|My Brilliant Friend author
-oz:concept:emily-henry	Emily Henry	Книги и литературное творчество.	emily|henry|Emily Henry|Emily Henry books|Beach Read author
-oz:concept:han-kang	Han Kang	Книги и литературное творчество.	kang|Han Kang|The Vegetarian author|Korean Nobel novelist
-oz:concept:haruki-murakami	Haruki Murakami	Книги и литературное творчество.	haruki|murakami|Haruki Murakami|Murakami fiction|Norwegian Wood author
-oz:concept:ocean-vuong	Ocean Vuong	Книги и литературное творчество.	ocean|vuong|Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
-oz:concept:percival-everett	Percival Everett	Книги и литературное творчество.	percival|everett|Percival Everett|James author|Erasure author
-oz:concept:rachel-reid	Rachel Reid	Книги и литературное творчество.	rachel|reid|Rachel Reid|Game Changers author|Heated Rivalry author
-oz:concept:sally-rooney	Sally Rooney	Книги и литературное творчество.	sally|rooney|Sally Rooney|Normal People author|Intermezzo author
-oz:concept:freida-mcfadden	Freida McFadden	Детективы и триллеры.	freida|mcfadden|детективы|триллеры|Freida McFadden|The Housemaid author|McFadden thrillers
-oz:concept:richard-osman	Richard Osman	Детективы и триллеры.	richard|osman|детективы|триллеры|Richard Osman|Thursday Murder Club author|Osman mysteries
-oz:concept:brandon-sanderson	Brandon Sanderson	Фантастические миры и романы.	brandon|sanderson|фантастические|миры|Brandon Sanderson|Cosmere author|Mistborn author
-oz:concept:n-k-jemisin	N. K. Jemisin	Фантастические миры и романы.	jemisin|фантастические|миры|N. K. Jemisin|NK Jemisin|Broken Earth author
-oz:concept:rebecca-yarros	Rebecca Yarros	Фантастические миры и романы.	rebecca|yarros|фантастические|миры|Rebecca Yarros|Fourth Wing author|Empyrean author
+oz:concept:unreliable-narrators	Ненадёжный рассказчик	Рассказчик, чья версия событий заставляет сомневаться в том, что произошло на самом деле.	ненадёжный|рассказчик|сомнения|правдивости|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:silvia-moreno-garcia	Silvia Moreno-Garcia	Писательница из Мексики и Канады, автор готических ужасов и фантастики.	silvia|moreno-garcia|романы|рассказы|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
+oz:concept:stephen-graham-jones	Stephen Graham Jones	Писатель из народа черноногих, автор хорроров и слэшеров.	stephen|graham|романы|рассказы|Stephen Graham Jones|SGJ author|The Only Good Indians author
+oz:concept:chimamanda-ngozi-adichie	Chimamanda Ngozi Adichie	Нигерийская писательница, исследующая темы идентичности, миграции и гендера.	chimamanda|ngozi|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
+oz:concept:elena-ferrante	Elena Ferrante	Итальянская писательница, автор романов о дружбе, амбициях и семье.	elena|ferrante|Elena Ferrante|Neapolitan novels|My Brilliant Friend author
+oz:concept:emily-henry	Emily Henry	Американская писательница, автор современных романов о любви и творчестве.	emily|henry|Emily Henry|Emily Henry books|Beach Read author
+oz:concept:han-kang	Han Kang	Южнокорейская писательница, исследующая темы насилия, памяти и телесности.	kang|Han Kang|The Vegetarian author|Korean Nobel novelist
+oz:concept:haruki-murakami	Haruki Murakami	Японский писатель, в чьих романах обыденность переплетается с сюрреализмом.	haruki|murakami|Haruki Murakami|Murakami fiction|Norwegian Wood author
+oz:concept:ocean-vuong	Ocean Vuong	Американский поэт и прозаик вьетнамского происхождения, пишущий о семье и утрате.	ocean|vuong|Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
+oz:concept:percival-everett	Percival Everett	Американский писатель, сатирически переосмысляющий классику.	percival|everett|Percival Everett|James author|Erasure author
+oz:concept:rachel-reid	Rachel Reid	Канадская писательница, автор романов о любви между хоккеистами.	rachel|reid|Rachel Reid|Game Changers author|Heated Rivalry author
+oz:concept:sally-rooney	Sally Rooney	Ирландская писательница, автор романов о дружбе, близости и классовых различиях.	sally|rooney|Sally Rooney|Normal People author|Intermezzo author
+oz:concept:freida-mcfadden	Freida McFadden	Автор психологических триллеров с неожиданными развязками.	freida|mcfadden|детективы|триллеры|Freida McFadden|The Housemaid author|McFadden thrillers
+oz:concept:richard-osman	Richard Osman	Британский автор детективов о сыщиках-любителях.	richard|osman|детективы|триллеры|Richard Osman|Thursday Murder Club author|Osman mysteries
+oz:concept:brandon-sanderson	Brandon Sanderson	Автор фэнтези со связанными мирами и сложными системами магии.	brandon|sanderson|фантастические|миры|Brandon Sanderson|Cosmere author|Mistborn author
+oz:concept:n-k-jemisin	N. K. Jemisin	Писательница-фантаст, исследующая темы власти, идентичности и экологических катастроф.	jemisin|фантастические|миры|N. K. Jemisin|NK Jemisin|Broken Earth author
+oz:concept:rebecca-yarros	Rebecca Yarros	Американская писательница, автор романтического фэнтези о всадниках на драконах.	rebecca|yarros|фантастические|миры|Rebecca Yarros|Fourth Wing author|Empyrean author
 oz:concept:manga-readers	Манга	Японские комиксы.	Японские комиксы|Manga|Japanese comics|manga series
 oz:concept:manhwa	Манхва	Корейские комиксы.	Корейские комиксы|Manhwa|Korean comics|manhwa series
 oz:activity:fanfic-exchanges	Обмен фанфиками	Фанатские рассказы в подарок.	фанфиками|фанатские|рассказы|Fanfic Exchanges|fic exchange|fanfiction gift exchange
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	Карманные вселенные	Изолиро
 oz:concept:the-backrooms	Закулисье	Сетевая легенда о лабиринте комнат.	сетевая|легенда|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	IMAX	Крупноформатное кино.	Крупноформатное кино|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	Независимое кино	Фильмы вне крупных студий.	независимое|кино|крупных|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	Баттлы папиных шуток	Состязания в простых каламбурах.	баттлы|папиных|состязания|простых|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	Батл несмешных шуток	По очереди отпускать нарочито банальные шутки и стараться не рассмеяться.	Баттлы папиных шуток|баттлы|папиных|состязания|простых|Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	Битвы мемов	Обмен мемами на скорость и остроумие.	битвы|мемов|мемами|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	Климатическая фантастика	Истории об изменении климата.	климатическая|фантастика|истории|изменении|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	Уютное фэнтези	Магия повседневности и дружбы.	уютное|фэнтези|магия|повседневности|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -549,11 +549,11 @@ oz:concept:substack-newsletters	Рассылки Substack	Авторские п�
 oz:activity:blackout-poetry	Блэкаут-поэзия	Стихи путём вычёркивания слов.	Стихи путём вычёркивания слов|Blackout Poetry|erasure poems|found text poetry
 oz:concept:instapoetry	Инстапоэзия	Короткие стихи в соцсетях.	Короткие стихи в соцсетях|Instapoetry|Instagram poetry|social media poems
 oz:activity:poetry-slams	Поэтический слэм	Сценический конкурс авторских стихов.	поэтический|слэм|сценический|конкурс|Poetry Slams|slam poetry|spoken word competition
-oz:concept:amanda-gorman	Amanda Gorman	Стихи и поэтические сборники.	amanda|gorman|стихи|поэтические|Amanda Gorman|The Hill We Climb poet|Gorman poetry
-oz:concept:mary-oliver	Mary Oliver	Стихи и поэтические сборники.	mary|oliver|стихи|поэтические|Mary Oliver|Wild Geese poet|Mary Oliver poetry
-oz:concept:rupi-kaur	Rupi Kaur	Стихи и поэтические сборники.	rupi|kaur|стихи|поэтические|Rupi Kaur|Milk and Honey poet|Kaur poetry
-oz:concept:warsan-shire	Warsan Shire	Стихи и поэтические сборники.	warsan|shire|стихи|поэтические|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	Гораций	Римский поэт, автор од и сатир.	римский|поэт|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:amanda-gorman	Amanda Gorman	Американская поэтесса, известная чтением своих стихов на торжественных церемониях.	amanda|gorman|стихи|поэтические|Amanda Gorman|The Hill We Climb poet|Gorman poetry
+oz:concept:mary-oliver	Mary Oliver	Американская поэтесса, тонко подмечавшая детали живой природы.	mary|oliver|стихи|поэтические|Mary Oliver|Wild Geese poet|Mary Oliver poetry
+oz:concept:rupi-kaur	Rupi Kaur	Канадская поэтесса, автор коротких стихов с иллюстрациями.	rupi|kaur|стихи|поэтические|Rupi Kaur|Milk and Honey poet|Kaur poetry
+oz:concept:warsan-shire	Warsan Shire	Британская поэтесса сомалийского происхождения, пишущая о семье и потере дома.	warsan|shire|стихи|поэтические|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
+oz:concept:horace	Гораций	Римский поэт, автор од и сатир о дружбе и быстротечности времени.	римский|поэт|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	Лукреций	Римский поэт и философ.	Римский поэт и философ|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	Мини-сериалы	Законченная история в нескольких сериях.	законченная|история|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	Романтические реалити-шоу	Знакомства перед камерами.	романтические|реалити-шоу|знакомства|камерами|Reality Dating Shows|dating reality TV|dating competition series
@@ -568,8 +568,8 @@ oz:activity:junk-journaling	Джанк-журнал	Дневник из биле
 oz:activity:linocut-printing	Печать линогравюр	Оттиски с резного линолеума.	печать|линогравюр|оттиски|резного|Linocut Printing|linocut|linoleum block printing
 oz:activity:urban-sketching	Городские зарисовки	Рисование городских сцен с натуры.	городские|зарисовки|рисование|городских|Urban Sketching|location drawing|sketch walks
 oz:activity:architect-studio-tours	Экскурсии по архитектурным бюро	Знакомство с работой архитекторов.	экскурсии|архитектурным|знакомство|работой|Architect Studio Tours|architecture open studios|architect office tour
-oz:concept:francis-kere	Francis Kéré	Архитектурные проекты и здания.	francis|kéré|архитектурные|проекты|Francis Kéré|Diébédo Francis Kéré|Kere architecture
-oz:concept:zaha-hadid	Zaha Hadid	Архитектурные проекты и здания.	zaha|hadid|архитектурные|проекты|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
+oz:concept:francis-kere	Francis Kéré	Архитектор из Буркина-Фасо, строящий вместе с жителями из местных материалов.	francis|kéré|архитектурные|проекты|Francis Kéré|Diébédo Francis Kéré|Kere architecture
+oz:concept:zaha-hadid	Zaha Hadid	Архитектор из Ирака и Великобритании, автор зданий с плавными очертаниями.	zaha|hadid|архитектурные|проекты|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
 oz:concept:adaptive-reuse	Перепрофилирование зданий	Новая функция старых зданий.	перепрофилирование|зданий|новая|функция|Adaptive Reuse|building conversion|repurposed buildings
 oz:concept:passive-house	Пассивный дом	Жильё с низким энергопотреблением.	пассивный|жильё|низким|Passive House|Passivhaus|passive house design
 oz:concept:african-art-history	История искусства Африки	Художественные традиции континента.	история|искусства|художественные|традиции|African Art History|African visual traditions|African art scholarship
@@ -579,17 +579,17 @@ oz:concept:floating-homes	Плавучие дома	Жильё на плавуч
 oz:concept:kinetic-typography	Кинетическая типографика	Анимация текста.	кинетическая|типографика|анимация|текста|Kinetic Typography|animated text|moving type
 oz:concept:motion-design	Моушн-дизайн	Анимационная графика.	Анимационная графика|Motion Design|motion graphics|animated graphic design
 oz:concept:variable-fonts	Вариативные шрифты	Настраиваемая толщина и ширина букв.	вариативные|шрифты|настраиваемая|толщина|Variable Fonts|variable type|font axes
-oz:concept:ai-weiwei	Ai Weiwei	Произведения и выставки искусства.	weiwei|произведения|выставки|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
-oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	Произведения и выставки искусства.	jean-michel|basquiat|произведения|выставки|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
-oz:concept:kara-walker	Kara Walker	Произведения и выставки искусства.	kara|walker|произведения|выставки|Kara Walker|Walker silhouettes|Kara Walker art
-oz:concept:marina-abramovic	Marina Abramović	Произведения и выставки искусства.	marina|abramović|произведения|выставки|Marina Abramović|Marina Abramovic|Abramovic performance art
-oz:concept:takashi-murakami	Takashi Murakami	Произведения и выставки искусства.	takashi|murakami|произведения|выставки|Takashi Murakami|Murakami flowers|Superflat artist
-oz:concept:yayoi-kusama	Yayoi Kusama	Произведения и выставки искусства.	yayoi|kusama|произведения|выставки|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
-oz:concept:amy-sherald	Amy Sherald	Живопись, картины и выставки.	sherald|живопись|картины|Amy Sherald|Sherald portraits|Amy Sherald paintings
-oz:concept:david-hockney	David Hockney	Живопись, картины и выставки.	david|hockney|живопись|картины|David Hockney|Hockney paintings|Hockney iPad art
-oz:concept:hilma-af-klint	Hilma af Klint	Живопись, картины и выставки.	hilma|klint|живопись|картины|Hilma af Klint|af Klint paintings|Swedish abstract painter
-oz:concept:jenny-saville	Jenny Saville	Живопись, картины и выставки.	jenny|saville|живопись|картины|Jenny Saville|Saville paintings|Jenny Saville portraits
-oz:concept:kehinde-wiley	Kehinde Wiley	Живопись, картины и выставки.	kehinde|wiley|живопись|картины|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
+oz:concept:ai-weiwei	Ai Weiwei	Китайский художник, автор скульптур и инсталляций с политическим подтекстом.	weiwei|произведения|выставки|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
+oz:concept:jean-michel-basquiat	Jean-Michel Basquiat	Нью-йоркский художник, наслаивавший слова и символы на холсте.	jean-michel|basquiat|произведения|выставки|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
+oz:concept:kara-walker	Kara Walker	Силуэты и монументальные инсталляции о власти и расизме.	kara|walker|произведения|выставки|Kara Walker|Walker silhouettes|Kara Walker art
+oz:concept:marina-abramovic	Marina Abramović	Художница, исследующая в перформансах пределы выносливости и контакт со зрителем.	marina|abramović|произведения|выставки|Marina Abramović|Marina Abramovic|Abramovic performance art
+oz:concept:takashi-murakami	Takashi Murakami	Японский художник на стыке живописи, поп-культуры и дизайна.	takashi|murakami|произведения|выставки|Takashi Murakami|Murakami flowers|Superflat artist
+oz:concept:yayoi-kusama	Yayoi Kusama	Японская художница, известная зеркальными комнатами и узорами в горошек.	yayoi|kusama|произведения|выставки|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
+oz:concept:amy-sherald	Amy Sherald	Американская художница, пишущая фигуры в оттенках серого на цветном фоне.	sherald|живопись|картины|Amy Sherald|Sherald portraits|Amy Sherald paintings
+oz:concept:david-hockney	David Hockney	Британский художник, известный картинами с бассейнами, пейзажами и цифровыми рисунками.	david|hockney|живопись|картины|David Hockney|Hockney paintings|Hockney iPad art
+oz:concept:hilma-af-klint	Hilma af Klint	Шведская художница, одна из первых обратившихся к абстракции в духовных поисках.	hilma|klint|живопись|картины|Hilma af Klint|af Klint paintings|Swedish abstract painter
+oz:concept:jenny-saville	Jenny Saville	Британская художница, известная крупными фигуративными полотнами и выразительным мазком.	jenny|saville|живопись|картины|Jenny Saville|Saville paintings|Jenny Saville portraits
+oz:concept:kehinde-wiley	Kehinde Wiley	Американский художник, пишущий чернокожих современников в стиле старых мастеров.	kehinde|wiley|живопись|картины|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
 oz:activity:paint-and-sip	Живопись за бокалом	Совместное рисование с напитками.	живопись|бокалом|рисование|Paint and Sip|paint night|sip and paint
 oz:activity:plein-air-painting	Живопись на пленэре	Работа с натуры на воздухе.	живопись|пленэре|работа|натуры|Plein Air Painting|outdoor painting|painting en plein air
 oz:concept:lowbrow-art	Лоуброу	Поп-сюрреализм.	Поп-сюрреализм|Lowbrow Art|pop surrealism|lowbrow painting
@@ -597,13 +597,13 @@ oz:concept:neo-expressionism	Неоэкспрессионизм	Возвраще
 oz:concept:photorealism	Фотореализм	Живопись с фотографической точностью.	Живопись с фотографической точностью|Photorealism|photorealist painting|photo realism
 oz:concept:bauhaus	Баухаус	Немецкая школа архитектуры и дизайна.	немецкая|школа|Bauhaus|Bauhaus school|Bauhaus movement
 oz:concept:harlem-renaissance	Гарлемский ренессанс	Расцвет афроамериканской культуры.	гарлемский|ренессанс|расцвет|афроамериканской|Harlem Renaissance|New Negro Movement|Harlem art movement
-oz:concept:cindy-sherman	Cindy Sherman	Фотографии и авторские серии.	cindy|sherman|фотографии|авторские|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
-oz:concept:sebastiao-salgado	Sebastião Salgado	Фотографии и авторские серии.	sebastião|salgado|фотографии|авторские|Sebastião Salgado|Sebastiao Salgado|Salgado photography
-oz:concept:zanele-muholi	Zanele Muholi	Фотографии и авторские серии.	zanele|muholi|фотографии|авторские|Zanele Muholi|Muholi portraits|visual activism
+oz:concept:cindy-sherman	Cindy Sherman	Постановочная фотография об идентичности и социальных ролях.	cindy|sherman|фотографии|авторские|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
+oz:concept:sebastiao-salgado	Sebastião Salgado	Бразильский фотограф, снимавший людей за работой и пейзажи в чёрно-белой гамме.	sebastião|salgado|фотографии|авторские|Sebastião Salgado|Sebastiao Salgado|Salgado photography
+oz:concept:zanele-muholi	Zanele Muholi	Фотопортреты чернокожих представителей ЛГБТК+ в ЮАР.	zanele|muholi|фотографии|авторские|Zanele Muholi|Muholi portraits|visual activism
 oz:concept:digicam-photography	Съёмка на цифровые мыльницы	Эстетика старых цифровых камер.	съёмка|цифровые|эстетика|старых|Digicam Photography|retro digital cameras|compact camera aesthetic
 oz:activity:photo-walks	Фотопрогулки	Пешие маршруты с камерой.	Пешие маршруты с камерой|Photo Walks|photowalk|photography walks
-oz:concept:el-anatsui	El Anatsui	Скульптуры и инсталляции.	anatsui|скульптуры|инсталляции|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
-oz:concept:louise-bourgeois	Louise Bourgeois	Скульптуры и инсталляции.	louise|bourgeois|скульптуры|инсталляции|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
+oz:concept:el-anatsui	El Anatsui	Художник из Ганы, создающий огромные подвесные скульптуры из металлолома.	anatsui|скульптуры|инсталляции|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
+oz:concept:louise-bourgeois	Louise Bourgeois	Франко-американская художница, исследовавшая в скульптуре темы памяти, семьи и тела.	louise|bourgeois|скульптуры|инсталляции|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
 oz:concept:computational-photography	Вычислительная фотография	Программное объединение снимков.	вычислительная|фотография|программное|объединение|Computational Photography|algorithmic imaging|smartphone image processing
 oz:activity:light-painting	Рисование светом	Световые следы на длинной выдержке.	рисование|светом|световые|следы|Light Painting|long exposure drawing|light trail photography
 oz:concept:generative-art	Генеративное искусство	Искусство на основе алгоритмов.	генеративное|искусство|основе|алгоритмов|Generative Art|algorithmic art|creative coding art
@@ -626,13 +626,13 @@ oz:concept:cozy-games	Уютные игры	Спокойные игры без �
 oz:activity:game-jams	Геймджемы	Создание игр за короткий срок.	короткий|Game Jams|gamejam|game development marathon
 oz:activity:social-deduction-games	Игры на социальную дедукцию	Вычисление тайных ролей игроков.	игры|социальную|вычисление|тайных|Social Deduction Games|hidden role games|party deduction
 oz:activity:speedrunning	Спидраннинг	Скоростное прохождение игр.	Скоростное прохождение игр|Speedrunning|speed runs|speedrun races
-oz:concept:call-of-duty	Call of Duty	Командные сражения в видеоигре.	call|duty|командные|сражения|Call of Duty|COD games|Warzone
-oz:concept:fortnite	Fortnite	Командные сражения в видеоигре.	Командные сражения в видеоигре|Fortnite|Fortnite Battle Royale|Fortnite Creative
+oz:concept:call-of-duty	Call of Duty	Серия военных шутеров с сюжетными кампаниями и сетевыми боями.	call|duty|командные|сражения|Call of Duty|COD games|Warzone
+oz:concept:fortnite	Fortnite	Игровая платформа с королевской битвой и островами, которые создают игроки.	Fortnite|Fortnite Battle Royale|Fortnite Creative
 oz:concept:grand-theft-auto	Grand Theft Auto	Криминальная серия игр с открытым миром.	grand|theft|криминальная|серия|Grand Theft Auto|GTA|GTA Online
-oz:concept:marvel-rivals	Marvel Rivals	Командные сражения в видеоигре.	marvel|rivals|командные|сражения|Marvel Rivals|Rivals game|Marvel hero shooter
-oz:concept:hollow-knight	Hollow Knight	Видеоигра, сюжет и персонажи.	hollow|knight|сюжет|Hollow Knight|Hollow Knight Silksong|Hallownest
+oz:concept:marvel-rivals	Marvel Rivals	Командные сражения героев и злодеев из комиксов Marvel.	marvel|rivals|командные|сражения|Marvel Rivals|Rivals game|Marvel hero shooter
+oz:concept:hollow-knight	Hollow Knight	Рисованное приключение в связанных между собой королевствах насекомых.	hollow|knight|сюжет|Hollow Knight|Hollow Knight Silksong|Hallownest
 oz:concept:split-fiction	Split Fiction	Кооперативное приключение для двоих.	split|fiction|кооперативное|приключение|Split Fiction|Hazelight co-op|Split Fiction game
-oz:concept:the-last-of-us	The Last of Us	Видеоигра, сюжет и персонажи.	last|сюжет|The Last of Us|TLOU|Last of Us games
+oz:concept:the-last-of-us	The Last of Us	Серия приключенческих игр о выживании после пандемии.	last|сюжет|The Last of Us|TLOU|Last of Us games
 oz:concept:azul	Azul	Настольная игра с мозаикой.	Настольная игра с мозаикой|Azul|Azul board game|tile drafting game
 oz:concept:catan	Catan	Настольная стратегия с поселениями.	Настольная стратегия с поселениями|Catan|Settlers of Catan|Catan board game
 oz:concept:wingspan	Wingspan	Настольная игра о птицах.	Настольная игра о птицах|Wingspan|Wingspan board game|bird card game
@@ -640,10 +640,10 @@ oz:concept:pokemon-tcg	Pokémon TCG	Коллекционная карточна�
 oz:concept:texas-holdem	Техасский холдем	Покер с общими картами.	техасский|холдем|покер|общими|Texas Hold’em|Texas holdem|hold em poker
 oz:activity:blitz-chess	Шахматный блиц	Партии с коротким контролем времени.	шахматный|блиц|партии|коротким|Blitz Chess|speed chess|blitz tournament
 oz:activity:chess960	Шахматы Фишера	960 начальных позиций.	шахматы|фишера|начальных|позиций|Chess960|Fischer random chess|Freestyle Chess
-oz:concept:among-us	Among Us	Игра на выявление скрытых ролей.	among|выявление|Among Us|Among Us game|crewmates and impostors
-oz:concept:arc-raiders	ARC Raiders	Командные сражения в видеоигре.	raiders|командные|сражения|ARC Raiders|Arc Raiders game|Embark extraction game
-oz:concept:counter-strike-2	Counter-Strike 2	Командные сражения в видеоигре.	counter-strike|командные|сражения|Counter-Strike 2|CS2|Counter Strike esports
-oz:concept:league-of-legends	League of Legends	Командные сражения в видеоигре.	league|legends|командные|сражения|League of Legends|LoL esports|Summoner’s Rift
+oz:concept:among-us	Among Us	Экипаж пытается вычислить предателей на борту.	among|выявление|Among Us|Among Us game|crewmates and impostors
+oz:concept:arc-raiders	ARC Raiders	Вылазки за добычей на Земле, захваченной машинами.	raiders|командные|сражения|ARC Raiders|Arc Raiders game|Embark extraction game
+oz:concept:counter-strike-2	Counter-Strike 2	Тактический командный шутер с короткими раундами.	counter-strike|командные|сражения|Counter-Strike 2|CS2|Counter Strike esports
+oz:concept:league-of-legends	League of Legends	Две команды чемпионов пытаются уничтожить базу противника.	league|legends|командные|сражения|League of Legends|LoL esports|Summoner’s Rift
 oz:concept:minecraft	Minecraft	Строительство и выживание в мире блоков.	строительство|выживание|Minecraft|Minecraft Java|Minecraft Bedrock
 oz:concept:rocket-league	Rocket League	Автомобильный футбол.	rocket|league|автомобильный|футбол|Rocket League|car soccer|Rocket League esports
 oz:concept:nintendo-switch-2	Nintendo Switch 2	Гибридная игровая консоль Nintendo.	nintendo|switch|гибридная|игровая|Nintendo Switch 2|Switch 2|Nintendo hybrid console
@@ -657,23 +657,23 @@ oz:concept:extraction-shooters	Экстракшн-шутеры	Игры с эв�
 oz:concept:roguelites	Рогалики с прогрессией	Повторные забеги с сохранением улучшений.	рогалики|прогрессией|повторные|забеги|Roguelites|rogue lite games|run based games
 oz:concept:nyt-connections	NYT Connections	Головоломка на группировку слов.	connections|головоломка|группировку|NYT Connections|Connections puzzle|New York Times word groups
 oz:concept:wordle	Wordle	Ежедневное угадывание слова.	Ежедневное угадывание слова|Wordle|daily five letter puzzle|Wordle streak
-oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Игра на выявление скрытых ролей.	blood|clocktower|выявление|Blood on the Clocktower|BOTC|Clocktower game nights
+oz:activity:blood-on-the-clocktower	Blood on the Clocktower	Игра со скрытыми ролями, которую ведёт рассказчик.	blood|clocktower|выявление|Blood on the Clocktower|BOTC|Clocktower game nights
 oz:activity:miniature-painting	Покраска миниатюр	Роспись игровых фигурок.	покраска|миниатюр|роспись|игровых|Miniature Painting|mini painting|tabletop figure painting
 oz:activity:puzzle-hunts	Квесты с головоломками	Командное решение серии загадок.	квесты|головоломками|командное|решение|Puzzle Hunts|team puzzle hunt|metapuzzles
-oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Видеоигра, сюжет и персонажи.	clair|obscur|сюжет|Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
+oz:concept:clair-obscur-expedition-33	Clair Obscur: Expedition 33	Фэнтезийная ролевая игра с пошаговыми боями, где важна точность реакции.	clair|obscur|сюжет|Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
 oz:concept:daggerheart	Daggerheart	Настольная ролевая фэнтези-игра.	Настольная ролевая фэнтези-игра|Daggerheart|Daggerheart RPG|hope and fear dice
-oz:concept:genshin-impact	Genshin Impact	Видеоигра, сюжет и персонажи.	genshin|impact|сюжет|Genshin Impact|Teyvat
-oz:concept:hades-ii	Hades II	Видеоигра, сюжет и персонажи.	hades|сюжет|Hades II|Hades 2|Melinoe game
+oz:concept:genshin-impact	Genshin Impact	Ролевая игра об исследовании открытого мира и силах стихий.	genshin|impact|сюжет|Genshin Impact|Genshin|Teyvat
+oz:concept:hades-ii	Hades II	Экшен, где каждое путешествие по миру греческих мифов проходит по-новому.	hades|сюжет|Hades II|Hades 2|Melinoe game
 oz:concept:stardew-valley	Stardew Valley	Симулятор фермерской жизни.	stardew|valley|симулятор|фермерской|Stardew Valley|Pelican Town
 oz:concept:the-sims-4	The Sims 4	Видеоигра о повседневной жизни.	sims|повседневной|The Sims 4|Sims 4|TS4
 oz:concept:life-simulation	Симуляторы жизни	Моделирование повседневной жизни.	симуляторы|жизни|моделирование|повседневной|Life Simulation|life sims|life simulators
 oz:activity:sim-racing	Симрейсинг	Виртуальные автогонки.	Виртуальные автогонки|Sim Racing|simulation racing|racing simulators
-oz:concept:balatro	Balatro	Карточная видеоигра с построением колоды.	карточная|Balatro|Balatro game|joker deckbuilder
-oz:concept:slay-the-spire	Slay the Spire	Карточная видеоигра с построением колоды.	slay|spire|карточная|Slay the Spire|STS deckbuilder|Spire deckbuilding
+oz:concept:balatro	Balatro	Карточная игра, где покерные комбинации и джокеры приносят очки.	карточная|Balatro|Balatro game|joker deckbuilder
+oz:concept:slay-the-spire	Slay the Spire	По мере восхождения на башню игрок собирает колоду для новых боёв.	slay|spire|карточная|Slay the Spire|STS deckbuilder|Spire deckbuilding
 oz:concept:teamfight-tactics	Teamfight Tactics	Автоматические бои собранных команд.	teamfight|tactics|автоматические|собранных|Teamfight Tactics|TFT game|Riot auto battler
-oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Видеоигра о повседневной жизни.	animal|crossing|повседневной|Animal Crossing: New Horizons|ACNH|New Horizons island
-oz:concept:astro-bot	Astro Bot	Видеоигра, сюжет и персонажи.	astro|сюжет|Astro Bot|Astro Bot game|PlayStation platformer
-oz:concept:cyberpunk-2077	Cyberpunk 2077	Видеоигра, сюжет и персонажи.	cyberpunk|сюжет|Cyberpunk 2077|Night City game|Cyberpunk RPG
+oz:concept:animal-crossing-new-horizons	Animal Crossing: New Horizons	Симулятор жизни, где игрок обустраивает поселение на острове.	animal|crossing|повседневной|Animal Crossing: New Horizons|ACNH|New Horizons island
+oz:concept:astro-bot	Astro Bot	Платформер о спасении роботов на разных планетах.	astro|сюжет|Astro Bot|Astro Bot game|PlayStation platformer
+oz:concept:cyberpunk-2077	Cyberpunk 2077	Ролевая игра в мегаполисе, где правят технологии и корпорации.	cyberpunk|сюжет|Cyberpunk 2077|Night City game|Cyberpunk RPG
 oz:concept:mario-kart-world	Mario Kart World	Гонки на картах с героями Nintendo.	mario|kart|гонки|картах|Mario Kart World|Mario Kart World racing|MKW game
 oz:concept:cloud-gaming	Облачный гейминг	Запуск игр на удалённых серверах.	облачный|гейминг|запуск|удалённых|Cloud Gaming|game streaming services|cloud games
 oz:concept:cross-platform-play	Кроссплатформенная игра	Совместная игра на разных устройствах.	кроссплатформенная|совместная|разных|Cross-Platform Play|crossplay|cross play
@@ -686,7 +686,7 @@ oz:activity:speedcubing	Спидкубинг	Скоростная сборка �
 oz:concept:terrarium-making	Создание флорариумов	Миниатюрные сады под стеклом.	флорариумов|миниатюрные|сады|Terrarium Making|terrarium building|bottle gardens
 oz:activity:parks-on-the-air	Parks on the Air	Любительская радиосвязь из парков.	parks|любительская|радиосвязь|Parks on the Air|POTA|portable ham radio
 oz:concept:software-defined-radio	Программно-определяемое радио	Программная обработка радиосигналов.	программно-определяемое|радио|программная|обработка|Software-Defined Radio|SDR|software radio
-oz:concept:rivian	Rivian	Марка автомобилей и её модели.	марка|автомобилей|Rivian|Rivian R1T|Rivian R1S
+oz:concept:rivian	Rivian	Американский производитель электрических пикапов и внедорожников.	марка|автомобилей|Rivian|Rivian R1T|Rivian R1S
 oz:activity:plane-spotting	Споттинг самолётов	Наблюдение и съёмка самолётов.	споттинг|самолётов|наблюдение|съёмка|Plane Spotting|planespotting|aircraft spotting
 oz:concept:blind-boxes	Коробки-сюрпризы	Случайная коллекционная фигурка.	Случайная коллекционная фигурка|Blind Boxes|blind box collectibles|mystery figures
 oz:concept:enamel-pins	Эмалевые значки	Коллекционные декоративные значки.	эмалевые|значки|коллекционные|декоративные|Enamel Pins|lapel pins|pin trading
@@ -694,11 +694,11 @@ oz:concept:k-pop-photocards	Фотокарточки K-pop	Коллекцион�
 oz:concept:labubu	Лабубу	Коллекционные фигурки из серии The Monsters.	коллекционные|фигурки|Labubu|The Monsters figures|Pop Mart Labubu
 oz:concept:vinyl-toys	Виниловые фигурки	Авторские коллекционные игрушки.	виниловые|фигурки|авторские|коллекционные|Vinyl Toys|designer toys|art toys
 oz:concept:whisky-collecting	Коллекционирование виски	Собрание редких бутылок.	коллекционирование|виски|собрание|редких|Whisky Collecting|whiskey collecting|rare whisky bottles
-oz:concept:polestar	Polestar	Марка автомобилей и её модели.	марка|автомобилей|Polestar|Polestar EV|Polestar cars
-oz:concept:volvo	Volvo	Марка автомобилей и её модели.	марка|автомобилей|Volvo|Volvo Cars|Volvo EV
-oz:concept:skoda	Škoda	Марка автомобилей и её модели.	марка|автомобилей|Škoda|Skoda Auto|Skoda cars
-oz:concept:acura	Acura	Марка автомобилей и её модели.	марка|автомобилей|Acura|Acura cars|Acura performance
-oz:concept:lexus	Lexus	Марка автомобилей и её модели.	марка|автомобилей|Lexus|Lexus cars|Lexus hybrids
+oz:concept:polestar	Polestar	Шведская марка электромобилей с акцентом на дизайн и мощность.	марка|автомобилей|Polestar|Polestar EV|Polestar cars
+oz:concept:volvo	Volvo	Шведская марка автомобилей, известная вниманием к безопасности и скандинавским дизайном.	марка|автомобилей|Volvo|Volvo Cars|Volvo EV
+oz:concept:skoda	Škoda	Чешский производитель семейных автомобилей и электромобилей.	марка|автомобилей|Škoda|Skoda Auto|Skoda cars
+oz:concept:acura	Acura	Премиальная марка Honda, известная седанами и кроссоверами.	марка|автомобилей|Acura|Acura cars|Acura performance
+oz:concept:lexus	Lexus	Японская марка автомобилей класса люкс, известная гибридными седанами и кроссоверами.	марка|автомобилей|Lexus|Lexus cars|Lexus hybrids
 oz:concept:ktm-duke	KTM Duke	Серия дорожных мотоциклов KTM.	duke|серия|дорожных|KTM Duke|Duke 390|KTM naked bikes
 oz:concept:royal-enfield-himalayan	Royal Enfield Himalayan	Туристический мотоцикл для бездорожья.	royal|enfield|туристический|мотоцикл|Royal Enfield Himalayan|Himalayan 450|Royal Enfield adventure bike
 oz:concept:zero-motorcycles	Zero Motorcycles	Марка электромотоциклов.	zero|motorcycles|марка|электромотоциклов|Zero Motorcycles|Zero electric motorcycles|Zero EV bikes
@@ -726,33 +726,33 @@ oz:concept:womens-premier-league-cricket	Women’s Premier League Cricket	Жен
 oz:concept:college-football-playoff	College Football Playoff	Плей-офф студенческого американского футбола.	college|football|плей-офф|студенческого|College Football Playoff|CFP football|FBS playoffs
 oz:activity:flag-football	Флаг-футбол	Срыв флажка вместо захвата.	Срыв флажка вместо захвата|Flag Football|non tackle football|five on five flag
 oz:concept:nfl-draft	Драфт НФЛ	Ежегодный выбор игроков командами.	драфт|ежегодный|выбор|NFL Draft|pro football draft|NFL prospects
-oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Университетская команда по американскому футболу.	alabama|crimson|университетская|команда|Alabama Crimson Tide Football|Alabama football|Bama football
-oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Университетская команда по американскому футболу.	georgia|bulldogs|университетская|команда|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:alabama-crimson-tide-football	Alabama Crimson Tide Football	Команда Алабамского университета по американскому футболу.	alabama|crimson|университетская|команда|Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	Georgia Bulldogs Football	Команда Университета Джорджии по американскому футболу.	georgia|bulldogs|университетская|команда|Georgia Bulldogs Football|UGA football|Dawgs football
 oz:concept:houston-texans	Houston Texans	Команда НФЛ из Хьюстона.	houston|texans|команда|хьюстона|Houston Texans|Texans football|Houston NFL
-oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Университетская команда по американскому футболу.	michigan|wolverines|университетская|команда|Michigan Wolverines Football|Michigan football|U of M football
-oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Университетская команда по американскому футболу.	notre|dame|университетская|команда|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
-oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Университетская команда по американскому футболу.	ohio|state|университетская|команда|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
-oz:concept:oregon-ducks-football	Oregon Ducks Football	Университетская команда по американскому футболу.	oregon|ducks|университетская|команда|Oregon Ducks Football|Oregon football|Ducks football
-oz:concept:texas-longhorns-football	Texas Longhorns Football	Университетская команда по американскому футболу.	texas|longhorns|университетская|команда|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:michigan-wolverines-football	Michigan Wolverines Football	Команда Мичиганского университета по американскому футболу.	michigan|wolverines|университетская|команда|Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	Notre Dame Fighting Irish Football	Команда Университета Нотр-Дам по американскому футболу.	notre|dame|университетская|команда|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	Ohio State Buckeyes Football	Команда Университета штата Огайо по американскому футболу.	ohio|state|университетская|команда|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	Oregon Ducks Football	Команда Орегонского университета по американскому футболу.	oregon|ducks|университетская|команда|Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	Texas Longhorns Football	Команда Техасского университета в Остине по американскому футболу.	texas|longhorns|университетская|команда|Texas Longhorns Football|Texas football|UT Austin football
 oz:concept:banana-ball	Banana Ball	Зрелищный бейсбол с особыми правилами.	banana|ball|зрелищный|бейсбол|Banana Ball|Savannah Bananas baseball|show baseball
 oz:concept:womens-pro-baseball-league	Women’s Pro Baseball League	Женская профессиональная лига бейсбола США.	women’s|baseball|женская|профессиональная|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
 oz:concept:world-baseball-classic	World Baseball Classic	Международный турнир бейсбольных сборных.	world|baseball|международный|турнир|World Baseball Classic|WBC baseball|international baseball classic
-oz:concept:colorado-rockies	Colorado Rockies	Бейсбольный клуб MLB.	colorado|rockies|бейсбольный|Colorado Rockies|Rockies baseball|Denver MLB
-oz:concept:kansas-city-royals	Kansas City Royals	Бейсбольный клуб MLB.	kansas|city|бейсбольный|Kansas City Royals|Royals baseball|Kansas City MLB
-oz:concept:milwaukee-brewers	Milwaukee Brewers	Бейсбольный клуб MLB.	milwaukee|brewers|бейсбольный|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
-oz:concept:minnesota-twins	Minnesota Twins	Бейсбольный клуб MLB.	minnesota|twins|бейсбольный|Minnesota Twins|Twins baseball|Minnesota MLB
-oz:concept:tampa-bay-rays	Tampa Bay Rays	Бейсбольный клуб MLB.	tampa|rays|бейсбольный|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
-oz:concept:washington-nationals	Washington Nationals	Бейсбольный клуб MLB.	washington|nationals|бейсбольный|Washington Nationals|Nats baseball|Washington DC MLB
+oz:concept:colorado-rockies	Colorado Rockies	Бейсбольный клуб МЛБ из Денвера.	colorado|rockies|бейсбольный|Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	Kansas City Royals	Бейсбольный клуб МЛБ из Канзас-Сити.	kansas|city|бейсбольный|Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	Milwaukee Brewers	Бейсбольный клуб МЛБ из Милуоки.	milwaukee|brewers|бейсбольный|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	Minnesota Twins	Бейсбольный клуб МЛБ из Миннеаполиса и Сент-Пола.	minnesota|twins|бейсбольный|Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	Tampa Bay Rays	Бейсбольный клуб МЛБ из района Тампа-Бэй.	tampa|rays|бейсбольный|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	Washington Nationals	Бейсбольный клуб МЛБ из Вашингтона.	washington|nationals|бейсбольный|Washington Nationals|Nats baseball|Washington DC MLB
 oz:activity:3x3-basketball	Баскетбол 3×3	Две тройки на одно кольцо.	баскетбол|тройки|одно|3x3 Basketball|three on three basketball|half court basketball
 oz:concept:euroleague	Евролига	Турнир европейских баскетбольных клубов.	Турнир европейских баскетбольных клубов|EuroLeague|Euroleague basketball|European club basketball
 oz:concept:unrivaled-basketball	Unrivaled Basketball	Женская лига баскетбола 3×3.	unrivaled|basketball|женская|лига|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
 oz:concept:wnba	WNBA	Женская национальная баскетбольная ассоциация.	Женская национальная баскетбольная ассоциация|WNBA|Women’s National Basketball Association|WNBA basketball
-oz:concept:denver-nuggets	Denver Nuggets	Баскетбольный клуб НБА.	denver|nuggets|баскетбольный|Denver Nuggets|Nuggets basketball|Denver NBA
-oz:concept:golden-state-valkyries	Golden State Valkyries	Баскетбольный клуб женской НБА.	golden|state|баскетбольный|Golden State Valkyries|Valkyries basketball|Golden State WNBA
-oz:concept:indiana-fever	Indiana Fever	Баскетбольный клуб женской НБА.	indiana|fever|баскетбольный|Indiana Fever|Fever basketball|Indiana WNBA
-oz:concept:las-vegas-aces	Las Vegas Aces	Баскетбольный клуб женской НБА.	vegas|aces|баскетбольный|Las Vegas Aces|Aces basketball|Las Vegas WNBA
-oz:concept:memphis-grizzlies	Memphis Grizzlies	Баскетбольный клуб НБА.	memphis|grizzlies|баскетбольный|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
-oz:concept:new-york-liberty	New York Liberty	Баскетбольный клуб женской НБА.	york|liberty|баскетбольный|New York Liberty|Liberty basketball|NY Liberty
+oz:concept:denver-nuggets	Denver Nuggets	Баскетбольный клуб НБА из Денвера.	denver|nuggets|баскетбольный|Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	Golden State Valkyries	Женский баскетбольный клуб WNBA из Сан-Франциско.	golden|state|баскетбольный|Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	Indiana Fever	Женский баскетбольный клуб WNBA из Индианаполиса.	indiana|fever|баскетбольный|Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	Las Vegas Aces	Женский баскетбольный клуб WNBA из Лас-Вегаса.	vegas|aces|баскетбольный|Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	Memphis Grizzlies	Баскетбольный клуб НБА из Мемфиса.	memphis|grizzlies|баскетбольный|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	New York Liberty	Женский баскетбольный клуб WNBA из Нью-Йорка.	york|liberty|баскетбольный|New York Liberty|Liberty basketball|NY Liberty
 oz:activity:cyclocross	Велокросс	Велогонки с препятствиями.	Велогонки с препятствиями|Cyclocross|cyclo cross|CX racing
 oz:activity:gravel-cycling	Гравийный велоспорт	Поездки по грунту и асфальту.	гравийный|велоспорт|поездки|грунту|Gravel Cycling|gravel biking|gravel riding
 oz:activity:indoor-cycling	Сайклинг в помещении	Тренировки на велотренажёрах.	сайклинг|помещении|тренировки|велотренажёрах|Indoor Cycling|virtual cycling|smart trainer rides
@@ -763,9 +763,9 @@ oz:concept:angel-city-fc	Angel City FC	Женский футбольный кл�
 oz:concept:atletico-madrid	Atlético Madrid	Испанский футбольный клуб из Мадрида.	atlético|madrid|испанский|Atlético Madrid|Atletico Madrid|Atleti
 oz:concept:bayer-leverkusen	Bayer Leverkusen	Немецкий футбольный клуб.	bayer|leverkusen|немецкий|Bayer Leverkusen|Bayer 04|Leverkusen football
 oz:concept:bundesliga	Бундеслига	Высшая футбольная лига Германии.	Высшая футбольная лига Германии|Bundesliga|German Bundesliga|German first division football
-oz:concept:inter-miami-cf	Inter Miami CF	Футбольный клуб MLS.	inter|miami|Inter Miami CF|Inter Miami|Miami MLS
+oz:concept:inter-miami-cf	Inter Miami CF	Футбольный клуб MLS из Южной Флориды.	inter|miami|Inter Miami CF|Inter Miami|Miami MLS
 oz:concept:la-liga	Ла Лига	Высшая футбольная лига Испании.	лига|высшая|футбольная|La Liga|LaLiga|Spanish primera division
-oz:concept:los-angeles-fc	Los Angeles FC	Футбольный клуб MLS.	angeles|Los Angeles FC|LAFC|Los Angeles Football Club
+oz:concept:los-angeles-fc	Los Angeles FC	Футбольный клуб MLS из Лос-Анджелеса.	angeles|Los Angeles FC|LAFC|Los Angeles Football Club
 oz:concept:major-league-soccer	Major League Soccer	Профессиональный футбол США и Канады.	major|league|профессиональный|футбол|Major League Soccer|MLS soccer|US Canadian soccer league
 oz:concept:national-womens-soccer-league	National Women’s Soccer League	Женская футбольная лига США.	national|women’s|женская|футбольная|National Women’s Soccer League|NWSL|US women’s soccer league
 oz:concept:premier-league	Английская премьер-лига	Высший дивизион английского футбола.	английская|премьер-лига|высший|дивизион|Premier League|English Premier League|EPL football
@@ -779,16 +779,16 @@ oz:activity:night-golf	Ночной гольф	Игра в гольф после
 oz:activity:simulator-golf	Гольф на симуляторе	Реальные удары на виртуальном поле.	гольф|симуляторе|реальные|удары|Simulator Golf|indoor golf|golf simulator
 oz:concept:professional-womens-hockey-league	Professional Women’s Hockey League	Североамериканская женская хоккейная лига.	professional|women’s|североамериканская|женская|Professional Women’s Hockey League|PWHL|women’s pro hockey
 oz:concept:stanley-cup	Кубок Стэнли	Трофей победителя плей-офф НХЛ.	кубок|стэнли|трофей|победителя|Stanley Cup|NHL playoffs|Stanley Cup Final
-oz:concept:florida-panthers	Florida Panthers	Хоккейный клуб НХЛ.	florida|panthers|хоккейный|Florida Panthers|Panthers hockey|Florida NHL
-oz:concept:seattle-kraken	Seattle Kraken	Хоккейный клуб НХЛ.	seattle|kraken|хоккейный|Seattle Kraken|Kraken hockey|Seattle NHL
-oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Хоккейный клуб НХЛ.	tampa|lightning|хоккейный|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
-oz:concept:utah-mammoth	Utah Mammoth	Хоккейный клуб НХЛ.	utah|mammoth|хоккейный|Utah Mammoth|Mammoth hockey|Utah NHL
-oz:concept:vegas-golden-knights	Vegas Golden Knights	Хоккейный клуб НХЛ.	vegas|golden|хоккейный|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:concept:florida-panthers	Florida Panthers	Хоккейный клуб НХЛ из Южной Флориды.	florida|panthers|хоккейный|Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	Seattle Kraken	Хоккейный клуб НХЛ из Сиэтла.	seattle|kraken|хоккейный|Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	Tampa Bay Lightning	Хоккейный клуб НХЛ из района Тампа-Бэй.	tampa|lightning|хоккейный|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	Utah Mammoth	Хоккейный клуб НХЛ из Солт-Лейк-Сити.	utah|mammoth|хоккейный|Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	Vegas Golden Knights	Хоккейный клуб НХЛ из Лас-Вегаса.	vegas|golden|хоккейный|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
 oz:activity:pond-hockey	Хоккей на пруду	Любительская игра на естественном льду.	хоккей|пруду|любительская|Pond Hockey|outdoor hockey|shinny hockey
-oz:concept:afc-bournemouth	AFC Bournemouth	Английский футбольный клуб.	bournemouth|английский|AFC Bournemouth|Bournemouth football|The Cherries football
-oz:concept:brentford-fc	Brentford FC	Английский футбольный клуб.	brentford|английский|Brentford FC|Brentford football|The Bees football
-oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Английский футбольный клуб.	brighton|hove|английский|Brighton & Hove Albion|Brighton football|BHAFC
-oz:concept:crystal-palace-fc	Crystal Palace FC	Английский футбольный клуб.	crystal|palace|английский|Crystal Palace FC|Crystal Palace football|CPFC
+oz:concept:afc-bournemouth	AFC Bournemouth	Английский футбольный клуб из Борнмута по прозвищу «вишни».	bournemouth|английский|AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	Brentford FC	Футбольный клуб с запада Лондона по прозвищу «пчёлы».	brentford|английский|Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	Brighton & Hove Albion	Футбольный клуб из Брайтона на южном побережье Англии.	brighton|hove|английский|Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	Crystal Palace FC	Футбольный клуб с юга Лондона, играющий на стадионе «Селхерст Парк».	crystal|palace|английский|Crystal Palace FC|Crystal Palace football|CPFC
 oz:activity:brazilian-jiu-jitsu	Бразильское джиу-джитсу	Борьба в партере.	бразильское|джиу-джитсу|борьба|партере|Brazilian Jiu-Jitsu|BJJ|Brazilian jujitsu
 oz:activity:krav-maga	Крав-мага	Израильская система самообороны.	Израильская система самообороны|Krav Maga|Krav Maga classes|Israeli self defense
 oz:activity:mixed-martial-arts	Смешанные единоборства	Сочетание ударов и борьбы.	смешанные|единоборства|сочетание|ударов|Mixed Martial Arts|MMA|mixed martial arts training
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	Многоагентные системы	Вза�
 oz:concept:open-source-ai	ИИ с открытым кодом	Открытые инструменты искусственного интеллекта.	открытым|кодом|открытые|инструменты|Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	Промпт-инжиниринг	Составление инструкций для ИИ.	Составление инструкций для ИИ|Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	Векторные базы данных	Поиск по сходству векторов.	базы данных|база данных|векторные|базы|сходству|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	Вайб-кодинг	Программирование через описание желаемого результата ИИ.	вайб-кодинг|вайбкодинг|программирование с ИИ|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	Вайб-кодинг	Описывать ИИ, что должна делать программа, и пробовать то, что получилось.	вайб-кодинг|вайбкодинг|программирование с ИИ|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	Автоматизация рабочих процессов	Автоматическое выполнение цепочек задач.	автоматизация|рабочих|автоматическое|выполнение|Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	Квантование	Уменьшение разрядности чисел в модели.	уменьшение|разрядности|Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	Генерация с поиском	Ответы ИИ с опорой на найденные документы.	генерация|поиском|ответы|опорой|Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
@@ -877,7 +877,7 @@ oz:concept:apache-kafka	Apache Kafka	Платформа потоковой об�
 oz:concept:edge-computing	Периферийные вычисления	Обработка данных рядом с источником.	периферийные|вычисления|обработка|данных|Edge Computing|edge cloud|edge processing
 oz:concept:mesh-networking	Ячеистые сети	Передача данных через соседние узлы.	ячеистые|сети|передача|данных|Mesh Networking|mesh wifi|wireless mesh|mesh network
 oz:concept:private-5g	Частные сети 5G	Выделенная мобильная связь для организаций.	частные|сети|выделенная|мобильная|Private 5G|5G networks|private cellular
-oz:concept:rabbitmq	RabbitMQ	Брокер сообщений между приложениями.	Брокер сообщений между приложениями|RabbitMQ|Rabbit MQ|AMQP broker
+oz:concept:rabbitmq	RabbitMQ	Брокер, который распределяет сообщения по очередям по заданным правилам.	RabbitMQ|Rabbit MQ|AMQP broker
 oz:concept:satellite-internet	Спутниковый интернет	Доступ к сети через спутники.	спутниковый|интернет|доступ|сети|Satellite Internet|satellite broadband|Starlink|low earth orbit internet
 oz:concept:wi-fi-7	Wi-Fi 7	Седьмое поколение беспроводной сети Wi-Fi.	wi-fi|седьмое|поколение|Wi-Fi 7|WiFi 7|wifi7|802.11be
 oz:concept:mongodb	MongoDB	Документная база данных.	Документная база данных|MongoDB|Mongo DB|Mongo|document database
@@ -906,18 +906,18 @@ oz:activity:text-to-image-generation	Генерация изображений �
 oz:activity:ui-prototyping	Прототипирование интерфейсов	Создание интерактивных макетов.	прототипирование|интерфейсов|интерактивных|UI Prototyping|interactive prototypes|UX prototyping|interface design
 oz:concept:android	Android	Мобильная операционная система.	Мобильная операционная система|Android|Android OS|Android devices
 oz:concept:generative-engine-optimization	Оптимизация для генеративного поиска	Видимость в ответах ИИ.	оптимизация|генеративного|видимость|ответах|Generative Engine Optimization|GEO marketing|AI search optimization|answer engine optimization
-oz:concept:go-golang	Go (Golang)	Язык программирования и разработка ПО.	golang|программирования|Go (Golang)|Go programming|Go language
-oz:concept:kotlin	Kotlin	Язык программирования и разработка ПО.	программирования|Kotlin|Kotlin programming|Kotlin language
-oz:concept:python	Python	Язык программирования и разработка ПО.	программирования|Python|Python programming|Python 3|Python language
-oz:concept:rust	Rust	Язык программирования и разработка ПО.	программирования|Rust|Rust programming|Rustlang
-oz:concept:swift	Swift	Язык программирования и разработка ПО.	программирования|Swift|Swift programming|Swift language|SwiftUI
-oz:concept:typescript	TypeScript	Язык программирования и разработка ПО.	программирования|TypeScript|TS language|typed JavaScript
-oz:concept:claude-code	Claude Code	ИИ-помощник для разработки ПО.	claude|code|ии-помощник|разработки|Claude Code|ClaudeCode|Anthropic coding agent
-oz:concept:github-copilot	GitHub Copilot	ИИ-помощник для разработки ПО.	github|copilot|ии-помощник|разработки|GitHub Copilot|Copilot coding|GitHub AI assistant
-oz:concept:openai-codex	OpenAI Codex	ИИ-помощник для разработки ПО.	openai|codex|ии-помощник|разработки|OpenAI Codex|Codex CLI|OpenAI coding agent
+oz:concept:go-golang	Go (Golang)	Язык программирования, популярный при создании сетевых сервисов и инструментов разработки.	golang|программирования|Go (Golang)|Golang|Go programming|Go language
+oz:concept:kotlin	Kotlin	Язык для Android, серверных и кроссплатформенных приложений.	программирования|Kotlin|Kotlin programming|Kotlin language
+oz:concept:python	Python	Универсальный язык для автоматизации, анализа данных и веб-разработки.	программирования|Python|Python programming|Python 3|Python language
+oz:concept:rust	Rust	Язык системного программирования, где памятью управляют через правила владения данными.	программирования|Rust|Rust programming|Rustlang
+oz:concept:swift	Swift	Язык, на котором часто пишут приложения для устройств Apple.	программирования|Swift|Swift programming|Swift language|SwiftUI
+oz:concept:typescript	TypeScript	Язык, добавляющий в JavaScript статическую типизацию.	программирования|TypeScript|TS language|typed JavaScript
+oz:concept:claude-code	Claude Code	ИИ-помощник Anthropic для работы с кодом проекта.	claude|code|ии-помощник|разработки|Claude Code|ClaudeCode|Anthropic coding agent
+oz:concept:github-copilot	GitHub Copilot	Помощник, предлагающий код в редакторе и на GitHub.	github|copilot|ии-помощник|разработки|GitHub Copilot|Copilot coding|GitHub AI assistant
+oz:concept:openai-codex	OpenAI Codex	Агент OpenAI для внесения изменений в код и запуска тестов.	openai|codex|ии-помощник|разработки|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	Протокол Agent2Agent	Обмен заданиями между ИИ-агентами.	протокол|agent|заданиями|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
 oz:concept:model-context-protocol	Model Context Protocol	Стандарт подключения инструментов к ИИ.	model|context|стандарт|подключения|Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	Лёгкий протокол обмена сообщениями.	Лёгкий протокол обмена сообщениями|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	Лёгкий протокол, где устройства публикуют сообщения и подписываются на темы.	Лёгкий протокол обмена сообщениями|MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	Выпуск рассылок	Подготовка писем для подписчиков.	выпуск|рассылок|подготовка|писем|Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	Поиск с ИИ	Поиск и обобщение информации нейросетью.	обобщение|информации|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	Семантический поиск	Поиск по смыслу запроса.	семантический|смыслу|запроса|Semantic Search|vector search|similarity search|meaning based search
@@ -926,7 +926,7 @@ oz:concept:passkeys	Ключи доступа	Вход с устройства �
 oz:concept:password-managers	Менеджеры паролей	Хранение и автозаполнение паролей.	менеджеры|паролей|хранение|автозаполнение|Password Managers|password manager|password vault
 oz:activity:phishing-awareness	Распознавание фишинга	Признаки мошеннических сообщений.	распознавание|фишинга|признаки|мошеннических|Phishing Awareness|spotting phishing|scam recognition|phishing training
 oz:concept:zero-trust	Модель нулевого доверия	Проверка каждого запроса на доступ.	модель|нулевого|каждого|Zero Trust|zero trust security|zero trust architecture
-oz:concept:apache-pulsar	Apache Pulsar	Брокер сообщений между приложениями.	apache|pulsar|брокер|сообщений|Apache Pulsar|Pulsar messaging|Pulsar broker
+oz:concept:apache-pulsar	Apache Pulsar	Распределённая платформа для обмена сообщениями и потоковой передачи событий.	apache|pulsar|брокер|сообщений|Apache Pulsar|Pulsar messaging|Pulsar broker
 oz:concept:kubernetes	Kubernetes	Управление контейнерными приложениями.	Управление контейнерными приложениями|Kubernetes|K8s|container orchestration
 oz:concept:headless-cms	Headless CMS	Управление контентом независимо от дизайна.	headless|управление|контентом|Headless CMS|headless content management|API first CMS
 oz:concept:webflow	Webflow	Визуальный конструктор сайтов.	Визуальный конструктор сайтов|Webflow|Webflow CMS|Webflow Designer
@@ -1040,7 +1040,7 @@ oz:activity:philosophy-cafes	Философские кафе	Открытые д
 oz:activity:philosophy-walks	Философские прогулки	Философские размышления на ходу.	философские|прогулки|размышления|ходу|Philosophy Walks|walking philosophy|philosophical walks
 oz:concept:cynicism	Кинизм	Древнегреческая философия отказа от условностей.	древнегреческая|философия|Cynicism|ancient Cynics|Cynic philosophy
 oz:concept:stoicism	Стоицизм	Античная философия добродетели и самообладания.	античная|философия|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
-oz:concept:anemoia	Анемойя	Ностальгия по незнакомой эпохе.	Ностальгия по незнакомой эпохе|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:anemoia	Анемойя	Тоска по времени, в котором никогда не жил.	Ностальгия по незнакомой эпохе|Anemoia|historical nostalgia|borrowed nostalgia
 oz:concept:asmr	АСМР	Приятные мурашки от тихих звуков.	приятные|мурашки|ASMR|autonomous sensory meridian response|sound tingles
 oz:concept:frisson	Фриссон	Мурашки от музыки или искусства.	мурашки|музыки|Frisson|aesthetic chills|music chills
 oz:activity:soundwalks	Звуковые прогулки	Знакомство с местом через звуки.	звуковые|прогулки|знакомство|местом|Soundwalks|sound walks|listening walks
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	Постгуманизм	Критика централь
 oz:concept:choice-overload	Перегрузка выбором	Трудности выбора при изобилии вариантов.	перегрузка|выбором|трудности|выбора|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	Когнитивная перегрузка	Избыток информации для восприятия.	когнитивная|перегрузка|избыток|информации|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	Усталость от принятия решений	Истощение от постоянного выбора.	усталость|принятия|истощение|постоянного|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	Ошибка игрока	Вера во взаимосвязь независимых случайных событий.	ошибка|игрока|вера|взаимосвязь|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	Ошибка игрока	Заблуждение, что после пяти орлов подряд решка выпадет с большей вероятностью.	ошибка|игрока|вера|взаимосвязь|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	Альтернативные издержки	Ценность лучшей упущенной возможности.	альтернативные|издержки|ценность|лучшей|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	Восприятие риска	Оценка вероятности и тяжести угроз.	восприятие|риска|оценка|вероятности|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	Эпистемические пузыри	Информационная среда без важных точек зрения.	эпистемические|пузыри|информационная|среда|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1084,12 +1084,12 @@ oz:concept:change-blindness	Слепота к изменениям	Неспос�
 oz:concept:inattentional-blindness	Слепота невнимания	Незамеченные детали при сосредоточении на другой задаче.	слепота|невнимания|незамеченные|детали|Inattentional Blindness|invisible gorilla|selective attention
 oz:concept:mandela-effect	Эффект Манделы	Общие ложные воспоминания.	эффект|манделы|общие|ложные|Mandela Effect|collective false memory|shared false memories
 oz:concept:optical-illusions	Оптические иллюзии	Изображения, обманывающие зрение.	оптические|иллюзии|изображения|обманывающие|Optical Illusions|visual illusions|perceptual illusions
-oz:concept:bell-hooks	bell hooks	Философские работы и идеи.	bell|hooks|философские|работы|bell hooks|Gloria Jean Watkins|all about love
-oz:concept:byung-chul-han	Byung-Chul Han	Философские работы и идеи.	byung-chul|философские|работы|Byung-Chul Han|burnout society|Han philosophy
-oz:concept:hannah-arendt	Hannah Arendt	Философские работы и идеи.	hannah|arendt|философские|работы|Hannah Arendt|Arendt philosophy|the human condition
-oz:concept:judith-butler	Judith Butler	Философские работы и идеи.	judith|butler|философские|работы|Judith Butler|Butler philosophy|gender trouble
-oz:concept:martha-nussbaum	Martha Nussbaum	Философские работы и идеи.	martha|nussbaum|философские|работы|Martha Nussbaum|Nussbaum philosophy|capabilities approach
-oz:concept:simone-de-beauvoir	Simone de Beauvoir	Философские работы и идеи.	simone|beauvoir|философские|работы|Simone de Beauvoir|the second sex
+oz:concept:bell-hooks	bell hooks	Эссе о любви, образовании, феминизме и расизме.	bell|hooks|философские|работы|bell hooks|Gloria Jean Watkins|all about love
+oz:concept:byung-chul-han	Byung-Chul Han	Критика цифровой жизни и погони за продуктивностью, ведущей к истощению.	byung-chul|философские|работы|Byung-Chul Han|burnout society|Han philosophy
+oz:concept:hannah-arendt	Hannah Arendt	Политическая мысль о власти, ответственности и общественной жизни.	hannah|arendt|философские|работы|Hannah Arendt|Arendt philosophy|the human condition
+oz:concept:judith-butler	Judith Butler	Философские работы об идентичности, гендере и социальных нормах.	judith|butler|философские|работы|Judith Butler|Butler philosophy|gender trouble
+oz:concept:martha-nussbaum	Martha Nussbaum	Работы о возможностях человека, эмоциях и справедливости.	martha|nussbaum|философские|работы|Martha Nussbaum|Nussbaum philosophy|capabilities approach
+oz:concept:simone-de-beauvoir	Simone de Beauvoir	Экзистенциалистские и феминистские тексты о свободе и социальных ролях.	simone|beauvoir|философские|работы|Simone de Beauvoir|Beauvoir|the second sex
 oz:concept:animal-ethics	Этика отношения к животным	Моральная ответственность человека перед животными.	этика|отношения|моральная|ответственность|Animal Ethics|animal moral status|animal philosophy
 oz:concept:digital-ethics	Цифровая этика	Нравственные вопросы цифровых технологий.	цифровая|этика|нравственные|вопросы|Digital Ethics|technology ethics|ethics of technology
 oz:concept:environmental-ethics	Экологическая этика	Обязанности человека перед природой.	экологическая|этика|обязанности|человека|Environmental Ethics|ecological ethics|ethics of nature
@@ -1147,7 +1147,7 @@ oz:concept:lifelong-learning	Обучение на протяжении жизн
 oz:concept:microcredentials	Микроквалификации	Свидетельства освоения конкретных навыков.	Свидетельства освоения конкретных навыков|Microcredentials|micro credentials|digital credentials
 oz:concept:chronic-illness	Хронические заболевания	Жизнь с длительной болезнью.	хронические|заболевания|жизнь|длительной|Chronic Illness|long term conditions|chronic disease
 oz:concept:health-equity	Равенство в сфере здоровья	Справедливые возможности сохранить здоровье.	равенство|сфере|справедливые|возможности|Health Equity|health disparities|equal access to care
-oz:activity:movement-snacks	Двигательные паузы	Короткие упражнения в течение дня.	двигательные|паузы|короткие|упражнения|Movement Snacks|exercise snacks|movement breaks
+oz:activity:movement-snacks	Короткие разминки	Небольшие перерывы на движение несколько раз в день.	Двигательные паузы|двигательные|паузы|короткие|упражнения|Movement Snacks|exercise snacks|movement breaks
 oz:activity:patient-advocacy	Защита интересов пациентов	Представление интересов при выборе лечения.	защита|интересов|представление|выборе|Patient Advocacy|patient rights advocacy|health advocacy
 oz:concept:sleep-health	Сон и здоровье	Связь режима сна с самочувствием.	здоровье|связь|режима|Sleep Health|sleep quality|sleep science
 oz:activity:sleep-tracking	Отслеживание сна	Запись изменений режима сна.	отслеживание|запись|изменений|Sleep Tracking|sleep diary|sleep logs
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	Системы непрерывного �
 oz:concept:remote-patient-monitoring	Дистанционное наблюдение за пациентами	Передача домашних измерений медицинской команде.	дистанционное|наблюдение|передача|домашних|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	Телемедицина	Медицинские услуги на расстоянии.	Медицинские услуги на расстоянии|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	Арт-терапия	Творчество в работе с терапевтом.	творчество|работе|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	Боди-даблинг	Работа рядом с другим для концентрации.	работа|рядом|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	Боди-даблинг	Работать рядом с другим человеком, чтобы было легче сосредоточиться.	работа|рядом|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	Цифровой детокс	Запланированный перерыв в использовании гаджетов.	цифровой|детокс|запланированный|перерыв|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	Ведение дневника благодарности	Записи о том, за что благодарны.	ведение|дневника|записи|благодарны|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	Отслеживание настроения	Запись изменений настроения.	отслеживание|настроения|запись|изменений|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	Эмоциональное онемение	Ощу
 oz:concept:survivor-guilt	Вина выжившего	Вина за выживание вопреки гибели других.	вина|выжившего|выживание|вопреки|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	Синдром самозванца	Сомнения в способностях вопреки достижениям.	синдром|самозванца|сомнения|способностях|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	Социальная маскировка	Сокрытие естественных реакций ради соответствия ожиданиям.	социальная|маскировка|сокрытие|естественных|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	Стремление всем угодить	Чужое одобрение в ущерб своим потребностям.	стремление|всем|чужое|одобрение|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	Стремление всем угодить	Ставить чужое одобрение выше собственных потребностей.	стремление|всем|чужое|одобрение|People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	Перфекционизм	Чрезмерные требования к себе или другим.	чрезмерные|требования|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	Выброс адреналина	Внезапный прилив энергии и бодрости.	выброс|адреналина|внезапный|прилив|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	Катарсис	Облегчение после выражения сильных эмоций.	облегчение|выражения|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	Сообщества экспатов	Знакомст
 oz:activity:interfaith-dialogue	Межрелигиозный диалог	Беседы представителей разных вероисповеданий.	межрелигиозный|диалог|беседы|представителей|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	Языковые кафе	Неформальные встречи для разговорной практики.	языковые|кафе|неформальные|встречи|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	Истории района	Обмен личными воспоминаниями о месте.	истории|района|личными|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	Оценка пешеходных маршрутов	Учёт препятствий и удобств на прогулке.	оценка|пешеходных|учёт|препятствий|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	Оценка пешеходных маршрутов	Пройти по району и отметить, что помогает пешеходам, а что мешает.	оценка|пешеходных|учёт|препятствий|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	Porchfest	Соседский фестиваль музыки на верандах.	соседский|фестиваль|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	Светские сообщества	Общение вне религиозных организаций.	светские|сообщества|общение|религиозных|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	Обмен навыками	Взаимное обучение разным умениям.	навыками|взаимное|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	Обмен навыками	Учить друг друга тому, что каждый умеет делать хорошо.	навыками|взаимное|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	Городские общие блага	Совместное управление городскими ресурсами жителями.	городские|общие|управление|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	Juneteenth	Праздник освобождения от рабства в США.	праздник|освобождения|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	Культура каджунов	Акадийские традиции Луизианы.	культура|каджунов|акадийские|традиции|Cajun Culture|Acadian Louisiana|Cajun heritage

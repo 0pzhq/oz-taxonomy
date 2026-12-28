@@ -1,20 +1,20 @@
 id	name	definition	search
-oz:activity:double-dating	더블데이트	두 커플이 함께하는 데이트.	커플 동반 데이트|더블 데이트|Double Dating|double date|two man date|duo dating
-oz:concept:chalance	솔직한 호감 표현	처음부터 관심을 드러내는 연애 방식.	처음부터 관심을 드러내는 연애 방식|Chalance|chalant dating|showing interest
-oz:concept:flirty-dms	플러팅 DM	호감을 내비치는 개인 메시지.	플러팅 메시지|디엠|Flirty DMs|DM flirting|sliding into DMs
+oz:activity:double-dating	더블 데이트	두 커플이 함께 즐기는 데이트.	더블데이트|커플 동반 데이트|더블 데이트|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	밀당 없는 연애	처음부터 상대에게 호감을 솔직하게 표현하는 것.	솔직한 호감 표현|처음부터 관심을 드러내는 연애 방식|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	플러팅 DM	관심 있는 사람에게 장난스럽게 호감을 내비치는 메시지.	플러팅 메시지|디엠|Flirty DMs|DM flirting|sliding into DMs
 oz:concept:micro-flirting	은근한 플러팅	작은 행동으로 호감을 표현하기.	작은 행동으로 호감을 표현하기|Micro-Flirting|microflirting|subtle flirting
-oz:concept:micro-mance	소소한 로맨스	작은 배려로 애정을 이어 가기.	작은 애정 표현|Micro-Mance|micromance|small romantic gestures
+oz:concept:micro-mance	소소한 로맨스	일상 속 작은 행동으로 연인 사이의 설렘을 이어 가는 것.	작은 애정 표현|Micro-Mance|micromance|small romantic gestures
 oz:activity:dinner-with-strangers	낯선 이들과의 저녁	처음 만난 사람들이 함께하는 소규모 저녁 모임.	낯선 사람들과 저녁 식사|소셜 다이닝|Dinner With Strangers|stranger dinners|social dining
 oz:activity:friendship-walks	친목 산책	친구를 사귀는 가벼운 단체 산책.	산책 친구|산책 모임|Friendship Walks|social walks|walk clubs|walking clubs
-oz:activity:platonic-cuddling	플라토닉 포옹	성인끼리 합의한 비성적 포옹.	비성적 포옹|친구와 포옹|Platonic Cuddling|cuddle party|cuddle puddle
-oz:activity:speed-friending	스피드 프렌딩	짧은 대화를 돌아가며 나누는 친구 찾기 모임.	친구 만들기 모임|Speed Friending|speed friendship|friendship speed dating
+oz:activity:platonic-cuddling	친구처럼 안아 주기	성인끼리 서로 동의한 뒤 성적인 의도 없이 포옹하며 친밀감을 나누는 것.	플라토닉 포옹|비성적 포옹|친구와 포옹|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	스피드 프렌딩	짧게 대화를 나눈 뒤 상대를 바꿔 가며 새 친구를 사귀는 모임.	친구 만들기 모임|Speed Friending|speed friendship|friendship speed dating
 oz:concept:dating-app-fatigue	데이팅 앱 피로	앱에서 만남을 계속 찾으며 느끼는 피로.	소개팅 앱 피로|데이트 앱 번아웃|Dating App Fatigue|swipe fatigue|dating burnout
 oz:concept:ethical-non-monogamy	합의된 비독점 관계	모두의 동의 아래 여러 파트너와 맺는 관계.	윤리적 비독점 연애|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
 oz:concept:living-apart-together	따로 사는 연인	각자 거처를 유지하는 장기 연인.	따로 사는 커플|비동거 연애|Living Apart Together|LAT couples|separate homes
-oz:activity:pitch-a-friend	친구 소개 발표회	만남의 자리에서 친구의 매력을 소개하는 행사.	친구 소개팅 발표|Pitch a Friend|friend pitch night|date my friend
+oz:activity:pitch-a-friend	친구 소개팅 발표회	만남을 원하는 친구를 대신해 그 친구의 매력을 소개하는 자리.	친구 소개 발표회|친구 소개팅 발표|Pitch a Friend|friend pitch night|date my friend
 oz:concept:relationship-anarchy	관계 무정부주의	연애와 우정의 우선순위를 미리 정하지 않는 관계관.	비위계적 관계|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
-oz:concept:situationships	썸과 연애 사이	서로의 기대가 정해지지 않은 애매한 관계.	썸|애매한 연애 관계|Situationships|undefined relationship|situationship
-oz:activity:couples-massage	커플 마사지	성인 연인이 합의하에 서로 해 주는 마사지.	성인 연인이 합의하에 서로 해 주는 마사지|Couples Massage|partner massage|massage exchange
+oz:concept:situationships	썸과 연애 사이	서로 호감은 있지만 어떤 사이인지, 무엇을 기대하는지 정하지 않은 관계.	썸|애매한 연애 관계|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	커플 마사지	성인 커플이 서로 동의하고 번갈아 가며 마사지를 해 주는 것.	성인 연인이 합의하에 서로 해 주는 마사지|Couples Massage|partner massage|massage exchange
 oz:activity:intimacy-check-ins	친밀감 점검	파트너가 편안함과 친밀감에 관해 대화하는 시간.	친밀감 대화|파트너와 소통|Intimacy Check-Ins|couples check-in|relationship check-in
 oz:activity:kink-munches	킨크 친목 모임	성인 취향 공동체가 공공장소에서 만나는 사교 모임.	먼치|Kink Munches|BDSM munch|kink social
 oz:concept:aftercare	애프터케어	합의한 친밀한 활동 뒤의 신체적·정서적 돌봄.	사후 돌봄|Aftercare|BDSM aftercare|post-scene care
@@ -44,31 +44,31 @@ oz:concept:blindfold-play	안대 플레이	성인끼리 합의해 시야를 가�
 oz:concept:feather-play	깃털 플레이	성인 간 합의로 깃털의 감촉을 느끼는 놀이.	깃털 감각 놀이|Feather Play|feather teasing|feather touch
 oz:activity:sensate-focus	감각 집중법	합의하에 촉감에 집중하는 연습.	감각 집중 훈련|Sensate Focus|mindful touch|sensate exercises
 oz:concept:temperature-play	온도 플레이	성인 간 합의로 온도 차이를 느끼는 감각 놀이.	온도 감각 놀이|Temperature Play|thermal sensation play|hot and cold play
-oz:activity:compliment-exchange	칭찬 나누기	서로의 장점을 말해 주는 활동.	서로의 장점을 말해 주는 활동|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:compliment-exchange	칭찬 나누기	서로의 좋은 점을 돌아가며 진심으로 말해 주는 시간.	Compliment Exchange|compliment circle|appreciation circle
 oz:activity:confession-night	고백의 밤	원하는 만큼 속마음을 털어놓는 모임.	원하는 만큼 속마음을 털어놓는 모임|Confession Night|confession game|anonymous confessions
-oz:activity:hot-takes	소신 발언	논쟁을 불러오는 거침없는 의견.	논쟁을 불러오는 거침없는 의견|Hot Takes|unpopular opinions|controversial takes
-oz:activity:phone-free-hangouts	휴대폰 없는 모임	휴대폰을 내려놓고 어울리는 시간.	휴대폰을 내려놓고 어울리는 시간|Phone-Free Hangouts|offline club|phone free meetup
-oz:activity:powerpoint-night	파워포인트 나이트	친구들이 각자 재미있는 주제로 발표하는 모임.	친구들이 각자 재미있는 주제로 발표하는 모임|PowerPoint Night|slide night|presentation party
+oz:activity:hot-takes	논쟁을 부르는 한마디	의견이 갈릴 만한 주장을 꺼내 놓고 열띠게 이야기하는 것.	소신 발언|논쟁을 불러오는 거침없는 의견|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	휴대폰 없는 모임	휴대폰을 잠시 내려놓고 함께 시간을 보내는 모임.	휴대폰을 내려놓고 어울리는 시간|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	파워포인트 나이트	친구들이 돌아가며 좋아하는 주제를 짧고 재치 있는 슬라이드로 소개하는 밤.	친구들이 각자 재미있는 주제로 발표하는 모임|PowerPoint Night|slide night|presentation party
 oz:activity:story-slams	스토리 슬램	실화 구연 대회.	실화 구연 대회|Story Slams|storytelling slam|live storytelling
-oz:concept:benching	벤칭	연애 상대를 후보로 남겨 두기.	연애 상대를 후보로 남겨 두기|Benching|dating bench|backup dating
-oz:concept:breadcrumbing	브레드크럼빙	가끔 관심을 보이며 기대하게 하기.	가끔 관심을 보이며 기대하게 하기|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:benching	연애 상대를 후보로만 두기	더 나은 사람이 나타날 때를 대비해 사귀지는 않으면서 계속 여지를 주는 행동.	벤칭|Benching|dating bench|backup dating
+oz:concept:breadcrumbing	브레드크럼빙	가끔씩 호감을 내비쳐 상대가 관계의 진전을 계속 기대하게 하는 행동.	가끔 관심을 보이며 기대하게 하기|Breadcrumbing|romantic breadcrumbs|intermittent attention
 oz:concept:breakup-announcements	결별 발표	이별 사실을 공개하기.	이별 사실을 공개하기|Breakup Announcements|breakup announcement|public breakup
 oz:concept:limerence	리머런스	상대의 마음에 대한 강한 집착.	상대의 마음에 대한 강한 집착|Limerence|romantic fixation|limerent attraction
 oz:concept:no-contact-rule	연락 끊기	이별 뒤 연락하지 않는 원칙.	이별 뒤 연락하지 않는 원칙|No Contact Rule|no contact breakup|going no contact
 oz:concept:orbiting	오비팅	연락은 끊고 SNS만 지켜보기.	연락은 끊고 SNS만 지켜보기|Orbiting|social media orbiting|orbiting after breakup
-oz:concept:ambient-intimacy	일상 공유의 친밀감	소소한 근황으로 쌓이는 유대.	소소한 근황으로 쌓이는 유대|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:ambient-intimacy	일상을 나누며 생기는 친밀감	누군가의 소소한 일상을 자주 접하면서 그 사람을 가깝게 느끼는 것.	일상 공유의 친밀감|Ambient Intimacy|ambient awareness|everyday updates
 oz:concept:digital-body-language	디지털 몸짓 언어	답장 속도와 이모티콘이 전하는 뜻.	답장 속도와 이모티콘이 전하는 뜻|Digital Body Language|texting cues|online nonverbal cues
-oz:concept:friendship-breakups	친구와의 이별	친구 관계의 끝.	친구 관계의 끝|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-breakups	친구와의 이별	가깝게 지내던 친구와의 관계가 끝나는 경험.	친구 관계의 끝|Friendship Breakups|friendship endings|friend breakup
 oz:concept:friendship-recession	우정의 쇠퇴	가까운 친구가 줄어드는 현상.	가까운 친구가 줄어드는 현상|Friendship Recession|friendship decline|fewer close friends
 oz:concept:main-character-syndrome	주인공 증후군	자신을 모든 일의 중심으로 보는 경향.	자신을 모든 일의 중심으로 보는 경향|Main Character Syndrome|main character energy|main character behavior
-oz:concept:parallel-play	나란히 각자 놀기	함께 있으면서 각자의 활동 즐기기.	함께 있으면서 각자의 활동 즐기기|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:parallel-play	나란히 각자 놀기	각자 다른 일을 하면서도 함께 있는 시간을 즐기는 것.	함께 있으면서 각자의 활동 즐기기|Parallel Play|parallel hanging out|adult parallel play
 oz:concept:social-battery	사회적 배터리	사람을 만나는 데 쓰는 에너지.	사람을 만나는 데 쓰는 에너지|Social Battery|social energy|social recharge
-oz:concept:social-fitness	관계 체력	인간관계를 맺고 유지하는 힘.	인간관계를 맺고 유지하는 힘|Social Fitness|social health|friendship habits
+oz:concept:social-fitness	인간관계를 가꾸는 습관	새로운 사람을 사귀고 꾸준히 연락을 이어 가는 데 도움이 되는 일상의 습관.	관계 체력|인간관계를 맺고 유지하는 힘|Social Fitness|social health|friendship habits
 oz:concept:weak-ties	약한 유대	지인과의 느슨한 관계.	지인과의 느슨한 관계|Weak Ties|loose social ties|casual acquaintances
 oz:concept:attachment-styles	애착 유형	가까운 관계에서 나타나는 애착 방식.	가까운 관계에서 나타나는 애착 방식|Attachment Styles|attachment patterns|adult attachment
-oz:concept:bids-for-connection	관계 맺기 신호	관심과 반응을 바라는 몸짓.	관심과 반응을 바라는 몸짓|Bids for Connection|emotional bids|turning toward
+oz:concept:bids-for-connection	관심을 바라는 작은 신호	“이것 좀 봐”처럼 상대가 잠시 나와 같은 곳을 바라봐 주길 바라는 말이나 행동.	관계 맺기 신호|Bids for Connection|emotional bids|turning toward
 oz:concept:co-regulation	공동 조절	서로 감정 조절을 돕는 과정.	서로 감정 조절을 돕는 과정|Co-Regulation|emotional co-regulation|coregulation
-oz:concept:compersion	컴퍼션	연인이 다른 사람과 누리는 행복을 기뻐하는 마음.	연인이 다른 사람과 누리는 행복을 기뻐하는 마음|Compersion|partner joy|polyamorous compersion
+oz:concept:compersion	컴퍼션	연인이 다른 사람과 행복하게 지내는 모습을 보며 자신도 기쁨을 느끼는 것.	연인이 다른 사람과 누리는 행복을 기뻐하는 마음|Compersion|partner joy|polyamorous compersion
 oz:concept:emotional-availability	정서적 가용성	마음을 열고 감정에 반응하는 여유.	마음을 열고 감정에 반응하는 여유|Emotional Availability|emotionally available|emotional openness
 oz:concept:emotional-contagion	감정 전염	타인의 감정이 옮는 현상.	타인의 감정이 옮는 현상|Emotional Contagion|mood contagion|catching emotions
 oz:concept:emotional-labor	감정 노동	역할에 맞게 감정을 조절하는 일.	역할에 맞게 감정을 조절하는 일|Emotional Labor|emotion work|managing emotions
@@ -76,13 +76,13 @@ oz:concept:empathy-fatigue	공감 피로	타인에게 계속 공감하며 느끼
 oz:concept:love-languages	사랑의 언어	애정을 주고받는 방식.	애정을 주고받는 방식|Love Languages|acts of service|words of affirmation
 oz:concept:toxic-positivity	독성 긍정	힘든 감정을 무시한 채 강요하는 낙관.	힘든 감정을 무시한 채 강요하는 낙관|Toxic Positivity|forced optimism|dismissive positivity
 oz:concept:dogpiling	온라인 집단 공격	한 사람에게 비난이 몰리는 현상.	한 사람에게 비난이 몰리는 현상|Dogpiling|online dogpiling|social media pile-on
-oz:concept:doomscrolling	둠스크롤링	나쁜 뉴스를 끝없이 넘겨 보는 습관.	부정적 뉴스|Doomscrolling|doom scrolling|doom surfing
+oz:concept:doomscrolling	둠스크롤링	기분이 가라앉는데도 계속 화면을 내리며 나쁜 소식을 찾아보는 습관.	부정적 뉴스|Doomscrolling|doom scrolling|doom surfing
 oz:concept:infinite-scroll	무한 스크롤	내릴 때마다 다음 내용이 뜨는 방식.	내릴 때마다 다음 내용이 뜨는 방식|Infinite Scroll|endless scrolling|infinite feed
-oz:concept:jomo	놓치는 즐거움	유행을 좇지 않는 홀가분함.	유행을 좇지 않는 홀가분함|JoMO|joy of missing out|missing out joy
+oz:concept:jomo	약속을 잡지 않는 즐거움	모임에 가지 않기로 하고 나만의 시간을 즐길 때 느끼는 기쁨.	놓치는 즐거움|JoMO|joy of missing out|missing out joy
 oz:activity:notification-breaks	알림 휴식	한동안 알림을 꺼 두기.	한동안 알림을 꺼 두기|Notification Breaks|notification detox|muting alerts|notification fasting
-oz:concept:phubbing	퍼빙	스마트폰에 빠져 곁의 사람을 무시하기.	스마트폰에 빠져 곁의 사람을 무시하기|Phubbing|phone snubbing|partner phubbing
-oz:concept:rage-bait	분노 유도 게시물	반응을 얻으려 화를 돋우는 콘텐츠.	분노 유발 게시물|Rage Bait|outrage bait|ragebait
-oz:concept:trauma-dumping	트라우마 쏟아내기	상대의 준비를 묻지 않고 고통을 털어놓기.	상대의 준비를 묻지 않고 고통을 털어놓기|Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:phubbing	퍼빙	앞에 있는 사람을 무시한 채 휴대폰에만 신경 쓰는 행동.	스마트폰에 빠져 곁의 사람을 무시하기|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	분노 유도 게시물	댓글이나 공유를 유도하려고 일부러 사람들의 화를 돋우는 콘텐츠.	분노 유발 게시물|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	트라우마 쏟아내기	상대가 들을 여유가 있는지 묻지 않고 아픈 경험을 일방적으로 털어놓는 것.	Trauma Dumping|emotional dumping|unsolicited oversharing
 oz:concept:darvo	다르보	부인과 공격으로 가해자와 피해자를 뒤바꾸는 수법.	부인과 공격으로 가해자와 피해자를 뒤바꾸는 수법|DARVO|deny attack reverse victim and offender|blame reversal
 oz:concept:emotional-blackmail	정서적 협박	두려움이나 의무감으로 상대를 조종하기.	두려움이나 의무감으로 상대를 조종하기|Emotional Blackmail|emotional pressure|fear obligation guilt
 oz:concept:guilt-tripping	죄책감 유발	죄책감을 이용한 압박.	죄책감을 이용한 압박|Guilt Tripping|guilt trips|inducing guilt
@@ -91,7 +91,7 @@ oz:concept:love-bombing	러브 바밍	지나친 애정 표현으로 가하는 �
 oz:concept:negging	네깅	칭찬을 가장해 자신감을 깎는 말.	칭찬을 가장해 자신감을 깎는 말|Negging|backhanded compliments|insult flirting
 oz:concept:peer-pressure	또래 압력	집단에 맞추라는 주변의 압박.	집단에 맞추라는 주변의 압박|Peer Pressure|group pressure|peer influence
 oz:concept:reciprocity	상호성	받은 호의를 되돌려 주는 성향.	받은 호의를 되돌려 주는 성향|Reciprocity|norm of reciprocity|returning favors
-oz:concept:silent-treatment	침묵으로 벌주기	대화를 거부해 상대를 압박하는 행동.	대화를 거부해 상대를 압박하는 행동|Silent Treatment|punitive silence|withholding communication
+oz:concept:silent-treatment	침묵으로 벌주기	상대에게 벌을 주려고 일부러 말을 걸지 않고 대답도 하지 않는 행동.	Silent Treatment|punitive silence|withholding communication
 oz:concept:triangulation	관계 삼각화	둘의 갈등에 제삼자를 끌어들이기.	둘의 갈등에 제삼자를 끌어들이기|Triangulation|relationship triangulation|third party manipulation
 oz:concept:batna	협상 최선의 대안	합의 실패 시 택할 최선의 선택지.	합의 실패 시 택할 최선의 선택지|BATNA|best alternative to a negotiated agreement|negotiation alternatives
 oz:concept:coopetition	협력적 경쟁	경쟁자와 협력하는 전략.	경쟁자와 협력하는 전략|Coopetition|co-opetition|competitive collaboration
@@ -100,7 +100,7 @@ oz:concept:negotiation-anchoring	협상 앵커링	첫 제안이 후속 협상에
 oz:activity:negotiation-role-play	협상 역할극	역할을 나눠 하는 협상 연습.	역할을 나눠 하는 협상 연습|Negotiation Role-Play|mock negotiation|negotiation simulation
 oz:concept:principled-negotiation	원칙 중심 협상	이해관계와 객관적 기준에 따른 협상.	이해관계와 객관적 기준에 따른 협상|Principled Negotiation|interest based negotiation|mutual gains bargaining
 oz:concept:zopa	합의 가능 영역	양측이 받아들일 수 있는 조건 범위.	양측이 받아들일 수 있는 조건 범위|ZOPA|zone of possible agreement|bargaining range
-oz:concept:ai-infidelity	AI와의 외도	인공지능과의 친밀한 교류가 넘는 연애의 경계.	인공지능 연인과 외도|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:ai-infidelity	AI와의 외도	AI와 나누는 은밀한 대화도 바람인지에 대한 연인 사이의 의견 차이.	인공지능 연인과 외도|AI Infidelity|AI cheating|chatbot cheating
 oz:concept:emotional-affairs	정서적 외도	연인 외의 사람과 맺는 은밀한 정서적 유대.	연인 외의 사람과 맺는 은밀한 정서적 유대|Emotional Affairs|emotional cheating|emotional infidelity
 oz:concept:financial-infidelity	재정적 배신	파트너에게 지출이나 빚을 숨기는 행동.	파트너에게 지출이나 빚을 숨기는 행동|Financial Infidelity|financial cheating|hidden spending
 oz:concept:micro-cheating	마이크로 치팅	연인 사이의 약속을 넘는 작은 행동.	연인 사이의 약속을 넘는 작은 행동|Micro-Cheating|microcheating|small betrayals
@@ -121,10 +121,10 @@ oz:concept:ai-readiness-assessments	AI 도입 준비도 평가	조직의 인공�
 oz:concept:sustainability-reporting	지속가능성 보고	기업의 환경·사회 영향 공개.	기업의 환경·사회 영향 공개|Sustainability Reporting|ESG reporting|sustainability disclosures
 oz:concept:creator-partnerships	크리에이터 협업	기업과 독립 창작자의 협력.	기업과 독립 창작자의 협력|Creator Partnerships|influencer partnerships|creator marketing
 oz:concept:social-listening	소셜 리스닝	공개 대화를 통한 브랜드 반응 분석.	공개 대화를 통한 브랜드 반응 분석|Social Listening|brand monitoring|social media monitoring
-oz:activity:consent-workshops	동의 소통 워크숍	성인이 경계와 동의를 표현하는 연습.	성인이 경계와 동의를 표현하는 연습|Consent Workshops|consent classes|consent education
+oz:activity:consent-workshops	동의 소통 워크숍	성인이 진행자와 함께 동의를 표현하고 자신의 선을 분명히 전하는 연습을 하는 자리.	Consent Workshops|consent classes|consent education
 oz:activity:intimacy-coordination	친밀 장면 코디네이션	성인물 촬영 시 경계와 동작 조율.	성인물 촬영 시 경계와 동작 조율|Intimacy Coordination|intimacy coordinator|intimacy direction
 oz:concept:aging-in-place	살던 곳에서 나이 들기	고령자의 재가 생활 지원.	고령자의 재가 생활 지원|Aging in Place|ageing in place|independent living at home
-oz:activity:meal-trains	릴레이 식사 나눔	어려운 사람에게 돌아가며 식사 전달.	어려운 사람에게 돌아가며 식사 전달|Meal Trains|meal train|meal calendar
+oz:activity:meal-trains	식사 나눔 릴레이	힘든 시기를 보내는 사람에게 돌아가며 식사를 가져다주는 활동.	릴레이 식사 나눔|어려운 사람에게 돌아가며 식사 전달|Meal Trains|meal train|meal calendar
 oz:activity:memory-cafes	기억 카페	기억력 저하를 겪는 사람과 돌봄자의 모임.	기억력 저하를 겪는 사람과 돌봄자의 모임|Memory Cafés|memory cafe|dementia café
 oz:concept:respite-care	휴식 지원 돌봄	보호자를 위한 임시 대체 돌봄.	보호자를 위한 임시 대체 돌봄|Respite Care|carer relief|short term care
 oz:activity:cat-cafe-visits	고양이 카페 방문	카페에서 고양이와 시간 보내기.	카페에서 고양이와 시간 보내기|Cat Café Visits|cat cafe|cat lounge
@@ -176,11 +176,11 @@ oz:activity:reverse-mentoring	역멘토링	후배가 선배에게 전문 지식 
 oz:activity:workations	워케이션	여행지에 머물며 원격 근무.	휴가지 근무|Workations|workcation|working holiday
 oz:concept:ghost-jobs	유령 채용	채용 계획 없는 구인 공고.	채용 계획 없는 구인 공고|Ghost Jobs|ghost listings|fake job postings
 oz:activity:informational-interviews	직무 인터뷰	현직자에게 직업 정보 듣기.	현직자에게 직업 정보 듣기|Informational Interviews|career conversation|informational interview
-oz:concept:returnships	리턴십	경력 공백 뒤의 재취업 과정.	경력 공백 뒤의 재취업 과정|Returnships|career reentry programs|return to work internship
+oz:concept:returnships	경력 복귀 프로그램	한동안 일을 쉬었던 사람이 다시 일할 수 있도록 돕는 프로그램.	리턴십|Returnships|career reentry programs|return to work internship
 oz:concept:asynchronous-work	비동기 업무	접속 시간이 달라도 가능한 협업.	접속 시간이 달라도 가능한 협업|Asynchronous Work|async work|asynchronous collaboration
 oz:concept:meeting-fatigue	회의 피로	잦거나 긴 회의로 인한 소진.	잦거나 긴 회의로 인한 소진|Meeting Fatigue|meeting overload|Zoom fatigue
 oz:activity:meeting-free-days	회의 없는 날	집중 업무를 위해 회의를 비운 날.	집중 업무를 위해 회의를 비운 날|Meeting-Free Days|no meeting days|meeting free workdays
-oz:concept:quiet-firing	조용한 해고	지원과 기회를 줄여 퇴사 유도.	지원과 기회를 줄여 퇴사 유도|Quiet Firing|silent firing|managed attrition
+oz:concept:quiet-firing	조용한 해고	지원과 성장 기회를 줄여 직원이 스스로 그만두게 만드는 것.	Quiet Firing|silent firing|managed attrition
 oz:concept:ai-engineers	AI 엔지니어	인공지능 시스템 개발·유지 전문가.	인공지능 개발자|AI Engineers|AI engineering careers|artificial intelligence engineers
 oz:concept:data-protection-officers	개인정보 보호책임자	조직의 개인정보 관리를 감독하는 직책.	조직의 개인정보 관리를 감독하는 직책|Data Protection Officers|privacy officer|DPO role
 oz:concept:trust-and-safety-careers	신뢰와 안전 직무	온라인 플랫폼의 안전 관리 업무.	온라인 플랫폼의 안전 관리 업무|Trust and Safety Careers|trust and safety jobs|content moderation careers
@@ -227,7 +227,7 @@ oz:concept:electric-trucks	전기 트럭	전기 모터로 구동하는 화물차
 oz:concept:robotaxis	로보택시	자율주행차를 활용한 여객 서비스.	자율주행차를 활용한 여객 서비스|Robotaxis|autonomous taxis|driverless ride hailing
 oz:concept:urban-air-mobility	도심 항공 교통	도시 안팎을 잇는 단거리 항공 운송.	도시 안팎을 잇는 단거리 항공 운송|Urban Air Mobility|air taxis|eVTOL
 oz:activity:cash-stuffing	현금 봉투 예산법	지출 항목별로 현금을 봉투에 나누기.	지출 항목별로 현금을 봉투에 나누기|Cash Stuffing|envelope budgeting|cash envelopes
-oz:concept:loud-budgeting	지출 한도 공개	쓸 수 있는 금액을 솔직하게 알리기.	쓸 수 있는 금액을 솔직하게 알리기|Loud Budgeting|financial boundaries|open budgeting
+oz:concept:loud-budgeting	예산을 솔직하게 말하기	어디까지 부담 없이 돈을 쓸 수 있는지 주변 사람에게 털어놓는 것.	지출 한도 공개|쓸 수 있는 금액을 솔직하게 알리기|Loud Budgeting|financial boundaries|open budgeting
 oz:activity:no-buy-challenges	무지출 챌린지	정해진 기간 특정 물건 사지 않기.	정해진 기간 특정 물건 사지 않기|No-Buy Challenges|no spend challenge|no buy month
 oz:activity:subscription-audits	구독 점검	정기 결제 내역과 유지 여부 검토.	정기 결제 내역과 유지 여부 검토|Subscription Audits|subscription review|recurring payment audit
 oz:concept:digital-banking	디지털 뱅킹	앱과 인터넷을 이용한 은행 거래.	앱과 인터넷을 이용한 은행 거래|Digital Banking|banking apps|mobile banking
@@ -243,7 +243,7 @@ oz:activity:live-shopping	라이브 커머스	실시간 방송을 보며 상품 
 oz:concept:peer-to-peer-rentals	개인 간 대여	개인끼리 물건을 유료로 빌려 쓰기.	개인끼리 물건을 유료로 빌려 쓰기|Peer-to-Peer Rentals|P2P rentals|rental marketplace
 oz:concept:recommerce	리커머스	중고 상품의 재판매 사업.	중고 상품의 재판매 사업|Recommerce|resale economy|secondhand commerce
 oz:concept:refurbished-tech	리퍼 전자기기	점검과 수리 후 재판매하는 기기.	점검과 수리 후 재판매하는 기기|Refurbished Tech|refurbished electronics|renewed devices
-oz:activity:thrift-flipping	빈티지 리폼	중고품을 새로운 스타일로 바꾸기.	중고품을 새로운 스타일로 바꾸기|Thrift Flipping|thrift flip|secondhand makeovers
+oz:activity:thrift-flipping	중고품 리폼	중고로 산 옷이나 물건을 손봐서 새로운 분위기를 내는 것.	빈티지 리폼|Thrift Flipping|thrift flip|secondhand makeovers
 oz:concept:k-beauty	K-뷰티	한국의 화장품과 피부 관리 문화.	한국 화장품|케이뷰티|K-Beauty|Korean skincare|Korean beauty|glass skin
 oz:concept:experience-gifts	체험 선물	활동이나 행사 참여를 선물하기.	활동이나 행사 참여를 선물하기|Experience Gifts|gift experiences|experiential gifts
 oz:concept:subscription-boxes	구독 박스	엄선한 상품을 정기 배송하는 서비스.	엄선한 상품을 정기 배송하는 서비스|Subscription Boxes|monthly boxes|subscription gifts
@@ -252,12 +252,12 @@ oz:concept:electric-vehicles	전기자동차	저장한 전기로 모터를 돌�
 oz:concept:plug-in-hybrids	플러그인 하이브리드	외부 충전과 내연기관을 함께 쓰는 차.	외부 충전과 내연기관을 함께 쓰는 차|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
 oz:concept:micro-weddings	스몰 웨딩	하객 수를 줄인 작은 결혼식.	하객 수를 줄인 작은 결혼식|Micro Weddings|microwedding|intimate weddings
 oz:activity:fan-merch-swaps	팬 굿즈 교환	팬끼리 공식·자체 제작 상품 교환.	팬끼리 공식·자체 제작 상품 교환|Fan Merch Swaps|merch trading|fan merchandise exchange
-oz:activity:thrift-hauls	빈티지 하울	최근 구입한 중고품 소개.	최근 구입한 중고품 소개|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:activity:thrift-hauls	빈티지 하울	최근 구제 숍이나 중고 장터에서 건진 물건을 소개하는 것.	최근 구입한 중고품 소개|Thrift Hauls|thrift haul videos|secondhand hauls
 oz:concept:punch-needle-kits	펀치니들 키트	실 고리로 무늬를 만드는 공예 세트.	실 고리로 무늬를 만드는 공예 세트|Punch Needle Kits|punch needle embroidery|punch needle starter kit
 oz:concept:risograph-prints	리소그래프 인쇄물	선명한 잉크를 겹쳐 찍은 작품.	선명한 잉크를 겹쳐 찍은 작품|Risograph Prints|riso prints|risograph art
 oz:concept:tour-merch	투어 굿즈	공연 투어 기념품과 의류.	공연 투어 기념품과 의류|Tour Merch|concert merchandise|tour merchandise
 oz:concept:vinyl-variants	바이닐 버전	색상과 디자인이 다른 음반 판본.	색상과 디자인이 다른 음반 판본|Vinyl Variants|colored vinyl|variant records|colour vinyl
-oz:activity:blind-date-with-a-book	블라인드 북	힌트만 보고 포장된 책 고르기.	힌트만 보고 포장된 책 고르기|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:activity:blind-date-with-a-book	블라인드 북	제목을 모르는 채 내용에 대한 힌트만 보고 포장된 책을 고르는 것.	힌트만 보고 포장된 책 고르기|Blind Date With a Book|wrapped book surprise|mystery book exchange
 oz:concept:sprayed-edges	책배 인쇄	책 옆면에 색이나 그림을 입힌 판본.	책 옆면에 색이나 그림을 입힌 판본|Sprayed Edges|sprayed edge books|stenciled edges
 oz:concept:capsule-wardrobes	캡슐 옷장	서로 잘 어울리는 소수의 옷 구성.	미니멀 옷장|Capsule Wardrobes|capsule closet|minimalist wardrobe
 oz:activity:grwm	겟레디윗미	외출 준비 과정을 공유하는 영상.	준비 영상|GRWM|get ready with me|GRWM videos|TikTok outfit videos
@@ -350,7 +350,7 @@ oz:concept:orange-wine	오렌지 와인	껍질째 발효한 청포도 와인.	�
 oz:concept:specialty-coffee	스페셜티 커피	산지·가공·로스팅·추출을 중시하는 커피 문화.	산지·가공·로스팅·추출을 중시하는 커피 문화|Specialty Coffee|speciality coffee|third wave coffee
 oz:concept:explicit-lyrics	노골적 가사 표시	원본과 편집 음원을 구분하는 표기.	원본과 편집 음원을 구분하는 표기|Explicit Lyrics|parental advisory|explicit content labels
 oz:activity:live-looping	라이브 루핑	현장에서 소리를 겹쳐 녹음하는 연주.	현장에서 소리를 겹쳐 녹음하는 연주|Live Looping|loop pedal|loop station|live loops
-oz:activity:open-decks	오픈 덱	참가자가 돌아가며 디제잉하는 모임.	참가자가 돌아가며 디제잉하는 모임|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:open-decks	오픈 덱	여러 DJ가 돌아가며 짧은 디제잉을 선보이는 자리.	참가자가 돌아가며 디제잉하는 모임|Open Decks|DJ meetup|open DJ night|open turntables
 oz:activity:pop-up-choirs	일일 합창단	하루 만에 배우고 부르는 합창.	하루 만에 배우고 부르는 합창|Pop-Up Choirs|drop-in choir|pub choir|one day choir
 oz:activity:vinyl-listening-parties	바이닐 감상회	함께 LP 듣기.	함께 LP 듣기|Vinyl Listening Parties|record night|vinyl night|album listening party
 oz:concept:arvo-part	아르보 패르트	에스토니아 현대 작곡가.	에스토니아 현대 작곡가|Arvo Pärt|Arvo Part|tintinnabuli
@@ -369,7 +369,7 @@ oz:concept:billie-eilish	빌리 아일리시	섬세한 음색의 미국 싱어�
 oz:concept:blackpink	블랙핑크	한국의 K팝 그룹.	한국의 K팝 그룹|BLACKPINK|Blink fandom|Black Pink K-pop
 oz:concept:bruno-mars	브루노 마스	펑크와 팝을 결합한 미국 가수.	펑크와 팝을 결합한 미국 가수|Bruno Mars|Peter Hernandez|Hooligans fandom
 oz:concept:bts	방탄소년단	한국의 팝·힙합 그룹.	한국의 팝·힙합 그룹|BTS|Bangtan Sonyeondan|BTS Army
-oz:concept:burna-boy	버나 보이	나이지리아 아프로비츠 가수.	나이지리아 아프로비츠 가수|Burna Boy|Damini Ogulu|African Giant
+oz:concept:burna-boy	버나 보이	아프로비츠에 댄스홀과 아프로팝을 접목한 나이지리아 가수.	Burna Boy|Damini Ogulu|African Giant
 oz:concept:chappell-roan	채플 론	화려한 무대의 미국 팝 가수.	화려한 무대의 미국 팝 가수|Chappell Roan|Kayleigh Amstutz|Midwest Princess
 oz:concept:charli-xcx	찰리 XCX	영국 실험 팝 가수.	영국 실험 팝 가수|Charli XCX|Charli Aitchison|Brat pop
 oz:concept:coldplay	콜드플레이	영국 록 밴드.	영국 록 밴드|Coldplay|Chris Martin band|Coldplay music
@@ -385,7 +385,7 @@ oz:concept:laufey	레이베이	아이슬란드 재즈 팝 가수.	아이슬란�
 oz:concept:linkin-park	린킨 파크	미국 얼터너티브 록 밴드.	미국 얼터너티브 록 밴드|Linkin Park|LP band|Linkin Park music
 oz:concept:olivia-rodrigo	올리비아 로드리고	미국 팝 록 가수.	미국 팝 록 가수|Olivia Rodrigo|Livies|Olivia Rodrigo music
 oz:concept:peso-pluma	페소 플루마	멕시코 코리도 가수.	멕시코 코리도 가수|Peso Pluma|Hassan Kabande|La Doble P
-oz:concept:rema	레마	나이지리아 아프로비츠 가수.	나이지리아 아프로비츠 가수|Rema|Divine Ikubor|Rema music
+oz:concept:rema	레마	아프로비츠에 팝과 전자음악을 섞는 나이지리아 뮤지션.	Rema|Divine Ikubor|Rema music
 oz:concept:rosalia	로살리아	플라멩코를 결합한 스페인 가수.	플라멩코를 결합한 스페인 가수|Rosalía|Rosalia Vila|Rosalia music
 oz:concept:sabrina-carpenter	사브리나 카펜터	재치 있는 가사의 미국 팝 가수.	재치 있는 가사의 미국 팝 가수|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
 oz:concept:sleep-token	슬립 토큰	가면을 쓰는 영국 밴드.	가면을 쓰는 영국 밴드|Sleep Token|Vessel band|Sleep Token music
@@ -484,7 +484,7 @@ oz:concept:dreamcore	드림코어	꿈속 향수를 불러오는 미학.	꿈속 �
 oz:concept:found-footage	파운드 푸티지	발견된 영상처럼 꾸민 이야기.	발견된 영상처럼 꾸민 이야기|Found Footage|recovered footage|mock documentary footage
 oz:concept:liminal-spaces	리미널 스페이스	텅 빈 경계 공간의 낯섦.	텅 빈 경계 공간의 낯섦|Liminal Spaces|empty transitional spaces|liminal aesthetic
 oz:concept:slow-burn	슬로 번	긴장이나 감정이 서서히 쌓이는 전개.	긴장이나 감정이 서서히 쌓이는 전개|Slow Burn|slow build|gradual tension
-oz:concept:unreliable-narrators	믿을 수 없는 화자	이야기의 진실성을 의심하게 하는 서술자.	이야기의 진실성을 의심하게 하는 서술자|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:unreliable-narrators	믿을 수 없는 화자	이야기를 듣다 보면 실제로 무슨 일이 있었는지 의심하게 되는 화자.	Unreliable Narrators|unreliable narration|deceptive storyteller
 oz:concept:silvia-moreno-garcia	실비아 모레노가르시아	고딕 호러 작가.	고딕 호러 작가|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
 oz:concept:stephen-graham-jones	스티븐 그레이엄 존스	블랙피트족 공포소설 작가.	블랙피트족 공포소설 작가|Stephen Graham Jones|SGJ author|The Only Good Indians author
 oz:concept:chimamanda-ngozi-adichie	치마만다 응고지 아디치에	나이지리아 소설가.	나이지리아 소설가|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
@@ -517,7 +517,7 @@ oz:concept:pocket-universes	포켓 우주	큰 현실 안에 숨은 독립 세계
 oz:concept:the-backrooms	백룸	기묘한 방이 이어지는 가상 미로.	기묘한 방이 이어지는 가상 미로|The Backrooms|backrooms lore|endless corridors
 oz:concept:imax	아이맥스	대형 화면 영화 촬영·상영 방식.	대형 화면 영화 촬영·상영 방식|IMAX|large format cinema|IMAX screenings
 oz:concept:independent-cinema	독립 영화	대형 스튜디오 밖에서 제작한 영화.	대형 스튜디오 밖에서 제작한 영화|Independent Cinema|indie films|indie cinema
-oz:activity:dad-joke-battles	아재 개그 대결	웃음을 참으며 썰렁한 농담 겨루기.	웃음을 참으며 썰렁한 농담 겨루기|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:dad-joke-battles	아재 개그 대결	번갈아 가며 썰렁한 아재 개그를 하고 누가 먼저 웃는지 겨루는 놀이.	Dad Joke Battles|dad jokes|try not to laugh jokes
 oz:activity:meme-battles	밈 대결	주제에 맞는 밈으로 겨루기.	주제에 맞는 밈으로 겨루기|Meme Battles|meme contest|meme showdown
 oz:concept:climate-fiction	기후 소설	기후변화가 삶에 미치는 영향을 그린 작품.	기후변화가 삶에 미치는 영향을 그린 작품|Climate Fiction|cli-fi|climate novels
 oz:concept:cozy-fantasy	힐링 판타지	우정과 일상을 그린 편안한 이야기.	우정과 일상을 그린 편안한 이야기|Cozy Fantasy|cosy fantasy|low stakes fantasy
@@ -553,7 +553,7 @@ oz:concept:amanda-gorman	어맨다 고먼	공식 행사 낭독으로 알려진 �
 oz:concept:mary-oliver	메리 올리버	자연을 노래한 미국 시인.	자연을 노래한 미국 시인|Mary Oliver|Wild Geese poet|Mary Oliver poetry
 oz:concept:rupi-kaur	루피 카우르	캐나다 삽화 단시 작가.	캐나다 삽화 단시 작가|Rupi Kaur|Milk and Honey poet|Kaur poetry
 oz:concept:warsan-shire	워산 샤이어	소말리아계 영국 시인.	소말리아계 영국 시인|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
-oz:concept:horace	호라티우스	고대 로마 서정시인.	고대 로마 서정시인|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:horace	호라티우스	우정과 시간의 흐름을 송가와 풍자시로 풀어낸 고대 로마 시인.	고대 로마 서정시인|Horace|Quintus Horatius Flaccus|Horace Odes
 oz:concept:lucretius	루크레티우스	로마 철학 시인.	로마 철학 시인|Lucretius|Titus Lucretius Carus|On the Nature of Things
 oz:concept:limited-series	한정 시리즈	정해진 회차로 완결되는 드라마.	정해진 회차로 완결되는 드라마|Limited Series|TV miniseries|event series
 oz:concept:reality-dating-shows	연애 리얼리티	출연자의 만남을 담은 예능.	출연자의 만남을 담은 예능|Reality Dating Shows|dating reality TV|dating competition series
@@ -726,33 +726,33 @@ oz:concept:womens-premier-league-cricket	여자 크리켓 프리미어리그	인
 oz:concept:college-football-playoff	대학 미식축구 플레이오프	미국 대학 챔피언 결정전.	미국 대학 챔피언 결정전|College Football Playoff|CFP football|FBS playoffs
 oz:activity:flag-football	플래그 풋볼	태클 대신 깃발을 뽑는 경기.	태클 대신 깃발을 뽑는 경기|Flag Football|non tackle football|five on five flag
 oz:concept:nfl-draft	NFL 드래프트	미국 프로 미식축구 신인 선발.	미국 프로 미식축구 신인 선발|NFL Draft|pro football draft|NFL prospects
-oz:concept:alabama-crimson-tide-football	앨라배마 크림슨 타이드	미국 대학 미식축구팀.	미국 대학 미식축구팀|Alabama Crimson Tide Football|Alabama football|Bama football
-oz:concept:georgia-bulldogs-football	조지아 불독스	미국 대학 미식축구팀.	미국 대학 미식축구팀|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:alabama-crimson-tide-football	앨라배마 크림슨 타이드	앨라배마대학교 미식축구팀.	Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	조지아 불독스	조지아대학교 미식축구팀.	Georgia Bulldogs Football|UGA football|Dawgs football
 oz:concept:houston-texans	휴스턴 텍선스	휴스턴의 NFL 미식축구팀.	휴스턴의 NFL 미식축구팀|Houston Texans|Texans football|Houston NFL
-oz:concept:michigan-wolverines-football	미시간 울버린스	미국 대학 미식축구팀.	미국 대학 미식축구팀|Michigan Wolverines Football|Michigan football|U of M football
-oz:concept:notre-dame-fighting-irish-football	노터데임 파이팅 아이리시	미국 대학 미식축구팀.	미국 대학 미식축구팀|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
-oz:concept:ohio-state-buckeyes-football	오하이오 주립대 벅아이스	미국 대학 미식축구팀.	미국 대학 미식축구팀|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
-oz:concept:oregon-ducks-football	오리건 덕스	미국 대학 미식축구팀.	미국 대학 미식축구팀|Oregon Ducks Football|Oregon football|Ducks football
-oz:concept:texas-longhorns-football	텍사스 롱혼스	미국 대학 미식축구팀.	미국 대학 미식축구팀|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:michigan-wolverines-football	미시간 울버린스	미시간대학교 미식축구팀.	Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	노터데임 파이팅 아이리시	노터데임대학교 미식축구팀.	Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	오하이오 주립대 벅아이스	오하이오 주립대학교 미식축구팀.	Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	오리건 덕스	오리건대학교 미식축구팀.	Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	텍사스 롱혼스	텍사스대학교 오스틴 캠퍼스 미식축구팀.	Texas Longhorns Football|Texas football|UT Austin football
 oz:concept:banana-ball	바나나볼	공연 요소를 더한 변형 야구.	공연 요소를 더한 변형 야구|Banana Ball|Savannah Bananas baseball|show baseball
 oz:concept:womens-pro-baseball-league	미국 여자 프로야구 리그	미국 여성 야구 선수들의 프로 대회.	미국 여성 야구 선수들의 프로 대회|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
 oz:concept:world-baseball-classic	월드 베이스볼 클래식	국가대표 야구 국제 대회.	국가대표 야구 국제 대회|World Baseball Classic|WBC baseball|international baseball classic
-oz:concept:colorado-rockies	콜로라도 로키스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Colorado Rockies|Rockies baseball|Denver MLB
-oz:concept:kansas-city-royals	캔자스시티 로열스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Kansas City Royals|Royals baseball|Kansas City MLB
-oz:concept:milwaukee-brewers	밀워키 브루어스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
-oz:concept:minnesota-twins	미네소타 트윈스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Minnesota Twins|Twins baseball|Minnesota MLB
-oz:concept:tampa-bay-rays	탬파베이 레이스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
-oz:concept:washington-nationals	워싱턴 내셔널스	미국 메이저리그 야구팀.	미국 메이저리그 야구팀|Washington Nationals|Nats baseball|Washington DC MLB
+oz:concept:colorado-rockies	콜로라도 로키스	덴버 연고의 메이저 리그 야구 구단.	Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	캔자스시티 로열스	캔자스시티 연고의 메이저 리그 야구 구단.	Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	밀워키 브루어스	밀워키 연고의 메이저 리그 야구 구단.	Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	미네소타 트윈스	미니애폴리스와 세인트폴 연고의 메이저 리그 야구 구단.	Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	탬파베이 레이스	탬파베이 지역 연고의 메이저 리그 야구 구단.	Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	워싱턴 내셔널스	워싱턴 D.C. 연고의 메이저 리그 야구 구단.	Washington Nationals|Nats baseball|Washington DC MLB
 oz:activity:3x3-basketball	3대3 농구	골대 하나를 쓰는 농구.	골대 하나를 쓰는 농구|3x3 Basketball|three on three basketball|half court basketball
 oz:concept:euroleague	유로리그	유럽 남자 농구 클럽 대회.	유럽 남자 농구 클럽 대회|EuroLeague|Euroleague basketball|European club basketball
 oz:concept:unrivaled-basketball	언라이벌드	여자 3대3 프로 농구 리그.	여자 3대3 프로 농구 리그|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
 oz:concept:wnba	미국 여자프로농구	북미 여자 농구 리그.	북미 여자 농구 리그|WNBA|Women’s National Basketball Association|WNBA basketball
-oz:concept:denver-nuggets	덴버 너기츠	미국 NBA 프로 농구팀.	미국 NBA 프로 농구팀|Denver Nuggets|Nuggets basketball|Denver NBA
-oz:concept:golden-state-valkyries	골든스테이트 발키리스	WNBA 여자 프로 농구팀.	WNBA 여자 프로 농구팀|Golden State Valkyries|Valkyries basketball|Golden State WNBA
-oz:concept:indiana-fever	인디애나 피버	WNBA 여자 프로 농구팀.	WNBA 여자 프로 농구팀|Indiana Fever|Fever basketball|Indiana WNBA
-oz:concept:las-vegas-aces	라스베이거스 에이시스	WNBA 여자 프로 농구팀.	WNBA 여자 프로 농구팀|Las Vegas Aces|Aces basketball|Las Vegas WNBA
-oz:concept:memphis-grizzlies	멤피스 그리즐리스	미국 NBA 프로 농구팀.	미국 NBA 프로 농구팀|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
-oz:concept:new-york-liberty	뉴욕 리버蒂	WNBA 여자 프로 농구팀.	WNBA 여자 프로 농구팀|New York Liberty|Liberty basketball|NY Liberty
+oz:concept:denver-nuggets	덴버 너기츠	덴버 연고의 NBA 농구팀.	Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	골든스테이트 발키리스	샌프란시스코 연고의 WNBA 여자 농구팀.	Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	인디애나 피버	인디애나폴리스 연고의 WNBA 여자 농구팀.	Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	라스베이거스 에이시스	라스베이거스 연고의 WNBA 여자 농구팀.	Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	멤피스 그리즐리스	멤피스 연고의 NBA 농구팀.	Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	뉴욕 리버蒂	뉴욕 연고의 WNBA 여자 농구팀.	New York Liberty|Liberty basketball|NY Liberty
 oz:activity:cyclocross	사이클로크로스	장애물이 있는 자전거 순환 경기.	장애물이 있는 자전거 순환 경기|Cyclocross|cyclo cross|CX racing
 oz:activity:gravel-cycling	그래블 라이딩	비포장길과 도로를 잇는 자전거 주행.	비포장길과 도로를 잇는 자전거 주행|Gravel Cycling|gravel biking|gravel riding
 oz:activity:indoor-cycling	실내 사이클링	고정 자전거나 트레이너로 운동하기.	고정 자전거나 트레이너로 운동하기|Indoor Cycling|virtual cycling|smart trainer rides
@@ -779,16 +779,16 @@ oz:activity:night-golf	야간 골프	해가 진 뒤 조명 아래에서 하는 �
 oz:activity:simulator-golf	스크린 골프	실제 샷으로 즐기는 가상 코스.	실제 샷으로 즐기는 가상 코스|Simulator Golf|indoor golf|golf simulator
 oz:concept:professional-womens-hockey-league	여자 프로 아이스하키 리그	북미 여자 아이스하키 대회.	북미 여자 아이스하키 대회|Professional Women’s Hockey League|PWHL|women’s pro hockey
 oz:concept:stanley-cup	스탠리 컵	NHL 우승 트로피.	NHL 우승 트로피|Stanley Cup|NHL playoffs|Stanley Cup Final
-oz:concept:florida-panthers	플로리다 팬서스	북미 NHL 프로 아이스하키팀.	북미 NHL 프로 아이스하키팀|Florida Panthers|Panthers hockey|Florida NHL
-oz:concept:seattle-kraken	시애틀 크라켄	북미 NHL 프로 아이스하키팀.	북미 NHL 프로 아이스하키팀|Seattle Kraken|Kraken hockey|Seattle NHL
-oz:concept:tampa-bay-lightning	탬파베이 라이트닝	북미 NHL 프로 아이스하키팀.	북미 NHL 프로 아이스하키팀|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
-oz:concept:utah-mammoth	유타 매머드	북미 NHL 프로 아이스하키팀.	북미 NHL 프로 아이스하키팀|Utah Mammoth|Mammoth hockey|Utah NHL
-oz:concept:vegas-golden-knights	베이거스 골든 나이츠	북미 NHL 프로 아이스하키팀.	북미 NHL 프로 아이스하키팀|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:concept:florida-panthers	플로리다 팬서스	플로리다주 남부 연고의 NHL 아이스하키팀.	Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	시애틀 크라켄	시애틀 연고의 NHL 아이스하키팀.	Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	탬파베이 라이트닝	탬파베이 지역 연고의 NHL 아이스하키팀.	Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	유타 매머드	솔트레이크시티 연고의 NHL 아이스하키팀.	Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	베이거스 골든 나이츠	라스베이거스 연고의 NHL 아이스하키팀.	Vegas Golden Knights|Golden Knights hockey|Vegas NHL
 oz:activity:pond-hockey	폰드 하키	야외 얼음판의 친선 하키.	야외 얼음판의 친선 하키|Pond Hockey|outdoor hockey|shinny hockey
-oz:concept:afc-bournemouth	AFC 본머스	잉글랜드 프로 축구단.	잉글랜드 프로 축구단|AFC Bournemouth|Bournemouth football|The Cherries football
-oz:concept:brentford-fc	브렌트퍼드 FC	잉글랜드 프로 축구단.	잉글랜드 프로 축구단|Brentford FC|Brentford football|The Bees football
-oz:concept:brighton-and-hove-albion	브라이턴 앤드 호브 앨비언	잉글랜드 프로 축구단.	잉글랜드 프로 축구단|Brighton & Hove Albion|Brighton football|BHAFC
-oz:concept:crystal-palace-fc	크리스털 팰리스 FC	잉글랜드 프로 축구단.	잉글랜드 프로 축구단|Crystal Palace FC|Crystal Palace football|CPFC
+oz:concept:afc-bournemouth	AFC 본머스	체리스라는 별명으로 불리는 잉글랜드 본머스의 축구단.	AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	브렌트퍼드 FC	‘꿀벌 군단’이라는 별명으로 불리는 런던 서부의 축구단.	Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	브라이턴 앤드 호브 앨비언	잉글랜드 남부 해안 도시 브라이턴을 연고로 하는 축구단.	Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	크리스털 팰리스 FC	런던 남부의 셀허스트 파크를 홈구장으로 쓰는 축구단.	Crystal Palace FC|Crystal Palace football|CPFC
 oz:activity:brazilian-jiu-jitsu	브라질리언 주짓수	그라운드 제압 중심의 격투기.	그라운드 제압 중심의 격투기|Brazilian Jiu-Jitsu|BJJ|Brazilian jujitsu
 oz:activity:krav-maga	크라브 마가	이스라엘의 호신술.	이스라엘의 호신술|Krav Maga|Krav Maga classes|Israeli self defense
 oz:activity:mixed-martial-arts	종합격투기	타격과 그래플링을 결합한 경기.	타격과 그래플링을 결합한 경기|Mixed Martial Arts|MMA|mixed martial arts training
@@ -863,7 +863,7 @@ oz:concept:multi-agent-systems	멀티 에이전트 시스템	여러 AI가 상호
 oz:concept:open-source-ai	오픈소스 AI	공개된 코드와 모델을 활용하는 인공지능.	오픈소스 인공지능|Open-Source AI|open source models|open weight models|open models
 oz:activity:prompt-engineering	프롬프트 엔지니어링	AI 지시문 설계 및 개선.	프롬프트 설계|Prompt Engineering|prompt design|prompting|writing prompts
 oz:concept:vector-databases	벡터 데이터베이스	벡터 저장 및 유사도 검색.	데이터베이스|벡터 DB|Vector Databases|vector database|vector DB|vector stores|embedding database
-oz:activity:vibe-coding	바이브 코딩	일상 언어로 AI에 요청하며 프로그램 만들기.	바이브코딩|바이브 코딩|AI 코딩|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:vibe-coding	바이브 코딩	원하는 기능을 AI에 말로 설명하고 결과를 직접 써 보며 프로그램을 만드는 방식.	바이브코딩|바이브 코딩|AI 코딩|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
 oz:activity:workflow-automation	워크플로 자동화	반복 작업의 절차를 자동 실행.	업무 자동화|Workflow Automation|automating workflows|n8n|Zapier
 oz:concept:quantization	양자화	수치 정밀도를 낮춰 모델을 경량화하는 기법.	모델 양자화|Quantization|model quantization|low bit inference|quantized models
 oz:concept:retrieval-augmented-generation	검색 증강 생성	검색한 자료를 활용해 답변 생성.	검색한 자료를 활용해 답변 생성|Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
@@ -917,7 +917,7 @@ oz:concept:github-copilot	깃허브 코파일럿	개발 환경용 AI 코딩 도�
 oz:concept:openai-codex	오픈AI 코덱스	소프트웨어 개발용 AI 에이전트.	소프트웨어 개발용 AI 에이전트|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
 oz:concept:agent2agent-protocol	에이전트 간 통신 프로토콜	서로 다른 에이전트의 작업 교환 규약.	서로 다른 에이전트의 작업 교환 규약|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
 oz:concept:model-context-protocol	모델 컨텍스트 프로토콜	AI와 도구·데이터를 잇는 표준.	AI와 도구·데이터를 잇는 표준|Model Context Protocol|MCP|MCP servers|MCP tools
-oz:concept:mqtt	MQTT	경량 발행·구독 메시지 규약.	경량 발행·구독 메시지 규약|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:concept:mqtt	MQTT	기기가 주제별로 메시지를 발행하고 구독할 수 있는 가벼운 통신 프로토콜.	경량 발행·구독 메시지 규약|MQTT|MQTT broker|MQTT messaging|Mosquitto
 oz:activity:newsletter-publishing	뉴스레터 발행	구독자에게 정기 소식 보내기.	구독자에게 정기 소식 보내기|Newsletter Publishing|Substack|publishing newsletters|email newsletter
 oz:concept:ai-search	AI 검색	인공지능을 활용한 정보 탐색.	인공지능을 활용한 정보 탐색|AI Search|AI search engines|generative search|answer engines
 oz:concept:semantic-search	의미 검색	문맥과 뜻에 따른 검색.	문맥과 뜻에 따른 검색|Semantic Search|vector search|similarity search|meaning based search
@@ -1040,7 +1040,7 @@ oz:activity:philosophy-cafes	철학 카페	철학적 질문을 자유롭게 나�
 oz:activity:philosophy-walks	철학 산책	걸으며 철학적 질문을 탐구하기.	걸으며 철학적 질문을 탐구하기|Philosophy Walks|walking philosophy|philosophical walks
 oz:concept:cynicism	견유학파	관습과 물질적 안락을 의심한 고대 그리스 철학.	관습과 물질적 안락을 의심한 고대 그리스 철학|Cynicism|ancient Cynics|Cynic philosophy
 oz:concept:stoicism	스토아 철학	덕과 자신이 통제할 수 있는 범위를 중시한 고대 철학.	덕과 자신이 통제할 수 있는 범위를 중시한 고대 철학|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
-oz:concept:anemoia	아네모이아	살아 보지 않은 시대에 대한 향수.	살아 보지 않은 시대에 대한 향수|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:anemoia	아네모이아	겪어 본 적 없는 시대를 그리워하는 마음.	살아 보지 않은 시대에 대한 향수|Anemoia|historical nostalgia|borrowed nostalgia
 oz:concept:asmr	ASMR	부드러운 소리나 동작이 주는 기분 좋은 전율.	부드러운 소리나 동작이 주는 기분 좋은 전율|ASMR|autonomous sensory meridian response|sound tingles
 oz:concept:frisson	프리송	음악이나 예술에서 느끼는 순간적인 전율.	음악이나 예술에서 느끼는 순간적인 전율|Frisson|aesthetic chills|music chills
 oz:activity:soundwalks	사운드워크	주변 소리의 변화에 귀 기울이며 걷기.	주변 소리의 변화에 귀 기울이며 걷기|Soundwalks|sound walks|listening walks
@@ -1052,7 +1052,7 @@ oz:concept:posthumanism	포스트휴머니즘	인간 중심의 세계관에 의�
 oz:concept:choice-overload	선택 과부하	선택지가 많아질수록 고르기 어려워지는 현상.	선택지가 많아질수록 고르기 어려워지는 현상|Choice Overload|paradox of choice|too many options
 oz:concept:cognitive-overload	인지 과부하	한 번에 처리할 수 있는 정보량을 넘긴 상태.	한 번에 처리할 수 있는 정보량을 넘긴 상태|Cognitive Overload|information overload|mental overload
 oz:concept:decision-fatigue	결정 피로	거듭되는 선택으로 쌓이는 피로.	거듭되는 선택으로 쌓이는 피로|Decision Fatigue|choice fatigue|mental depletion
-oz:concept:gamblers-fallacy	도박사의 오류	이전의 우연한 결과가 다음 확률을 바꾼다는 착각.	이전의 우연한 결과가 다음 확률을 바꾼다는 착각|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:gamblers-fallacy	도박사의 오류	동전을 던져 앞면이 다섯 번 연속 나오면 다음에는 뒷면이 나올 확률이 높다고 믿는 착각.	Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
 oz:concept:opportunity-cost	기회비용	선택으로 포기한 대안 중 가장 큰 가치.	선택으로 포기한 대안 중 가장 큰 가치|Opportunity Cost|trade offs|next best alternative
 oz:concept:risk-perception	위험 인식	위험의 가능성과 심각성에 대한 판단.	위험의 가능성과 심각성에 대한 판단|Risk Perception|perceived risk|risk appraisal
 oz:concept:epistemic-bubbles	인식적 거품	중요한 목소리가 빠진 정보 환경.	중요한 목소리가 빠진 정보 환경|Epistemic Bubbles|information bubbles|epistemic isolation
@@ -1147,7 +1147,7 @@ oz:concept:lifelong-learning	평생 학습	성인기 여러 단계에 걸친 배
 oz:concept:microcredentials	마이크로 자격증	특정 기술이나 지식을 입증하는 단기 자격.	특정 기술이나 지식을 입증하는 단기 자격|Microcredentials|micro credentials|digital credentials
 oz:concept:chronic-illness	만성 질환	오래 지속되는 질병과 함께하는 일상.	오래 지속되는 질병과 함께하는 일상|Chronic Illness|long term conditions|chronic disease
 oz:concept:health-equity	건강 형평성	모두가 건강을 누릴 공정한 기회.	모두가 건강을 누릴 공정한 기회|Health Equity|health disparities|equal access to care
-oz:activity:movement-snacks	틈새 운동	하루 중 틈틈이 짧게 몸을 움직이는 활동.	하루 중 틈틈이 짧게 몸을 움직이는 활동|Movement Snacks|exercise snacks|movement breaks
+oz:activity:movement-snacks	틈새 운동	하루 중 틈틈이 짧게 몸을 움직이는 습관.	하루 중 틈틈이 짧게 몸을 움직이는 활동|Movement Snacks|exercise snacks|movement breaks
 oz:activity:patient-advocacy	환자 권익 옹호	의료 결정에서 환자의 이익을 대변하는 활동.	의료 결정에서 환자의 이익을 대변하는 활동|Patient Advocacy|patient rights advocacy|health advocacy
 oz:concept:sleep-health	수면 건강	수면 패턴과 일상 건강의 관계.	수면 패턴과 일상 건강의 관계|Sleep Health|sleep quality|sleep science
 oz:activity:sleep-tracking	수면 추적	수면 패턴을 꾸준히 기록.	수면 패턴을 꾸준히 기록|Sleep Tracking|sleep diary|sleep logs
@@ -1183,7 +1183,7 @@ oz:concept:continuous-glucose-monitors	연속 혈당 측정기	포도당 수치�
 oz:concept:remote-patient-monitoring	원격 환자 모니터링	집에서 측정한 건강 수치를 의료진과 공유.	집에서 측정한 건강 수치를 의료진과 공유|Remote Patient Monitoring|RPM|telemonitoring
 oz:concept:telehealth	원격 의료	통신을 통해 받는 의료 서비스.	통신을 통해 받는 의료 서비스|Telehealth|telemedicine|virtual care|online appointments
 oz:concept:art-therapy	미술 치료	전문가와의 치료 과정에서 미술을 활용하는 방법.	전문가와의 치료 과정에서 미술을 활용하는 방법|Art Therapy|therapeutic art|creative arts therapy
-oz:activity:body-doubling	바디 더블링	집중을 위해 다른 사람 곁에서 각자 일하기.	집중을 위해 다른 사람 곁에서 각자 일하기|Body Doubling|body double work|parallel working
+oz:activity:body-doubling	바디 더블링	누군가와 함께 각자 할 일을 하면서 집중력을 유지하는 방법.	집중을 위해 다른 사람 곁에서 각자 일하기|Body Doubling|body double work|parallel working
 oz:activity:digital-detox	디지털 디톡스	디지털 기기 사용을 계획적으로 쉬는 일.	디지털 기기 사용을 계획적으로 쉬는 일|Digital Detox|unplugging|screen break
 oz:activity:gratitude-journaling	감사 일기	고마운 일을 글로 기록하는 습관.	고마운 일을 글로 기록하는 습관|Gratitude Journaling|gratitude journal|gratitude diary
 oz:activity:mood-tracking	기분 기록	시간에 따른 기분 변화를 기록.	시간에 따른 기분 변화를 기록|Mood Tracking|mood diary|emotion journal
@@ -1199,7 +1199,7 @@ oz:concept:emotional-numbness	감정 마비	자신의 감정과 단절된 듯한
 oz:concept:survivor-guilt	생존자 죄책감	다른 이들이 숨진 상황에서 살아남은 데 대한 죄책감.	다른 이들이 숨진 상황에서 살아남은 데 대한 죄책감|Survivor Guilt|survivor’s guilt|survival guilt
 oz:concept:impostor-syndrome	가면 증후군	성과를 내고도 자신의 능력을 의심하는 심리.	성과를 내고도 자신의 능력을 의심하는 심리|Impostor Syndrome|imposter syndrome|impostor phenomenon
 oz:concept:masking	마스킹	사회적 기대에 맞춰 자연스러운 반응이나 행동을 숨기는 일.	사회적 기대에 맞춰 자연스러운 반응이나 행동을 숨기는 일|Masking|social masking|neurodivergent masking
-oz:concept:people-pleasing	인정 욕구에 따른 비위 맞추기	자기 필요보다 타인의 인정을 앞세우는 행동.	자기 필요보다 타인의 인정을 앞세우는 행동|People Pleasing|approval seeking|people pleaser
+oz:concept:people-pleasing	지나치게 남에게 맞추기	남의 마음에 들려고 내 필요나 바람을 뒤로 미루는 행동.	인정 욕구에 따른 비위 맞추기|People Pleasing|approval seeking|people pleaser
 oz:concept:perfectionism	완벽주의	자신이나 타인에게 지나치게 높은 기준을 요구하는 성향.	자신이나 타인에게 지나치게 높은 기준을 요구하는 성향|Perfectionism|perfectionist tendencies|fear of mistakes
 oz:concept:adrenaline-rush	아드레날린 분출	몸이 갑자기 각성하고 활력이 솟는 느낌.	몸이 갑자기 각성하고 활력이 솟는 느낌|Adrenaline Rush|adrenaline surge|sudden excitement
 oz:concept:catharsis	카타르시스	강한 감정을 표현한 뒤의 해방감.	강한 감정을 표현한 뒤의 해방감|Catharsis|emotional release|cathartic relief
@@ -1236,10 +1236,10 @@ oz:concept:expat-networks	해외 거주자 모임	해외 생활을 시작한 성
 oz:activity:interfaith-dialogue	종교 간 대화	서로 다른 종교 전통을 지닌 사람들의 대화.	서로 다른 종교 전통을 지닌 사람들의 대화|Interfaith Dialogue|interreligious dialogue|interfaith conversations
 oz:activity:language-cafes	언어 카페	다양한 언어로 편하게 대화하는 모임.	다양한 언어로 편하게 대화하는 모임|Language Cafés|language conversation cafes|language tables
 oz:activity:neighborhood-storytelling	동네 이야기 나눔	장소와 얽힌 개인 경험을 나누는 모임.	장소와 얽힌 개인 경험을 나누는 모임|Neighborhood Storytelling|community storytelling|local stories
-oz:activity:neighborhood-walk-audits	동네 보행 환경 조사	길을 걸으며 장애물과 편의 시설 기록.	길을 걸으며 장애물과 편의 시설 기록|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:neighborhood-walk-audits	동네 보행 환경 조사	동네를 직접 걸어 보며 걷기 편한 곳과 불편한 곳을 기록하는 활동.	길을 걸으며 장애물과 편의 시설 기록|Neighborhood Walk Audits|walkability audits|street audits
 oz:activity:porchfest	포치페스트	집 현관이 동네 음악가의 무대가 되는 축제.	집 현관이 동네 음악가의 무대가 되는 축제|Porchfest|porch concerts|front porch festival
 oz:concept:secular-communities	세속 공동체	종교 기관 밖에서 삶을 나누는 모임.	종교 기관 밖에서 삶을 나누는 모임|Secular Communities|secular gatherings|nonreligious communities
-oz:activity:skill-swaps	재능 교환	각자의 기술을 서로 가르쳐 주는 활동.	각자의 기술을 서로 가르쳐 주는 활동|Skill Swaps|skill sharing|skill exchange
+oz:activity:skill-swaps	재능 교환	각자 잘하는 것을 서로 가르쳐 주고 배우는 활동.	각자의 기술을 서로 가르쳐 주는 활동|Skill Swaps|skill sharing|skill exchange
 oz:concept:urban-commons	도시 공유지	주민이 공동으로 관리하는 도시 공간과 자원.	주민이 공동으로 관리하는 도시 공간과 자원|Urban Commons|shared city spaces|community managed spaces
 oz:concept:juneteenth	준틴스	미국의 노예 해방을 기념하는 날.	미국의 노예 해방을 기념하는 날|Juneteenth|Freedom Day|June 19
 oz:concept:cajun-culture	케이준 문화	아카디아인 이주에 뿌리를 둔 루이지애나 전통.	아카디아인 이주에 뿌리를 둔 루이지애나 전통|Cajun Culture|Acadian Louisiana|Cajun heritage

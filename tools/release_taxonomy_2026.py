@@ -7,7 +7,7 @@ from build_taxonomy_2026 import BASE, PROGRAM, extend, load_rows, read, sources
 from manufacture_catalogs import (ROOT, LOCALES, compact, deterministic_gzip, digest,
                                   pretty, require, save, strict_json)
 
-RELEASE = "TAXONOMY-2026"
+RELEASE = "TAXONOMY-2026-R2"
 TARGET = ROOT / "releases" / RELEASE
 PREFIX = "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/"
 MAPPING = "role-hints/OZ-ROLE-HINTS-003/decisions.json"
@@ -80,7 +80,7 @@ def build():
         for k in ("releaseManifest", "validationReport", "distributionRevision"):
             idx[k] = idx[k].replace(BASE.name, RELEASE)
         cat = manifest["catalogs"][name]
-        idx["release"] = cat["release"] = bundle["catalogs"][name]["release"] = "OZ-" + name + "-2026"
+        idx["release"] = cat["release"] = bundle["catalogs"][name]["release"] = RELEASE.replace("TAXONOMY", "OZ-" + name)
         with ThreadPoolExecutor(max_workers=4) as pool:
             futures = [pool.submit(edition, name, lang, cat["locales"][lang],
                                   idx["locales"][lang], locales[lang], symbols) for lang in LOCALES]
