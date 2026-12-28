@@ -2,6 +2,12 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2026122803 · 28 December 2026
+
+[TAXONOMY-2026-R2](releases/TAXONOMY-2026-R2/MANIFEST.json) revises wording and search terms for the [December additions](catalogs/programs/TAXONOMY-2026/README.md) across 18 languages. Earlier records, IDs, order, symbols, eligibility and Role hints are unchanged. The original language editions remain available at their existing URLs. Independent native-speaker review is pending.
+
+[OZ-CATALOG-002-R8](releases/OZ-CATALOG-002/2026122803/catalogs.json) retains 5,776 selectable MAINSTREAM Topics and 628 ANYTHING Topics. See the [publication receipt](releases/OZ-CATALOG-002/2026122803/PUBLICATION.json) and [validation report](releases/OZ-CATALOG-002/2026122803/validation.json). Check the [served registry](https://0pz.me/catalogs/catalogs.json) separately for deployment.
+
 ## Catalog registry generation 2026122802 · 28 December 2026
 
 [TAXONOMY-2026](releases/TAXONOMY-2026/MANIFEST.json) adds 278 Activities and 1,049 Interests in all 18 languages. [OZ-CATALOG-002-R7](releases/OZ-CATALOG-002/2026122802/catalogs.json) contains 5,776 selectable MAINSTREAM Topics and 628 selectable ANYTHING Topics. The 12 country candidates retain their earlier baseline. The [program](catalogs/programs/TAXONOMY-2026/README.md) documents the inputs, artwork and language review.

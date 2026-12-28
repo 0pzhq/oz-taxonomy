@@ -10,7 +10,7 @@ OZ Taxonomy is a vocabulary of human interests, activities, subjects, needs and 
 
 ## Structure
 
-MAINSTREAM-2026 contains 8,823 canonical records. MASTER-2026 contains the full 9,551-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
+MAINSTREAM-2026-R2 contains 8,823 canonical records. MASTER-2026-R2 contains the full 9,551-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
 
 | Entrance | Groups |
 | --- | ---: |

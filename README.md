@@ -93,7 +93,7 @@ A broad label can have several meanings. A specific activity can be more useful 
 
 ## Different languages. Same concept.
 
-An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. The activity uses the same canonical identifier in MAINSTREAM-2026 and MASTER:
+An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. The activity uses the same canonical identifier in MAINSTREAM-2026-R2 and MASTER:
 
 ```text
 oz:activity:play-chess
@@ -128,16 +128,16 @@ Twelve [country editions](catalogs/programs/OZ-CATALOG-003/README.md) are availa
 
 ## The source catalogs
 
-**TAXONOMY-2026 retains the earlier Role hints and adds recommendations for 1,327 Topics.** A tool can bring together someone looking to borrow it and someone offering it. A shared activity can suggest company; a creative project can suggest collaborators. `roleHints` captures those connections as optional data, with the best fit first. Every Topic still allows all 18 Roles.
+**TAXONOMY-2026-R2 retains the Role recommendations for all 1,327 new Topics.** A tool can bring together someone looking to borrow it and someone offering it. A shared activity can suggest company; a creative project can suggest collaborators. `roleHints` captures those connections as optional data, with the best fit first. Every Topic still allows all 18 Roles.
 
 | Catalog | Current release | Records per locale | Languages | Downloads |
 | :--- | :--- | ---: | ---: | :--- |
-| MAINSTREAM | `OZ-MAINSTREAM-2026` | 8,823 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
-| MASTER | `OZ-MASTER-2026` | 9,551 | 18 | [Language index](master-index.json) |
+| MAINSTREAM | `OZ-MAINSTREAM-2026-R2` | 8,823 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
+| MASTER | `OZ-MASTER-2026-R2` | 9,551 | 18 | [Language index](master-index.json) |
 
 MAINSTREAM inherits each entry's hints from MASTER by canonical ID. The ordered Role IDs are identical across languages. The December language update revised labels, descriptions and search terms while preserving record order, navigation, IDs and eligibility. MAINSTREAM's English navigation retains 17 entrances, 40 groups and 345 branches. The inventory includes activities, subjects, places, structural, contextual and reference records.
 
-Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/TAXONOMY-2026/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
+Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/TAXONOMY-2026-R2/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
 
 ### Download by language
 
@@ -152,7 +152,7 @@ Choose a locale in the **[MAINSTREAM index](index.json)** ([raw JSON](https://ra
 | Polski · Polish | `pl` | Українська · Ukrainian | `uk` | Nederlands · Dutch | `nl` |
 | Ελληνικά · Greek | `el` | Čeština · Czech | `cs` | Svenska · Swedish | `sv` |
 
-Check every download against its selected index, including exact bytes, SHA-256, locale, schema and record count. The [classification source](role-hints/OZ-ROLE-HINTS-003/decisions.json), [edition checks](releases/TAXONOMY-2026/reports/validation.json) and [reproduction instructions](DATA.md#reproduce-the-enrichment) accompany the release.
+Check every download against its selected index, including exact bytes, SHA-256, locale, schema and record count. The [classification source](role-hints/OZ-ROLE-HINTS-003/decisions.json), [edition checks](releases/TAXONOMY-2026-R2/reports/validation.json) and [reproduction instructions](DATA.md#reproduce-the-enrichment) accompany the release.
 
 ### Quick start
 
@@ -165,7 +165,7 @@ Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the v
 
 ### Existing runtime compatibility
 
-Check the [web registry](https://0pz.me/catalogs/catalogs.json) for availability of OZ-CATALOG-002-R7. OZ Agent v0.3.5 still verifies English MAINSTREAM-003. You can search MAINSTREAM-2026 in a preferred language, then verify the chosen ID in the installed Agent. Keep its configured URL and digest intact.
+Check the [web registry](https://0pz.me/catalogs/catalogs.json) for availability of OZ-CATALOG-002-R8. OZ Agent v0.3.5 still verifies English MAINSTREAM-003. You can search MAINSTREAM-2026-R2 in a preferred language, then verify the chosen ID in the installed Agent. Keep its configured URL and digest intact.
 
 ## A shared discovery layer for humans and AI agents.
 

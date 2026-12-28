@@ -12,11 +12,11 @@ Counts refer to selectable IDs. The 68 new adult Topics belong to ANYTHING and c
 
 ## Language editions and cards
 
-The [17 translations](i18n/) use the same canonical IDs and order as the English file. Titles and definitions are separate. The search column includes local terms and English names and aliases. AI-assisted review covered wording, ambiguous terms, technical names and consistency. Independent native-speaker review is pending.
+The [17 translations](i18n/) use the same canonical IDs and order as the English file. Titles and definitions are separate. The search column includes local terms and English names and aliases. The second language pass checked all 23,886 localized records for the additions. Edits cover 403 distinct Topics, including 3,520 definitions, 305 titles and 1,239 search fields. The revisions replace generic descriptions with details about each subject and rephrase literal translations. Previous titles remain searchable. This was an AI-assisted review. Independent native-speaker review is pending.
 
 Each new ID has a symbol, an avatar and a background in the [shared index](../../cards/detail-v1/index.json). The new 4 by 4 sheets begin at a330 and b566. Slot numbers are independent for the two layers. The same ID resolves to the same pair in every locale.
 
-Run `python3 tools/release_taxonomy_2026.py` from the taxonomy root to reproduce the [source release](../../../releases/TAXONOMY-2026/MANIFEST.json) from the frozen visual editions. Then follow the [catalog build](../../README.md). The source Role mapping extends the 001 decisions. The [website mapping](../../../role-hints/OZ-ROLE-HINTS-003-WEB/MANIFEST.json) extends the site's 002 decisions with the same new hints. The existing Parenting & Children group and prior exclusions remain in force.
+Run `python3 tools/release_taxonomy_2026.py` from the taxonomy root to reproduce the [source release](../../../releases/TAXONOMY-2026-R2/MANIFEST.json) from the frozen visual editions. Then follow the [catalog build](../../README.md). The source Role mapping extends the 001 decisions. The [website mapping](../../../role-hints/OZ-ROLE-HINTS-003-WEB/MANIFEST.json) extends the site's 002 decisions with the same new hints. The existing Parenting & Children group and prior exclusions remain in force.
 
 ## Reviewing the additions
 
@@ -34,7 +34,7 @@ Use Python 3.12 with the repository's jsonschema dependency. Run from the taxono
 python3 tools/build_taxonomy_2026.py --output-dir dist/english-review
 ```
 
-The builder verifies the original release, applies its existing exclusions, adds English records, checks placement and eligibility, then writes both registry catalogs and the plain JSON projections. The [review snapshot](../../../releases/TAXONOMY-2026-EN-REVIEW) contains the publication receipt, compressed English payloads, manifests, schemas and reports. The normal production workflow continues to require all languages.
+The builder verifies the original release, applies its existing exclusions, adds English records, checks placement and eligibility, then writes both registry catalogs and the plain JSON projections. The original English review predates these wording changes. Its [review snapshot](../../../releases/TAXONOMY-2026-EN-REVIEW) contains the publication receipt, compressed English payloads, manifests, schemas and reports. The normal production workflow continues to require all languages.
 
 ## Search verification
 
