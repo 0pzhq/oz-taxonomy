@@ -8,6 +8,8 @@ Catalog releases are versioned separately from the website, human application an
 
 [OZ-CATALOG-002-R8](releases/OZ-CATALOG-002/2026122803/catalogs.json) retains 5,776 selectable MAINSTREAM Topics and 628 ANYTHING Topics. See the [publication receipt](releases/OZ-CATALOG-002/2026122803/PUBLICATION.json) and [validation report](releases/OZ-CATALOG-002/2026122803/validation.json). Check the [served registry](https://0pz.me/catalogs/catalogs.json) separately for deployment.
 
+[TAXONOMY-2026-R2-CLIENT](releases/TAXONOMY-2026-R2-CLIENT/MANIFEST.json) contains the same localized content with the [Client and website Role recommendations](role-hints/OZ-ROLE-HINTS-003-WEB/MANIFEST.json). Run `python3 tools/release_taxonomy_2026.py --client` after building the shared edition to reproduce the 36 Client files. The Client edition keeps the public root indexes unchanged.
+
 ## Catalog registry generation 2026122802 · 28 December 2026
 
 [TAXONOMY-2026](releases/TAXONOMY-2026/MANIFEST.json) adds 278 Activities and 1,049 Interests in all 18 languages. [OZ-CATALOG-002-R7](releases/OZ-CATALOG-002/2026122802/catalogs.json) contains 5,776 selectable MAINSTREAM Topics and 628 selectable ANYTHING Topics. The 12 country candidates retain their earlier baseline. The [program](catalogs/programs/TAXONOMY-2026/README.md) documents the inputs, artwork and language review.
