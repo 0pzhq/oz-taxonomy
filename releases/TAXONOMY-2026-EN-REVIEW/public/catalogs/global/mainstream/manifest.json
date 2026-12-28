@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "oz.catalog.navigator.mainstream",
+  "type": "mainstream",
+  "release": "TAXONOMY-2026-EN-REVIEW",
+  "publishedAt": "2026-12-28T13:00:00Z",
+  "publisherId": "0pzhq",
+  "compatibility": {
+    "minCatalogApi": 1,
+    "maxCatalogApi": 1,
+    "payloadSchema": "oz.navigator.v4.expanded-review"
+  },
+  "fallbackLanguage": "en",
+  "dependencies": [],
+  "eligibilityPolicyId": "oz.catalog.public.mainstream.v1",
+  "source": {
+    "revision": "TAXONOMY-2026-EN-REVIEW",
+    "taxonomyRevision": "d160ef7c397b98e80d0b752718a09032a5d0c2951323eca46731adecc027d143",
+    "sha256": "48da013b9deac7cc55fcc8b3223b03d335c766eaaaef011147cd3873dacbb9f4",
+    "provenance": "https://github.com/0pzhq/oz-taxonomy/tree/taxonomy-2026/catalogs/programs/TAXONOMY-2026"
+  },
+  "selectableCount": 5776,
+  "selectableIdsSha256": "ecd78411f9a9ab0578bffe4d0156c8de601dfebec0a9f18631a1de83a70b9c18",
+  "locales": {
+    "en": {
+      "mediaType": "application/json",
+      "decodedBytes": 6320673,
+      "decodedSha256": "91f024bd94406bac9ff00620de807d40011918de58824747a1ffa819f5777955",
+      "representations": {
+        "gzip": {
+          "encoding": "gzip",
+          "path": "/catalogs/global/mainstream/objects/en.91f024bd94406bac9ff00620de807d40011918de58824747a1ffa819f5777955.json.gz",
+          "bytes": 646284,
+          "sha256": "09408038930028d39e52f91937b9e01cc0bfb9f0235c68f87f063accae177994"
+        }
+      }
+    }
+  },
+  "releaseSetId": "TAXONOMY-2026-EN-REVIEW"
+}

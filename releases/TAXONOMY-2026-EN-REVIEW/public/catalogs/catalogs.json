@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "registryId": "oz.catalogs.public",
+  "generation": 2026122801,
+  "publishedAt": "2026-12-28T13:00:00Z",
+  "trust": {
+    "mode": "same-origin-https",
+    "description": "English review only. Verify manifest, transfer and decoded hashes."
+  },
+  "catalogs": [
+    {
+      "id": "oz.catalog.navigator.mainstream",
+      "displayName": "MAINSTREAM",
+      "localized": {
+        "en": {
+          "name": "MAINSTREAM",
+          "description": "Everyday interests and activities, from meeting for coffee to learning a language."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "mainstream",
+      "defaultEnabled": true,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "TAXONOMY-2026-EN-REVIEW",
+      "manifest": {
+        "path": "/catalogs/global/mainstream/releases/TAXONOMY-2026-EN-REVIEW/manifest.0270deb489e245e7eb1c0206dad4210caf6542b8cc95db2bffa32d68bd8b1c6d.json",
+        "sha256": "0270deb489e245e7eb1c0206dad4210caf6542b8cc95db2bffa32d68bd8b1c6d",
+        "bytes": 1493,
+        "currentPath": "/catalogs/global/mainstream/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.mainstream.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "chrome-store",
+          "google-play",
+          "extension",
+          "standalone",
+          "agent",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    },
+    {
+      "id": "oz.catalog.global.anything",
+      "displayName": "ANYTHING",
+      "localized": {
+        "en": {
+          "name": "ANYTHING",
+          "description": "More topics to explore, including adult interests."
+        }
+      },
+      "scope": "global",
+      "countries": [],
+      "type": "anything",
+      "defaultEnabled": false,
+      "autoEnableForCountry": false,
+      "languages": [
+        "en"
+      ],
+      "fallbackLanguage": "en",
+      "availability": "available",
+      "release": "TAXONOMY-2026-EN-REVIEW",
+      "manifest": {
+        "path": "/catalogs/global/anything/releases/TAXONOMY-2026-EN-REVIEW/manifest.4ea4b68ec51448a435fcd949eae70fd88fbd68b47fca87e51b5a9f95fcb5b106.json",
+        "sha256": "4ea4b68ec51448a435fcd949eae70fd88fbd68b47fca87e51b5a9f95fcb5b106",
+        "bytes": 1480,
+        "currentPath": "/catalogs/global/anything/manifest.json"
+      },
+      "eligibility": {
+        "policyId": "oz.catalog.public.anything.v1",
+        "access": "public",
+        "advertise": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "acquire": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "activate": [
+          "website",
+          "web-pwa",
+          "standalone",
+          "public-data"
+        ],
+        "requiresEntitlement": false
+      },
+      "compatibility": {
+        "minCatalogApi": 1,
+        "maxCatalogApi": 1,
+        "payloadSchema": "oz.navigator.v4.expanded-review"
+      },
+      "dependencies": [],
+      "publisher": {
+        "id": "0pzhq",
+        "name": "0PZ",
+        "provenance": "https://github.com/0pzhq/oz-taxonomy"
+      }
+    }
+  ]
+}

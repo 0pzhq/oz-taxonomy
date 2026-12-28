@@ -1,0 +1,54 @@
+{
+  "schema": "oz.catalog.publication.v1",
+  "release": "TAXONOMY-2026-EN-REVIEW",
+  "publicationKind": "review-candidate",
+  "fileCount": 9,
+  "bytes": 806830,
+  "files": [
+    {
+      "path": "catalogs/catalogs.json",
+      "sha256": "a2e6bf25fd81df5908b68b1a66d3e4ec83230ca9df665a1546ed6e5cd3d56b52",
+      "bytes": 4094
+    },
+    {
+      "path": "catalogs/global/anything/manifest.json",
+      "sha256": "4ea4b68ec51448a435fcd949eae70fd88fbd68b47fca87e51b5a9f95fcb5b106",
+      "bytes": 1480
+    },
+    {
+      "path": "catalogs/global/anything/objects/en.b9f7d0bfb9b8b79b4dc17521318698949afe52cd1950b7485093a52d3e800088.json.gz",
+      "sha256": "e84b8d096dc0ad9187e59a60607164cc9fb8125ac1599aa5456158a27ebedd86",
+      "bytes": 131702
+    },
+    {
+      "path": "catalogs/global/anything/releases/TAXONOMY-2026-EN-REVIEW/manifest.4ea4b68ec51448a435fcd949eae70fd88fbd68b47fca87e51b5a9f95fcb5b106.json",
+      "sha256": "4ea4b68ec51448a435fcd949eae70fd88fbd68b47fca87e51b5a9f95fcb5b106",
+      "bytes": 1480
+    },
+    {
+      "path": "catalogs/global/mainstream/manifest.json",
+      "sha256": "0270deb489e245e7eb1c0206dad4210caf6542b8cc95db2bffa32d68bd8b1c6d",
+      "bytes": 1493
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/en.91f024bd94406bac9ff00620de807d40011918de58824747a1ffa819f5777955.json.gz",
+      "sha256": "09408038930028d39e52f91937b9e01cc0bfb9f0235c68f87f063accae177994",
+      "bytes": 646284
+    },
+    {
+      "path": "catalogs/global/mainstream/releases/TAXONOMY-2026-EN-REVIEW/manifest.0270deb489e245e7eb1c0206dad4210caf6542b8cc95db2bffa32d68bd8b1c6d.json",
+      "sha256": "0270deb489e245e7eb1c0206dad4210caf6542b8cc95db2bffa32d68bd8b1c6d",
+      "bytes": 1493
+    },
+    {
+      "path": "catalogs/schema/manifest-v1.schema.json",
+      "sha256": "d444c827c72e4c47d9d26b3bd543ac43617803622e01f23f1f5bb31d515cb0e7",
+      "bytes": 6423
+    },
+    {
+      "path": "catalogs/schema/registry-v1.schema.json",
+      "sha256": "e0a6ae7252288725820ffde5e8bbcbdf6880faedb351dd3e4466b6bcfe0385d8",
+      "bytes": 12381
+    }
+  ]
+}

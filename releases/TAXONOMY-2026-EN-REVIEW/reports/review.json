@@ -1,0 +1,39 @@
+{
+  "release": "TAXONOMY-2026-EN-REVIEW",
+  "locale": "en",
+  "publicationKind": "review-candidate",
+  "catalogs": {
+    "mainstream": {
+      "before": 4578,
+      "after": 5776,
+      "added": 1198,
+      "activities": 263,
+      "interests": 935,
+      "adult": 0
+    },
+    "anything": {
+      "before": 499,
+      "after": 628,
+      "added": 129,
+      "activities": 15,
+      "interests": 114,
+      "adult": 68
+    }
+  },
+  "added": 1327,
+  "after": 6404,
+  "before": 5077,
+  "searchTerms": 2794,
+  "coverage": {
+    "L1": 17,
+    "L2": 42,
+    "L3": 363
+  },
+  "excludedIds": 18,
+  "additionsSha256": "c649f678423d3be58c39afbc336ce21aca468f09ec2949c710519d7c57b2a8b7",
+  "englishSourceHashes": {
+    "MASTER": "d160ef7c397b98e80d0b752718a09032a5d0c2951323eca46731adecc027d143",
+    "MAINSTREAM": "48da013b9deac7cc55fcc8b3223b03d335c766eaaaef011147cd3873dacbb9f4"
+  },
+  "interestChecksSha256": "34cb02c4b5ff7e07c83b7540de0f28c1e60bc0c6d903cad7ef19e6d77e890e0b"
+}
