@@ -1,0 +1,1328 @@
+id	name	definition	search
+oz:activity:double-dating	ダブルデート	二組のカップルで出かけるデート。	二組のカップル|四人デート|Double Dating|double date|two man date|duo dating
+oz:concept:chalance	好意の意思表示	初めから好意を素直に示すこと。	素直な好意|率直なアプローチ|Chalance|chalant dating|showing interest
+oz:concept:flirty-dms	思わせぶりなDM	好意をほのめかす個別メッセージ。	恋愛DM|個別メッセージ|Flirty DMs|DM flirting|sliding into DMs
+oz:concept:micro-flirting	さりげないアプローチ	小さな仕草で好意を伝えること。	マイクロフラーティング|小さな好意|Micro-Flirting|microflirting|subtle flirting
+oz:concept:micro-mance	小さなロマンス	何気ない気遣いで愛情を育むこと。	小さな気遣い|マイクロロマンス|Micro-Mance|micromance|small romantic gestures
+oz:activity:dinner-with-strangers	初対面の人との食事会	初めて会う人が集まる少人数の夕食会。	相席ディナー|食事交流会|Dinner With Strangers|stranger dinners|social dining
+oz:activity:friendship-walks	友達づくりの散歩会	仲間をつくる気軽なグループ散歩。	散歩仲間|ウォーキング交流会|Friendship Walks|social walks|walk clubs|walking clubs
+oz:activity:platonic-cuddling	プラトニックなハグ	成人同士が同意のもとで寄り添う非性的な触れ合い。	非性的なハグ|合意のある触れ合い|Platonic Cuddling|cuddle party|cuddle puddle
+oz:activity:speed-friending	スピード友活	短い会話で相手を替えながら友達を探す交流会。	友達づくり|友活イベント|Speed Friending|speed friendship|friendship speed dating
+oz:concept:dating-app-fatigue	マッチングアプリ疲れ	アプリで出会いを探し続ける疲労感。	恋活疲れ|婚活アプリ疲れ|Dating App Fatigue|swipe fatigue|dating burnout
+oz:concept:ethical-non-monogamy	合意に基づく非一夫一婦制	全員の合意のもと複数の相手と関係を築くこと。	倫理的非単婚|ノンモノガミー|Ethical Non-Monogamy|ENM|consensual nonmonogamy|CNM
+oz:concept:living-apart-together	別居型パートナーシップ	生活拠点を分けることを選ぶカップル。	別居カップル|通い婚|Living Apart Together|LAT couples|separate homes
+oz:activity:pitch-a-friend	友人紹介プレゼン	友達の魅力を出会いの場で紹介する催し。	友達紹介イベント|友人推薦|Pitch a Friend|friend pitch night|date my friend
+oz:concept:relationship-anarchy	リレーションシップ・アナーキー	恋愛と友情に既定の序列を設けない関係観。	関係性アナーキー|関係の非階層化|Relationship Anarchy|relationship anarchist|nonhierarchical relationships
+oz:concept:situationships	曖昧な関係	互いの期待や関係性がはっきりしない恋愛。	シチュエーションシップ|友達以上恋人未満|Situationships|undefined relationship|situationship
+oz:activity:couples-massage	パートナーマッサージ	成人のパートナー同士が合意して行うマッサージ。	カップルマッサージ|Couples Massage|partner massage|massage exchange
+oz:activity:intimacy-check-ins	親密さの振り返り	パートナーと心地よい距離感について話す時間。	パートナーとの対話|親密さの確認|Intimacy Check-Ins|couples check-in|relationship check-in
+oz:activity:kink-munches	キンク交流会	共通の性的嗜好を持つ成人が公共の場で集う懇親会。	マンチ|キンク懇親会|Kink Munches|BDSM munch|kink social
+oz:concept:aftercare	アフターケア	合意した親密なプレイの後に心身を気遣うこと。	プレイ後のケア|心身のケア|Aftercare|BDSM aftercare|post-scene care
+oz:concept:safewords	セーフワード	親密な行為を中断または終了するための合図。	停止の合図|安全ワード|Safewords|safe word|stop signal
+oz:concept:desire-discrepancy	性欲のずれ	パートナー間で親密さを求める度合いが異なること。	性欲の差|性欲の不一致|Desire Discrepancy|mismatched libido|desire mismatch
+oz:concept:pleasure-gap	快感の格差	親密な関係で感じる快感の違い。	快楽格差|オーガズム格差|Pleasure Gap|orgasm gap|pleasure inequality
+oz:concept:responsive-desire	反応性の性欲	心地よい体験に応じて生まれる欲求。	反応性欲求|Responsive Desire|contextual desire|responsive arousal
+oz:concept:sexual-wellness	セクシュアルウェルネス	性や快感に関する心身の健やかさ。	性の健康|性的ウェルビーイング|Sexual Wellness|intimate wellness|sexual wellbeing
+oz:concept:spontaneous-desire	自発的な性欲	明らかな外的刺激なしに湧く欲求。	自発的欲求|Spontaneous Desire|spontaneous arousal|desire patterns
+oz:concept:brat-play	ブラットプレイ	成人同士が合意した主従関係でのいたずらな反抗。	ブラット|合意のある反抗|Brat Play|bratting|brat dynamics
+oz:concept:power-exchange	パワーエクスチェンジ	成人同士の合意に基づく主導権の委譲。	主導権の交換|合意のある支配と服従|Power Exchange|consensual power exchange|D/s dynamics
+oz:concept:praise-kink	褒められフェチ	褒めることや褒められることに感じる性的魅力。	褒め言葉フェチ|Praise Kink|praise play|erotic praise
+oz:concept:service-submission	奉仕型の服従	合意した奉仕を中心に築く主従関係。	奉仕プレイ|Service Submission|service sub|service oriented submission
+oz:concept:shibari	緊縛	同意した成人が行う日本の縄の表現技法。	縄縛り|しばり|Shibari|kinbaku|Japanese rope bondage
+oz:concept:foot-fetish	足フェチ	足に感じる性的魅力。	足への性的嗜好|フットフェチ|Foot Fetish|foot worship|podophilia
+oz:concept:latex-fetish	ラテックスフェチ	ラテックス製の服や質感への性的嗜好。	ラバーフェチ|Latex Fetish|rubber fetish|latex wear
+oz:concept:leather-culture	レザーカルチャー	革の装いとアイデンティティを共有する成人の文化。	レザーコミュニティ|Leather Culture|leather community|leather scene
+oz:concept:pet-play	ペットプレイ	成人同士の合意で動物の役を演じる遊び。	動物役のロールプレイ|Pet Play|pup play|human animal roleplay
+oz:concept:ai-companions	AIパートナー	対話型AIとの仮想的な恋愛や親密な関係。	AI恋人|AI彼氏|AI彼女|AI Companions|AI partner|virtual girlfriend|AI boyfriend
+oz:concept:sexting	セクスティング	成人同士の合意による性的なメッセージのやり取り。	性的なメッセージ交換|Sexting|intimate messaging|sexts
+oz:concept:teledildonics	遠隔インティマシー機器	成人同士が合意して離れた場所で触感を共有する機器。	遠隔操作型アダルトグッズ|Teledildonics|remote intimacy devices|connected sex toys
+oz:concept:asexuality	アセクシュアル	性的な惹かれをほとんど感じない性的指向。	無性愛|アセクシャル|Asexuality|asexual spectrum|ace community
+oz:concept:demisexuality	デミセクシュアル	心の絆ができてから性的に惹かれる性的指向。	半性愛|デミセクシャル|Demisexuality|demisexual|demi attraction
+oz:concept:graysexuality	グレーセクシュアル	性的に惹かれることがまれな無性愛スペクトラムの一つ。	灰色無性愛|グレーセクシャル|Graysexuality|greysexual|gray ace|grey asexual
+oz:concept:polyamory	ポリアモリー	関係者全員の同意で複数の人と恋愛すること。	複数恋愛|多者恋愛|Polyamory|polyamorous relationships|polycules
+oz:concept:blindfold-play	目隠しプレイ	成人同士が合意して視覚を遮る遊び。	アイマスクプレイ|Blindfold Play|sight deprivation|blindfolding
+oz:concept:feather-play	羽根遊び	成人同士が合意して羽の感触を楽しむこと。	フェザープレイ|Feather Play|feather teasing|feather touch
+oz:activity:sensate-focus	センセートフォーカス	互いの同意のもと触れる感覚に意識を向ける練習。	感覚集中法|Sensate Focus|mindful touch|sensate exercises
+oz:concept:temperature-play	温度プレイ	成人同士が合意して温冷の違いを楽しむこと。	温冷刺激|Temperature Play|thermal sensation play|hot and cold play
+oz:activity:compliment-exchange	褒め合い	互いの良いところを伝え合うこと。	互いの良いところを伝え合うこと|Compliment Exchange|compliment circle|appreciation circle
+oz:activity:confession-night	打ち明け話の夜	自分から秘密や本音を明かす集まり。	自分から秘密や本音を明かす集まり|Confession Night|confession game|anonymous confessions
+oz:activity:hot-takes	大胆な持論	議論を呼ぶ率直な意見。	議論を呼ぶ率直な意見|Hot Takes|unpopular opinions|controversial takes
+oz:activity:phone-free-hangouts	スマホなしの集まり	携帯を置いて交流する時間。	携帯を置いて交流する時間|Phone-Free Hangouts|offline club|phone free meetup
+oz:activity:powerpoint-night	パワポナイト	好きなテーマのスライドを発表し合う夜。	好きなテーマのスライドを発表し合う夜|PowerPoint Night|slide night|presentation party
+oz:activity:story-slams	ストーリースラム	実話を語り合うライブ大会。	実話を語り合うライブ大会|Story Slams|storytelling slam|live storytelling
+oz:concept:benching	恋愛のキープ	本命以外を候補に残すこと。	本命以外を候補に残すこと|Benching|dating bench|backup dating
+oz:concept:breadcrumbing	思わせぶりな小出し連絡	時々関心を示して期待を持たせること。	時々関心を示して期待を持たせること|Breadcrumbing|romantic breadcrumbs|intermittent attention
+oz:concept:breakup-announcements	破局報告	別れを周囲に公表すること。	別れを周囲に公表すること|Breakup Announcements|breakup announcement|public breakup
+oz:concept:limerence	恋愛への強い執着	相手の気持ちにとらわれる状態。	相手の気持ちにとらわれる状態|Limerence|romantic fixation|limerent attraction
+oz:concept:no-contact-rule	連絡断ち	別れた相手と連絡しない決まり。	別れた相手と連絡しない決まり|No Contact Rule|no contact breakup|going no contact
+oz:concept:orbiting	オービティング	連絡せず相手のSNSを見続けること。	連絡せず相手のSNSを見続けること|Orbiting|social media orbiting|orbiting after breakup
+oz:concept:ambient-intimacy	日常共有の親近感	小さな近況から生まれる親密さ。	小さな近況から生まれる親密さ|Ambient Intimacy|ambient awareness|everyday updates
+oz:concept:digital-body-language	デジタルのボディランゲージ	返信速度や絵文字が伝える気持ち。	返信速度や絵文字が伝える気持ち|Digital Body Language|texting cues|online nonverbal cues
+oz:concept:friendship-breakups	友情の終わり	友人関係の解消。	友人関係の解消|Friendship Breakups|friendship endings|friend breakup
+oz:concept:friendship-recession	友人関係の希薄化	親しい友達が減る社会現象。	親しい友達が減る社会現象|Friendship Recession|friendship decline|fewer close friends
+oz:concept:main-character-syndrome	主人公症候群	自分を物語の中心とみなす傾向。	自分を物語の中心とみなす傾向|Main Character Syndrome|main character energy|main character behavior
+oz:concept:parallel-play	並行遊び	同じ場所で各自が好きなことをする時間。	同じ場所で各自が好きなことをする時間|Parallel Play|parallel hanging out|adult parallel play
+oz:concept:social-battery	社交バッテリー	人付き合いに使える気力。	人付き合いに使える気力|Social Battery|social energy|social recharge
+oz:concept:social-fitness	ソーシャルフィットネス	人間関係を築き保つ力。	人間関係を築き保つ力|Social Fitness|social health|friendship habits
+oz:concept:weak-ties	弱いつながり	知人との緩やかな関係。	知人との緩やかな関係|Weak Ties|loose social ties|casual acquaintances
+oz:concept:attachment-styles	愛着スタイル	親密な関係での距離の取り方。	親密な関係での距離の取り方|Attachment Styles|attachment patterns|adult attachment
+oz:concept:bids-for-connection	つながりの呼びかけ	相手に関心や応答を求める合図。	相手に関心や応答を求める合図|Bids for Connection|emotional bids|turning toward
+oz:concept:co-regulation	共同調整	互いに感情の安定を助けること。	互いに感情の安定を助けること|Co-Regulation|emotional co-regulation|coregulation
+oz:concept:compersion	コンパージョン	パートナーが別の人と幸せなことを喜ぶ気持ち。	パートナーが別の人と幸せなことを喜ぶ気持ち|Compersion|partner joy|polyamorous compersion
+oz:concept:emotional-availability	心の開放性	感情を伝え合い受け止める余裕。	感情を伝え合い受け止める余裕|Emotional Availability|emotionally available|emotional openness
+oz:concept:emotional-contagion	感情伝染	気分が人から人へ伝わる現象。	気分が人から人へ伝わる現象|Emotional Contagion|mood contagion|catching emotions
+oz:concept:emotional-labor	感情労働	役割に合わせて感情を調整する仕事。	役割に合わせて感情を調整する仕事|Emotional Labor|emotion work|managing emotions
+oz:concept:empathy-fatigue	共感疲れ	他人の感情を受け止め続ける疲労。	他人の感情を受け止め続ける疲労|Empathy Fatigue|empathic distress|empathy burnout
+oz:concept:love-languages	愛の言語	愛情を伝えたり感じたりする方法。	愛情を伝えたり感じたりする方法|Love Languages|acts of service|words of affirmation
+oz:concept:toxic-positivity	有害なポジティブ思考	つらい感情を否定する前向きさ。	つらい感情を否定する前向きさ|Toxic Positivity|forced optimism|dismissive positivity
+oz:concept:dogpiling	ネット上の集中攻撃	一人に批判が殺到する現象。	一人に批判が殺到する現象|Dogpiling|online dogpiling|social media pile-on
+oz:concept:doomscrolling	ドゥームスクロール	悪いニュースを延々と読む習慣。	ネガティブニュースの連続閲覧|Doomscrolling|doom scrolling|doom surfing
+oz:concept:infinite-scroll	無限スクロール	下へ進むと続きが自動表示される仕組み。	下へ進むと続きが自動表示される仕組み|Infinite Scroll|endless scrolling|infinite feed
+oz:concept:jomo	見逃す喜び	流行を追わない気楽さ。	流行を追わない気楽さ|JoMO|joy of missing out|missing out joy
+oz:activity:notification-breaks	通知オフの時間	一時的に通知を止める習慣。	一時的に通知を止める習慣|Notification Breaks|notification detox|muting alerts|notification fasting
+oz:concept:phubbing	ファビング	目の前の人よりスマホを優先すること。	目の前の人よりスマホを優先すること|Phubbing|phone snubbing|partner phubbing
+oz:concept:rage-bait	怒りを誘う投稿	反応を稼ぐための挑発的な内容。	炎上狙い|Rage Bait|outrage bait|ragebait
+oz:concept:trauma-dumping	一方的なトラウマの吐露	相手の準備を確かめず重い体験を話すこと。	相手の準備を確かめず重い体験を話すこと|Trauma Dumping|emotional dumping|unsolicited oversharing
+oz:concept:darvo	DARVO	否認と攻撃で加害者と被害者を逆転させる手口。	否認と攻撃で加害者と被害者を逆転させる手口|DARVO|deny attack reverse victim and offender|blame reversal
+oz:concept:emotional-blackmail	感情的な脅迫	恐れや義務感で相手を動かすこと。	恐れや義務感で相手を動かすこと|Emotional Blackmail|emotional pressure|fear obligation guilt
+oz:concept:guilt-tripping	罪悪感の植え付け	相手を従わせるために自責を促すこと。	相手を従わせるために自責を促すこと|Guilt Tripping|guilt trips|inducing guilt
+oz:concept:halo-effect	ハロー効果	一つの印象が全体評価を左右する偏り。	一つの印象が全体評価を左右する偏り|Halo Effect|halo bias|first impression bias
+oz:concept:love-bombing	ラブボミング	過剰な愛情表現による心理的な圧力。	過剰な愛情表現による心理的な圧力|Love Bombing|lovebombing|excessive affection
+oz:concept:negging	ネギング	褒め言葉に見せかけて自信を削ぐ発言。	褒め言葉に見せかけて自信を削ぐ発言|Negging|backhanded compliments|insult flirting
+oz:concept:peer-pressure	同調圧力	仲間と同じ行動を求める圧力。	仲間と同じ行動を求める圧力|Peer Pressure|group pressure|peer influence
+oz:concept:reciprocity	返報性	受けた好意を返そうとする傾向。	受けた好意を返そうとする傾向|Reciprocity|norm of reciprocity|returning favors
+oz:concept:silent-treatment	無視による制裁	罰として相手と口をきかないこと。	罰として相手と口をきかないこと|Silent Treatment|punitive silence|withholding communication
+oz:concept:triangulation	三角関係化	二者の対立に第三者を巻き込むこと。	二者の対立に第三者を巻き込むこと|Triangulation|relationship triangulation|third party manipulation
+oz:concept:batna	交渉の最善代替案	合意できない場合に取れる最良の選択肢。	合意できない場合に取れる最良の選択肢|BATNA|best alternative to a negotiated agreement|negotiation alternatives
+oz:concept:coopetition	競争と協調	競合相手と協力する戦略。	競合相手と協力する戦略|Coopetition|co-opetition|competitive collaboration
+oz:concept:hardball-tactics	強硬交渉術	圧力を使って譲歩を求める交渉。	圧力を使って譲歩を求める交渉|Hardball Tactics|hard bargaining|pressure tactics
+oz:concept:negotiation-anchoring	交渉のアンカリング	最初の提案が後の交渉に及ぼす影響。	最初の提案が後の交渉に及ぼす影響|Negotiation Anchoring|first offer effect|anchoring bias
+oz:activity:negotiation-role-play	交渉ロールプレイ	役割を分けて行う交渉練習。	役割を分けて行う交渉練習|Negotiation Role-Play|mock negotiation|negotiation simulation
+oz:concept:principled-negotiation	原則立脚型交渉	利害と客観的基準を軸にした交渉。	利害と客観的基準を軸にした交渉|Principled Negotiation|interest based negotiation|mutual gains bargaining
+oz:concept:zopa	合意可能領域	双方が受け入れられる条件の範囲。	双方が受け入れられる条件の範囲|ZOPA|zone of possible agreement|bargaining range
+oz:concept:ai-infidelity	AIとの浮気	AIとの親密な交流を巡る恋愛の境界線。	AI恋人との浮気|AI Infidelity|AI cheating|chatbot cheating
+oz:concept:emotional-affairs	心の浮気	パートナー以外との秘密の心のつながり。	パートナー以外との秘密の心のつながり|Emotional Affairs|emotional cheating|emotional infidelity
+oz:concept:financial-infidelity	金銭面の裏切り	収支や借金をパートナーに隠すこと。	収支や借金をパートナーに隠すこと|Financial Infidelity|financial cheating|hidden spending
+oz:concept:micro-cheating	小さな浮気	合意した恋愛の境界を越える小さな行動。	合意した恋愛の境界を越える小さな行動|Micro-Cheating|microcheating|small betrayals
+oz:concept:phone-snooping	スマホの盗み見	許可なく相手の携帯を見ること。	許可なく相手の携帯を見ること|Phone Snooping|partner surveillance|checking a partner's phone
+oz:activity:grocery-runs	食料品の買い出し	日常の食材を買いそろえること。	日常の食材を買いそろえること|Grocery Runs|grocery pickup|grocery shopping help
+oz:activity:tech-help-clinics	スマホ・PC相談会	機器の困りごとを解決する集まり。	機器の困りごとを解決する集まり|Tech Help Clinics|tech drop-in|digital skills clinic
+oz:activity:brand-audits	ブランド監査	ブランドの一貫性と印象の評価。	ブランドの一貫性と印象の評価|Brand Audits|brand review|brand identity audit
+oz:concept:digital-accessibility-audits	デジタルアクセシビリティ監査	障害のある人にとっての使いやすさの検証。	障害のある人にとっての使いやすさの検証|Digital Accessibility Audits|web accessibility review|WCAG audit
+oz:activity:podcast-editing	ポッドキャスト編集	収録音声を配信用に仕上げる作業。	収録音声を配信用に仕上げる作業|Podcast Editing|audio post production|podcast production
+oz:activity:portfolio-reviews	ポートフォリオ講評	作品集への具体的な助言。	作品集への具体的な助言|Portfolio Reviews|portfolio critique|creative portfolio feedback
+oz:concept:prompt-engineering-services	プロンプト設計支援	AIへの指示文の設計と検証。	プロンプト設計代行|Prompt Engineering Services|prompt consulting|AI prompt design
+oz:activity:short-form-video-editing	ショート動画編集	SNS向け短尺映像の編集。	SNS向け短尺映像の編集|Short-Form Video Editing|reels editing|shorts editing|TikTok editing
+oz:concept:ux-research	UXリサーチ	製品の利用体験を調べる研究。	製品の利用体験を調べる研究|UX Research|user research|user experience research
+oz:concept:virtual-assistants	オンライン秘書	遠隔で事務を代行する人。	遠隔で事務を代行する人|Virtual Assistants|remote assistant|virtual admin
+oz:concept:fractional-executives	非常勤経営幹部	複数企業で経営に携わる人材。	複数企業で経営に携わる人材|Fractional Executives|fractional CFO|fractional COO|fractional leadership
+oz:concept:interim-management	暫定経営	移行期の期間限定マネジメント。	移行期の期間限定マネジメント|Interim Management|temporary management|interim leadership
+oz:concept:ai-readiness-assessments	AI導入準備度評価	組織のAI活用体制の点検。	AI導入評価|AI Readiness Assessments|AI readiness audit|artificial intelligence maturity
+oz:concept:sustainability-reporting	サステナビリティ報告	企業が環境や社会に与える影響の開示。	企業が環境や社会に与える影響の開示|Sustainability Reporting|ESG reporting|sustainability disclosures
+oz:concept:creator-partnerships	クリエイター提携	企業と個人制作者の協業。	企業と個人制作者の協業|Creator Partnerships|influencer partnerships|creator marketing
+oz:concept:social-listening	ソーシャルリスニング	公開投稿から評判を読み取る分析。	公開投稿から評判を読み取る分析|Social Listening|brand monitoring|social media monitoring
+oz:activity:consent-workshops	同意のワークショップ	成人が境界線と同意の伝え方を学ぶ場。	成人が境界線と同意の伝え方を学ぶ場|Consent Workshops|consent classes|consent education
+oz:activity:intimacy-coordination	インティマシーコーディネーション	成人作品の親密な場面での合意と演出の調整。	成人作品の親密な場面での合意と演出の調整|Intimacy Coordination|intimacy coordinator|intimacy direction
+oz:concept:aging-in-place	住み慣れた家での老後	高齢者の在宅生活を支える仕組み。	高齢者の在宅生活を支える仕組み|Aging in Place|ageing in place|independent living at home
+oz:activity:meal-trains	食事の持ち寄り支援	大変な時期の人に交代で食事を届ける活動。	大変な時期の人に交代で食事を届ける活動|Meal Trains|meal train|meal calendar
+oz:activity:memory-cafes	メモリーカフェ	記憶に不安のある人と介護者の交流会。	記憶に不安のある人と介護者の交流会|Memory Cafés|memory cafe|dementia café
+oz:concept:respite-care	レスパイトケア	介護者が休むための一時的な代替ケア。	介護者が休むための一時的な代替ケア|Respite Care|carer relief|short term care
+oz:activity:cat-cafe-visits	猫カフェ巡り	猫と過ごせるカフェへの訪問。	猫と過ごせるカフェへの訪問|Cat Café Visits|cat cafe|cat lounge
+oz:concept:catios	キャティオ	猫専用の囲い付き屋外スペース。	猫専用の囲い付き屋外スペース|Catios|outdoor cat enclosure|cat patio
+oz:activity:family-photo-archiving	家族写真のデジタル保存	思い出の写真を整理して残す作業。	思い出の写真を整理して残す作業|Family Photo Archiving|digitizing family photos|family photo scanning
+oz:concept:multigenerational-households	多世代同居	複数世代が一緒に暮らす家族。	複数世代が一緒に暮らす家族|Multigenerational Households|multigenerational living|intergenerational households
+oz:concept:pet-enrichment	ペットの環境エンリッチメント	動物の感覚や本能を刺激する工夫。	動物の感覚や本能を刺激する工夫|Pet Enrichment|pet enrichment activities|animal enrichment
+oz:activity:pet-fostering	ペットの一時預かり	里親を待つ動物の仮のお世話。	里親を待つ動物の仮のお世話|Pet Fostering|foster pets|animal fostering
+oz:activity:pet-sitting-swaps	ペットシッター交換	飼い主同士の預かり合い。	飼い主同士の預かり合い|Pet Sitting Swaps|pet care exchange|pet sitting exchange|reciprocal pet sitting
+oz:concept:pet-wearables	ペット用ウェアラブル	位置や活動量を記録する装着機器。	位置や活動量を記録する装着機器|Pet Wearables|smart collars|pet fitness trackers
+oz:concept:pet-friendly-workplaces	ペット同伴出勤	ペットを連れて働ける職場。	ペットを連れて働ける職場|Pet-Friendly Workplaces|dogs at work|pet friendly offices
+oz:concept:bengal-cats	ベンガル猫	斑点やマーブル模様を持つ猫種。	斑点やマーブル模様を持つ猫種|Bengal Cats|bengal breed|bengal cat breed
+oz:concept:ragdoll-cats	ラグドール	青い目をした大型の長毛猫。	青い目をした大型の長毛猫|Ragdoll Cats|ragdoll breed|ragdoll cat breed
+oz:concept:australian-shepherds	オーストラリアン・シェパード	運動能力の高い牧羊犬。	運動能力の高い牧羊犬|Australian Shepherds|Aussie dogs|Australian shepherd breed
+oz:concept:bernese-mountain-dogs	バーニーズ・マウンテン・ドッグ	スイス原産の三毛の大型犬。	スイス原産の三毛の大型犬|Bernese Mountain Dogs|Berners|Bernese mountain dog breed
+oz:concept:french-bulldogs	フレンチブルドッグ	立ち耳が特徴の小型犬。	立ち耳が特徴の小型犬|French Bulldogs|Frenchies|French bulldog breed
+oz:concept:golden-retrievers	ゴールデンレトリバー	豊かな金色の毛を持つ犬種。	豊かな金色の毛を持つ犬種|Golden Retrievers|golden retriever breed|goldens
+oz:concept:labrador-retrievers	ラブラドールレトリバー	短毛で太い尾を持つ回収犬。	短毛で太い尾を持つ回収犬|Labrador Retrievers|Labradors|Labrador breed|labs
+oz:concept:pembroke-welsh-corgis	ウェルシュ・コーギー・ペンブローク	ウェールズ生まれの短足の牧畜犬。	ウェールズ生まれの短足の牧畜犬|Pembroke Welsh Corgis|Pembroke corgi|Welsh corgi
+oz:activity:canicross	カニクロス	ハーネスで犬とつながって走る競技。	ハーネスで犬とつながって走る競技|Canicross|dog running|cross country with dogs
+oz:activity:dog-agility	ドッグアジリティ	犬と一緒に挑む障害物競走。	犬と一緒に挑む障害物競走|Dog Agility|agility training|dog obstacle course
+oz:activity:scent-work	ノーズワーク	犬が隠されたにおいを探す遊び。	犬が隠されたにおいを探す遊び|Scent Work|nose work|dog scent training
+oz:concept:dna-matching	DNAマッチング	DNAの共通点から親族関係を調べること。	DNAの共通点から親族関係を調べること|DNA Matching|genetic genealogy|DNA relatives
+oz:concept:family-estrangement	家族との疎遠	家族間の交流が長く途絶えること。	家族間の交流が長く途絶えること|Family Estrangement|family cutoffs|estranged relatives
+oz:activity:family-reunions	親族の集まり	世代を超えて家族が再会する機会。	世代を超えて家族が再会する機会|Family Reunions|family get-together|family gathering
+oz:concept:co-parenting	共同養育	別々の家で子育ての責任を分かち合うこと。	別々の家で子育ての責任を分かち合うこと|Co-Parenting|coparenting|shared parenting
+oz:concept:parental-burnout	育児燃え尽き症候群	長引く子育ての負担による心の消耗。	長引く子育ての負担による心の消耗|Parental Burnout|parent burnout|caregiving exhaustion
+oz:concept:chinchillas	チンチラ	密な毛を持つ南米のげっ歯類。	密な毛を持つ南米のげっ歯類|Chinchillas|pet chinchillas|chinchilla care
+oz:activity:bioactive-vivarium-builds	バイオアクティブ飼育環境づくり	生きた土と植物を使う飼育ケースの制作。	生きた土と植物を使う飼育ケースの制作|Bioactive Vivarium Builds|bioactive enclosures|vivarium setup
+oz:concept:jumping-spiders	ハエトリグモ	視力と跳躍力に優れた小型のクモ。	視力と跳躍力に優れた小型のクモ|Jumping Spiders|pet jumping spiders|salticidae
+oz:activity:color-drenching	カラードレンチング	壁や天井を一色で統一する内装。	壁や天井を一色で統一する内装|Color Drenching|colour drenching|monochrome rooms
+oz:activity:home-staging	ホームステージング	売却に向けて住まいを演出すること。	売却に向けて住まいを演出すること|Home Staging|property staging|house staging
+oz:concept:biophilic-design	バイオフィリックデザイン	自然光や緑を取り入れた空間設計。	自然光や緑を取り入れた空間設計|Biophilic Design|nature inspired interiors|biophilia
+oz:concept:dopamine-decor	ドーパミンインテリア	気分が上がる色や小物で彩る部屋。	気分が上がる色や小物で彩る部屋|Dopamine Decor|colorful decor|dopamine decorating
+oz:concept:japandi	ジャパンディ	和と北欧を融合したインテリア。	和と北欧を融合したインテリア|Japandi|Japanese Scandinavian design|Japandi interiors
+oz:concept:induction-cooktops	IHクッキングヒーター	磁力で対応する鍋を加熱する調理器。	磁力で対応する鍋を加熱する調理器|Induction Cooktops|induction hobs|induction stoves
+oz:concept:robot-vacuums	ロボット掃除機	自動走行する床用掃除機。	自動走行する床用掃除機|Robot Vacuums|robotic vacuum|robot mop
+oz:concept:accessory-dwelling-units	付属住宅	母屋と同じ敷地の小規模な独立住戸。	母屋と同じ敷地の小規模な独立住戸|Accessory Dwelling Units|ADU|granny flats|backyard cottages
+oz:concept:co-living	コリビング	個室と共用設備のある共同住宅。	個室と共用設備のある共同住宅|Co-Living|coliving|shared housing
+oz:activity:mending-parties	服のお直し会	衣類を繕う気軽な集まり。	衣類を繕う気軽な集まり|Mending Parties|mending party|clothing repair meetup
+oz:activity:seed-swaps	種の交換会	園芸仲間と採取した種を交換する場。	園芸仲間と採取した種を交換する場|Seed Swaps|seed exchange|garden seed swap
+oz:concept:foodscaping	食べられる庭づくり	観賞植物と食用植物を一緒に育てる造園。	観賞植物と食用植物を一緒に育てる造園|Foodscaping|edible landscaping|edible gardens
+oz:concept:native-plant-gardening	在来植物の庭づくり	地域に自生する植物を育てる園芸。	地域に自生する植物を育てる園芸|Native Plant Gardening|native gardens|native landscaping
+oz:activity:rain-gardening	雨庭づくり	雨水を受け止める浅いくぼみの植栽。	雨水を受け止める浅いくぼみの植栽|Rain Gardening|rain garden|stormwater garden
+oz:concept:alocasias	アロカシア	矢じり形の葉が特徴の熱帯観葉植物。	矢じり形の葉が特徴の熱帯観葉植物|Alocasias|elephant ear plants|alocasia houseplants
+oz:concept:thai-constellation-monstera	モンステラ・タイコンステレーション	クリーム色の斑が入るモンステラの品種。	クリーム色の斑が入るモンステラの品種|Thai Constellation Monstera|Monstera Thai constellation|variegated monstera
+oz:concept:portfolio-careers	複業キャリア	複数の仕事や案件を組み合わせる働き方。	複数の仕事や案件を組み合わせる働き方|Portfolio Careers|multi-hyphenate careers|portfolio work
+oz:activity:reverse-mentoring	リバースメンタリング	若手が先輩に専門知識を伝える制度。	若手が先輩に専門知識を伝える制度|Reverse Mentoring|reverse mentorship|upward mentoring
+oz:activity:workations	ワーケーション	旅先に滞在しながらの遠隔勤務。	リモートワーク旅行|Workations|workcation|working holiday
+oz:concept:ghost-jobs	空求人	採用予定がないまま出す求人。	採用予定がないまま出す求人|Ghost Jobs|ghost listings|fake job postings
+oz:activity:informational-interviews	職業インタビュー	仕事について経験者に話を聞くこと。	仕事について経験者に話を聞くこと|Informational Interviews|career conversation|informational interview
+oz:concept:returnships	復職支援プログラム	離職期間を経て仕事に戻る研修。	離職期間を経て仕事に戻る研修|Returnships|career reentry programs|return to work internship
+oz:concept:asynchronous-work	非同期勤務	同時接続が不要なチーム作業。	同時接続が不要なチーム作業|Asynchronous Work|async work|asynchronous collaboration
+oz:concept:meeting-fatigue	会議疲れ	長時間や頻繁な会議による消耗。	長時間や頻繁な会議による消耗|Meeting Fatigue|meeting overload|Zoom fatigue
+oz:activity:meeting-free-days	ノー会議デー	集中作業のため会議を入れない日。	集中作業のため会議を入れない日|Meeting-Free Days|no meeting days|meeting free workdays
+oz:concept:quiet-firing	静かな解雇	支援や機会を減らして退職を迫ること。	支援や機会を減らして退職を迫ること|Quiet Firing|silent firing|managed attrition
+oz:concept:ai-engineers	AIエンジニア	人工知能システムの開発・保守職。	人工知能エンジニア|AI開発者|AI Engineers|AI engineering careers|artificial intelligence engineers
+oz:concept:data-protection-officers	データ保護責任者	組織の個人情報管理を監督する役職。	組織の個人情報管理を監督する役職|Data Protection Officers|privacy officer|DPO role
+oz:concept:trust-and-safety-careers	信頼と安全の仕事	プラットフォームの安全を守る職種。	プラットフォームの安全を守る職種|Trust and Safety Careers|trust and safety jobs|content moderation careers
+oz:concept:human-ai-teams	人とAIの協働	互いの強みを生かすチーム。	人間とAIの協働|Human–AI Teams|human AI collaboration|hybrid intelligence
+oz:concept:skills-based-hiring	スキル重視の採用	実力と経験を基準にした選考。	実力と経験を基準にした選考|Skills-Based Hiring|skills first recruitment|competency based hiring
+oz:activity:building-in-public	開発過程の公開	事業の進捗や判断を発信すること。	事業の進捗や判断を発信すること|Building in Public|build in public|open startup
+oz:concept:creator-economy	クリエイターエコノミー	個人の創作とファンを軸にした経済圏。	クリエイター経済|Creator Economy|creator businesses|creator monetization
+oz:activity:customer-discovery	顧客発見	見込み客への聞き取りによる需要の把握。	見込み客への聞き取りによる需要の把握|Customer Discovery|customer interviews|problem interviews
+oz:activity:demo-days	デモデイ	創業者による製品発表会。	創業者による製品発表会|Demo Days|startup demo day|founder showcase
+oz:concept:micro-saas	マイクロSaaS	特定用途に絞った小規模な定額ソフト事業。	特定用途に絞った小規模な定額ソフト事業|Micro-SaaS|micro SaaS|small SaaS businesses
+oz:concept:solopreneurship	ひとり起業	一人で事業を立ち上げ運営すること。	一人で事業を立ち上げ運営すること|Solopreneurship|solopreneur|solo founders
+oz:concept:regenerative-agriculture	環境再生型農業	土壌と生物多様性の回復を目指す農法。	土壌と生物多様性の回復を目指す農法|Regenerative Agriculture|regenerative farming|regenerative agriculture practices
+oz:concept:vertical-farming	垂直農法	環境を制御した多段式の作物栽培。	環境を制御した多段式の作物栽培|Vertical Farming|vertical farms|stacked farming
+oz:concept:bioplastics	バイオプラスチック	生物由来または生分解性の樹脂。	生物由来または生分解性の樹脂|Bioplastics|bio-based plastics|biopolymers
+oz:concept:direct-to-device-satellite	衛星直接通信	スマホと人工衛星を直接結ぶ通信。	スマホと人工衛星を直接結ぶ通信|Direct-to-Device Satellite|direct to cell|satellite to phone|D2D satellite
+oz:concept:mass-timber	マスティンバー	建物の構造に使う大型の木質部材。	建物の構造に使う大型の木質部材|Mass Timber|mass timber construction|engineered timber
+oz:concept:refillable-packaging	詰め替え容器	中身を補充して繰り返し使う包装。	中身を補充して繰り返し使う包装|Refillable Packaging|refill packaging|refillable containers
+oz:concept:agentic-commerce	エージェントコマース	AIが商品探しや比較と購入を手伝う仕組み。	AIエージェント購買|Agentic Commerce|AI shopping agents|agentic shopping
+oz:concept:social-commerce	ソーシャルコマース	SNSを介した商品の売買。	SNSを介した商品の売買|Social Commerce|shoppable posts|social shopping|TikTok Shop
+oz:concept:advanced-packaging	半導体の先端パッケージング	複数の半導体を高密度に接続する技術。	複数の半導体を高密度に接続する技術|Advanced Packaging|advanced semiconductor packaging|chip packaging
+oz:concept:air-quality-monitors	空気質モニター	空気中の粒子やガスを測る機器。	空気中の粒子やガスを測る機器|Air Quality Monitors|air pollution sensors|indoor air monitors
+oz:concept:greywater-recycling	雑排水の再利用	洗面や洗濯などの排水を再使用する仕組み。	洗面や洗濯などの排水を再使用する仕組み|Greywater Recycling|graywater reuse|greywater systems
+oz:concept:hard-seltzers	ハードセルツァー	果実風味が多い炭酸入りの酒。	果実風味が多い炭酸入りの酒|Hard Seltzers|spiked seltzer|alcoholic sparkling water
+oz:concept:high-protein-snacks	高たんぱくおやつ	たんぱく質の多さを売りにした間食。	たんぱく質の多さを売りにした間食|High-Protein Snacks|protein snacks|protein bars
+oz:concept:precision-fermentation	精密発酵	発酵で特定の食品成分を作る技術。	発酵で特定の食品成分を作る技術|Precision Fermentation|fermentation derived ingredients|fermentation proteins
+oz:concept:ev-charging-networks	EV充電網	電気自動車の充電スポットを結ぶネットワーク。	電気自動車の充電スポットを結ぶネットワーク|EV Charging Networks|electric vehicle charging infrastructure|public EV charging
+oz:concept:grid-scale-batteries	系統用蓄電池	電力網向けの大型蓄電設備。	電力網向けの大型蓄電設備|Grid-Scale Batteries|battery energy storage systems|BESS
+oz:concept:microgrids	マイクログリッド	独立運転ができる地域電力網。	独立運転ができる地域電力網|Microgrids|local energy grids|community microgrids
+oz:concept:cobots	協働ロボット	人と一緒に働く産業用ロボット。	人と一緒に働く産業用ロボット|Cobots|collaborative robots|collaborative robotics
+oz:concept:machine-vision	マシンビジョン	カメラによる工程の検査や制御。	カメラによる工程の検査や制御|Machine Vision|industrial vision|automated visual inspection
+oz:concept:additive-manufacturing	積層造形	素材を層ごとに重ねる製造法。	素材を層ごとに重ねる製造法|Additive Manufacturing|industrial 3D printing|3D printing
+oz:concept:lights-out-manufacturing	無人化工場	現場の人員を最小限にする自動生産。	現場の人員を最小限にする自動生産|Lights-Out Manufacturing|dark factories|lights out factories
+oz:concept:predictive-maintenance	予知保全	機器データから保守時期を予測する手法。	機器データから保守時期を予測する手法|Predictive Maintenance|condition monitoring|equipment failure prediction
+oz:concept:carbon-fiber-composites	炭素繊維複合材料	カーボンファイバーで強化した軽量素材。	カーボンファイバーで強化した軽量素材|Carbon Fiber Composites|carbon fibre composites|CFRP
+oz:concept:last-mile-delivery	ラストワンマイル配送	荷物が受取人に届く最後の区間。	荷物が受取人に届く最後の区間|Last-Mile Delivery|final mile delivery|last mile logistics
+oz:concept:parcel-lockers	宅配ロッカー	荷物の受け取りや返送用の無人設備。	荷物の受け取りや返送用の無人設備|Parcel Lockers|package lockers|automated pickup points
+oz:concept:reverse-logistics	リバースロジスティクス	再利用や修理などのための製品回収。	再利用や修理などのための製品回収|Reverse Logistics|returns logistics|product returns management
+oz:concept:bootstrapping-a-business	自己資金での起業	手持ち資金と売上で事業を育てる方法。	手持ち資金と売上で事業を育てる方法|Bootstrapping a Business|bootstrapped startups|self funded startups
+oz:concept:founder-led-sales	創業者営業	創業者自身による初期の販売活動。	創業者自身による初期の販売活動|Founder-Led Sales|founder sales|founder selling
+oz:activity:pop-up-shops	ポップアップストア	期間限定で出店する小売店。	期間限定で出店する小売店|Pop-Up Shops|pop up store|temporary retail
+oz:concept:revenue-based-financing	売上連動型資金調達	将来の売上の一部で返済する方式。	将来の売上の一部で返済する方式|Revenue-Based Financing|revenue based funding|revenue share financing
+oz:concept:textile-recycling	繊維リサイクル	廃棄された布を再び素材にすること。	廃棄された布を再び素材にすること|Textile Recycling|fiber to fiber recycling|textile to textile recycling
+oz:concept:electric-trucks	電動トラック	電気モーターで走る貨物車。	電気モーターで走る貨物車|Electric Trucks|battery electric trucks|electric freight
+oz:concept:robotaxis	ロボタクシー	自動運転車を使う旅客サービス。	自動運転車を使う旅客サービス|Robotaxis|autonomous taxis|driverless ride hailing
+oz:concept:urban-air-mobility	都市型航空交通	都市と周辺を結ぶ短距離空輸。	都市と周辺を結ぶ短距離空輸|Urban Air Mobility|air taxis|eVTOL
+oz:activity:cash-stuffing	袋分け家計管理	費目ごとに現金を封筒に分ける方法。	費目ごとに現金を封筒に分ける方法|Cash Stuffing|envelope budgeting|cash envelopes
+oz:concept:loud-budgeting	予算のオープン宣言	使える金額の上限を周囲に伝えること。	使える金額の上限を周囲に伝えること|Loud Budgeting|financial boundaries|open budgeting
+oz:activity:no-buy-challenges	買わないチャレンジ	一定期間対象品の購入を休む試み。	一定期間対象品の購入を休む試み|No-Buy Challenges|no spend challenge|no buy month
+oz:activity:subscription-audits	サブスクの見直し	定期料金を確認して継続を判断すること。	定期料金を確認して継続を判断すること|Subscription Audits|subscription review|recurring payment audit
+oz:concept:digital-banking	デジタルバンキング	アプリやネットを使う銀行取引。	アプリやネットを使う銀行取引|Digital Banking|banking apps|mobile banking
+oz:concept:open-banking	オープンバンキング	本人の許可による銀行データ連携。	本人の許可による銀行データ連携|Open Banking|bank data sharing|open banking APIs
+oz:concept:buy-now-pay-later	後払い決済	購入代金を後から分割して払う仕組み。	購入代金を後から分割して払う仕組み|Buy Now, Pay Later|BNPL|pay in four
+oz:concept:embedded-finance	組み込み型金融	他のサービスに組み込まれた金融機能。	他のサービスに組み込まれた金融機能|Embedded Finance|embedded financial services|embedded payments
+oz:concept:exchange-traded-funds	上場投資信託	取引所で売買される投資信託。	取引所で売買される投資信託|Exchange-Traded Funds|ETF|ETFs|exchange traded fund
+oz:concept:green-bonds	グリーンボンド	環境事業の資金を調達する債券。	環境事業の資金を調達する債券|Green Bonds|climate bonds|green bond market
+oz:concept:buy-nothing-groups	地域の譲り合いグループ	近所で品物を無償でやり取りする会。	近所で品物を無償でやり取りする会|Buy Nothing Groups|buy nothing project|local gifting groups
+oz:activity:clothing-rentals	洋服レンタル	期間を決めて服を有料で借りること。	期間を決めて服を有料で借りること|Clothing Rentals|rent a dress|fashion rental
+oz:activity:freecycling	不用品の無償譲渡	不要な物を必要な人に直接渡すこと。	不要な物を必要な人に直接渡すこと|Freecycling|freecycle|free exchange
+oz:activity:live-shopping	ライブコマース	生配信を見ながらする買い物。	生配信を見ながらする買い物|Live Shopping|livestream shopping|live commerce
+oz:concept:peer-to-peer-rentals	個人間レンタル	個人同士で行う有料の貸し借り。	個人同士で行う有料の貸し借り|Peer-to-Peer Rentals|P2P rentals|rental marketplace
+oz:concept:recommerce	リコマース	中古品の再販売ビジネス。	中古品の再販売ビジネス|Recommerce|resale economy|secondhand commerce
+oz:concept:refurbished-tech	整備済み電子機器	点検と修理を経た中古機器。	点検と修理を経た中古機器|Refurbished Tech|refurbished electronics|renewed devices
+oz:activity:thrift-flipping	古着リメイク	中古品を新しいスタイルに作り替えること。	中古品を新しいスタイルに作り替えること|Thrift Flipping|thrift flip|secondhand makeovers
+oz:concept:k-beauty	韓国コスメ	韓国の美容習慣やスキンケア。	韓国美容|K-Beauty|Korean skincare|Korean beauty|glass skin
+oz:concept:experience-gifts	体験ギフト	催しや活動を贈るプレゼント。	催しや活動を贈るプレゼント|Experience Gifts|gift experiences|experiential gifts
+oz:concept:subscription-boxes	定期便ボックス	選りすぐりの商品が定期的に届くサービス。	選りすぐりの商品が定期的に届くサービス|Subscription Boxes|monthly boxes|subscription gifts
+oz:concept:electric-cargo-bikes	電動カーゴバイク	荷物や人を運ぶ電動自転車。	荷物や人を運ぶ電動自転車|Electric Cargo Bikes|cargo e-bikes|e cargo bikes
+oz:concept:electric-vehicles	電気自動車	蓄えた電力で走る自動車。	蓄えた電力で走る自動車|Electric Vehicles|EVs|battery electric vehicles|electric cars
+oz:concept:plug-in-hybrids	プラグインハイブリッド	外部充電とエンジンを併用する車。	外部充電とエンジンを併用する車|Plug-In Hybrids|PHEVs|plug in hybrid vehicles
+oz:concept:micro-weddings	少人数婚	招待客を絞った小さな結婚式。	招待客を絞った小さな結婚式|Micro Weddings|microwedding|intimate weddings
+oz:activity:fan-merch-swaps	推しグッズ交換	ファン同士で関連グッズを交換すること。	ファン同士で関連グッズを交換すること|Fan Merch Swaps|merch trading|fan merchandise exchange
+oz:activity:thrift-hauls	古着購入品紹介	最近見つけた中古品のお披露目。	最近見つけた中古品のお披露目|Thrift Hauls|thrift haul videos|secondhand hauls
+oz:concept:punch-needle-kits	パンチニードルキット	糸のループで模様を作る手芸セット。	糸のループで模様を作る手芸セット|Punch Needle Kits|punch needle embroidery|punch needle starter kit
+oz:concept:risograph-prints	リソグラフ作品	鮮やかなインクを重ねた印刷物。	鮮やかなインクを重ねた印刷物|Risograph Prints|riso prints|risograph art
+oz:concept:tour-merch	ツアーグッズ	コンサートツアーの衣類や記念品。	コンサートツアーの衣類や記念品|Tour Merch|concert merchandise|tour merchandise
+oz:concept:vinyl-variants	限定プレス盤	色やデザインの異なるレコード。	色やデザインの異なるレコード|Vinyl Variants|colored vinyl|variant records|colour vinyl
+oz:activity:blind-date-with-a-book	本とのブラインドデート	ヒントだけで包まれた本を選ぶ楽しみ。	ヒントだけで包まれた本を選ぶ楽しみ|Blind Date With a Book|wrapped book surprise|mystery book exchange
+oz:concept:sprayed-edges	小口染め	本のページの縁に施す彩色や絵柄。	本のページの縁に施す彩色や絵柄|Sprayed Edges|sprayed edge books|stenciled edges
+oz:concept:capsule-wardrobes	カプセルワードローブ	着回せる少数の服の組み合わせ。	ミニマルコーデ|着回し|Capsule Wardrobes|capsule closet|minimalist wardrobe
+oz:activity:grwm	一緒に準備しよう	身支度の様子を共有する動画。	一緒に準備|お出かけ準備動画|GRWM|get ready with me|GRWM videos|TikTok outfit videos
+oz:concept:tiktok-fashion-trends	TikTok発のファッション	短い動画から広まった服装の流行。	TikTokファッション|ティックトックコーデ|流行ファッション|TikTok Fashion Trends|fashion trends|TikTok aesthetics|gorpcore|quiet luxury|TikTok fashion
+oz:concept:bag-charms	バッグチャーム	バッグに付ける小さな飾り。	バッグアクセサリー|バッグの飾り|Bag Charms|handbag charms|purse charms
+oz:concept:sneaker-loafers	スニーカーローファー	運動靴の底を合わせたローファー。	運動靴の底を合わせたローファー|Sneaker Loafers|snoafers|loafer sneakers
+oz:concept:digital-pianos	電子ピアノ	ピアノの音と弾き心地を再現する鍵盤楽器。	ピアノの音と弾き心地を再現する鍵盤楽器|Digital Pianos|electronic piano|digital keyboard piano
+oz:concept:alex-consani	アレックス・コンサニ	ランウェイや雑誌で活躍するモデル。	ランウェイや雑誌で活躍するモデル|Alex Consani|Alex Consani runway|Alex Consani modeling
+oz:concept:anok-yai	アノック・ヤイ	ショーや広告で知られるファッションモデル。	ショーや広告で知られるファッションモデル|Anok Yai|Anok Yai runway|Anok Yai fashion
+oz:activity:eclipse-chasing	日食を追う旅	日食の見える地域への遠征。	日食の見える地域への遠征|Eclipse Chasing|eclipse tourism|solar eclipse travel
+oz:activity:set-jetting	ロケ地巡り	映画やドラマの撮影場所を訪れる旅。	映画やドラマの撮影場所を訪れる旅|Set-Jetting|film tourism|screen tourism|set jetting
+oz:concept:akagera-national-park	アカゲラ国立公園	ルワンダ東部の湖とサバンナ。	ルワンダ東部の湖とサバンナ|Akagera National Park|Akagera Rwanda|Akagera safari
+oz:concept:assisi	アッシジ	聖フランチェスコゆかりの丘の町。	聖フランチェスコゆかりの丘の町|Assisi|Assisi Italy|Assisi Umbria
+oz:concept:azores	アゾレス諸島	大西洋のポルトガル領火山群島。	大西洋のポルトガル領火山群島|Azores|Açores|Azores Portugal
+oz:concept:bali	バリ島	寺院と棚田のインドネシアの島。	寺院と棚田のインドネシアの島|Bali|Bali Indonesia|Bali Island
+oz:concept:bandhavgarh-national-park	バンダウガル国立公園	インド中部のトラ保護区。	インド中部のトラ保護区|Bandhavgarh National Park|Bandhavgarh tiger reserve|Bandhavgarh India
+oz:concept:banff	バンフ	カナディアンロッキーの町と国立公園。	カナディアンロッキーの町と国立公園|Banff|Banff National Park|Banff Alberta
+oz:concept:bangkok	バンコク	寺院や屋台で知られるタイの首都。	寺院や屋台で知られるタイの首都|Bangkok|Krung Thep|Bangkok Thailand
+oz:concept:basque-country	バスク地方	西ピレネーからビスケー湾に広がる地域。	西ピレネーからビスケー湾に広がる地域|Basque Country|Euskadi|Basque coast|País Vasco
+oz:concept:batanes	バタネス諸島	草原と石造りの家が残るフィリピンの島々。	草原と石造りの家が残るフィリピンの島々|Batanes|Batanes Islands|Batanes Philippines
+oz:concept:bayreuth	バイロイト	オペラ音楽祭で知られるバイエルンの町。	オペラ音楽祭で知られるバイエルンの町|Bayreuth|Bayreuth Germany|Bayreuth Bavaria
+oz:concept:belgrade	ベオグラード	ドナウ川とサヴァ川が合流するセルビアの首都。	ドナウ川とサヴァ川が合流するセルビアの首都|Belgrade|Beograd|Belgrade Serbia
+oz:concept:big-sur	ビッグサー	山と海が迫るカリフォルニア中部の海岸。	山と海が迫るカリフォルニア中部の海岸|Big Sur|Big Sur California|Big Sur coast
+oz:concept:camiguin	カミギン島	ミンダナオ島北方の火山島。	ミンダナオ島北方の火山島|Camiguin|Camiguin Island|Camiguin Philippines
+oz:concept:canadian-rockies	カナディアンロッキー	カナダ西部の山岳地帯。	カナダ西部の山岳地帯|Canadian Rockies|Canadian Rocky Mountains|Rockies Canada
+oz:concept:cartagena	カルタヘナ	城壁に囲まれた旧市街を持つコロンビアの港。	城壁に囲まれた旧市街を持つコロンビアの港|Cartagena|Cartagena de Indias|Cartagena Colombia
+oz:concept:cadiz	カディス	スペインの大西洋岸にある歴史的な港町。	スペインの大西洋岸にある歴史的な港町|Cádiz|Cadiz Spain|Cádiz Andalusia
+oz:concept:dallas	ダラス	芸術とスポーツで知られるテキサス北部の都市。	芸術とスポーツで知られるテキサス北部の都市|Dallas|Dallas Texas|Dallas TX
+oz:concept:fez	フェズ	旧市街と工房で知られるモロッコの古都。	旧市街と工房で知られるモロッコの古都|Fez|Fès|Fes Morocco|Fez Morocco
+oz:concept:glasgow	グラスゴー	音楽と産業遺産が息づくスコットランドの都市。	音楽と産業遺産が息づくスコットランドの都市|Glasgow|Glasgow Scotland|Glasgow UK
+oz:concept:ibera-wetlands	イベラ湿地	アルゼンチン北東部の広大な湿地帯。	アルゼンチン北東部の広大な湿地帯|Iberá Wetlands|Esteros del Iberá|Ibera Argentina
+oz:concept:inhotim	イニョチン	ブラジルの現代美術館と植物園。	ブラジルの現代美術館と植物園|Inhotim|Inhotim Institute|Inhotim Brazil
+oz:concept:jaffna	ジャフナ	スリランカ北部のタミル文化の町。	スリランカ北部のタミル文化の町|Jaffna|Jaffna Sri Lanka|Jaffna Peninsula
+oz:concept:jeju-island	済州島	韓国南部の火山島。	韓国南部の火山島|Jeju Island|Jeju-do|Jeju South Korea
+oz:concept:kerala	ケララ州	運河と丘陵が広がるインド南西部の州。	運河と丘陵が広がるインド南西部の州|Kerala|Kerala India|Kerala backwaters
+oz:concept:london	ロンドン	テムズ川沿いの英国の首都。	テムズ川沿いの英国の首都|London|London England|London UK
+oz:concept:los-angeles	ロサンゼルス	映画産業で知られる南カリフォルニアの都市。	映画産業で知られる南カリフォルニアの都市|Los Angeles|Los Angeles California|LA California
+oz:concept:madeira	マデイラ諸島	ポルトガル領の大西洋の火山群島。	ポルトガル領の大西洋の火山群島|Madeira|Madeira Island|Madeira Portugal
+oz:concept:melbourne	メルボルン	路地と音楽とカフェで知られる豪州の都市。	路地と音楽とカフェで知られる豪州の都市|Melbourne|Melbourne Australia|Melbourne Victoria
+oz:concept:memphis	メンフィス	ミシシッピ川沿いのブルースとソウルの街。	ミシシッピ川沿いのブルースとソウルの街|Memphis|Memphis Tennessee|Memphis TN
+oz:concept:mexico-city	メキシコシティ	遺跡や美術館が点在するメキシコの首都。	遺跡や美術館が点在するメキシコの首都|Mexico City|Ciudad de México|CDMX
+oz:concept:miches	ミチェス	ドミニカ共和国北東岸のリゾート地。	ドミニカ共和国北東岸のリゾート地|Miches|Miches Dominican Republic|Miches coast
+oz:concept:milan	ミラノ	デザインとファッションの街であるロンバルディア州都。	デザインとファッションの街であるロンバルディア州都|Milan|Milano|Milan Italy
+oz:concept:nagasaki	長崎	九州の歴史ある港町。	九州の歴史ある港町|Nagasaki|Nagasaki Japan|Nagasaki City
+oz:concept:oran	オラン	ライ音楽で知られるアルジェリアの港。	ライ音楽で知られるアルジェリアの港|Oran|Wahran|Oran Algeria
+oz:concept:osa-peninsula	オサ半島	コスタリカの太平洋岸に広がる熱帯雨林。	コスタリカの太平洋岸に広がる熱帯雨林|Osa Peninsula|Península de Osa|Osa Costa Rica
+oz:concept:penang	ペナン	ジョージタウンと屋台料理で知られるマレーシアの州。	ジョージタウンと屋台料理で知られるマレーシアの州|Penang|Pulau Pinang|Penang Malaysia
+oz:concept:poblenou	ポブレノウ	バルセロナ海岸沿いの旧工業地区。	バルセロナ海岸沿いの旧工業地区|Poblenou|El Poblenou|Poblenou Barcelona
+oz:concept:portland-oregon	ポートランド（オレゴン州）	公園と食文化で知られる米国北西部の都市。	公園と食文化で知られる米国北西部の都市|Portland, Oregon|Portland Oregon|Portland OR|PDX
+oz:concept:route-66	ルート66	シカゴと南カリフォルニアを結んだ旧道。	シカゴと南カリフォルニアを結んだ旧道|Route 66|US Route 66|Mother Road
+oz:concept:reunion	レユニオン島	インド洋のフランス領火山島。	インド洋のフランス領火山島|Réunion|Réunion Island|La Réunion
+oz:concept:saba	サバ島	カリブ海のオランダ領火山島。	カリブ海のオランダ領火山島|Saba|Saba Island|Saba Caribbean
+oz:concept:sardinia	サルデーニャ島	山と海に恵まれたイタリアの島。	山と海に恵まれたイタリアの島|Sardinia|Sardegna|Sardinia Italy
+oz:concept:the-dolomites	ドロミーティ	イタリア北部の石灰岩の山々。	イタリア北部の石灰岩の山々|The Dolomites|Dolomite Alps|Dolomiti|Italian Alps
+oz:concept:tr-na-islands	トレーナ諸島	ノルウェー沖の漁村が点在する島々。	ノルウェー沖の漁村が点在する島々|Træna Islands|Traena Islands|Træna Norway
+oz:concept:udaipur	ウダイプル	インドのラージャスターン州にある湖と宮殿の街。	インドのラージャスターン州にある湖と宮殿の街|Udaipur|Udaipur Rajasthan|Udaipur India
+oz:concept:utrecht	ユトレヒト	運河と水辺の埠頭で知られるオランダの都市。	運河と水辺の埠頭で知られるオランダの都市|Utrecht|Utrecht Netherlands|Utrecht City
+oz:concept:warsaw	ワルシャワ	ヴィスワ川沿いのポーランドの首都。	ヴィスワ川沿いのポーランドの首都|Warsaw|Warszawa|Warsaw Poland
+oz:concept:coolcations	避暑旅行	涼しい気候を求める休暇。	涼しい気候を求める休暇|Coolcations|coolcation|cool weather tourism
+oz:concept:literary-tourism	文学散歩	本や作家のゆかりの地を訪ねる旅。	本や作家のゆかりの地を訪ねる旅|Literary Tourism|book tourism|literary travel
+oz:concept:noctourism	夜間観光	日没後の体験を楽しむ旅行。	日没後の体験を楽しむ旅行|Noctourism|night tourism|after dark tourism
+oz:concept:sleep-tourism	睡眠ツーリズム	睡眠と休養を目的とした旅。	睡眠と休養を目的とした旅|Sleep Tourism|sleep retreats|sleep vacations
+oz:concept:slow-travel	スロートラベル	一か所に長く滞在する旅。	一か所に長く滞在する旅|Slow Travel|slow tourism|unhurried travel
+oz:concept:ai-travel-planners	AI旅行プランナー	人工知能による旅程の提案。	AI旅行計画|AI Travel Planners|AI itinerary planner|AI trip planning
+oz:concept:travel-esims	海外旅行用eSIM	渡航先で使うデジタルSIMプラン。	渡航先で使うデジタルSIMプラン|Travel eSIMs|international eSIM|travel data plan
+oz:activity:hotel-hopping	ホテルホッピング	一度の旅で複数の宿を試すこと。	一度の旅で複数の宿を試すこと|Hotel Hopping|hotel switching|hotel hop
+oz:activity:house-sitting	ハウスシッティング	留守中の家の管理。	留守中の家の管理|House Sitting|housesitting|house sitter
+oz:concept:adults-only-resorts	大人専用リゾート	成人限定の滞在施設。	成人限定の滞在施設|Adults-Only Resorts|adult only hotels|adults only accommodation
+oz:concept:coliving-hotels	コリビングホテル	個室と共用の仕事場がある宿。	個室と共用の仕事場がある宿|Coliving Hotels|digital nomad accommodation|co-living spaces
+oz:concept:glamping	グランピング	快適な設備が整ったキャンプ。	快適な設備が整ったキャンプ|Glamping|glamorous camping|luxury camping
+oz:activity:bikepacking	バイクパッキング	宿泊道具を積んだ自転車旅行。	宿泊道具を積んだ自転車旅行|Bikepacking|bicycle camping|overnight cycling
+oz:activity:interrailing	インターレイルの旅	周遊券で巡る欧州鉄道旅行。	周遊券で巡る欧州鉄道旅行|Interrailing|Interrail travel|European rail pass
+oz:concept:ferry-passes	フェリー周遊券	対象航路で複数回使える乗船券。	対象航路で複数回使える乗船券|Ferry Passes|ferry hopping|island ferry pass
+oz:concept:high-speed-rail	高速鉄道	都市間を高速で結ぶ鉄道網。	都市間を高速で結ぶ鉄道網|High-Speed Rail|bullet trains|high speed trains
+oz:activity:cookbook-clubs	料理本の会	同じ本のレシピで料理を持ち寄る会。	同じ本のレシピで料理を持ち寄る会|Cookbook Clubs|cookbook club|cookbook potluck
+oz:activity:air-frying	エアフライ調理	熱風を循環させて加熱する方法。	熱風を循環させて加熱する方法|Air Frying|air fryer cooking|air fryer recipes
+oz:concept:chili-crisp	食べるラー油	香味具材の食感を楽しむ辛味油。	香味具材の食感を楽しむ辛味油|Chili Crisp|chilli crisp|crunchy chili oil
+oz:concept:dubai-chocolate	ドバイチョコレート	ピスタチオとカダイフ入りのチョコ。	ピスタチオチョコ|カダイフチョコ|Dubai Chocolate|pistachio chocolate bar|knafeh chocolate
+oz:concept:hot-honey	ホットハニー	唐辛子を漬けたはちみつ。	唐辛子を漬けたはちみつ|Hot Honey|spicy honey|chili infused honey
+oz:activity:sourdough-baking	サワードウ作り	小麦粉と水の発酵種で焼くパン。	小麦粉と水の発酵種で焼くパン|Sourdough Baking|sourdough starter|sourdough bread
+oz:concept:csa-boxes	産直野菜ボックス	地域で支える農家からの定期便。	地域で支える農家からの定期便|CSA Boxes|community supported agriculture|farm shares
+oz:concept:surplus-food-apps	余剰食品レスキューアプリ	売れ残りと受け取り手をつなぐサービス。	売れ残りと受け取り手をつなぐサービス|Surplus Food Apps|food rescue apps|surprise food bags
+oz:activity:hot-pot-nights	鍋を囲む会	卓上の鍋で具材を煮ながら楽しむ食事。	卓上の鍋で具材を煮ながら楽しむ食事|Hot Pot Nights|hotpot dinner|shared hot pot
+oz:concept:korean-cuisine	韓国料理	韓国の食材と郷土料理。	韓国の食材と郷土料理|Korean Cuisine|Korean food|hansik|Korean cooking
+oz:concept:alcohol-free-bars	ノンアルコールバー	お酒を使わない飲み物の専門店。	お酒を使わない飲み物の専門店|Alcohol-Free Bars|sober bars|zero proof bars
+oz:activity:matcha-crawls	抹茶カフェ巡り	複数の店で抹茶を飲み比べること。	複数の店で抹茶を飲み比べること|Matcha Crawls|matcha cafe hopping|matcha tour
+oz:activity:supper-clubs	サパークラブ	決まった献立で食卓を囲む会。	決まった献立で食卓を囲む会|Supper Clubs|supper club dinners|pop up dinners
+oz:concept:natural-wine	自然派ワイン	醸造時の介入を抑えたワイン。	醸造時の介入を抑えたワイン|Natural Wine|low intervention wine|natural wines
+oz:concept:orange-wine	オレンジワイン	白ブドウを果皮ごと発酵させた琥珀色のワイン。	白ブドウを果皮ごと発酵させた琥珀色のワイン|Orange Wine|skin contact white wine|amber wine
+oz:concept:specialty-coffee	スペシャルティコーヒー	産地や精製、焙煎を重視するコーヒー文化。	産地や精製、焙煎を重視するコーヒー文化|Specialty Coffee|speciality coffee|third wave coffee
+oz:concept:explicit-lyrics	露骨な歌詞の表示	オリジナルと編集済み音源を区別する表記。	オリジナルと編集済み音源を区別する表記|Explicit Lyrics|parental advisory|explicit content labels
+oz:activity:live-looping	ライブ・ループ	その場で録音を重ねる演奏。	その場で録音を重ねる演奏|Live Looping|loop pedal|loop station|live loops
+oz:activity:open-decks	オープンデッキ	DJが交代で演奏する会。	DJが交代で演奏する会|Open Decks|DJ meetup|open DJ night|open turntables
+oz:activity:pop-up-choirs	一日合唱団	その日に集まって歌を仕上げる会。	その日に集まって歌を仕上げる会|Pop-Up Choirs|drop-in choir|pub choir|one day choir
+oz:activity:vinyl-listening-parties	レコード鑑賞会	アナログ盤を一緒に聴く会。	アナログ盤を一緒に聴く会|Vinyl Listening Parties|record night|vinyl night|album listening party
+oz:concept:arvo-part	アルヴォ・ペルト	エストニアの現代作曲家。	エストニアの現代作曲家|Arvo Pärt|Arvo Part|tintinnabuli
+oz:concept:florence-price	フローレンス・プライス	霊歌を取り入れた米国の作曲家。	霊歌を取り入れた米国の作曲家|Florence Price|Florence Beatrice Price|Price symphonies
+oz:concept:philip-glass	フィリップ・グラス	米国のミニマル音楽作曲家。	米国のミニマル音楽作曲家|Philip Glass|Glass operas|minimalist composer
+oz:concept:hilary-hahn	ヒラリー・ハーン	米国のバイオリニスト。	米国のバイオリニスト|Hilary Hahn|Hilary Hahn violinist|Hahn violin
+oz:concept:yo-yo-ma	ヨーヨー・マ	多彩な伝統を結ぶチェリスト。	多彩な伝統を結ぶチェリスト|Yo-Yo Ma|Yo Yo Ma|Silkroad cellist
+oz:activity:adult-ballet-classes	大人のバレエ教室	成人向けの入門・再開レッスン。	成人向けの入門・再開レッスン|Adult Ballet Classes|beginner ballet|adult ballet|ballet for adults
+oz:concept:bachata-dancing	バチャータ	ドミニカ発祥のペアダンス。	ドミニカ発祥のペアダンス|Bachata|bachata dancing|Dominican bachata
+oz:activity:west-coast-swing	ウエストコーストスウィング	滑らかで即興的なペアダンス。	滑らかで即興的なペアダンス|West Coast Swing|WCS dance|westie dance
+oz:concept:ariana-grande	アリアナ・グランデ	広い声域で知られる米国の歌手。	広い声域で知られる米国の歌手|Ariana Grande|Arianators|Ariana Grande music
+oz:concept:arijit-singh	アリジット・シン	インド映画のプレイバックシンガー。	インド映画のプレイバックシンガー|Arijit Singh|Arijit songs|Bollywood playback singer
+oz:concept:bad-bunny	バッド・バニー	プエルトリコのレゲトン歌手。	プエルトリコのレゲトン歌手|Bad Bunny|Benito Martínez|El Conejo Malo
+oz:concept:beyonce	ビヨンセ	米国のR&B・ポップ歌手。	米国のR&B・ポップ歌手|Beyoncé|Beyonce Knowles|Beyhive
+oz:concept:billie-eilish	ビリー・アイリッシュ	繊細な歌声の米国の歌手。	繊細な歌声の米国の歌手|Billie Eilish|Billie Eilish Pirate Baird O'Connell|Billie Eilish music
+oz:concept:blackpink	ブラックピンク	韓国のポップグループ。	韓国のポップグループ|BLACKPINK|Blink fandom|Black Pink K-pop
+oz:concept:bruno-mars	ブルーノ・マーズ	ファンクとポップを融合する米国の歌手。	ファンクとポップを融合する米国の歌手|Bruno Mars|Peter Hernandez|Hooligans fandom
+oz:concept:bts	BTS	韓国のグループ・防弾少年団。	韓国のグループ・防弾少年団|BTS|Bangtan Sonyeondan|BTS Army
+oz:concept:burna-boy	バーナ・ボーイ	ナイジェリアのアフロビーツ歌手。	ナイジェリアのアフロビーツ歌手|Burna Boy|Damini Ogulu|African Giant
+oz:concept:chappell-roan	チャペル・ローン	舞台演出が特徴の米国のポップ歌手。	舞台演出が特徴の米国のポップ歌手|Chappell Roan|Kayleigh Amstutz|Midwest Princess
+oz:concept:charli-xcx	チャーリーXCX	英国の実験的ポップ歌手。	英国の実験的ポップ歌手|Charli XCX|Charli Aitchison|Brat pop
+oz:concept:coldplay	コールドプレイ	英国のロックバンド。	英国のロックバンド|Coldplay|Chris Martin band|Coldplay music
+oz:concept:djo	Djo（ジョー）	ジョー・キーリーの音楽プロジェクト。	ジョー・キーリーの音楽プロジェクト|Djo|Joe Keery music|Djo band
+oz:concept:drake	ドレイク	カナダのラッパー兼歌手。	カナダのラッパー兼歌手|Drake|Aubrey Graham|Drizzy
+oz:concept:dua-lipa	デュア・リパ	英国とアルバニアにルーツを持つ歌手。	英国とアルバニアにルーツを持つ歌手|Dua Lipa|Dua Lipa music|Future Nostalgia artist
+oz:concept:ella-langley	エラ・ラングレー	米国のカントリー歌手。	米国のカントリー歌手|Ella Langley|Ella Langley country|Ella Langley music
+oz:concept:fred-again	フレッド・アゲイン	英国の電子音楽プロデューサー。	英国の電子音楽プロデューサー|Fred again..|Fred Gibson|Fred Again music
+oz:concept:karol-g	カロルG	コロンビアのレゲトン歌手。	コロンビアのレゲトン歌手|Karol G|Carolina Giraldo|La Bichota
+oz:concept:katseye	キャッツアイ	世界オーディション発のポップグループ。	世界オーディション発のポップグループ|KATSEYE|EYEKONS|Katseye group
+oz:concept:kendrick-lamar	ケンドリック・ラマー	米国コンプトン出身のラッパー。	米国コンプトン出身のラッパー|Kendrick Lamar|K-Dot|Kendrick Duckworth
+oz:concept:laufey	レイヴェイ	アイスランドのジャズポップ歌手。	アイスランドのジャズポップ歌手|Laufey|Laufey Lín Jónsdóttir|Laufey jazz
+oz:concept:linkin-park	リンキン・パーク	米国のミクスチャーロックバンド。	米国のミクスチャーロックバンド|Linkin Park|LP band|Linkin Park music
+oz:concept:olivia-rodrigo	オリヴィア・ロドリゴ	米国のポップロック歌手。	米国のポップロック歌手|Olivia Rodrigo|Livies|Olivia Rodrigo music
+oz:concept:peso-pluma	ペソ・プルマ	メキシコのコリード歌手。	メキシコのコリード歌手|Peso Pluma|Hassan Kabande|La Doble P
+oz:concept:rema	レマ	ナイジェリアのアフロビーツ歌手。	ナイジェリアのアフロビーツ歌手|Rema|Divine Ikubor|Rema music
+oz:concept:rosalia	ロザリア	フラメンコを取り入れたスペインの歌手。	フラメンコを取り入れたスペインの歌手|Rosalía|Rosalia Vila|Rosalia music
+oz:concept:sabrina-carpenter	サブリナ・カーペンター	遊び心ある歌詞の米国の歌手。	遊び心ある歌詞の米国の歌手|Sabrina Carpenter|Short n Sweet|Sabrina Carpenter music
+oz:concept:sleep-token	スリープ・トークン	覆面で活動する英国のバンド。	覆面で活動する英国のバンド|Sleep Token|Vessel band|Sleep Token music
+oz:concept:sza	シザ	米国のR&Bシンガーソングライター。	米国のR&Bシンガーソングライター|SZA|Solána Rowe|SZA music
+oz:concept:tame-impala	テーム・インパラ	ケヴィン・パーカーのサイケデリック音楽。	ケヴィン・パーカーのサイケデリック音楽|Tame Impala|Kevin Parker|Tame Impala music
+oz:concept:taylor-swift	テイラー・スウィフト	カントリーからポップまで手がける米国の歌手。	カントリーからポップまで手がける米国の歌手|Taylor Swift|Swifties|Taylor Alison Swift
+oz:concept:the-weeknd	ザ・ウィークエンド	カナダのR&B歌手。	カナダのR&B歌手|The Weeknd|Abel Tesfaye|XO fandom
+oz:concept:tyla	タイラ	南アフリカのポップ歌手。	南アフリカのポップ歌手|Tyla|Tyla Seethal|Tygers fandom
+oz:concept:yoasobi	YOASOBI	小説を音楽にする日本のユニット。	小説を音楽にする日本のユニット|YOASOBI|Ayase and Ikura|Yoasobi duo
+oz:concept:barbara-strozzi	バルバラ・ストロッツィ	ベネチアのバロック作曲家。	ベネチアのバロック作曲家|Barbara Strozzi|Strozzi cantatas|Venetian Baroque music
+oz:concept:the-beatles-anthology	ザ・ビートルズ・アンソロジー	証言と記録でたどるバンドの歴史。	証言と記録でたどるバンドの歴史|The Beatles Anthology|Beatles documentary|Beatles Anthology series
+oz:activity:aerial-silks	エアリアルシルク	吊った布を使う空中演技。	吊った布を使う空中演技|Aerial Silks|aerial fabric|tissu acrobatics
+oz:activity:cyr-wheel	シルホイール	大きな輪の中で回る曲芸。	大きな輪の中で回る曲芸|Cyr Wheel|roue Cyr|single wheel acrobatics
+oz:concept:candlelight-concerts	キャンドルライトコンサート	ろうそくの光の中で聴く演奏会。	ろうそくの光の中で聴く演奏会|Candlelight Concerts|candlelit performances|classical by candlelight
+oz:concept:contemporary-classical-music	現代クラシック	現代の独奏曲から管弦楽まで。	現代の独奏曲から管弦楽まで|Contemporary Classical Music|new concert music|living composers
+oz:concept:film-concerts	シネマコンサート	生演奏付き映画上映。	生演奏付き映画上映|Film Concerts|live to picture|movies with live orchestra
+oz:activity:orchestral-sight-reading	オーケストラ初見合奏	練習せずに楽譜を読み合わせる演奏。	練習せずに楽譜を読み合わせる演奏|Orchestral Sight-Reading|orchestra reading session|symphonic read through
+oz:concept:video-game-concerts	ゲーム音楽コンサート	ゲームの楽曲を生で聴く公演。	ゲームの楽曲を生で聴く公演|Video Game Concerts|game music concerts|symphonic game soundtracks
+oz:concept:joseph-bologne	ジョゼフ・ブローニュ	グアドループ出身の古典派作曲家。	グアドループ出身の古典派作曲家|Joseph Bologne|Chevalier de Saint-Georges|Saint Georges composer
+oz:activity:join-a-random-play-dance	K-POPランダムダンス	知っている曲の振り付けで踊る会。	ランダムダンス|韓国アイドルダンス|K-Pop Random Play Dance|Kpop RPD|random dance challenge
+oz:activity:shuffle-dance	シャッフルダンス	細かく滑るステップのダンス。	細かく滑るステップのダンス|Shuffle Dance|Melbourne shuffle|shuffling dance
+oz:activity:tiktok-dance-challenges	TikTokダンスチャレンジ	流行の振り付けを撮る短編動画。	TikTokダンス|ダンスチャレンジ|TikTok Dance Challenges|viral choreography|TikTok dances|dance trends
+oz:activity:live-coding-music	ライブコーディング音楽	その場でコードを書いて演奏する音楽。	その場でコードを書いて演奏する音楽|Live Coding Music|algorave|live coded music|Sonic Pi
+oz:concept:modular-synths	モジュラーシンセ	機能別の回路を組み合わせる電子楽器。	機能別の回路を組み合わせる電子楽器|Modular Synths|modular synthesizers|Eurorack
+oz:concept:amapiano	アマピアノ	南アフリカ発のダンス音楽。	南アフリカ発のダンス音楽|Amapiano|South African house|piano house
+oz:concept:phonk	フォンク	メンフィスラップ由来の重低音音楽。	メンフィスラップ由来の重低音音楽|Phonk|drift phonk|Memphis phonk
+oz:concept:uk-garage	UKガラージ	跳ねるリズムが特徴の英国ダンス音楽。	跳ねるリズムが特徴の英国ダンス音楽|UK Garage|UKG|2-step garage
+oz:concept:amp-modeling	アンプモデリング	ギターアンプの音をデジタルで再現する技術。	ギターアンプの音をデジタルで再現する技術|Amp Modeling|guitar amp simulators|amp modelers
+oz:concept:independent-music-distribution	自主制作音楽の配信	個人の楽曲を配信サービスに届ける仕組み。	個人の楽曲を配信サービスに届ける仕組み|Independent Music Distribution|digital music distributors|self releasing music
+oz:concept:music-streaming	音楽ストリーミング	ネット経由で聴く音楽配信。	ネット経由で聴く音楽配信|Music Streaming|streaming music|streaming platforms|Spotify
+oz:concept:handpan	ハンドパン	手で叩く鋼製の打楽器。	手で叩く鋼製の打楽器|Handpan|handpan drum|steel handpan
+oz:concept:kalimba	カリンバ	金属の板を弾く親指ピアノ。	金属の板を弾く親指ピアノ|Kalimba|thumb piano|kalimba music
+oz:concept:afrobeats	アフロビーツ	西アフリカ発のポップ音楽。	西アフリカ発のポップ音楽|Afrobeats|Naija pop|Afropop music
+oz:concept:brazilian-funk	ブラジリアンファンク	リオの路上パーティー発祥のダンス音楽。	リオの路上パーティー発祥のダンス音楽|Brazilian Funk|funk carioca|baile funk
+oz:concept:corridos-tumbados	コリードス・トゥンバードス	メキシコの物語歌とヒップホップの融合。	メキシコの物語歌とヒップホップの融合|Corridos Tumbados|trap corridos|regional Mexican trap
+oz:concept:k-pop	K-POP	韓国のポップ音楽とファン文化。	韓国ポップ|韓国アイドル|K-Pop|Korean pop|Kpop fandom
+oz:concept:lo-fi-hip-hop	ローファイヒップホップ	素朴な音質の穏やかなビート。	素朴な音質の穏やかなビート|Lo-Fi Hip-Hop|lofi beats|study beats
+oz:concept:reggaeton	レゲトン	デンボウのリズムを使うラテン音楽。	デンボウのリズムを使うラテン音楽|Reggaeton|reggaetón|Latin urban music
+oz:activity:contact-improvisation	コンタクトインプロ	互いの重みを使った即興ダンス。	互いの重みを使った即興ダンス|Contact Improvisation|contact improv|partner improvisation
+oz:concept:drag-performance	ドラァグパフォーマンス	衣装や動きで舞台上の人物を演じる芸。	衣装や動きで舞台上の人物を演じる芸|Drag Performance|drag shows|drag artistry
+oz:activity:spoken-word	スポークンワード	声やリズムを使った自作詩の表現。	声やリズムを使った自作詩の表現|Spoken Word|performance poetry|spoken poetry
+oz:concept:lang-lang	ラン・ラン	中国のコンサートピアニスト。	中国のコンサートピアニスト|Lang Lang|Lang Lang piano|Lang Lang pianist
+oz:concept:yuja-wang	ユジャ・ワン	技巧で知られる中国のピアニスト。	技巧で知られる中国のピアニスト|Yuja Wang|Wang Yuja|Yuja Wang piano
+oz:concept:hyperpop	ハイパーポップ	誇張したデジタル音のポップ。	誇張したデジタル音のポップ|Hyperpop|glitch pop|experimental internet pop
+oz:concept:synthpop	シンセポップ	電子鍵盤を前面に出したポップ。	電子鍵盤を前面に出したポップ|Synthpop|synth pop|synthesizer pop
+oz:concept:internet-radio	ネットラジオ	インターネット経由のラジオ放送。	インターネット経由のラジオ放送|Internet Radio|web radio|online radio stations
+oz:activity:podcasting	ポッドキャスト制作	連続音声番組の制作と配信。	連続音声番組の制作と配信|Podcasting|podcast recording|podcast production
+oz:concept:metalcore	メタルコア	ヘヴィメタルとハードコアの融合。	ヘヴィメタルとハードコアの融合|Metalcore|metallic hardcore|modern metalcore
+oz:concept:shoegaze	シューゲイザー	重なるギター音と淡い歌声のロック。	重なるギター音と淡い歌声のロック|Shoegaze|shoegazing|dreamy guitar rock
+oz:concept:antonin-dvorak	アントニン・ドヴォルザーク	チェコのロマン派作曲家。	チェコのロマン派作曲家|Antonín Dvořák|Antonin Dvorak|Dvorak symphonies
+oz:concept:clara-schumann	クララ・シューマン	ドイツのピアニスト兼作曲家。	ドイツのピアニスト兼作曲家|Clara Schumann|Clara Wieck|Schumann pianist
+oz:concept:fanny-hensel	ファニー・ヘンゼル	ドイツのロマン派作曲家。	ドイツのロマン派作曲家|Fanny Hensel|Fanny Mendelssohn|Fanny Mendelssohn Bartholdy
+oz:concept:hadestown	ヘイディズタウン	オルフェウス神話を描くミュージカル。	オルフェウス神話を描くミュージカル|Hadestown|Hadestown musical|Orpheus musical
+oz:concept:hamilton	ハミルトン	建国期の米国を描くラップミュージカル。	建国期の米国を描くラップミュージカル|Hamilton|Hamilton musical|Lin-Manuel Miranda musical
+oz:concept:schmigadoon	シュミガドーン！	歌と踊りの町が舞台の喜劇。	歌と踊りの町が舞台の喜劇|Schmigadoon!|Schmigadoon musical|Broadway Schmigadoon
+oz:concept:six-the-musical	ミュージカル『SIX』	ヘンリー8世の六人の妻の物語。	ヘンリー8世の六人の妻の物語|Six the Musical|SIX musical|Tudor queens musical
+oz:concept:wicked	ウィキッド	オズの魔女二人の友情を描く舞台。	オズの魔女二人の友情を描く舞台|Wicked|Wicked musical|Oz musical
+oz:concept:lise-davidsen	リーゼ・ダーヴィドセン	ノルウェーのソプラノ歌手。	ノルウェーのソプラノ歌手|Lise Davidsen|Davidsen soprano|Lise Davidsen opera
+oz:concept:pretty-yende	プリティ・イェンデ	南アフリカのソプラノ歌手。	南アフリカのソプラノ歌手|Pretty Yende|Yende soprano|Pretty Yende opera
+oz:concept:community-radio	コミュニティラジオ	住民が支える地域放送。	住民が支える地域放送|Community Radio|local independent radio|community broadcasting
+oz:concept:jonas-kaufmann	ヨナス・カウフマン	ドイツのオペラ・テノール歌手。	ドイツのオペラ・テノール歌手|Jonas Kaufmann|Kaufmann tenor|Jonas Kaufmann opera
+oz:activity:improv-comedy	即興コメディ	観客のお題などで作る即興劇。	観客のお題などで作る即興劇|Improv Comedy|improvisational comedy|improv jam
+oz:concept:playback-theatre	プレイバックシアター	観客の体験を即興で再現する劇。	観客の体験を即興で再現する劇|Playback Theatre|playback theater|personal story improvisation
+oz:activity:table-reads	台本の読み合わせ	出演者が集まって行う脚本の音読。	出演者が集まって行う脚本の音読|Table Reads|script reading|cold reading
+oz:concept:immersive-theatre	イマーシブシアター	観客も空間を移動する没入型演劇。	観客も空間を移動する没入型演劇|Immersive Theatre|immersive theater|promenade theater
+oz:concept:projection-mapping	プロジェクションマッピング	建物などの形に合わせる映像投影。	建物などの形に合わせる映像投影|Projection Mapping|video mapping|mapped projections
+oz:concept:duduk	ドゥドゥク	アルメニアのダブルリード木管楽器。	アルメニアのダブルリード木管楽器|Duduk|Armenian duduk|double reed woodwind
+oz:concept:electronic-wind-instruments	電子管楽器	息で音を操る電子楽器。	息で音を操る電子楽器|Electronic Wind Instruments|EWI|wind synthesizer
+oz:concept:anime	日本アニメ	日本のテレビ・映画・配信アニメ。	日本のテレビ・映画・配信アニメ|Anime|Japanese animation|anime fandom
+oz:activity:book-swaps	本の交換会	読み終えた本の交換。	読み終えた本の交換|Book Swaps|book exchange|book trading
+oz:concept:booktok-community	ブックトック	TikTokの読書コミュニティ。	TikTok読書|おすすめ本|BookTok|TikTok books|TikTok reading community
+oz:activity:buddy-reads	バディリード	同じ本を読みながら感想を交わすこと。	同じ本を読みながら感想を交わすこと|Buddy Reads|buddy reading|readalong
+oz:activity:fan-edits	ファン編集動画	好きな場面を再構成した動画。	好きな場面を再構成した動画|Fan Edits|video fan editing|fandom edits
+oz:concept:filmtok	フィルムトック	TikTokの映画談義。	映画紹介動画|FilmTok|MovieTok|TikTok films
+oz:concept:k-dramas	韓国ドラマ	韓国制作のテレビドラマ。	韓流ドラマ|韓ドラ|K-Dramas|Korean dramas|Korean TV series
+oz:concept:letterboxd	レターボックスド	鑑賞記録と感想を共有する映画SNS。	鑑賞記録と感想を共有する映画SNS|Letterboxd|film diary|social film reviews
+oz:concept:microdramas	マイクロドラマ	スマホ向けの超短編連続ドラマ。	縦型ショートドラマ|短尺ドラマ|Microdramas|vertical dramas|short drama series
+oz:concept:silent-reading-club	黙読会	各自の本を静かに読む集まり。	サイレント読書会|Silent Reading Parties|silent book club|reading in company
+oz:concept:tiktok-trends	TikTokトレンド	短編動画で広がる音源やネタ。	TikTok流行|ティックトックトレンド|バズ動画|TikTok Trends|viral TikTok formats|TikTok challenges
+oz:concept:video-essays	ビデオエッセイ	映像と語りによる考察。	映像と語りによる考察|Video Essays|long form video commentary|YouTube essays
+oz:concept:shared-screen-viewing	ウォッチパーティー	同じ映像を一緒に見る会。	同じ映像を一緒に見る会|Watch Parties|group streaming|watchalong
+oz:concept:anne-hathaway	アン・ハサウェイ	『プラダを着た悪魔』の米国俳優。	『プラダを着た悪魔』の米国俳優|Anne Hathaway|Anne Hathaway films|Hathaway actress
+oz:concept:florence-pugh	フローレンス・ピュー	『ミッドサマー』出演の英国俳優。	『ミッドサマー』出演の英国俳優|Florence Pugh|Florence Pugh films|Pugh actress
+oz:concept:jenna-ortega	ジェナ・オルテガ	『ウェンズデー』主演俳優。	『ウェンズデー』主演俳優|Jenna Ortega|Ortega actress|Wednesday actress
+oz:concept:michael-b-jordan	マイケル・B・ジョーダン	『クリード』主演の米国俳優。	『クリード』主演の米国俳優|Michael B. Jordan|Michael Bakari Jordan|Creed actor
+oz:concept:michelle-yeoh	ミシェル・ヨー	マレーシア出身のアクション俳優。	マレーシア出身のアクション俳優|Michelle Yeoh|Yeoh Choo Kheng|Michelle Yeoh films
+oz:concept:pedro-pascal	ペドロ・パスカル	チリ出身の米国俳優。	チリ出身の米国俳優|Pedro Pascal|José Pedro Balmaceda Pascal|Pascal actor
+oz:concept:shah-rukh-khan	シャー・ルク・カーン	ヒンディー映画のスター。	ヒンディー映画のスター|Shah Rukh Khan|SRK|Shahrukh Khan
+oz:concept:timothee-chalamet	ティモシー・シャラメ	『DUNE』主演俳優。	『DUNE』主演俳優|Timothée Chalamet|Timothee Chalamet|Chalamet films
+oz:concept:tom-holland	トム・ホランド	スパイダーマン役の英国俳優。	スパイダーマン役の英国俳優|Tom Holland|Tom Holland actor|Spider-Man actor
+oz:concept:zendaya	ゼンデイヤ	『ユーフォリア』の米国俳優。	『ユーフォリア』の米国俳優|Zendaya|Zendaya Coleman|Zendaya movies
+oz:concept:euripides	エウリピデス	『メディア』の古代ギリシャ悲劇作家。	『メディア』の古代ギリシャ悲劇作家|Euripides|Greek tragedy|Medea playwright
+oz:activity:odyssey-read-alongs	『オデュッセイア』読書会	ホメロスの叙事詩を一緒に読む会。	ホメロスの叙事詩を一緒に読む会|Odyssey Read-Alongs|Homer reading group|The Odyssey readalong
+oz:concept:analog-horror	アナログホラー	古い放送や録画を模した恐怖表現。	古い放送や録画を模した恐怖表現|Analog Horror|analogue horror|VHS horror
+oz:concept:dreamcore	ドリームコア	夢のような懐かしさを描く美学。	夢のような懐かしさを描く美学|Dreamcore|dreamlike aesthetic|surreal nostalgia
+oz:concept:found-footage	ファウンドフッテージ	発見された映像を装う物語。	発見された映像を装う物語|Found Footage|recovered footage|mock documentary footage
+oz:concept:liminal-spaces	リミナルスペース	無人の通路などが醸す非日常感。	無人の通路などが醸す非日常感|Liminal Spaces|empty transitional spaces|liminal aesthetic
+oz:concept:slow-burn	スローバーン	緊張や恋心がゆっくり高まる展開。	緊張や恋心がゆっくり高まる展開|Slow Burn|slow build|gradual tension
+oz:concept:unreliable-narrators	信頼できない語り手	語りの真偽が疑わしい人物。	語りの真偽が疑わしい人物|Unreliable Narrators|unreliable narration|deceptive storyteller
+oz:concept:silvia-moreno-garcia	シルヴィア・モレノ＝ガルシア	ゴシックホラー作家。	ゴシックホラー作家|Silvia Moreno-Garcia|Silvia Moreno Garcia|Mexican Gothic author
+oz:concept:stephen-graham-jones	スティーヴン・グレアム・ジョーンズ	ブラックフィート族のホラー作家。	ブラックフィート族のホラー作家|Stephen Graham Jones|SGJ author|The Only Good Indians author
+oz:concept:chimamanda-ngozi-adichie	チママンダ・ンゴズィ・アディーチェ	ナイジェリアの小説家。	ナイジェリアの小説家|Chimamanda Ngozi Adichie|Chimamanda Adichie|Americanah author
+oz:concept:elena-ferrante	エレナ・フェッランテ	ナポリ四部作のイタリア人作家。	ナポリ四部作のイタリア人作家|Elena Ferrante|Neapolitan novels|My Brilliant Friend author
+oz:concept:emily-henry	エミリー・ヘンリー	米国の恋愛小説家。	米国の恋愛小説家|Emily Henry|Emily Henry books|Beach Read author
+oz:concept:han-kang	ハン・ガン	『菜食主義者』の韓国人作家。	『菜食主義者』の韓国人作家|Han Kang|The Vegetarian author|Korean Nobel novelist
+oz:concept:haruki-murakami	村上春樹	日常と幻想を織り交ぜる日本の小説家。	日常と幻想を織り交ぜる日本の小説家|Haruki Murakami|Murakami fiction|Norwegian Wood author
+oz:concept:ocean-vuong	オーシャン・ヴオン	ベトナム系米国人の詩人・作家。	ベトナム系米国人の詩人・作家|Ocean Vuong|Ocean Vuong books|On Earth We’re Briefly Gorgeous author
+oz:concept:percival-everett	パーシヴァル・エヴェレット	風刺で知られる米国の作家。	風刺で知られる米国の作家|Percival Everett|James author|Erasure author
+oz:concept:rachel-reid	レイチェル・リード	ホッケーを題材にするカナダの恋愛作家。	ホッケーを題材にするカナダの恋愛作家|Rachel Reid|Game Changers author|Heated Rivalry author
+oz:concept:sally-rooney	サリー・ルーニー	アイルランドの現代小説家。	アイルランドの現代小説家|Sally Rooney|Normal People author|Intermezzo author
+oz:concept:freida-mcfadden	フリーダ・マクファデン	心理スリラー作家。	心理スリラー作家|Freida McFadden|The Housemaid author|McFadden thrillers
+oz:concept:richard-osman	リチャード・オスマン	英国の推理小説家。	英国の推理小説家|Richard Osman|Thursday Murder Club author|Osman mysteries
+oz:concept:brandon-sanderson	ブランドン・サンダースン	コズミア世界のファンタジー作家。	コズミア世界のファンタジー作家|Brandon Sanderson|Cosmere author|Mistborn author
+oz:concept:n-k-jemisin	N・K・ジェミシン	『破壊された地球』の作家。	『破壊された地球』の作家|N. K. Jemisin|NK Jemisin|Broken Earth author
+oz:concept:rebecca-yarros	レベッカ・ヤロス	ドラゴンを描く恋愛ファンタジー作家。	ドラゴンを描く恋愛ファンタジー作家|Rebecca Yarros|Fourth Wing author|Empyrean author
+oz:concept:manga-readers	マンガ	日本のコミック文化。	漫画|日本のコミック文化|Manga|Japanese comics|manga series
+oz:concept:manhwa	韓国漫画	韓国の紙とデジタルの漫画。	韓国の紙とデジタルの漫画|Manhwa|Korean comics|manhwa series
+oz:activity:fanfic-exchanges	二次創作小説の交換	お題に沿って互いに物語を贈る企画。	お題に沿って互いに物語を贈る企画|Fanfic Exchanges|fic exchange|fanfiction gift exchange
+oz:activity:fanfic-writing-sprints	二次創作の執筆スプリント	時間を区切って小説を書く会。	時間を区切って小説を書く会|Fanfic Writing Sprints|fanfiction sprints|timed fan writing
+oz:activity:mobile-filmmaking	スマホ映画制作	携帯での撮影と編集。	携帯での撮影と編集|Mobile Filmmaking|smartphone filmmaking|phone cinema
+oz:concept:virtual-production	バーチャルプロダクション	実写とリアルタイムCGの合成。	実写とリアルタイムCGの合成|Virtual Production|LED volume|in camera VFX
+oz:concept:brainrot-memes	脳が溶ける系ミーム	反復と不条理を楽しむネットネタ。	脳腐れミーム|ブレインロット|Brainrot Memes|brain rot humor|absurd viral memes
+oz:concept:crowd-work	客いじり	観客と即興で生み出す笑い。	観客と即興で生み出す笑い|Crowd Work|audience banter|improvised standup
+oz:activity:roast-battles	ローストバトル	合意した出演者が毒舌を競う笑いの対決。	合意した出演者が毒舌を競う笑いの対決|Roast Battles|comedy roast|roast comedy
+oz:activity:sketch-comedy	コント	短い喜劇の創作と上演。	短い喜劇の創作と上演|Sketch Comedy|comedy skits|short comedy scenes
+oz:concept:alternate-timelines	別の時間軸	異なる選択から枝分かれした世界。	異なる選択から枝分かれした世界|Alternate Timelines|alternate histories|branching realities
+oz:concept:isekai	異世界もの	別世界へ移る主人公の物語。	別世界へ移る主人公の物語|Isekai|transported to another world|otherworld fantasy
+oz:concept:pocket-universes	ポケット宇宙	現実の内外に隠れた独立世界。	現実の内外に隠れた独立世界|Pocket Universes|pocket dimensions|miniature worlds
+oz:concept:the-backrooms	バックルーム	不気味な部屋が続く架空の迷宮。	不気味な部屋が続く架空の迷宮|The Backrooms|backrooms lore|endless corridors
+oz:concept:imax	IMAX	大画面の映画撮影・上映方式。	大画面の映画撮影・上映方式|IMAX|large format cinema|IMAX screenings
+oz:concept:independent-cinema	インディペンデント映画	大手スタジオに依存しない映画。	大手スタジオに依存しない映画|Independent Cinema|indie films|indie cinema
+oz:activity:dad-joke-battles	親父ギャグ対決	笑わずに駄じゃれを言い合う勝負。	笑わずに駄じゃれを言い合う勝負|Dad Joke Battles|dad jokes|try not to laugh jokes
+oz:activity:meme-battles	ミーム対決	お題に合う面白いミームを競う遊び。	お題に合う面白いミームを競う遊び|Meme Battles|meme contest|meme showdown
+oz:concept:climate-fiction	気候フィクション	気候変動が暮らしに及ぼす影響を描く小説。	気候変動が暮らしに及ぼす影響を描く小説|Climate Fiction|cli-fi|climate novels
+oz:concept:cozy-fantasy	癒やし系ファンタジー	友情や日常を描く穏やかな幻想小説。	友情や日常を描く穏やかな幻想小説|Cozy Fantasy|cosy fantasy|low stakes fantasy
+oz:concept:litrpg	ゲーム小説	ゲームのルールで成長する登場人物の物語。	ゲームのルールで成長する登場人物の物語|LitRPG|literary RPG|game system novels
+oz:concept:romantasy	ロマンタジー	恋愛と幻想世界を軸にした小説。	恋愛ファンタジー|Romantasy|fantasy romance|romantic fantasy
+oz:concept:spicy-romance	大人の官能ロマンス	親密な描写を含む成人向け恋愛小説。	親密な描写を含む成人向け恋愛小説|Spicy Romance|steamy romance|open door romance
+oz:concept:audiobooks	オーディオブック	朗読で聴く本。	朗読で聴く本|Audiobooks|audio books|narrated books
+oz:activity:beta-reading	ベータリーディング	未刊の原稿を読んで感想を返すこと。	未刊の原稿を読んで感想を返すこと|Beta Reading|beta readers|manuscript feedback
+oz:activity:book-annotation	本への書き込み	読書中に印やメモを残すこと。	読書中に印やメモを残すこと|Book Annotation|book tabbing|annotating books
+oz:concept:inside-jokes	内輪ネタ	共通の経験がある仲間だけに通じる冗談。	共通の経験がある仲間だけに通じる冗談|Inside Jokes|private joke|shared references
+oz:activity:meme-remixes	ミームのアレンジ	おなじみのネタを別の場面に応用すること。	おなじみのネタを別の場面に応用すること|Meme Remixes|meme editing|remixing memes
+oz:concept:running-gags	天丼ギャグ	繰り返して笑いを生むお約束のネタ。	繰り返して笑いを生むお約束のネタ|Running Gags|recurring jokes|comedy callbacks
+oz:concept:self-deprecating-humor	自虐ネタ	自分の失敗や弱点を笑いに変えること。	自分の失敗や弱点を笑いに変えること|Self-Deprecating Humor|self mockery|self deprecating comedy
+oz:concept:afrofuturism	アフロフューチャリズム	黒人の歴史と未来を描く芸術運動。	黒人の歴史と未来を描く芸術運動|Afrofuturism|African futurism art|Black speculative art
+oz:concept:a24-films	A24作品	米国の独立系スタジオの映画。	米国の独立系スタジオの映画|A24 Films|A24 movies|A24 cinema
+oz:concept:folk-horror	フォークホラー	民間伝承と土地に根ざした恐怖映画。	民間伝承と土地に根ざした恐怖映画|Folk Horror|folk horror films|rural horror
+oz:concept:mockumentaries	モキュメンタリー	記録映像風に作るフィクション。	記録映像風に作るフィクション|Mockumentaries|mock documentary|fictional documentary
+oz:concept:dune	デューン	フランク・ハーバートの砂漠惑星SF映画。	フランク・ハーバートの砂漠惑星SF映画|Dune|Dune movies|Denis Villeneuve Dune
+oz:concept:everything-everywhere-all-at-once	エブリシング・エブリウェア・オール・アット・ワンス	家族を描くマルチバース映画。	家族を描くマルチバース映画|Everything Everywhere All at Once|EEAAO|Everything Everywhere film
+oz:concept:project-hail-mary	プロジェクト・ヘイル・メアリー	アンディ・ウィアー原作のSF映画。	アンディ・ウィアー原作のSF映画|Project Hail Mary|Project Hail Mary movie|Hail Mary film
+oz:concept:sinners	罪人たち	ライアン・クーグラー監督の怪奇映画。	ライアン・クーグラー監督の怪奇映画|Sinners|Sinners movie|Ryan Coogler Sinners
+oz:concept:the-odyssey	オデュッセイア	クリストファー・ノーランの叙事詩映画。	クリストファー・ノーランの叙事詩映画|The Odyssey|The Odyssey film|Christopher Nolan Odyssey
+oz:concept:korean-mythology	朝鮮半島の神話	朝鮮半島に伝わる神々と英雄の物語。	朝鮮半島に伝わる神々と英雄の物語|Korean Mythology|Korean folklore|Korean legends
+oz:concept:maori-mythology	マオリ神話	マオリに伝わる創世や祖先の物語。	マオリに伝わる創世や祖先の物語|Māori Mythology|Maori legends|Māori stories
+oz:concept:yoruba-mythology	ヨルバ神話	ヨルバの神々と創世の伝承。	ヨルバの神々と創世の伝承|Yoruba Mythology|Yoruba legends|orisha stories
+oz:concept:webtoons	ウェブトゥーン	縦スクロールで読むデジタル漫画。	縦スクロールで読むデジタル漫画|Webtoons|vertical comics|scrolling comics
+oz:activity:digital-zine-making	デジタルZINE制作	自主制作の電子小冊子づくり。	自主制作の電子小冊子づくり|Digital Zine Making|e-zines|online zine publishing
+oz:concept:substack-newsletters	Substackニュースレター	個人が配信する定期購読記事。	個人が配信する定期購読記事|Substack Newsletters|Substack publications|newsletter writers
+oz:activity:blackout-poetry	ブラックアウト詩	既存の文章を塗りつぶして残す詩。	既存の文章を塗りつぶして残す詩|Blackout Poetry|erasure poems|found text poetry
+oz:concept:instapoetry	インスタ詩	画像で共有する短い詩。	画像で共有する短い詩|Instapoetry|Instagram poetry|social media poems
+oz:activity:poetry-slams	ポエトリースラム	観客が審査する自作詩の朗読会。	観客が審査する自作詩の朗読会|Poetry Slams|slam poetry|spoken word competition
+oz:concept:amanda-gorman	アマンダ・ゴーマン	式典の朗読で知られる米国の詩人。	式典の朗読で知られる米国の詩人|Amanda Gorman|The Hill We Climb poet|Gorman poetry
+oz:concept:mary-oliver	メアリー・オリヴァー	自然を詠む米国の詩人。	自然を詠む米国の詩人|Mary Oliver|Wild Geese poet|Mary Oliver poetry
+oz:concept:rupi-kaur	ルピ・クーア	挿絵付きの短詩で知られるカナダの詩人。	挿絵付きの短詩で知られるカナダの詩人|Rupi Kaur|Milk and Honey poet|Kaur poetry
+oz:concept:warsan-shire	ワルサン・シャイア	ソマリア系英国人の詩人。	ソマリア系英国人の詩人|Warsan Shire|Shire poetry|Teaching My Mother How to Give Birth poet
+oz:concept:horace	ホラティウス	古代ローマの抒情詩人。	古代ローマの抒情詩人|Horace|Quintus Horatius Flaccus|Horace Odes
+oz:concept:lucretius	ルクレティウス	自然と哲学を詠んだローマの詩人。	自然と哲学を詠んだローマの詩人|Lucretius|Titus Lucretius Carus|On the Nature of Things
+oz:concept:limited-series	リミテッドシリーズ	決まった話数で完結するドラマ。	決まった話数で完結するドラマ|Limited Series|TV miniseries|event series
+oz:concept:reality-dating-shows	恋愛リアリティ番組	恋の行方を追う実録番組。	恋の行方を追う実録番組|Reality Dating Shows|dating reality TV|dating competition series
+oz:concept:true-crime-documentaries	実録犯罪ドキュメンタリー	実際の犯罪事件を検証する番組。	実際の犯罪事件を検証する番組|True Crime Documentaries|true crime TV|crime docuseries
+oz:concept:arabic-literature	アラビア語文学	各地のアラビア語作品。	各地のアラビア語作品|Arabic Literature|Arabic fiction|Arabic poetry
+oz:concept:korean-literature	韓国文学	韓国語の原作と翻訳作品。	韓国語の原作と翻訳作品|Korean Literature|K-lit|Korean fiction
+oz:concept:nigerian-literature	ナイジェリア文学	ナイジェリアと移民社会の作品。	ナイジェリアと移民社会の作品|Nigerian Literature|Nigerian novels|Nigerian writers
+oz:activity:air-dry-clay-crafts	自然乾燥粘土の工作	焼かずに固まる粘土細工。	焼かずに固まる粘土細工|Air-Dry Clay Crafts|air dry pottery|no kiln clay
+oz:concept:cyanotype-printing	サイアノタイプ	日光で青く焼き付ける写真技法。	日光で青く焼き付ける写真技法|Cyanotype Printing|sun prints|blueprint art
+oz:activity:gallery-hopping	ギャラリー巡り	複数の展覧会をはしごすること。	複数の展覧会をはしごすること|Gallery Hopping|art crawl|gallery crawl
+oz:activity:junk-journaling	ジャンクジャーナル作り	紙片やチケットを集めた手帳作り。	紙片やチケットを集めた手帳作り|Junk Journaling|collage journals|scrap journaling
+oz:activity:linocut-printing	リノカット版画	リノリウム板を彫って刷る版画。	リノリウム板を彫って刷る版画|Linocut Printing|linocut|linoleum block printing
+oz:activity:urban-sketching	街角スケッチ	街の風景を現地で描くこと。	街の風景を現地で描くこと|Urban Sketching|location drawing|sketch walks
+oz:activity:architect-studio-tours	建築事務所見学	建築家の仕事場を訪ねること。	建築家の仕事場を訪ねること|Architect Studio Tours|architecture open studios|architect office tour
+oz:concept:francis-kere	フランシス・ケレ	地域参加型の建築で知られる建築家。	地域参加型の建築で知られる建築家|Francis Kéré|Diébédo Francis Kéré|Kere architecture
+oz:concept:zaha-hadid	ザハ・ハディド	流線形の建築で知られる建築家。	流線形の建築で知られる建築家|Zaha Hadid|Hadid architecture|Zaha Hadid buildings
+oz:concept:adaptive-reuse	建物の用途転換	既存の建物を別の用途で再生すること。	既存の建物を別の用途で再生すること|Adaptive Reuse|building conversion|repurposed buildings
+oz:concept:passive-house	パッシブハウス	わずかなエネルギーで室温を保つ住宅。	わずかなエネルギーで室温を保つ住宅|Passive House|Passivhaus|passive house design
+oz:concept:african-art-history	アフリカ美術史	アフリカの造形芸術の歴史。	アフリカの造形芸術の歴史|African Art History|African visual traditions|African art scholarship
+oz:concept:art-restitution	美術品の返還	文化財を由来する地域に戻すこと。	文化財を由来する地域に戻すこと|Art Restitution|museum repatriation|return of cultural objects
+oz:concept:container-homes	コンテナハウス	輸送コンテナを改装した住まい。	輸送コンテナを改装した住まい|Container Homes|shipping container houses|container architecture
+oz:concept:floating-homes	水上住宅	水に浮かべて係留する住まい。	水に浮かべて係留する住まい|Floating Homes|floating houses|waterfront architecture
+oz:concept:kinetic-typography	キネティックタイポグラフィ	文字に動きを加える表現。	文字に動きを加える表現|Kinetic Typography|animated text|moving type
+oz:concept:motion-design	モーションデザイン	図や画像を動かす視覚表現。	図や画像を動かす視覚表現|Motion Design|motion graphics|animated graphic design
+oz:concept:variable-fonts	バリアブルフォント	太さや幅を連続調整できる書体。	太さや幅を連続調整できる書体|Variable Fonts|variable type|font axes
+oz:concept:ai-weiwei	アイ・ウェイウェイ	社会批評を行う中国の現代美術家。	社会批評を行う中国の現代美術家|Ai Weiwei|Ai Wei Wei|Ai Weiwei installations
+oz:concept:jean-michel-basquiat	ジャン＝ミシェル・バスキア	文字と記号を重ねた米国の画家。	文字と記号を重ねた米国の画家|Jean-Michel Basquiat|Jean Michel Basquiat|Basquiat art
+oz:concept:kara-walker	カラ・ウォーカー	切り絵で人種と権力を描く米国の美術家。	切り絵で人種と権力を描く米国の美術家|Kara Walker|Walker silhouettes|Kara Walker art
+oz:concept:marina-abramovic	マリーナ・アブラモヴィッチ	身体表現の限界を探る美術家。	身体表現の限界を探る美術家|Marina Abramović|Marina Abramovic|Abramovic performance art
+oz:concept:takashi-murakami	村上隆	ポップ文化と現代美術をつなぐ作家。	ポップ文化と現代美術をつなぐ作家|Takashi Murakami|Murakami flowers|Superflat artist
+oz:concept:yayoi-kusama	草間彌生	水玉と鏡の空間で知られる美術家。	水玉と鏡の空間で知られる美術家|Yayoi Kusama|Kusama art|Infinity Mirror Rooms
+oz:concept:amy-sherald	エイミー・シェラルド	灰色の人物像を描く米国の画家。	灰色の人物像を描く米国の画家|Amy Sherald|Sherald portraits|Amy Sherald paintings
+oz:concept:david-hockney	デイヴィッド・ホックニー	プールや風景を描く英国の画家。	プールや風景を描く英国の画家|David Hockney|Hockney paintings|Hockney iPad art
+oz:concept:hilma-af-klint	ヒルマ・アフ・クリント	抽象画の先駆者であるスウェーデンの画家。	抽象画の先駆者であるスウェーデンの画家|Hilma af Klint|af Klint paintings|Swedish abstract painter
+oz:concept:jenny-saville	ジェニー・サヴィル	大作の人物画で知られる英国の画家。	大作の人物画で知られる英国の画家|Jenny Saville|Saville paintings|Jenny Saville portraits
+oz:concept:kehinde-wiley	ケヒンデ・ワイリー	黒人の肖像を描く米国の画家。	黒人の肖像を描く米国の画家|Kehinde Wiley|Wiley portraits|Kehinde Wiley paintings
+oz:activity:paint-and-sip	ペイント＆シップ	飲み物を片手に絵を描く会。	飲み物を片手に絵を描く会|Paint and Sip|paint night|sip and paint
+oz:activity:plein-air-painting	戸外制作	屋外で光と風景を描くこと。	屋外で光と風景を描くこと|Plein Air Painting|outdoor painting|painting en plein air
+oz:concept:lowbrow-art	ローブローアート	漫画や地下文化に影響された絵画。	漫画や地下文化に影響された絵画|Lowbrow Art|pop surrealism|lowbrow painting
+oz:concept:neo-expressionism	新表現主義	激しい筆致の具象絵画。	激しい筆致の具象絵画|Neo-Expressionism|neoexpressionism|neo expressionist painting
+oz:concept:photorealism	フォトリアリズム	写真のように精密な絵画。	写真のように精密な絵画|Photorealism|photorealist painting|photo realism
+oz:concept:bauhaus	バウハウス	工芸と建築と産業を結んだデザイン運動。	工芸と建築と産業を結んだデザイン運動|Bauhaus|Bauhaus school|Bauhaus movement
+oz:concept:harlem-renaissance	ハーレム・ルネサンス	黒人芸術と文学の隆盛期。	黒人芸術と文学の隆盛期|Harlem Renaissance|New Negro Movement|Harlem art movement
+oz:concept:cindy-sherman	シンディ・シャーマン	演出写真で自己像を探る米国の作家。	演出写真で自己像を探る米国の作家|Cindy Sherman|Sherman self portraits|Cindy Sherman photography
+oz:concept:sebastiao-salgado	セバスチャン・サルガド	労働と自然を撮ったブラジルの写真家。	労働と自然を撮ったブラジルの写真家|Sebastião Salgado|Sebastiao Salgado|Salgado photography
+oz:concept:zanele-muholi	ザネレ・ムホリ	南アフリカの肖像写真家・活動家。	南アフリカの肖像写真家・活動家|Zanele Muholi|Muholi portraits|visual activism
+oz:concept:digicam-photography	オールドデジカメ写真	古いデジカメの写りを楽しむ写真。	古いデジカメの写りを楽しむ写真|Digicam Photography|retro digital cameras|compact camera aesthetic
+oz:activity:photo-walks	フォトウォーク	カメラを持って歩く撮影散歩。	カメラを持って歩く撮影散歩|Photo Walks|photowalk|photography walks
+oz:concept:el-anatsui	エル・アナツイ	廃金属を用いるガーナの彫刻家。	廃金属を用いるガーナの彫刻家|El Anatsui|Anatsui metal tapestries|El Anatsui sculpture
+oz:concept:louise-bourgeois	ルイーズ・ブルジョワ	記憶や家族を題材にした彫刻家。	記憶や家族を題材にした彫刻家|Louise Bourgeois|Bourgeois spider sculptures|Maman sculpture
+oz:concept:computational-photography	コンピュテーショナルフォトグラフィ	計算処理で画像を合成する撮影技術。	計算処理で画像を合成する撮影技術|Computational Photography|algorithmic imaging|smartphone image processing
+oz:activity:light-painting	光跡アート	長時間露光で光を描く撮影。	長時間露光で光を描く撮影|Light Painting|long exposure drawing|light trail photography
+oz:concept:generative-art	ジェネラティブアート	規則やコードが生み出す作品。	規則やコードが生み出す作品|Generative Art|algorithmic art|creative coding art
+oz:concept:immersive-art	没入型アート	映像や音で鑑賞者を包む作品。	映像や音で鑑賞者を包む作品|Immersive Art|immersive installations|multisensory art
+oz:activity:pixel-art	ドット絵	画素を一つずつ配置して描く絵。	画素を一つずつ配置して描く絵|Pixel Art|pixel drawing|8 bit art
+oz:concept:risograph-printing	リソグラフ印刷	孔版印刷機で色を重ねる作業。	孔版印刷機で色を重ねる作業|Risograph Printing|riso art|risography
+oz:concept:stencil-graffiti	ステンシルグラフィティ	型紙を使ったストリートアート。	型紙を使ったストリートアート|Stencil Graffiti|street stencil art|stencil street art
+oz:activity:erotic-audio-recording	官能音声の収録	成人が合意して制作する声と音の物語。	成人が合意して制作する声と音の物語|Erotic Audio Recording|audio erotica recording|sensual voice acting
+oz:activity:life-drawing	ヌードデッサン	同意した成人モデルの写生。	同意した成人モデルの写生|Life Drawing|adult figure drawing|nude model sketching
+oz:concept:erotic-asmr	成人向けASMR	近い声や音による官能的な音響表現。	官能音声|Erotic ASMR|sensual ASMR|intimate audio
+oz:concept:neo-burlesque	ネオバーレスク	風刺やダンスを交えた大人の舞台芸術。	風刺やダンスを交えた大人の舞台芸術|Neo-Burlesque|modern burlesque|contemporary burlesque
+oz:concept:audio-erotica	官能オーディオ	朗読で楽しむ成人向けフィクション。	音声官能作品|成人向け音声|Audio Erotica|erotic audiobooks|erotic audio fiction
+oz:concept:ethical-pornography	倫理的な成人映像	同意と公正な報酬を重視する成人作品。	倫理的ポルノ|Ethical Pornography|ethical porn|fair trade adult media
+oz:concept:vr-erotica	成人向けVR	ヘッドセットで体験する没入型の成人作品。	VRアダルト|VR Erotica|virtual reality erotica|immersive adult media
+oz:concept:body-positive-boudoir	ボディポジティブなブドワール写真	多様な体形を肯定する成人の肖像写真。	多様な体形を肯定する成人の肖像写真|Body-Positive Boudoir|inclusive boudoir|body positivity portraits
+oz:concept:couples-boudoir	カップルブドワール	同意した成人カップルの親密な肖像写真。	同意した成人カップルの親密な肖像写真|Couples Boudoir|couples boudoir photography|intimate couple portraits
+oz:concept:fine-art-nudes	ヌードアート写真	光と造形を生かした成人の裸体表現。	光と造形を生かした成人の裸体表現|Fine Art Nudes|fine art nude photography|artistic nude galleries
+oz:concept:pin-up-photography	ピンナップ写真	レトロなポーズの成人ポートレート。	レトロなポーズの成人ポートレート|Pin-Up Photography|modern pinups|vintage pin up portraits
+oz:concept:cozy-games	癒やし系ゲーム	日常や創作を気軽に楽しむゲーム。	ほのぼのゲーム|Cozy Games|cosy games|wholesome games
+oz:activity:game-jams	ゲームジャム	短期間でゲームを制作する催し。	短期間でゲームを制作する催し|Game Jams|gamejam|game development marathon
+oz:activity:social-deduction-games	正体隠匿ゲーム	会話や駆け引きで役割を推理する遊び。	会話や駆け引きで役割を推理する遊び|Social Deduction Games|hidden role games|party deduction
+oz:activity:speedrunning	スピードラン	ゲームの最速クリアに挑むこと。	RTA|Speedrunning|speed runs|speedrun races
+oz:concept:call-of-duty	コール オブ デューティ	軍事シューターシリーズ。	軍事シューターシリーズ|Call of Duty|COD games|Warzone
+oz:concept:fortnite	フォートナイト	バトルロイヤルとユーザー制作の島。	バトルロイヤルとユーザー制作の島|Fortnite|Fortnite Battle Royale|Fortnite Creative
+oz:concept:grand-theft-auto	グランド・セフト・オート	架空都市の犯罪アクション。	架空都市の犯罪アクション|Grand Theft Auto|GTA|GTA Online
+oz:concept:marvel-rivals	マーベル・ライバルズ	マーベルのチーム対戦ゲーム。	マーベルのチーム対戦ゲーム|Marvel Rivals|Rivals game|Marvel hero shooter
+oz:concept:hollow-knight	ホロウナイト	虫の王国を探検するゲーム。	虫の王国を探検するゲーム|Hollow Knight|Hollow Knight Silksong|Hallownest
+oz:concept:split-fiction	スプリット・フィクション	二人協力型のSFとファンタジーの冒険。	二人協力型のSFとファンタジーの冒険|Split Fiction|Hazelight co-op|Split Fiction game
+oz:concept:the-last-of-us	ラスト・オブ・アス	感染拡大後のサバイバルゲーム。	感染拡大後のサバイバルゲーム|The Last of Us|TLOU|Last of Us games
+oz:concept:azul	アズール	タイルで宮殿を飾るボードゲーム。	タイルで宮殿を飾るボードゲーム|Azul|Azul board game|tile drafting game
+oz:concept:catan	カタン	島で開拓と交易を競うボードゲーム。	島で開拓と交易を競うボードゲーム|Catan|Settlers of Catan|Catan board game
+oz:concept:wingspan	ウイングスパン	鳥を集めるボードゲーム。	鳥を集めるボードゲーム|Wingspan|Wingspan board game|bird card game
+oz:concept:pokemon-tcg	ポケモンカードゲーム	デッキを組んで対戦するカードゲーム。	ポケカ|Pokémon TCG|Pokemon trading card game|Pokémon cards
+oz:concept:texas-holdem	テキサスホールデム	手札と共通カードを使うポーカー。	手札と共通カードを使うポーカー|Texas Hold’em|Texas holdem|hold em poker
+oz:activity:blitz-chess	ブリッツチェス	持ち時間の短いチェス。	持ち時間の短いチェス|Blitz Chess|speed chess|blitz tournament
+oz:activity:chess960	チェス960	初期配置を変えて指すチェス。	初期配置を変えて指すチェス|Chess960|Fischer random chess|Freestyle Chess
+oz:concept:among-us	アモングアス	宇宙船内で裏切り者を探すゲーム。	宇宙船内で裏切り者を探すゲーム|Among Us|Among Us game|crewmates and impostors
+oz:concept:arc-raiders	アークレイダース	機械に支配された地球での脱出ゲーム。	機械に支配された地球での脱出ゲーム|ARC Raiders|Arc Raiders game|Embark extraction game
+oz:concept:counter-strike-2	カウンターストライク2	ラウンド制の対戦シューター。	ラウンド制の対戦シューター|Counter-Strike 2|CS2|Counter Strike esports
+oz:concept:league-of-legends	リーグ・オブ・レジェンド	チームで敵の拠点を狙う対戦ゲーム。	リーグオブレジェンド|ロル|League of Legends|LoL esports|Summoner’s Rift
+oz:concept:minecraft	マインクラフト	ブロックで創造と冒険を楽しむゲーム。	マイクラ|Minecraft|Minecraft Java|Minecraft Bedrock
+oz:concept:rocket-league	ロケットリーグ	車で競うサッカーゲーム。	車で競うサッカーゲーム|Rocket League|car soccer|Rocket League esports
+oz:concept:nintendo-switch-2	Nintendo Switch 2	携帯・テレビ両対応の任天堂ゲーム機。	スイッチ2|任天堂スイッチ2|Nintendo Switch 2|Switch 2|Nintendo hybrid console
+oz:concept:steam-deck	Steam Deck	バルブの携帯型ゲーミングPC。	スチームデック|Steam Deck|Valve handheld|SteamOS handheld
+oz:activity:retro-handheld-setup	レトロ携帯ゲーム機の設定	懐かしいゲーム機の動作環境づくり。	懐かしいゲーム機の動作環境づくり|Retro Handheld Setup|retro gaming handhelds|handheld emulation
+oz:concept:retroarch	RetroArch	複数のエミュレーターの共通操作画面。	レトロアーチ|RetroArch|libretro frontend|retro game emulation
+oz:concept:esports-betting	eスポーツ賭博	ゲーム大会の結果を対象にした賭け。	ゲーム大会の結果を対象にした賭け|Esports Betting|esports wagering|competitive gaming odds
+oz:concept:in-play-betting	ライブベッティング	試合進行中の賭け。	試合進行中の賭け|In-Play Betting|live betting|in game wagering
+oz:concept:battle-royale-games	バトルロイヤル	最後の一人や一組を競うゲーム。	最後の一人や一組を競うゲーム|Battle Royale Games|last player standing|battle royale genre
+oz:concept:extraction-shooters	脱出系シューター	物資を集めて脱出を目指すゲーム。	物資を集めて脱出を目指すゲーム|Extraction Shooters|extraction games|extraction FPS
+oz:concept:roguelites	ローグライト	挑戦ごとに一部の成長を引き継ぐゲーム。	挑戦ごとに一部の成長を引き継ぐゲーム|Roguelites|rogue lite games|run based games
+oz:concept:nyt-connections	NYTコネクションズ	共通点で単語を分類するパズル。	共通点で単語を分類するパズル|NYT Connections|Connections puzzle|New York Times word groups
+oz:concept:wordle	ワードル	毎日出題される英単語当て。	毎日出題される英単語当て|Wordle|daily five letter puzzle|Wordle streak
+oz:activity:blood-on-the-clocktower	ブラッド・オン・ザ・クロックタワー	語り手が進行する正体隠匿ゲーム。	語り手が進行する正体隠匿ゲーム|Blood on the Clocktower|BOTC|Clocktower game nights
+oz:activity:miniature-painting	ミニチュア塗装	卓上ゲーム用の小さな人形の彩色。	卓上ゲーム用の小さな人形の彩色|Miniature Painting|mini painting|tabletop figure painting
+oz:activity:puzzle-hunts	謎解きラリー	連続する謎から最後の答えを探す遊び。	連続する謎から最後の答えを探す遊び|Puzzle Hunts|team puzzle hunt|metapuzzles
+oz:concept:clair-obscur-expedition-33	クレール・オブスキュール：エクスペディション33	ターン制とリアルタイム操作のRPG。	ターン制とリアルタイム操作のRPG|Clair Obscur: Expedition 33|Expedition 33|Clair Obscur RPG
+oz:concept:daggerheart	ダガーハート	希望と恐怖のダイスを使うTRPG。	希望と恐怖のダイスを使うTRPG|Daggerheart|Daggerheart RPG|hope and fear dice
+oz:concept:genshin-impact	原神	元素を操るオープンワールドRPG。	元素を操るオープンワールドRPG|Genshin Impact|Genshin|Teyvat
+oz:concept:hades-ii	ハデスII	神話世界を繰り返し巡るアクション。	神話世界を繰り返し巡るアクション|Hades II|Hades 2|Melinoe game
+oz:concept:stardew-valley	スターデューバレー	農場と村での暮らしを楽しむゲーム。	農場と村での暮らしを楽しむゲーム|Stardew Valley|Stardew|Pelican Town
+oz:concept:the-sims-4	ザ・シムズ4	家と暮らしを作るシミュレーション。	家と暮らしを作るシミュレーション|The Sims 4|Sims 4|TS4
+oz:concept:life-simulation	ライフシミュレーション	仮想の日常生活を体験するゲーム。	仮想の日常生活を体験するゲーム|Life Simulation|life sims|life simulators
+oz:activity:sim-racing	シムレーシング	仮想コースで競う本格レース。	仮想コースで競う本格レース|Sim Racing|simulation racing|racing simulators
+oz:concept:balatro	バラトロ	ジョーカーを組み合わせるカードゲーム。	ジョーカーを組み合わせるカードゲーム|Balatro|Balatro game|joker deckbuilder
+oz:concept:slay-the-spire	スレイ・ザ・スパイア	デッキを組みながら塔を登るゲーム。	デッキを組みながら塔を登るゲーム|Slay the Spire|STS deckbuilder|Spire deckbuilding
+oz:concept:teamfight-tactics	チームファイト タクティクス	駒を編成して戦うオートバトラー。	駒を編成して戦うオートバトラー|Teamfight Tactics|TFT game|Riot auto battler
+oz:concept:animal-crossing-new-horizons	あつまれ どうぶつの森	島で暮らしを築くゲーム。	あつ森|Animal Crossing: New Horizons|ACNH|New Horizons island
+oz:concept:astro-bot	アストロボット	仲間のロボットを救う冒険ゲーム。	仲間のロボットを救う冒険ゲーム|Astro Bot|Astro Bot game|PlayStation platformer
+oz:concept:cyberpunk-2077	サイバーパンク2077	巨大企業が支配する近未来都市のRPG。	巨大企業が支配する近未来都市のRPG|Cyberpunk 2077|Night City game|Cyberpunk RPG
+oz:concept:mario-kart-world	マリオカート ワールド	つながったコースを走るカートレース。	つながったコースを走るカートレース|Mario Kart World|Mario Kart World racing|MKW game
+oz:concept:cloud-gaming	クラウドゲーム	遠隔サーバーの映像を受信して遊ぶ仕組み。	遠隔サーバーの映像を受信して遊ぶ仕組み|Cloud Gaming|game streaming services|cloud games
+oz:concept:cross-platform-play	クロスプレイ	異なる機種間でのオンライン対戦や協力。	異なる機種間でのオンライン対戦や協力|Cross-Platform Play|crossplay|cross play
+oz:activity:esports-watch-parties	eスポーツ観戦会	ゲーム大会の中継を一緒に見る会。	ゲーム大会の中継を一緒に見る会|Esports Watch Parties|esports viewing party|tournament watchalong
+oz:activity:game-modding	ゲームMOD制作	ゲーム内容やルールの改造。	ゲーム内容やルールの改造|Game Modding|game mods|mod creation
+oz:activity:brick-building	ブロック組み立て	組み合わせ式ブロックの模型制作。	組み合わせ式ブロックの模型制作|Brick Building|LEGO builds|adult LEGO fans
+oz:activity:diamond-painting	ダイヤモンドアート	小さな樹脂パーツで作るモザイク。	小さな樹脂パーツで作るモザイク|Diamond Painting|diamond art|resin gem mosaics
+oz:activity:postcrossing	ポストクロッシング	世界の人との絵はがき交換。	世界の人との絵はがき交換|Postcrossing|postcard exchange|international postcard swap
+oz:activity:speedcubing	スピードキューブ	立体パズルを解く速さを競うこと。	立体パズルを解く速さを競うこと|Speedcubing|speed cubing|Rubik’s cube solving
+oz:concept:terrarium-making	テラリウム作り	透明な容器の中の小さな庭づくり。	透明な容器の中の小さな庭づくり|Terrarium Making|terrarium building|bottle gardens
+oz:activity:parks-on-the-air	公園アマチュア無線	指定公園からの無線交信。	指定公園からの無線交信|Parks on the Air|POTA|portable ham radio
+oz:concept:software-defined-radio	ソフトウェア無線	ソフトで信号処理する無線装置。	ソフトで信号処理する無線装置|Software-Defined Radio|SDR|software radio
+oz:concept:rivian	リビアン	米国の電動トラック・SUVメーカー。	米国の電動トラック・SUVメーカー|Rivian|Rivian R1T|Rivian R1S
+oz:activity:plane-spotting	飛行機ウォッチング	航空機を観察・撮影する趣味。	航空機を観察・撮影する趣味|Plane Spotting|planespotting|aircraft spotting
+oz:concept:blind-boxes	ブラインドボックス	開けるまで種類が分からない収集品。	ブラインドトイ|ランダムボックス|Blind Boxes|blind box collectibles|mystery figures
+oz:concept:enamel-pins	エナメルピン	七宝風の装飾バッジの収集。	七宝風の装飾バッジの収集|Enamel Pins|lapel pins|pin trading
+oz:concept:k-pop-photocards	K-POPトレカ	アイドルのフォトカード収集。	推しトレカ|韓国アイドルトレカ|K-Pop Photocards|Kpop photo cards|idol photocards
+oz:concept:labubu	ラブブ	龍家昇が生んだコレクションフィギュア。	ポップマート|Labubu|The Monsters figures|Pop Mart Labubu
+oz:concept:vinyl-toys	ソフビフィギュア	作家が手がけるビニール製の収集品。	作家が手がけるビニール製の収集品|Vinyl Toys|designer toys|art toys
+oz:concept:whisky-collecting	ウイスキー収集	蒸留所や年代別のボトル収集。	蒸留所や年代別のボトル収集|Whisky Collecting|whiskey collecting|rare whisky bottles
+oz:concept:polestar	ポールスター	スウェーデンの電気自動車ブランド。	スウェーデンの電気自動車ブランド|Polestar|Polestar EV|Polestar cars
+oz:concept:volvo	ボルボ	スウェーデンの自動車ブランド。	スウェーデンの自動車ブランド|Volvo|Volvo Cars|Volvo EV
+oz:concept:skoda	シュコダ	チェコの自動車メーカー。	チェコの自動車メーカー|Škoda|Skoda Auto|Skoda cars
+oz:concept:acura	アキュラ	ホンダの高級車ブランド。	ホンダの高級車ブランド|Acura|Acura cars|Acura performance
+oz:concept:lexus	レクサス	日本の高級自動車ブランド。	日本の高級自動車ブランド|Lexus|Lexus cars|Lexus hybrids
+oz:concept:ktm-duke	KTMデューク	軽量なネイキッドバイクシリーズ。	軽量なネイキッドバイクシリーズ|KTM Duke|Duke 390|KTM naked bikes
+oz:concept:royal-enfield-himalayan	ロイヤルエンフィールド・ヒマラヤ	未舗装路にも対応する冒険用バイク。	未舗装路にも対応する冒険用バイク|Royal Enfield Himalayan|Himalayan 450|Royal Enfield adventure bike
+oz:concept:zero-motorcycles	ゼロモーターサイクルズ	米国の電動バイクメーカー。	米国の電動バイクメーカー|Zero Motorcycles|Zero electric motorcycles|Zero EV bikes
+oz:activity:3d-printed-models	3Dプリント模型	立体出力したミニチュア。	立体出力したミニチュア|3D Printed Models|3D model printing|printed scale models
+oz:activity:gunpla	ガンプラ	ガンダムシリーズのプラモデル作り。	ガンダムシリーズのプラモデル作り|Gunpla|Gundam model kits|Gundam plastic models
+oz:concept:electric-campervans	電動キャンピングカー	宿泊設備を備えた電動バン。	宿泊設備を備えた電動バン|Electric Campervans|EV campers|electric motorhomes
+oz:concept:overland-vehicles	オーバーランド車	遠隔地の長距離旅行に備えた車。	遠隔地の長距離旅行に備えた車|Overland Vehicles|overlanding rigs|expedition vehicles
+oz:concept:die-cast-cars	ダイキャストカー	金属鋳造の自動車模型収集。	金属鋳造の自動車模型収集|Die-Cast Cars|diecast model cars|collectible miniature cars
+oz:activity:vintage-toy-restoration	古いおもちゃの修復	収集家による往年の玩具の復元。	収集家による往年の玩具の復元|Vintage Toy Restoration|vintage toy repair|restoring collectibles
+oz:concept:biathlon-rifles	バイアスロン競技銃	スキー複合競技専用のライフル。	スキー複合競技専用のライフル|Biathlon Rifles|biathlon sporting rifles|winter biathlon equipment
+oz:concept:laser-pistols	競技用レーザーピストル	弾を使わないレーザーランの競技器具。	弾を使わないレーザーランの競技器具|Laser Pistols|laser sport pistols|laser run equipment
+oz:activity:beach-volleyball	ビーチバレー	砂浜で行うバレーボール。	砂浜で行うバレーボール|Beach Volleyball|sand volleyball|beach doubles
+oz:concept:bouldering	ボルダリング	ロープなしで低い壁を登る競技。	ロープなしで低い壁を登る競技|Bouldering|indoor bouldering|boulder problems
+oz:concept:daily-fantasy-sports	デイリーファンタジースポーツ	実際の選手成績を競う短期ゲーム。	実際の選手成績を競う短期ゲーム|Daily Fantasy Sports|DFS contests|daily fantasy leagues
+oz:activity:padel	パデル	壁のあるコートのダブルス競技。	壁のあるコートのダブルス競技|Padel|padel tennis|padel doubles
+oz:concept:pickleball	ピックルボール	小型コートで穴あきボールを打つ競技。	小型コートで穴あきボールを打つ競技|Pickleball|pickleball games|pickleball doubles
+oz:activity:roller-derby	ローラーダービー	ローラースケートの接触型団体競技。	ローラースケートの接触型団体競技|Roller Derby|flat track derby|quad skate derby
+oz:activity:roundnet	ラウンドネット	円形ネットに球を弾ませるチーム競技。	円形ネットに球を弾ませるチーム競技|Roundnet|Spikeball|round net
+oz:activity:run-clubs	ランニングクラブ	仲間と定期的に走る会。	ラン仲間|Run Clubs|running groups|social running
+oz:activity:sport-climbing	スポーツクライミング	速さや難度を競う登攀競技。	速さや難度を競う登攀競技|Sport Climbing|competition climbing|lead climbing
+oz:concept:t20-cricket	T20クリケット	各チーム20オーバーの短期形式。	各チーム20オーバーの短期形式|T20 Cricket|Twenty20 cricket|T20 leagues
+oz:activity:teqball	テックボール	曲面台で行うサッカー卓球。	曲面台で行うサッカー卓球|Teqball|curved table football|teqball doubles
+oz:activity:ultimate-frisbee	アルティメット	ディスクをパスして得点する競技。	ディスクをパスして得点する競技|Ultimate Frisbee|ultimate disc|flying disc sport
+oz:concept:womens-premier-league-cricket	女子プレミアリーグ・クリケット	インド女子T20のプロリーグ。	インド女子T20のプロリーグ|Women’s Premier League Cricket|WPL cricket|Indian women’s cricket league
+oz:concept:college-football-playoff	カレッジフットボール・プレーオフ	米大学アメフトの王者決定戦。	米大学アメフトの王者決定戦|College Football Playoff|CFP football|FBS playoffs
+oz:activity:flag-football	フラッグフットボール	旗を取ってタックルに代える競技。	旗を取ってタックルに代える競技|Flag Football|non tackle football|five on five flag
+oz:concept:nfl-draft	NFLドラフト	米プロアメフトの新人指名会議。	米プロアメフトの新人指名会議|NFL Draft|pro football draft|NFL prospects
+oz:concept:alabama-crimson-tide-football	アラバマ・クリムゾンタイド	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Alabama Crimson Tide Football|Alabama football|Bama football
+oz:concept:georgia-bulldogs-football	ジョージア・ブルドッグス	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Georgia Bulldogs Football|UGA football|Dawgs football
+oz:concept:houston-texans	ヒューストン・テキサンズ	ヒューストンのNFLチーム。	ヒューストンのNFLチーム|Houston Texans|Texans football|Houston NFL
+oz:concept:michigan-wolverines-football	ミシガン・ウルヴァリンズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Michigan Wolverines Football|Michigan football|U of M football
+oz:concept:notre-dame-fighting-irish-football	ノートルダム・ファイティングアイリッシュ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Notre Dame Fighting Irish Football|Notre Dame football|Irish football team
+oz:concept:ohio-state-buckeyes-football	オハイオ州立バックアイズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Ohio State Buckeyes Football|Ohio State football|Buckeyes football
+oz:concept:oregon-ducks-football	オレゴン・ダックス	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Oregon Ducks Football|Oregon football|Ducks football
+oz:concept:texas-longhorns-football	テキサス・ロングホーンズ	米国の大学アメリカンフットボールチーム。	米国の大学アメリカンフットボールチーム|Texas Longhorns Football|Texas football|UT Austin football
+oz:concept:banana-ball	バナナボール	独自ルールと演出のエンタメ野球。	独自ルールと演出のエンタメ野球|Banana Ball|Savannah Bananas baseball|show baseball
+oz:concept:womens-pro-baseball-league	米国女子プロ野球リーグ	米国の女子プロ野球大会。	米国の女子プロ野球大会|Women’s Pro Baseball League|WPBL baseball|women’s professional baseball
+oz:concept:world-baseball-classic	ワールド・ベースボール・クラシック	野球の国・地域別国際大会。	野球の国・地域別国際大会|World Baseball Classic|WBC baseball|international baseball classic
+oz:concept:colorado-rockies	コロラド・ロッキーズ	米大リーグの野球チーム。	米大リーグの野球チーム|Colorado Rockies|Rockies baseball|Denver MLB
+oz:concept:kansas-city-royals	カンザスシティ・ロイヤルズ	米大リーグの野球チーム。	米大リーグの野球チーム|Kansas City Royals|Royals baseball|Kansas City MLB
+oz:concept:milwaukee-brewers	ミルウォーキー・ブルワーズ	米大リーグの野球チーム。	米大リーグの野球チーム|Milwaukee Brewers|Brewers baseball|Milwaukee MLB
+oz:concept:minnesota-twins	ミネソタ・ツインズ	米大リーグの野球チーム。	米大リーグの野球チーム|Minnesota Twins|Twins baseball|Minnesota MLB
+oz:concept:tampa-bay-rays	タンパベイ・レイズ	米大リーグの野球チーム。	米大リーグの野球チーム|Tampa Bay Rays|Rays baseball|Tampa Bay MLB
+oz:concept:washington-nationals	ワシントン・ナショナルズ	米大リーグの野球チーム。	米大リーグの野球チーム|Washington Nationals|Nats baseball|Washington DC MLB
+oz:activity:3x3-basketball	3人制バスケットボール	一つのゴールを使う3対3の競技。	一つのゴールを使う3対3の競技|3x3 Basketball|three on three basketball|half court basketball
+oz:concept:euroleague	ユーロリーグ	欧州の男子クラブバスケ大会。	欧州の男子クラブバスケ大会|EuroLeague|Euroleague basketball|European club basketball
+oz:concept:unrivaled-basketball	アンライバルド	女子3人制プロバスケリーグ。	女子3人制プロバスケリーグ|Unrivaled Basketball|Unrivaled league|women’s 3 on 3 basketball
+oz:concept:wnba	WNBA	北米女子プロバスケットボールリーグ。	北米女子プロバスケットボールリーグ|WNBA|Women’s National Basketball Association|WNBA basketball
+oz:concept:denver-nuggets	デンバー・ナゲッツ	NBAのプロバスケットボールチーム。	NBAのプロバスケットボールチーム|Denver Nuggets|Nuggets basketball|Denver NBA
+oz:concept:golden-state-valkyries	ゴールデンステート・ヴァルキリーズ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Golden State Valkyries|Valkyries basketball|Golden State WNBA
+oz:concept:indiana-fever	インディアナ・フィーバー	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Indiana Fever|Fever basketball|Indiana WNBA
+oz:concept:las-vegas-aces	ラスベガス・エーシズ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|Las Vegas Aces|Aces basketball|Las Vegas WNBA
+oz:concept:memphis-grizzlies	メンフィス・グリズリーズ	NBAのプロバスケットボールチーム。	NBAのプロバスケットボールチーム|Memphis Grizzlies|Memphis NBA|Grizzlies basketball
+oz:concept:new-york-liberty	ニューヨーク・リバティ	WNBAの女子プロバスケットボールチーム。	WNBAの女子プロバスケットボールチーム|New York Liberty|Liberty basketball|NY Liberty
+oz:activity:cyclocross	シクロクロス	障害物のある短い周回自転車レース。	障害物のある短い周回自転車レース|Cyclocross|cyclo cross|CX racing
+oz:activity:gravel-cycling	グラベルライド	未舗装路と舗装路を走る自転車活動。	未舗装路と舗装路を走る自転車活動|Gravel Cycling|gravel biking|gravel riding
+oz:activity:indoor-cycling	インドアサイクリング	室内の固定式自転車での運動。	室内の固定式自転車での運動|Indoor Cycling|virtual cycling|smart trainer rides
+oz:concept:equestrian-vaulting	軽乗	動く馬の上で行う体操。	動く馬の上で行う体操|Equestrian Vaulting|horse vaulting|gymnastics on horseback
+oz:concept:eventing	総合馬術	馬場・クロスカントリー・障害の複合競技。	馬場・クロスカントリー・障害の複合競技|Eventing|three day eventing|equestrian triathlon
+oz:concept:al-nassr-fc	アル・ナスル	リヤドのサッカークラブ。	リヤドのサッカークラブ|Al Nassr FC|Al Nassr|Riyadh football club
+oz:concept:angel-city-fc	エンジェル・シティFC	ロサンゼルスの女子サッカークラブ。	ロサンゼルスの女子サッカークラブ|Angel City FC|Angel City|Los Angeles NWSL
+oz:concept:atletico-madrid	アトレティコ・マドリード	スペインの首都のサッカークラブ。	スペインの首都のサッカークラブ|Atlético Madrid|Atletico Madrid|Atleti
+oz:concept:bayer-leverkusen	バイヤー・レバークーゼン	ドイツのサッカークラブ。	ドイツのサッカークラブ|Bayer Leverkusen|Bayer 04|Leverkusen football
+oz:concept:bundesliga	ブンデスリーガ	ドイツ男子サッカー1部。	ドイツ男子サッカー1部|Bundesliga|German Bundesliga|German first division football
+oz:concept:inter-miami-cf	インテル・マイアミ	南フロリダのMLSクラブ。	南フロリダのMLSクラブ|Inter Miami CF|Inter Miami|Miami MLS
+oz:concept:la-liga	ラ・リーガ	スペイン男子サッカー1部。	スペイン男子サッカー1部|La Liga|LaLiga|Spanish primera division
+oz:concept:los-angeles-fc	ロサンゼルスFC	ロサンゼルスのMLSクラブ。	ロサンゼルスのMLSクラブ|Los Angeles FC|LAFC|Los Angeles Football Club
+oz:concept:major-league-soccer	メジャーリーグサッカー	米国とカナダの男子プロサッカー。	米国とカナダの男子プロサッカー|Major League Soccer|MLS soccer|US Canadian soccer league
+oz:concept:national-womens-soccer-league	全米女子サッカーリーグ	米国の女子プロサッカー。	米国の女子プロサッカー|National Women’s Soccer League|NWSL|US women’s soccer league
+oz:concept:premier-league	プレミアリーグ	イングランド男子サッカー1部。	イングランド男子サッカー1部|Premier League|English Premier League|EPL football
+oz:concept:saudi-pro-league	サウジ・プロリーグ	サウジアラビア男子サッカー1部。	サウジアラビア男子サッカー1部|Saudi Pro League|Roshn Saudi League|Saudi football league
+oz:concept:serie-a	セリエA	イタリア男子サッカー1部。	イタリア男子サッカー1部|Serie A|Italian Serie A|Italian football league
+oz:concept:uefa-champions-league	UEFAチャンピオンズリーグ	欧州男子クラブの頂点を競う大会。	欧州男子クラブの頂点を競う大会|UEFA Champions League|UCL football|Champions League soccer
+oz:concept:uefa-womens-champions-league	UEFA女子チャンピオンズリーグ	欧州女子クラブの最高峰の大会。	欧州女子クラブの最高峰の大会|UEFA Women’s Champions League|UWCL|women’s European club football
+oz:concept:womens-super-league	女子スーパーリーグ	イングランド女子サッカー1部。	イングランド女子サッカー1部|Women’s Super League|WSL football|English women’s football
+oz:concept:disc-golf	ディスクゴルフ	円盤をかごに投げ入れる競技。	円盤をかごに投げ入れる競技|Disc Golf|frisbee golf|flying disc golf
+oz:activity:night-golf	ナイターゴルフ	日没後に照明下で楽しむゴルフ。	日没後に照明下で楽しむゴルフ|Night Golf|glow golf|floodlit golf
+oz:activity:simulator-golf	シミュレーションゴルフ	実際の打球で遊ぶ仮想コース。	実際の打球で遊ぶ仮想コース|Simulator Golf|indoor golf|golf simulator
+oz:concept:professional-womens-hockey-league	女子プロホッケーリーグ	北米女子アイスホッケーのプロリーグ。	北米女子アイスホッケーのプロリーグ|Professional Women’s Hockey League|PWHL|women’s pro hockey
+oz:concept:stanley-cup	スタンレーカップ	NHLの優勝トロフィー。	NHLの優勝トロフィー|Stanley Cup|NHL playoffs|Stanley Cup Final
+oz:concept:florida-panthers	フロリダ・パンサーズ	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Florida Panthers|Panthers hockey|Florida NHL
+oz:concept:seattle-kraken	シアトル・クラーケン	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Seattle Kraken|Kraken hockey|Seattle NHL
+oz:concept:tampa-bay-lightning	タンパベイ・ライトニング	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Tampa Bay Lightning|Bolts hockey|Tampa Bay NHL
+oz:concept:utah-mammoth	ユタ・マンモス	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Utah Mammoth|Mammoth hockey|Utah NHL
+oz:concept:vegas-golden-knights	ベガス・ゴールデンナイツ	北米NHLのプロアイスホッケーチーム。	北米NHLのプロアイスホッケーチーム|Vegas Golden Knights|Golden Knights hockey|Vegas NHL
+oz:activity:pond-hockey	ポンドホッケー	屋外の氷上で楽しむ草ホッケー。	屋外の氷上で楽しむ草ホッケー|Pond Hockey|outdoor hockey|shinny hockey
+oz:concept:afc-bournemouth	AFCボーンマス	イングランドのサッカークラブ。	イングランドのサッカークラブ|AFC Bournemouth|Bournemouth football|The Cherries football
+oz:concept:brentford-fc	ブレントフォードFC	イングランドのサッカークラブ。	イングランドのサッカークラブ|Brentford FC|Brentford football|The Bees football
+oz:concept:brighton-and-hove-albion	ブライトン・アンド・ホーヴ・アルビオン	イングランドのサッカークラブ。	イングランドのサッカークラブ|Brighton & Hove Albion|Brighton football|BHAFC
+oz:concept:crystal-palace-fc	クリスタル・パレスFC	イングランドのサッカークラブ。	イングランドのサッカークラブ|Crystal Palace FC|Crystal Palace football|CPFC
+oz:activity:brazilian-jiu-jitsu	ブラジリアン柔術	寝技を中心とする組み技格闘技。	寝技を中心とする組み技格闘技|Brazilian Jiu-Jitsu|BJJ|Brazilian jujitsu
+oz:activity:krav-maga	クラヴマガ	イスラエル発祥の護身術。	イスラエル発祥の護身術|Krav Maga|Krav Maga classes|Israeli self defense
+oz:activity:mixed-martial-arts	総合格闘技	打撃と組み技を併用する競技。	打撃と組み技を併用する競技|Mixed Martial Arts|MMA|mixed martial arts training
+oz:activity:muay-thai	ムエタイ	タイの打撃系格闘技。	タイの打撃系格闘技|Muay Thai|Thai boxing|Muay Thai training
+oz:activity:no-gi-grappling	ノーギグラップリング	道着なしの組み技競技。	道着なしの組み技競技|No-Gi Grappling|nogi grappling|submission grappling
+oz:activity:touch-rugby	タッチラグビー	タッチでタックルに代えるラグビー。	タッチでタックルに代えるラグビー|Touch Rugby|touch football rugby|non contact rugby
+oz:concept:fantasy-premier-league	ファンタジー・プレミアリーグ	実際の選手成績を競う仮想サッカー。	実際の選手成績を競う仮想サッカー|Fantasy Premier League|FPL|fantasy football EPL
+oz:activity:futsal	フットサル	硬いコートで行う少人数のサッカー。	硬いコートで行う少人数のサッカー|Futsal|indoor five a side|futsal games
+oz:activity:walking-football	ウォーキングサッカー	走らず歩いて楽しむサッカー。	走らず歩いて楽しむサッカー|Walking Football|walking soccer|no running football
+oz:activity:cardio-tennis	カーディオテニス	運動量を重視したグループ練習。	運動量を重視したグループ練習|Cardio Tennis|tennis fitness|tennis cardio classes
+oz:concept:doubles-tennis	テニスのダブルス	二人一組で対戦するテニス。	二人一組で対戦するテニス|Doubles Tennis|tennis doubles|mixed doubles tennis
+oz:concept:stand-up-paddleboarding	スタンドアップパドルボード	ボードに立って漕ぐ水上スポーツ。	ボードに立って漕ぐ水上スポーツ|Stand-Up Paddleboarding|SUP|paddle boarding
+oz:activity:surf-lifesaving	サーフライフセービング	海や砂浜で行う救助競技。	海や砂浜で行う救助競技|Surf Lifesaving|lifesaving sport|surf lifesaving competitions
+oz:activity:swimrun	スイムラン	泳ぎとランを交互に行う競技。	泳ぎとランを交互に行う競技|Swimrun|swim run racing|amphibious racing
+oz:activity:wing-foiling	ウイングフォイル	手持ちの翼を使う水中翼ボード競技。	手持ちの翼を使う水中翼ボード競技|Wing Foiling|wingfoil|wing surfing
+oz:activity:hyrox	ハイロックス	ランと機能的トレーニングの複合レース。	フィットネスレース|HYROX|hybrid fitness race|Hyrox training
+oz:activity:rucking	ラッキング	重り入りのリュックを背負う歩行運動。	重り入りのリュックを背負う歩行運動|Rucking|weighted walking|ruck walks
+oz:activity:trail-running	トレイルランニング	山道や自然の中を走ること。	山道や自然の中を走ること|Trail Running|off road running|trail runs
+oz:activity:calisthenics	自重トレーニング	体重を負荷に使う筋力運動。	体重を負荷に使う筋力運動|Calisthenics|bodyweight training|street workout
+oz:activity:reformer-pilates	リフォーマーピラティス	ばねと可動台を使うピラティス。	ばねと可動台を使うピラティス|Reformer Pilates|pilates reformer|machine pilates
+oz:concept:drifting	ドリフト競技	車の横滑りを採点するモータースポーツ。	車の横滑りを採点するモータースポーツ|Drifting|drift racing|competitive drifting
+oz:concept:f1-academy	F1アカデミー	女性レーサー育成シリーズ。	女性レーサー育成シリーズ|F1 Academy|Formula 1 Academy|F1A
+oz:concept:formula-e	フォーミュラE	電動フォーミュラカーの国際レース。	電動フォーミュラカーの国際レース|Formula E|electric formula racing|ABB Formula E
+oz:concept:motogp	MotoGP	二輪ロードレースの最高峰。	モトGP|MotoGP|grand prix motorcycle racing|Moto GP
+oz:concept:world-endurance-championship	世界耐久選手権	スポーツカーの国際耐久レース。	スポーツカーの国際耐久レース|World Endurance Championship|FIA WEC|endurance world championship
+oz:activity:aurora-chasing	オーロラ観賞	暗い場所で極光を探す活動。	暗い場所で極光を探す活動|Aurora Chasing|northern lights hunting|aurora watching
+oz:activity:bioblitz	バイオブリッツ	短期間に地域の生き物を記録する調査。	短期間に地域の生き物を記録する調査|Bioblitz|species survey|citizen science field day
+oz:activity:coral-restoration	サンゴ礁再生	サンゴの育成や移植活動。	サンゴの育成や移植活動|Coral Restoration|reef restoration|coral nurseries
+oz:concept:rewilding	再野生化	生態系の自然な働きを取り戻すこと。	生態系の自然な働きを取り戻すこと|Rewilding|ecosystem restoration|wild nature recovery
+oz:concept:wildlife-corridors	野生動物の回廊	分断された生息地をつなぐ通り道。	分断された生息地をつなぐ通り道|Wildlife Corridors|habitat connectivity|animal crossings
+oz:concept:environmental-monitoring	環境モニタリング	大気や水、土壌の変化の観測。	大気や水、土壌の変化の観測|Environmental Monitoring|ecosystem monitoring|community environmental sensors
+oz:concept:environmental-noise	環境騒音	人や野生動物に影響する生活音。	人や野生動物に影響する生活音|Environmental Noise|noise pollution|sound pollution
+oz:concept:light-pollution	光害	夜間の過剰な人工照明の影響。	夜間の過剰な人工照明の影響|Light Pollution|skyglow|artificial light at night
+oz:concept:ocean-acidification	海洋酸性化	二酸化炭素吸収に伴う海水の変化。	二酸化炭素吸収に伴う海水の変化|Ocean Acidification|marine acidification|ocean pH
+oz:concept:peatland-restoration	泥炭地の再生	水位や在来植生の回復。	水位や在来植生の回復|Peatland Restoration|peat bog recovery|peatland rewetting
+oz:concept:urban-biodiversity	都市の生物多様性	街に生きる動植物や菌類の多様さ。	街に生きる動植物や菌類の多様さ|Urban Biodiversity|city wildlife diversity|urban ecology
+oz:concept:circular-economy	循環型経済	再利用や修理で資源を生かす経済。	再利用や修理で資源を生かす経済|Circular Economy|closed loop economy|circular design
+oz:concept:greenwashing	グリーンウォッシュ	実態以上に環境配慮を装う宣伝。	実態以上に環境配慮を装う宣伝|Greenwashing|misleading green claims|green marketing
+oz:activity:birding-by-ear	鳴き声で探す野鳥観察	声から鳥の種類を見分けること。	声から鳥の種類を見分けること|Birding by Ear|birdsong identification|bird call recognition
+oz:activity:camera-trapping	カメラトラップ調査	自動撮影による野生動物の記録。	自動撮影による野生動物の記録|Camera Trapping|wildlife camera traps|trail camera monitoring
+oz:concept:pollinators	花粉媒介者	花粉を運ぶハチや鳥などの動物。	花粉を運ぶハチや鳥などの動物|Pollinators|pollinating insects|wild bees
+oz:concept:urban-foxes	都市のキツネ	市街地に適応する野生のキツネ。	市街地に適応する野生のキツネ|Urban Foxes|city foxes|foxes in cities
+oz:concept:geocaching	ジオキャッシング	GPS座標で探す宝探し。	GPS座標で探す宝探し|Geocaching|GPS treasure hunt|geocache
+oz:activity:paramotoring	モーターパラグライダー	背負い式動力による飛行。	背負い式動力による飛行|Paramotoring|powered paragliding|paramotor flying
+oz:activity:tandem-paragliding	タンデムパラグライダー	二人乗りの滑空飛行。	二人乗りの滑空飛行|Tandem Paragliding|tandem flight|two seater paragliding
+oz:activity:freediving	フリーダイビング	息を止めて潜る競技。	息を止めて潜る競技|Freediving|free diving|breath hold diving
+oz:activity:catch-and-release-fishing	キャッチ・アンド・リリース	釣った魚を水に戻す釣り。	釣った魚を水に戻す釣り|Catch and Release Fishing|catch and release|release angling
+oz:activity:kayak-fishing	カヤックフィッシング	カヤックに乗って楽しむ釣り。	カヤックに乗って楽しむ釣り|Kayak Fishing|angling from kayaks|fishing kayak
+oz:activity:urban-fishing	都市の釣り	市街地の許可水域で行う釣り。	市街地の許可水域で行う釣り|Urban Fishing|city angling|urban angling
+oz:activity:fastpacking	ファストパッキング	軽装で走りと歩きを組み合わせる縦走。	軽装で走りと歩きを組み合わせる縦走|Fastpacking|ultralight trail running|running backpacking
+oz:activity:forest-bathing	森林浴	森の音や香りをゆっくり味わうこと。	森の音や香りをゆっくり味わうこと|Forest Bathing|shinrin yoku|mindful forest walks
+oz:activity:hammock-camping	ハンモック泊	ハンモックで一夜を過ごすキャンプ。	ハンモックで一夜を過ごすキャンプ|Hammock Camping|hammocking|camping hammocks
+oz:activity:plogging	プロギング	ごみを拾いながら走る活動。	ごみを拾いながら走る活動|Plogging|litter picking runs|jogging cleanup
+oz:activity:snowshoeing	スノーシュー歩き	かんじきを履いて歩く雪上散歩。	かんじきを履いて歩く雪上散歩|Snowshoeing|snowshoe hiking|snowshoe walks
+oz:activity:aquascaping	アクアスケープ	水草や石で作る水槽の景観。	水草や石で作る水槽の景観|Aquascaping|planted aquariums|aquarium landscaping
+oz:activity:packrafting	パックラフト	軽量ゴムボートを携える水陸の旅。	軽量ゴムボートを携える水陸の旅|Packrafting|portable rafting|inflatable packraft
+oz:activity:sea-kayaking	シーカヤック	海岸や島々を巡るカヤック。	海岸や島々を巡るカヤック|Sea Kayaking|coastal kayaking|ocean kayaking
+oz:activity:agent-to-agent-testing	エージェント間テスト	異なるAI同士の通信と連携の検証。	異なるAI同士の通信と連携の検証|Agent-to-Agent Testing|agent interoperability testing|A2A testing|agent conversation testing
+oz:concept:ai-agents	AIエージェント	目標に沿って作業を進めるAI。	自律型AI|AIエージェント|人工知能エージェント|AI Agents|AI agent|agents|autonomous agents|agentic AI|artificial intelligence agents
+oz:activity:ai-code-review	AIコードレビュー	人工知能を使ったコード変更の確認。	自動コードレビュー|AI Code Review|AI assisted code review|automated code review
+oz:concept:ai-coding-assistants	AIコーディング支援	コードの作成や検証を助けるAI。	AIプログラミング支援|コード生成AI|AI Coding Assistants|code assistants|AI pair programmers|coding agents
+oz:concept:ai-workflows	AIワークフロー	AIとツール、人の確認を組み合わせた作業手順。	AI業務フロー|AI Workflows|agent workflows|AI pipelines|agentic workflows
+oz:activity:browser-automation	ブラウザ自動化	ウェブ操作の自動実行。	ブラウザ自動操作|Browser Automation|web automation|automated browsing|browser agents
+oz:concept:cloud-services	クラウドサービス	ネット経由で使う計算資源やソフト。	クラウドサービス|クラウド|クラウド基盤|Cloud Services|cloud computing|cloud service|cloud platforms|AWS|Azure|Google Cloud
+oz:concept:cloud-storage	クラウドストレージ	ネット上のファイル保管領域。	オンラインストレージ|Cloud Storage|online storage|object storage|S3
+oz:concept:generative-ai	生成AI	文章や画像などを作る人工知能。	生成系AI|ジェネレーティブAI|Generative AI|gen AI|genai|generative artificial intelligence
+oz:concept:large-language-models	大規模言語モデル	大量の言語データで学習したAI。	言語AI|Large Language Models|LLM|LLMs|language model
+oz:concept:local-ai	ローカルAI	手元の端末で動かす人工知能。	ローカルLLM|オフラインAI|Local AI|offline AI|local LLM|on device AI|Ollama
+oz:concept:message-brokers	メッセージブローカー	システム間のメッセージを中継するソフト。	メッセージキュー|メッセージブローカー|Message Brokers|message broker|pub sub|publish subscribe|message queues
+oz:activity:model-fine-tuning	モデルのファインチューニング	既存モデルを用途に合わせて追加学習すること。	追加学習|AI微調整|Model Fine-Tuning|fine tuning|finetuning|LoRA
+oz:concept:multi-agent-systems	マルチエージェントシステム	複数のAIが相互に働く仕組み。	複数AIエージェント|Multi-Agent Systems|multi agent AI|agent orchestration|agent teams
+oz:concept:open-source-ai	オープンソースAI	公開されたコードやモデルを利用するAI。	オープンソース人工知能|Open-Source AI|open source models|open weight models|open models
+oz:activity:prompt-engineering	プロンプトエンジニアリング	AIへの指示の設計と改善。	プロンプト設計|AI指示文|Prompt Engineering|prompt design|prompting|writing prompts
+oz:concept:vector-databases	ベクトルデータベース	ベクトルを保存し類似度で検索するデータベース。	データベース|ベクトルDB|ベクトル検索|Vector Databases|vector database|vector DB|vector stores|embedding database
+oz:activity:vibe-coding	バイブコーディング	自然な言葉でAIに指示しながら進める開発。	バイブコーディング|ヴァイブコーディング|AIプログラミング|Vibe Coding|vibecoding|vibe code|vibe coder|AI assisted coding|prompt to app
+oz:activity:workflow-automation	ワークフロー自動化	繰り返し作業の手順を自動でつなぐこと。	業務フロー自動化|Workflow Automation|automating workflows|n8n|Zapier
+oz:concept:quantization	量子化	数値の精度を抑えてモデルを軽くする手法。	モデル量子化|Quantization|model quantization|low bit inference|quantized models
+oz:concept:retrieval-augmented-generation	検索拡張生成	検索結果を参照して回答を生成する技術。	検索連携AI|Retrieval-Augmented Generation|RAG|retrieval augmented AI|grounded generation
+oz:activity:no-code-development	ノーコード開発	コードを書かずにアプリを作る方法。	コードを書かずにアプリを作る方法|No-Code Development|no code|no-code apps|visual app builders
+oz:activity:stem-separation	音源分離	録音から歌声や楽器の音を分ける技術。	録音から歌声や楽器の音を分ける技術|Stem Separation|audio separation|stem splitter|vocal isolation
+oz:concept:text-to-speech	音声合成	文章を音声に変える読み上げ技術。	文章を音声に変える読み上げ技術|Text-to-Speech|TTS|voice synthesis|speech synthesis
+oz:concept:discord	Discord	音声やチャットで交流するコミュニティアプリ。	ディスコード|Discord|Discord servers|Discord communities
+oz:concept:telegram-channels	Telegramチャンネル	購読者への一斉配信機能。	購読者への一斉配信機能|Telegram Channels|Telegram channel|Telegram broadcasts|Telegram groups
+oz:concept:whatsapp-communities	WhatsAppコミュニティ	関連グループをまとめる機能。	関連グループをまとめる機能|WhatsApp Communities|WhatsApp community|WhatsApp groups
+oz:concept:apache-kafka	Apache Kafka	分散イベントストリーミング基盤。	アパッチカフカ|イベントストリーミング|Apache Kafka|Kafka|event streaming|Kafka streams
+oz:concept:edge-computing	エッジコンピューティング	データの発生源に近い場所での処理。	データの発生源に近い場所での処理|Edge Computing|edge cloud|edge processing
+oz:concept:mesh-networking	メッシュネットワーク	複数の中継点がつながる通信網。	複数の中継点がつながる通信網|Mesh Networking|mesh wifi|wireless mesh|mesh network
+oz:concept:private-5g	ローカル5G	施設や組織専用の第5世代通信網。	施設や組織専用の第5世代通信網|Private 5G|5G networks|private cellular
+oz:concept:rabbitmq	RabbitMQ	キューを使うメッセージブローカー。	ラビットエムキュー|メッセージキュー|ラビットMQ|RabbitMQ|Rabbit MQ|AMQP broker
+oz:concept:satellite-internet	衛星インターネット	人工衛星経由のネット接続。	人工衛星経由のネット接続|Satellite Internet|satellite broadband|Starlink|low earth orbit internet
+oz:concept:wi-fi-7	Wi-Fi 7	無線LAN規格802.11beの世代。	無線LAN規格802.11beの世代|Wi-Fi 7|WiFi 7|wifi7|802.11be
+oz:concept:mongodb	MongoDB	ドキュメント指向データベース。	モンゴDB|ドキュメントデータベース|MongoDB|Mongo DB|Mongo|document database
+oz:concept:postgresql	PostgreSQL	オープンソースの関係データベース。	ポスグレ|ポストグレス|データベース|PostgreSQL|Postgres|Postgre SQL|psql
+oz:concept:redis	Redis	メモリ上で動くデータストア。	レディス|インメモリデータベース|Redis|Redis cache|in memory database
+oz:concept:sqlite	SQLite	アプリ組み込み型の軽量データベース。	エスキューライト|組み込みデータベース|SQLite|SQLite3|embedded SQL
+oz:concept:desktop-ai-assistants	デスクトップAIアシスタント	パソコン操作や作業を助けるAI。	パソコン操作や作業を助けるAI|Desktop AI Assistants|desktop AI assistant|computer use agents|desktop copilots
+oz:concept:cursor-ai	Cursor AI	AI機能を搭載したコードエディター。	カーソル|Cursor AI|Cursor editor|Cursor IDE|Cursor
+oz:concept:visual-studio-code	Visual Studio Code	拡張機能を備えたコードエディター。	拡張機能を備えたコードエディター|Visual Studio Code|VS Code|VSCode|code editor extensions
+oz:concept:email-aliases	メールエイリアス	同じ受信箱で使える別アドレス。	同じ受信箱で使える別アドレス|Email Aliases|email alias|email masking|masked email
+oz:concept:email-authentication	送信ドメイン認証	メールの送信元を確認する仕組み。	メールの送信元を確認する仕組み|Email Authentication|DMARC|DKIM|SPF records
+oz:activity:inbox-zero	受信箱ゼロ	未処理メールを残さない整理法。	未処理メールを残さない整理法|Inbox Zero|email triage|inbox cleanup
+oz:concept:gaussian-splatting	ガウシアンスプラッティング	ガウス分布で立体空間を描く手法。	ガウス分布で立体空間を描く手法|Gaussian Splatting|3DGS|3D gaussian splatting
+oz:activity:photogrammetry	フォトグラメトリ	複数の写真から立体形状を復元する技術。	写真測量|Photogrammetry|photo scanning|3D reconstruction from photos
+oz:concept:next-js	Next.js	React向けウェブ開発フレームワーク。	React向けウェブ開発フレームワーク|Next.js|NextJS|Next JS
+oz:concept:react	React	部品を組み合わせるUIライブラリ。	リアクト|React|React.js|ReactJS|React components
+oz:concept:webassembly	WebAssembly	ブラウザなどで動くバイナリ形式。	ブラウザなどで動くバイナリ形式|WebAssembly|Wasm|web assembly
+oz:concept:http-3	HTTP/3	QUICを使うウェブ通信規格。	QUICを使うウェブ通信規格|HTTP/3|HTTP3|HTTP 3|QUIC transport
+oz:concept:webrtc	WebRTC	ブラウザ間のリアルタイム通信技術。	ブラウザ間のリアルタイム通信技術|WebRTC|real time browser communication|peer to peer video
+oz:concept:cloudflare-workers	Cloudflare Workers	ネットワーク上でコードを実行する基盤。	ネットワーク上でコードを実行する基盤|Cloudflare Workers|Cloudflare serverless|Workers runtime
+oz:concept:serverless-computing	サーバーレスコンピューティング	サーバー管理を事業者に任せる実行方式。	サーバー管理を事業者に任せる実行方式|Serverless Computing|serverless functions|functions as a service|FaaS
+oz:concept:software-as-a-service	サービス型ソフトウェア	ネット経由で利用するソフトウェア。	ネット経由で利用するソフトウェア|Software as a Service|SaaS|hosted software
+oz:concept:canva	Canva	画像や資料のデザインツール。	キャンバ|Canva|Canva design|Canva templates
+oz:concept:figma	Figma	共同編集できるUIデザインツール。	フィグマ|Figma|Figma design|Figma prototypes
+oz:activity:text-to-image-generation	テキストからの画像生成	文章をもとにAIで描く画像。	文章をもとにAIで描く画像|Text-to-Image Generation|AI image generation|text to image|AI art generator
+oz:activity:ui-prototyping	UIプロトタイプ作成	操作画面の試作と検証。	操作画面の試作と検証|UI Prototyping|interactive prototypes|UX prototyping|interface design
+oz:concept:android	Android	スマートフォンなどの基本ソフト。	アンドロイド|Android|Android OS|Android devices
+oz:concept:generative-engine-optimization	生成エンジン最適化	生成AIが参照しやすいコンテンツの設計。	生成AIが参照しやすいコンテンツの設計|Generative Engine Optimization|GEO marketing|AI search optimization|answer engine optimization
+oz:concept:go-golang	Go言語	並行処理に強いコンパイル言語。	並行処理に強いコンパイル言語|Go (Golang)|Golang|Go programming|Go language
+oz:concept:kotlin	Kotlin	Android開発に使われるプログラミング言語。	コトリン|Kotlin|Kotlin programming|Kotlin language
+oz:concept:python	Python	データ分析や自動化に使う言語。	パイソン|Python|Python programming|Python 3|Python language
+oz:concept:rust	Rust	メモリ安全性を重視するシステム言語。	ラスト|Rust|Rust programming|Rustlang
+oz:concept:swift	Swift	Apple向けアプリ開発言語。	スウィフト|Swift|Swift programming|Swift language|SwiftUI
+oz:concept:typescript	TypeScript	JavaScriptに静的型付けを加えた言語。	JavaScriptに静的型付けを加えた言語|TypeScript|TS language|typed JavaScript
+oz:concept:claude-code	Claude Code	コードを読み書きするAI開発支援ツール。	クロードコード|AIコーディング|Claude Code|ClaudeCode|Anthropic coding agent
+oz:concept:github-copilot	GitHub Copilot	開発環境で使うAIコーディング支援。	ギットハブコパイロット|GitHub Copilot|Copilot coding|GitHub AI assistant
+oz:concept:openai-codex	OpenAI Codex	プログラミング作業を担うAIエージェント。	オープンAIコーデックス|OpenAI Codex|Codex|Codex CLI|OpenAI coding agent
+oz:concept:agent2agent-protocol	Agent2Agentプロトコル	異なるエージェントが連携する通信規約。	異なるエージェントが連携する通信規約|Agent2Agent Protocol|A2A|agent to agent|agent interoperability
+oz:concept:model-context-protocol	モデルコンテキストプロトコル	AIと外部データやツールの接続規格。	AIと外部データやツールの接続規格|Model Context Protocol|MCP|MCP servers|MCP tools
+oz:concept:mqtt	MQTT	軽量な配信・購読型の通信規約。	軽量な配信・購読型の通信規約|MQTT|MQTT broker|MQTT messaging|Mosquitto
+oz:activity:newsletter-publishing	メールマガジン発行	読者への定期的な記事配信。	読者への定期的な記事配信|Newsletter Publishing|Substack|publishing newsletters|email newsletter
+oz:concept:ai-search	AI検索	人工知能を使う情報探索。	人工知能を使う情報探索|AI Search|AI search engines|generative search|answer engines
+oz:concept:semantic-search	セマンティック検索	言葉の意味に基づく検索。	言葉の意味に基づく検索|Semantic Search|vector search|similarity search|meaning based search
+oz:concept:multi-factor-authentication	多要素認証	異なる種類の確認を組み合わせた本人認証。	異なる種類の確認を組み合わせた本人認証|Multi-Factor Authentication|MFA|2FA|two factor authentication
+oz:concept:passkeys	パスキー	端末のロック解除などで使う認証情報。	端末のロック解除などで使う認証情報|Passkeys|passkey|passwordless sign in|FIDO2
+oz:concept:password-managers	パスワード管理ツール	ログイン情報の保存と管理。	ログイン情報の保存と管理|Password Managers|password manager|password vault
+oz:activity:phishing-awareness	フィッシング対策教育	なりすましメッセージを見分ける知識。	なりすましメッセージを見分ける知識|Phishing Awareness|spotting phishing|scam recognition|phishing training
+oz:concept:zero-trust	ゼロトラスト	アクセスごとに信頼を検証する設計。	アクセスごとに信頼を検証する設計|Zero Trust|zero trust security|zero trust architecture
+oz:concept:apache-pulsar	Apache Pulsar	分散メッセージ配信基盤。	分散メッセージ配信基盤|Apache Pulsar|Pulsar messaging|Pulsar broker
+oz:concept:kubernetes	Kubernetes	コンテナの配置と運用を管理する基盤。	クバネティス|Kubernetes|K8s|container orchestration
+oz:concept:headless-cms	ヘッドレスCMS	表示部分を分離したコンテンツ管理。	表示部分を分離したコンテンツ管理|Headless CMS|headless content management|API first CMS
+oz:concept:webflow	Webflow	視覚的にサイトを作るツール。	ウェブフロー|Webflow|Webflow CMS|Webflow Designer
+oz:concept:business-intelligence	ビジネスインテリジェンス	事業の意思決定を支えるデータ分析。	事業の意思決定を支えるデータ分析|Business Intelligence|BI tools|data dashboards|Power BI
+oz:concept:crm-software	顧客管理ソフト	顧客情報や商談履歴の管理。	顧客情報や商談履歴の管理|CRM Software|customer relationship management|CRM platforms
+oz:concept:digital-twins	デジタルツイン	実物や工程と連動する仮想モデル。	実物や工程と連動する仮想モデル|Digital Twins|digital twin|virtual replica
+oz:concept:erp-software	統合基幹業務システム	会計や在庫などの一元管理。	会計や在庫などの一元管理|ERP Software|enterprise resource planning|ERP systems
+oz:concept:docker	Docker	アプリをコンテナ化して動かす基盤。	ドッカー|Docker|Docker containers|containerization|Docker Compose
+oz:concept:linux-kernel	Linuxカーネル	機器と資源を管理するOSの中核。	機器と資源を管理するOSの中核|Linux Kernel|kernel development|Linux internals
+oz:activity:ai-video-generation	AI動画生成	文章や画像から動画を作る技術。	文章や画像から動画を作る技術|AI Video Generation|text to video|image to video|AI video generator
+oz:concept:browser-extensions	ブラウザ拡張機能	ブラウザに機能を追加するプログラム。	ブラウザに機能を追加するプログラム|Browser Extensions|Chrome extensions|browser add ons
+oz:concept:progressive-web-apps	プログレッシブウェブアプリ	端末にインストールできるウェブアプリ。	端末にインストールできるウェブアプリ|Progressive Web Apps|PWA|PWAs|installable web apps
+oz:concept:ai-inference	AI推論	学習済みモデルから答えや予測を得る処理。	学習済みモデルから答えや予測を得る処理|AI Inference|model inference|inference hardware
+oz:concept:cloud-gpus	クラウドGPU	ネット経由で使うGPU計算資源。	GPUレンタル|Cloud GPUs|GPU cloud|rent GPUs|GPU as a service
+oz:activity:gpu-benchmarking	GPUベンチマーク	画像処理や計算の性能比較。	GPU性能測定|グラボ比較|GPU Benchmarking|GPU benchmarks|GPU testing|graphics performance testing
+oz:concept:humanoid-robots	ヒューマノイドロボット	人間に似た形のロボット。	人間に似た形のロボット|Humanoid Robots|humanoid robotics|bipedal robots
+oz:activity:self-hosting	セルフホスティング	自分で管理する環境でのサービス運用。	自分で管理する環境でのサービス運用|Self-Hosting|selfhosting|self hosted apps|home server setup
+oz:concept:single-board-computers	シングルボードコンピューター	一枚の基板に収めた小型PC。	一枚の基板に収めた小型PC|Single-Board Computers|single board computer|SBCs|small board computers
+oz:concept:smart-glasses	スマートグラス	デジタル機能付き眼鏡。	デジタル機能付き眼鏡|Smart Glasses|AI glasses|AR glasses|wearable displays
+oz:concept:smart-rings	スマートリング	センサーを備えた指輪型端末。	センサーを備えた指輪型端末|Smart Rings|smart ring|wearable rings|sleep tracking rings
+oz:concept:wearable-ai	ウェアラブルAI	身に着ける人工知能搭載機器。	身に着ける人工知能搭載機器|Wearable AI|AI wearables|AI pendants|AI pins
+oz:concept:gpus	GPU	画像処理や並列計算のプロセッサー。	グラボ|グラフィックボード|画像処理装置|GPUs|GPU|graphics processing units|GPU's|graphics processor|NVIDIA GPU
+oz:concept:high-bandwidth-memory	広帯域メモリ	大量のデータを高速転送する積層メモリ。	大量のデータを高速転送する積層メモリ|High-Bandwidth Memory|HBM|HBM memory|stacked memory
+oz:concept:npus	ニューラル処理装置	AI演算を高速化する専用チップ。	AI演算を高速化する専用チップ|NPUs|NPU|neural processing units|neural processors
+oz:concept:chiplets	チップレット	組み合わせて使う小型半導体ダイ。	組み合わせて使う小型半導体ダイ|Chiplets|chiplet|modular chips
+oz:concept:risc-v	RISC-V	公開された命令セットアーキテクチャ。	リスクファイブ|RISC-V|RISCV|open instruction set
+oz:concept:arduino	Arduino	マイコンを使った電子工作基盤。	アルドゥイーノ|Arduino|Arduino boards|Arduino IDE
+oz:concept:esp32	ESP32	無線通信に対応するマイコンシリーズ。	無線通信に対応するマイコンシリーズ|ESP32|Espressif|ESP32 boards
+oz:concept:raspberry-pi	ラズベリーパイ	電子工作などに使う小型ボードPC。	ラズパイ|Raspberry Pi|RPi|RaspberryPi|Raspberry Pi boards
+oz:concept:external-gpus	外付けGPU	外部接続するグラフィック装置。	外部接続するグラフィック装置|External GPUs|eGPU|external graphics cards|GPU enclosures
+oz:concept:ai-pcs	AIパソコン	端末内でAI処理を行うPC。	端末内でAI処理を行うPC|AI PCs|AI laptops|Copilot+ PCs|AI computers
+oz:concept:mini-pcs	ミニPC	小型のデスクトップパソコン。	小型のデスクトップパソコン|Mini PCs|mini PC|small form factor PCs|micro PCs
+oz:concept:oled-monitors	有機ELモニター	自発光画素を使うディスプレイ。	自発光画素を使うディスプレイ|OLED Monitors|OLED display|OLED screens
+oz:concept:ai-workstations	AIワークステーション	AIの学習や推論向け高性能計算機。	AIの学習や推論向け高性能計算機|AI Workstations|deep learning workstation|local AI computer
+oz:concept:gpu-clusters	GPUクラスター	複数のGPU搭載機をつなぐ計算環境。	複数のGPU搭載機をつなぐ計算環境|GPU Clusters|GPU cluster|AI clusters|GPU servers
+oz:concept:network-attached-storage	ネットワーク接続ストレージ	ネットワークで共有する記憶装置。	ネットワークで共有する記憶装置|Network-Attached Storage|NAS|NAS servers|network storage
+oz:activity:laser-cutting	レーザー切断	レーザー光による材料の切り出し。	レーザー光による材料の切り出し|Laser Cutting|laser cutter|laser cut design|makerspace
+oz:activity:bag-charm-making	バッグチャーム作り	バッグ用の飾りを手作りすること。	バッグ用の飾りを手作りすること|Bag Charm Making|beaded bag charms|purse charms|charm bar
+oz:concept:book-nooks	ブックヌック	本棚の隙間に飾るミニチュア。	本棚の隙間に飾るミニチュア|Book Nooks|bookshelf dioramas|miniature rooms|book nook kits
+oz:concept:goth-pottery	ゴシック陶芸	ダークな装飾を施した陶器作り。	ダークな装飾を施した陶器作り|Goth Pottery|gothic ceramics|dark pottery
+oz:activity:rug-tufting	ラグタフティング	糸を打ち込む敷物作り。	糸を打ち込む敷物作り|Rug Tufting|tufting|hand tufted rugs|tufting guns
+oz:concept:punch-needle	パンチニードル	専用針で糸のループを作る刺繍。	専用針で糸のループを作る刺繍|Punch Needle|punch needle embroidery|rug punching
+oz:activity:visible-mending	見せる繕い	補修跡を模様にする衣類の修理。	補修跡を模様にする衣類の修理|Visible Mending|decorative repairs|sashiko mending|creative darning
+oz:activity:cnc-wood-carving	CNC木彫	コンピューター制御による木材彫刻。	コンピューター制御による木材彫刻|CNC Wood Carving|CNC routing|digital woodworking
+oz:activity:laser-cut-wood-kits	レーザー加工木製キット	切り出した木の部品を組む工作。	切り出した木の部品を組む工作|Laser-Cut Wood Kits|laser cut plywood kits|wooden puzzle kits
+oz:activity:phone-refurbishing	スマホ再整備	中古携帯の点検と修理。	中古携帯の点検と修理|Phone Refurbishing|smartphone repair|phone restoration
+oz:activity:retro-console-repair	レトロゲーム機修理	往年のゲーム機の修復。	往年のゲーム機の修復|Retro Console Repair|game console restoration|vintage console repair
+oz:concept:open-science	オープンサイエンス	研究手法やデータ、成果の公開。	研究手法やデータ、成果の公開|Open Science|open research|open access research
+oz:activity:peer-review	査読	同じ分野の専門家による論文審査。	同じ分野の専門家による論文審査|Peer Review|manuscript review|research review
+oz:activity:replication-studies	追試研究	既存の研究を繰り返し再現性を検証。	既存の研究を繰り返し再現性を検証|Replication Studies|research replication|reproducing experiments
+oz:concept:agrivoltaics	営農型太陽光発電	同じ土地で農業と太陽光発電を両立。	ソーラーシェアリング|Agrivoltaics|solar farming|agri PV|agrophotovoltaics
+oz:concept:precision-agriculture	精密農業	農地データに基づくきめ細かな栽培管理。	農地データに基づくきめ細かな栽培管理|Precision Agriculture|precision farming|smart farming
+oz:concept:integrated-photonics	集積フォトニクス	光学素子を一つのチップに集積。	光学素子を一つのチップに集積|Integrated Photonics|photonic chips|photonic integrated circuits
+oz:concept:quantum-sensing	量子センシング	量子効果を利用した物理量の測定。	量子効果を利用した物理量の測定|Quantum Sensing|quantum sensors|quantum metrology
+oz:concept:ai-alignment	AIアライメント	人工知能の動作を人間の目標に合わせる研究。	人工知能の動作を人間の目標に合わせる研究|AI Alignment|AI value alignment|AI behavior
+oz:concept:mechanistic-interpretability	メカニスティック解釈可能性	ニューラルネットの各部が果たす役割の解明。	ニューラルネットの各部が果たす役割の解明|Mechanistic Interpretability|AI interpretability|neural circuits|model internals
+oz:concept:multimodal-ai	マルチモーダルAI	画像や文章など複数の情報を扱う人工知能。	画像や文章など複数の情報を扱う人工知能|Multimodal AI|multimodal models|vision language models
+oz:concept:exoplanets	太陽系外惑星	太陽以外の恒星を回る惑星。	太陽以外の恒星を回る惑星|Exoplanets|extrasolar planets|planet hunting
+oz:concept:gravitational-waves	重力波	ブラックホールの合体などで生じる時空の波。	ブラックホールの合体などで生じる時空の波|Gravitational Waves|ripples in spacetime|LIGO
+oz:concept:james-webb-space-telescope	ジェイムズ・ウェッブ宇宙望遠鏡	遠い銀河や星を観測する赤外線望遠鏡。	遠い銀河や星を観測する赤外線望遠鏡|James Webb Space Telescope|JWST|Webb telescope
+oz:concept:small-modular-reactors	小型モジュール炉	モジュール単位で建設する小型原子炉。	モジュール単位で建設する小型原子炉|Small Modular Reactors|SMRs|modular nuclear power
+oz:concept:protein-folding	タンパク質の折りたたみ	アミノ酸鎖が立体構造をとる過程。	アミノ酸鎖が立体構造をとる過程|Protein Folding|protein structure prediction|AlphaFold
+oz:concept:epigenetics	エピジェネティクス	DNA配列を変えずに起こる遺伝子発現の変化。	DNA配列を変えずに起こる遺伝子発現の変化|Epigenetics|epigenome|gene regulation
+oz:concept:microbiome	マイクロバイオーム	同じ環境に生息する微生物の集まり。	同じ環境に生息する微生物の集まり|Microbiome|microbial communities|microbiota
+oz:concept:single-cell-genomics	シングルセルゲノミクス	細胞一つずつの遺伝情報の解析。	細胞一つずつの遺伝情報の解析|Single-Cell Genomics|single cell sequencing|single cell analysis
+oz:concept:spatial-biology	空間生物学	組織内の位置を保ったまま細胞を解析。	組織内の位置を保ったまま細胞を解析|Spatial Biology|spatial omics|spatial transcriptomics
+oz:concept:environmental-dna	環境DNA	生物が水や土壌などに残す遺伝物質。	生物が水や土壌などに残す遺伝物質|Environmental DNA|eDNA|environmental genetics
+oz:concept:forever-chemicals	永遠の化学物質	自然界で分解されにくい合成化学物質。	自然界で分解されにくい合成化学物質|Forever Chemicals|PFAS|perfluoroalkyl substances
+oz:concept:green-chemistry	グリーンケミストリー	有害廃棄物を減らす化学製品と工程の設計。	有害廃棄物を減らす化学製品と工程の設計|Green Chemistry|sustainable chemistry|green synthesis
+oz:concept:federated-learning	連合学習	端末にデータを残したまま共通モデルを学習。	端末にデータを残したまま共通モデルを学習|Federated Learning|decentralized learning|distributed machine learning
+oz:concept:human-computer-interaction	ヒューマンコンピュータインタラクション	人とコンピューターのやり取りの研究。	人とコンピューターのやり取りの研究|Human-Computer Interaction|HCI|human centered computing
+oz:concept:neuromorphic-computing	ニューロモーフィックコンピューティング	神経系を模した情報処理の仕組み。	神経系を模した情報処理の仕組み|Neuromorphic Computing|brain inspired computing|neuromorphic chips
+oz:concept:cryosphere	雪氷圏	氷河や永久凍土など地球上の凍った領域。	氷河や永久凍土など地球上の凍った領域|Cryosphere|sea ice|glaciers|permafrost
+oz:concept:marine-heatwaves	海洋熱波	海水温が異常に高い状態が続く現象。	海水温が異常に高い状態が続く現象|Marine Heatwaves|ocean heat waves|ocean warming
+oz:concept:behavioral-economics	行動経済学	人間の心理や行動と経済的意思決定の関係。	人間の心理や行動と経済的意思決定の関係|Behavioral Economics|behavioural economics|economic psychology
+oz:concept:gig-economy	ギグエコノミー	単発の仕事を受けて働く経済の仕組み。	単発の仕事を受けて働く経済の仕組み|Gig Economy|platform work|gig work
+oz:concept:long-duration-energy-storage	長時間蓄電	電力の需給に備えた長時間のエネルギー貯蔵。	電力の需給に備えた長時間のエネルギー貯蔵|Long-Duration Energy Storage|LDES|grid energy storage
+oz:concept:sodium-ion-batteries	ナトリウムイオン電池	ナトリウムイオンが電極間を移動する二次電池。	ナトリウムイオンが電極間を移動する二次電池|Sodium-Ion Batteries|sodium ion cells|Na-ion
+oz:concept:blue-carbon	ブルーカーボン	沿岸や海洋の生態系に蓄えられる炭素。	沿岸や海洋の生態系に蓄えられる炭素|Blue Carbon|coastal carbon|ocean carbon storage
+oz:concept:citizen-science	市民科学	市民が研究データの収集や分析に参加。	市民が研究データの収集や分析に参加|Citizen Science|community science|participatory research
+oz:concept:climate-adaptation	気候変動への適応	気候の変化に合わせた地域や生態系の対応。	気候の変化に合わせた地域や生態系の対応|Climate Adaptation|climate resilience|adapting to climate change
+oz:concept:microplastics	マイクロプラスチック	環境中にある微細なプラスチック片や繊維。	環境中にある微細なプラスチック片や繊維|Microplastics|plastic particles|microplastic pollution
+oz:concept:urban-heat-islands	ヒートアイランド現象	都市部が周囲より高温になる現象。	都市部が周囲より高温になる現象|Urban Heat Islands|city heat|heat island effect
+oz:concept:earthquake-early-warning	緊急地震速報	地震を検知し強い揺れの到達前に警告。	地震を検知し強い揺れの到達前に警告|Earthquake Early Warning|seismic alerts|quake warnings
+oz:concept:satellite-geodesy	衛星測地学	人工衛星から地球の形や動きを計測。	人工衛星から地球の形や動きを計測|Satellite Geodesy|space geodesy|satellite geodynamics
+oz:concept:ai-law	AI法	人工知能とその利用をめぐる法律問題。	人工知能とその利用をめぐる法律問題|AI Law|AI regulation|artificial intelligence law
+oz:concept:climate-litigation	気候訴訟	気候変動とその影響への責任を問う裁判。	気候変動とその影響への責任を問う裁判|Climate Litigation|climate lawsuits|climate change litigation
+oz:concept:space-law	宇宙法	宇宙空間での活動に関する法規。	宇宙空間での活動に関する法規|Space Law|outer space law|space treaties
+oz:concept:automated-theorem-proving	自動定理証明	計算機による数学的証明の作成や検証。	計算機による数学的証明の作成や検証|Automated Theorem Proving|proof assistants|formal proofs|Lean theorem prover
+oz:concept:graph-theory	グラフ理論	頂点と辺のつながりを扱う数学。	頂点と辺のつながりを扱う数学|Graph Theory|graph mathematics|network theory
+oz:concept:mathematical-modeling	数理モデリング	現実の仕組みを方程式などで表現。	現実の仕組みを方程式などで表現|Mathematical Modeling|mathematical modelling|simulation models
+oz:concept:ai-weather-forecasting	AI気象予報	機械学習を使った天気の予測。	機械学習を使った天気の予測|AI Weather Forecasting|weather AI|machine learning weather models
+oz:concept:atmospheric-rivers	大気の川	大気中を流れる細長い水蒸気の帯。	大気中を流れる細長い水蒸気の帯|Atmospheric Rivers|atmospheric river|moisture plumes
+oz:activity:eclipse-photography	日食・月食撮影	太陽や月が欠ける様子の撮影。	太陽や月が欠ける様子の撮影|Eclipse Photography|solar eclipse photography|lunar eclipse photos
+oz:activity:milky-way-photography	天の川撮影	暗い夜空に伸びる天の川の撮影。	暗い夜空に伸びる天の川の撮影|Milky Way Photography|galactic core photography|Milky Way shots
+oz:concept:dark-matter	暗黒物質	重力の影響から存在が推測される物質。	重力の影響から存在が推測される物質|Dark Matter|invisible matter|dark matter research
+oz:concept:fusion-energy	核融合エネルギー	軽い原子核の融合を利用した発電の研究。	軽い原子核の融合を利用した発電の研究|Fusion Energy|nuclear fusion power|fusion power
+oz:concept:quantum-information	量子情報	量子状態を使った情報の表現や処理。	量子状態を使った情報の表現や処理|Quantum Information|quantum information science|qubits
+oz:concept:superconductivity	超伝導	特定の物質で電気抵抗がゼロになる現象。	特定の物質で電気抵抗がゼロになる現象|Superconductivity|superconductors|high temperature superconductivity
+oz:concept:democratic-backsliding	民主主義の後退	民主的な制度が徐々に弱まる過程。	民主的な制度が徐々に弱まる過程|Democratic Backsliding|democratic erosion|autocratization
+oz:concept:digital-sovereignty	デジタル主権	デジタル基盤や技術、データを管理する権限。	デジタル基盤や技術、データを管理する権限|Digital Sovereignty|technology sovereignty|data sovereignty
+oz:concept:parasocial-relationships	パラソーシャル関係	有名人や架空の人物に感じる一方的な親近感。	有名人や架空の人物に感じる一方的な親近感|Parasocial Relationships|parasocial bonds|one sided connections
+oz:concept:third-places	サードプレイス	家庭や職場以外で気軽に集える場所。	家庭や職場以外で気軽に集える場所|Third Places|third spaces|social infrastructure
+oz:concept:planetary-defense	プラネタリーディフェンス	小惑星の衝突リスクの検出と対策。	小惑星の衝突リスクの検出と対策|Planetary Defense|asteroid deflection|near Earth objects
+oz:concept:solar-eclipses	日食	月が太陽の一部または全部を隠す現象。	月が太陽の一部または全部を隠す現象|Solar Eclipses|total solar eclipse|annular eclipse
+oz:concept:artemis-ii	アルテミス2号	NASAの有人月フライバイ計画。	NASAの有人月フライバイ計画|Artemis II|Artemis 2|crewed lunar flyby
+oz:concept:artemis-program	アルテミス計画	NASAが進める月探査計画。	NASAが進める月探査計画|Artemis Program|NASA Artemis|lunar exploration|Artemis II
+oz:concept:animal-cognition	動物の認知	動物の学習や記憶、問題解決の仕組み。	動物の学習や記憶、問題解決の仕組み|Animal Cognition|animal intelligence|animal minds
+oz:concept:animal-communication	動物のコミュニケーション	音や動作で情報を伝え合う動物の行動。	音や動作で情報を伝え合う動物の行動|Animal Communication|animal language|bioacoustics
+oz:activity:philosophy-cafes	哲学カフェ	哲学の問いを気軽に語り合う集まり。	哲学の問いを気軽に語り合う集まり|Philosophy Cafés|cafe philo|philosophy discussion group
+oz:activity:philosophy-walks	哲学散歩	歩きながら哲学的な問いを考えること。	歩きながら哲学的な問いを考えること|Philosophy Walks|walking philosophy|philosophical walks
+oz:concept:cynicism	キュニコス派	慣習や物質的な豊かさを疑った古代ギリシャの哲学。	犬儒学派|Cynicism|ancient Cynics|Cynic philosophy
+oz:concept:stoicism	ストア哲学	徳と自分で制御できる範囲を重視する古代哲学。	徳と自分で制御できる範囲を重視する古代哲学|Stoicism|Stoic philosophy|Marcus Aurelius|Epictetus
+oz:concept:anemoia	アネモイア	経験したことのない時代への郷愁。	経験したことのない時代への郷愁|Anemoia|historical nostalgia|borrowed nostalgia
+oz:concept:asmr	ASMR	優しい音や動きで感じる心地よいぞくぞく感。	優しい音や動きで感じる心地よいぞくぞく感|ASMR|autonomous sensory meridian response|sound tingles
+oz:concept:frisson	フリソン	音楽や芸術に心を動かされたときの震え。	音楽や芸術に心を動かされたときの震え|Frisson|aesthetic chills|music chills
+oz:activity:soundwalks	サウンドウォーク	移り変わる音に耳を澄ませて歩くこと。	移り変わる音に耳を澄ませて歩くこと|Soundwalks|sound walks|listening walks
+oz:concept:analysis-paralysis	分析麻痺	選択肢を比べすぎて決められない状態。	選択肢を比べすぎて決められない状態|Analysis Paralysis|overthinking decisions|paralysis by analysis
+oz:concept:anchoring-bias	アンカリング効果	最初に示された基準が後の判断に及ぼす影響。	最初に示された基準が後の判断に及ぼす影響|Anchoring Bias|anchoring effect|first impression bias
+oz:concept:automation-bias	自動化バイアス	自動システムの提案を過信する傾向。	自動システムの提案を過信する傾向|Automation Bias|overreliance on automation|AI overreliance
+oz:concept:critical-theory	批判理論	社会の構造と権力を問い直す思想。	社会の構造と権力を問い直す思想|Critical Theory|Frankfurt School|critical social theory
+oz:concept:posthumanism	ポストヒューマニズム	人間中心の世界観を問い直す思想。	人間中心の世界観を問い直す思想|Posthumanism|critical posthumanism|posthuman theory
+oz:concept:choice-overload	選択肢過多	選択肢が多すぎて選びにくくなる現象。	選択肢が多すぎて選びにくくなる現象|Choice Overload|paradox of choice|too many options
+oz:concept:cognitive-overload	認知的過負荷	情報量が一度に処理できる限度を超える状態。	情報量が一度に処理できる限度を超える状態|Cognitive Overload|information overload|mental overload
+oz:concept:decision-fatigue	決断疲れ	何度も意思決定を重ねて生じる疲労。	何度も意思決定を重ねて生じる疲労|Decision Fatigue|choice fatigue|mental depletion
+oz:concept:gamblers-fallacy	ギャンブラーの誤謬	過去の偶然の結果が次の確率を変えるという誤解。	過去の偶然の結果が次の確率を変えるという誤解|Gambler’s Fallacy|gamblers fallacy|Monte Carlo fallacy
+oz:concept:opportunity-cost	機会費用	選ばなかった最善の選択肢の価値。	選ばなかった最善の選択肢の価値|Opportunity Cost|trade offs|next best alternative
+oz:concept:risk-perception	リスク認知	危険の起こりやすさや重大さの捉え方。	危険の起こりやすさや重大さの捉え方|Risk Perception|perceived risk|risk appraisal
+oz:concept:epistemic-bubbles	認識的バブル	重要な異なる声が届かない情報環境。	重要な異なる声が届かない情報環境|Epistemic Bubbles|information bubbles|epistemic isolation
+oz:concept:epistemic-injustice	認識的不正義	知識を伝える人への不当な扱い。	知識を伝える人への不当な扱い|Epistemic Injustice|testimonial injustice|hermeneutical injustice
+oz:concept:absurdism	不条理主義	意味を求める人間と答えのない世界の矛盾。	意味を求める人間と答えのない世界の矛盾|Absurdism|philosophy of the absurd|absurdist philosophy
+oz:concept:existential-dread	実存的不安	人生の意味や自由、有限性をめぐる不安。	人生の意味や自由、有限性をめぐる不安|Existential Dread|existential anxiety|existential angst
+oz:concept:quarter-life-crisis	クォーターライフクライシス	若い成人が抱える将来や自分への迷い。	若い成人が抱える将来や自分への迷い|Quarter-Life Crisis|quarterlife crisis|early adulthood uncertainty
+oz:concept:biomimicry	生物模倣	自然の仕組みから設計のヒントを得る手法。	バイオミミクリー|Biomimicry|biomimetics|nature inspired design
+oz:activity:brainwriting	ブレインライティング	話し合う前に各自で案を書き出す手法。	話し合う前に各自で案を書き出す手法|Brainwriting|silent brainstorming|written ideation
+oz:concept:divergent-thinking	発散的思考	一つの問いに多様な答えを生み出す思考。	一つの問いに多様な答えを生み出す思考|Divergent Thinking|creative thinking|idea fluency
+oz:concept:first-principles-thinking	第一原理思考	最も基本的な前提から考えを組み立て直す方法。	最も基本的な前提から考えを組み立て直す方法|First Principles Thinking|first principles reasoning|fundamental assumptions
+oz:concept:incubation-effect	孵化効果	問題からしばらく離れた後に生まれるひらめき。	問題からしばらく離れた後に生まれるひらめき|Incubation Effect|creative incubation|subconscious problem solving
+oz:concept:lateral-thinking	水平思考	思いがけない視点で問題に取り組む方法。	思いがけない視点で問題に取り組む方法|Lateral Thinking|indirect reasoning|lateral problem solving
+oz:activity:mind-mapping	マインドマッピング	中心の題材から考えを図でつなぐ方法。	中心の題材から考えを図でつなぐ方法|Mind Mapping|mind maps|visual brainstorming
+oz:activity:reverse-brainstorming	逆ブレインストーミング	問題を悪化させる方法から解決策を探る手法。	問題を悪化させる方法から解決策を探る手法|Reverse Brainstorming|negative brainstorming|reverse ideation
+oz:concept:serendipity	セレンディピティ	別のものを探す途中での思いがけない発見。	別のものを探す途中での思いがけない発見|Serendipity|happy accidents|chance discoveries
+oz:activity:bystander-intervention	第三者介入	不当な扱いを見かけた人が助けに入ること。	不当な扱いを見かけた人が助けに入ること|Bystander Intervention|active bystander|upstander training
+oz:concept:conscientious-objection	良心的拒否	倫理や信仰に基づく義務の拒否。	倫理や信仰に基づく義務の拒否|Conscientious Objection|freedom of conscience|conscience refusal
+oz:concept:whistleblowing	内部告発	組織内の不正を明らかにすること。	組織内の不正を明らかにすること|Whistleblowing|speaking up|reporting wrongdoing
+oz:concept:personal-identity	人格の同一性	変化しても同じ人である根拠についての問い。	変化しても同じ人である根拠についての問い|Personal Identity|persistence of self|identity over time
+oz:concept:simulation-hypothesis	シミュレーション仮説	私たちの現実が模擬世界だとする仮説。	私たちの現実が模擬世界だとする仮説|Simulation Hypothesis|simulation theory|simulated reality
+oz:concept:algorithmic-bias	アルゴリズムバイアス	自動化された判断がもたらす不公平な結果。	自動化された判断がもたらす不公平な結果|Algorithmic Bias|AI bias|automated discrimination
+oz:concept:deepfake-deception	ディープフェイクによる欺瞞	合成した画像や音声で人を欺く行為。	合成した画像や音声で人を欺く行為|Deepfake Deception|synthetic impersonation|deepfake fraud
+oz:concept:ethical-fading	倫理的盲点	判断の際に倫理面が見えなくなる現象。	判断の際に倫理面が見えなくなる現象|Ethical Fading|ethical blindness|moral blind spots
+oz:concept:moral-disengagement	道徳的不活性化	責任から距離を置き有害な行為を正当化する心理。	責任から距離を置き有害な行為を正当化する心理|Moral Disengagement|moral rationalization|diffusion of responsibility
+oz:concept:moral-licensing	モラルライセンシング	過去の善行を後の過ちの言い訳にする心理。	過去の善行を後の過ちの言い訳にする心理|Moral Licensing|ethical licensing|moral self licensing
+oz:concept:trolley-problem	トロッコ問題	誰かを犠牲にして他者を救うかを問う思考実験。	誰かを犠牲にして他者を救うかを問う思考実験|Trolley Problem|trolley dilemma|runaway trolley
+oz:concept:change-blindness	変化盲	同じ場面の変化に気づかない現象。	同じ場面の変化に気づかない現象|Change Blindness|visual change detection|missed changes
+oz:concept:inattentional-blindness	非注意性盲目	別のことに集中して目の前の物を見落とす現象。	別のことに集中して目の前の物を見落とす現象|Inattentional Blindness|invisible gorilla|selective attention
+oz:concept:mandela-effect	マンデラ効果	多くの人が同じ誤った記憶を持つ現象。	多くの人が同じ誤った記憶を持つ現象|Mandela Effect|collective false memory|shared false memories
+oz:concept:optical-illusions	錯視	物理的な性質と見え方のずれ。	物理的な性質と見え方のずれ|Optical Illusions|visual illusions|perceptual illusions
+oz:concept:bell-hooks	ベル・フックス	愛や教育、フェミニズム、人種を論じた作家。	愛や教育、フェミニズム、人種を論じた作家|bell hooks|Gloria Jean Watkins|all about love
+oz:concept:byung-chul-han	ハン・ビョンチョル	デジタル社会や成果主義と疲労を論じる哲学者。	デジタル社会や成果主義と疲労を論じる哲学者|Byung-Chul Han|burnout society|Han philosophy
+oz:concept:hannah-arendt	ハンナ・アーレント	権力や責任と公共性を論じた政治思想家。	権力や責任と公共性を論じた政治思想家|Hannah Arendt|Arendt philosophy|the human condition
+oz:concept:judith-butler	ジュディス・バトラー	アイデンティティやジェンダーと社会規範を研究する哲学者。	アイデンティティやジェンダーと社会規範を研究する哲学者|Judith Butler|Butler philosophy|gender trouble
+oz:concept:martha-nussbaum	マーサ・ヌスバウム	人間の潜在能力や感情と正義を論じる哲学者。	人間の潜在能力や感情と正義を論じる哲学者|Martha Nussbaum|Nussbaum philosophy|capabilities approach
+oz:concept:simone-de-beauvoir	シモーヌ・ド・ボーヴォワール	自由と社会的役割を論じた実存主義とフェミニズムの思想家。	自由と社会的役割を論じた実存主義とフェミニズムの思想家|Simone de Beauvoir|Beauvoir|the second sex
+oz:concept:animal-ethics	動物倫理	人と他の動物の関わりをめぐる倫理。	人と他の動物の関わりをめぐる倫理|Animal Ethics|animal moral status|animal philosophy
+oz:concept:digital-ethics	デジタル倫理	デジタル技術の利用や影響をめぐる倫理。	デジタル技術の利用や影響をめぐる倫理|Digital Ethics|technology ethics|ethics of technology
+oz:concept:environmental-ethics	環境倫理	自然や生態系に対する人間の責任。	自然や生態系に対する人間の責任|Environmental Ethics|ecological ethics|ethics of nature
+oz:concept:free-will	自由意志	人がどこまで自由に行動を選べるかという問い。	人がどこまで自由に行動を選べるかという問い|Free Will|determinism|freedom of choice
+oz:concept:philosophy-of-ai	AIの哲学	機械の知性や理解、主体性をめぐる問い。	機械の知性や理解、主体性をめぐる問い|Philosophy of AI|machine consciousness|philosophy of artificial intelligence
+oz:concept:philosophy-of-mind	心の哲学	意識や心的経験の本質をめぐる問い。	意識や心的経験の本質をめぐる問い|Philosophy of Mind|mind body problem|consciousness studies
+oz:concept:doxxing	ドクシング	同意なく他人の個人情報を公開する行為。	同意なく他人の個人情報を公開する行為|Doxxing|doxing|exposure of private information
+oz:concept:online-vigilantism	ネット自警行為	正式な手続きによらずネット上で他人を罰する行為。	正式な手続きによらずネット上で他人を罰する行為|Online Vigilantism|digital vigilantism|internet vigilantism
+oz:activity:active-recall	アクティブリコール	記憶から情報を思い出す練習。	記憶から情報を思い出す練習|Active Recall|retrieval practice|self quizzing
+oz:activity:flashcard-practice	フラッシュカード学習	問いと答えを対にしたカードで復習。	問いと答えを対にしたカードで復習|Flashcard Practice|study cards|flashcard decks
+oz:activity:language-immersion	イマージョン学習	学習中の言語に日常生活で浸る方法。	学習中の言語に日常生活で浸る方法|Language Immersion|immersive language learning|immersion practice
+oz:activity:language-shadowing	シャドーイング	聞いた言葉を少し遅れて口に出す練習。	聞いた言葉を少し遅れて口に出す練習|Language Shadowing|speech shadowing|pronunciation practice
+oz:concept:microlearning	マイクロラーニング	短い単元に集中する学習法。	短い単元に集中する学習法|Microlearning|bite sized learning|micro lessons
+oz:activity:source-checking	情報源の確認	独立した情報源を比べて主張を検証。	独立した情報源を比べて主張を検証|Source Checking|lateral reading|source verification
+oz:activity:spaced-repetition	間隔反復	少しずつ間隔を広げて復習する学習法。	少しずつ間隔を広げて復習する学習法|Spaced Repetition|flashcard review|Anki|spaced practice
+oz:activity:study-sprints	短時間集中学習	時間を区切って集中的に勉強する方法。	時間を区切って集中的に勉強する方法|Study Sprints|timed study sessions|Pomodoro study
+oz:concept:pacific-war	太平洋戦争	第二次世界大戦のアジア太平洋戦線。	第二次世界大戦のアジア太平洋戦線|Pacific War|Pacific theater|Asia Pacific War
+oz:concept:spanish-civil-war	スペイン内戦	1936年から1939年のスペインの内戦。	1936年から1939年のスペインの内戦|Spanish Civil War|Spain 1936|Spanish Republic
+oz:concept:ancient-dna	古代DNA	残存した遺伝物質から探る過去の集団。	残存した遺伝物質から探る過去の集団|Ancient DNA|archaeogenetics|aDNA
+oz:concept:lidar-archaeology	LiDAR考古学	レーザー測量で集落跡を探る考古学。	レーザー測量で集落跡を探る考古学|LiDAR Archaeology|airborne laser scanning|archaeological lidar
+oz:concept:internet-slang	ネットスラング	ネットで広まる俗語や略語。	ネットで広まる俗語や略語|Internet Slang|online slang|texting slang
+oz:concept:neologisms	新語	新しく生まれた言葉や既存の言葉の新しい意味。	新しく生まれた言葉や既存の言葉の新しい意味|Neologisms|new words|emerging vocabulary
+oz:concept:open-educational-resources	オープン教材	再利用を認めるライセンスで公開された教材。	再利用を認めるライセンスで公開された教材|Open Educational Resources|OER|open textbooks
+oz:activity:virtual-field-trips	オンライン見学	遠隔で各地の名所や収蔵品を学ぶ体験。	遠隔で各地の名所や収蔵品を学ぶ体験|Virtual Field Trips|online field trips|virtual excursions
+oz:concept:census-records	国勢調査記録	家族のつながりをたどる過去の世帯記録。	家族のつながりをたどる過去の世帯記録|Census Records|family history census|historical censuses
+oz:activity:oral-history-interviews	聞き取り調査	家族や地域の歴史を当事者の語りから記録。	オーラルヒストリー|Oral History Interviews|family interviews|recording family stories
+oz:concept:geospatial-analysis	地理空間分析	位置に結びついたデータの傾向を分析。	位置に結びついたデータの傾向を分析|Geospatial Analysis|spatial data analysis|geospatial data
+oz:concept:human-geography	人文地理学	人の移動や地域との関わりの研究。	人の移動や地域との関わりの研究|Human Geography|cultural geography|population geography
+oz:activity:openstreetmap-editing	OpenStreetMapの編集	公開地図の地理情報を更新。	公開地図の地理情報を更新|OpenStreetMap Editing|OSM mapping|community mapping
+oz:concept:digital-age	デジタル時代	デジタル情報とネットワーク社会への転換。	デジタル情報とネットワーク社会への転換|Digital Age|information age|computer age
+oz:concept:industrial-revolution	産業革命	機械生産と工業経済への転換。	機械生産と工業経済への転換|Industrial Revolution|industrialization|age of industry
+oz:concept:totalitarianism	全体主義	公私にわたる生活の統制を目指す政治体制。	公私にわたる生活の統制を目指す政治体制|Totalitarianism|totalitarian regimes|totalitarian states
+oz:concept:self-directed-learning	自己主導型学習	自分で目標と方法を決めて学ぶ成人の学習。	自分で目標と方法を決めて学ぶ成人の学習|Self-Directed Learning|independent study|home study
+oz:concept:code-switching	コードスイッチング	会話中に言語や話し方を切り替えること。	会話中に言語や話し方を切り替えること|Code-Switching|language switching|code mixing
+oz:concept:heritage-languages	継承語	家庭や文化を通じて受け継ぐ言語。	家庭や文化を通じて受け継ぐ言語|Heritage Languages|heritage speakers|family languages
+oz:concept:language-revitalization	言語復興	消滅の危機にある言語の利用を広げる活動。	消滅の危機にある言語の利用を広げる活動|Language Revitalization|endangered languages|language revival
+oz:concept:austronesian-languages	オーストロネシア語族	マレー語やタガログ語、マオリ語を含む語族。	マレー語やタガログ語、マオリ語を含む語族|Austronesian Languages|Malayo Polynesian languages|Austronesian family
+oz:concept:uralic-languages	ウラル語族	フィンランド語やエストニア語、ハンガリー語を含む語族。	フィンランド語やエストニア語、ハンガリー語を含む語族|Uralic Languages|Finno Ugric languages|Uralic family
+oz:concept:hindi	ヒンディー語	インド・アーリア語派の言語と日常表現。	インド・アーリア語派の言語と日常表現|Hindi|Hindi language|हिन्दी
+oz:concept:swahili	スワヒリ語	東アフリカで広く使われるバントゥー諸語の一つ。	東アフリカで広く使われるバントゥー諸語の一つ|Swahili|Kiswahili|Swahili language
+oz:concept:ukrainian	ウクライナ語	ウクライナ内外で話される東スラヴ語群の言語。	ウクライナ内外で話される東スラヴ語群の言語|Ukrainian|Ukrainian language|українська
+oz:concept:vietnamese	ベトナム語	ベトナムと海外の移住者が話す声調言語。	ベトナムと海外の移住者が話す声調言語|Vietnamese|Vietnamese language|tiếng Việt
+oz:concept:library-of-things	モノの図書館	日用品や工具を貸し出す図書館。	日用品や工具を貸し出す図書館|Library of Things|tool lending|object lending libraries
+oz:concept:seed-libraries	種の図書館	地域で種子を貸し借りし分け合う仕組み。	地域で種子を貸し借りし分け合う仕組み|Seed Libraries|seed lending|seed library
+oz:concept:computational-linguistics	計算言語学	計算手法を用いた人間の言語の研究。	計算手法を用いた人間の言語の研究|Computational Linguistics|language technology|natural language processing
+oz:concept:sociolinguistics	社会言語学	社会環境や個人の属性と言語使用の関係。	社会環境や個人の属性と言語使用の関係|Sociolinguistics|language and society|social linguistics
+oz:concept:silk-roads	シルクロード	ユーラシアを結ぶ交易と文化交流の道。	ユーラシアを結ぶ交易と文化交流の道|Silk Roads|Silk Road|medieval trade routes
+oz:concept:military-oral-history	軍事オーラルヒストリー	従軍経験や戦時の生活についての当事者の証言。	従軍経験や戦時の生活についての当事者の証言|Military Oral History|veterans history|wartime testimony
+oz:concept:adult-literacy	成人識字教育	成人の読み書きの学習支援。	成人の読み書きの学習支援|Adult Literacy|adult reading skills|adult basic education
+oz:concept:project-based-learning	プロジェクト型学習	実践的な課題に継続して取り組む学習法。	実践的な課題に継続して取り組む学習法|Project-Based Learning|PBL|project learning
+oz:concept:ai-literacy	AIリテラシー	仕事や生活で使うAIの機能と限界の理解。	仕事や生活で使うAIの機能と限界の理解|AI Literacy|artificial intelligence literacy|AI education
+oz:concept:flipped-classroom	反転授業	授業前に教材を学び授業中に実践する成人学習。	授業前に教材を学び授業中に実践する成人学習|Flipped Classroom|flipped learning|inverted classroom
+oz:concept:inclusive-education	インクルーシブ教育	多様な成人が学びやすい授業づくり。	多様な成人が学びやすい授業づくり|Inclusive Education|inclusive teaching|inclusive classrooms
+oz:concept:lifelong-learning	生涯学習	成人後のさまざまな時期に続ける学び。	成人後のさまざまな時期に続ける学び|Lifelong Learning|continuous learning|learning throughout life
+oz:concept:microcredentials	マイクロクレデンシャル	特定の技能や知識を証明する短期資格。	特定の技能や知識を証明する短期資格|Microcredentials|micro credentials|digital credentials
+oz:concept:chronic-illness	慢性疾患	長く続く病気との日々の暮らし。	長く続く病気との日々の暮らし|Chronic Illness|long term conditions|chronic disease
+oz:concept:health-equity	健康の公平性	誰もが健康を実現する公平な機会。	誰もが健康を実現する公平な機会|Health Equity|health disparities|equal access to care
+oz:activity:movement-snacks	こま切れ運動	一日に何度か短時間ずつ体を動かす習慣。	一日に何度か短時間ずつ体を動かす習慣|Movement Snacks|exercise snacks|movement breaks
+oz:activity:patient-advocacy	患者の権利擁護	医療の意思決定で患者の利益を代弁する活動。	医療の意思決定で患者の利益を代弁する活動|Patient Advocacy|patient rights advocacy|health advocacy
+oz:concept:sleep-health	睡眠と健康	睡眠パターンと日々の健康の関係。	睡眠パターンと日々の健康の関係|Sleep Health|sleep quality|sleep science
+oz:activity:sleep-tracking	睡眠記録	睡眠のパターンを継続して記録。	睡眠のパターンを継続して記録|Sleep Tracking|sleep diary|sleep logs
+oz:concept:mindfulness-meditation	マインドフルネス瞑想	判断を加えず今の経験に意識を向ける瞑想。	判断を加えず今の経験に意識を向ける瞑想|Mindfulness Meditation|mindful awareness|mindfulness practice
+oz:concept:naturopathy	自然療法	自然な方法を中心とした代替医療。	自然な方法を中心とした代替医療|Naturopathy|naturopathic medicine|natural medicine
+oz:concept:sound-baths	サウンドバス	楽器の長い響きに包まれて行う瞑想。	楽器の長い響きに包まれて行う瞑想|Sound Baths|sound meditation|singing bowls
+oz:concept:colorectal-cancer	大腸がん	結腸や直腸に発生するがん。	結腸や直腸に発生するがん|Colorectal Cancer|bowel cancer|colon cancer|rectal cancer
+oz:concept:lymphoma	リンパ腫	リンパ球に生じるがんの総称。	リンパ球に生じるがんの総称|Lymphoma|lymphatic cancer|Hodgkin lymphoma|non Hodgkin lymphoma
+oz:concept:atrial-fibrillation	心房細動	心拍のリズムが不規則になる不整脈。	心拍のリズムが不規則になる不整脈|Atrial Fibrillation|AFib|atrial fib
+oz:concept:celiac-disease	セリアック病	グルテンが引き金となる自己免疫疾患。	グルテンが引き金となる自己免疫疾患|Celiac Disease|coeliac disease|celiac sprue
+oz:concept:dyslexia	ディスレクシア	読み書きに関わる学習上の特性。	読字障害|Dyslexia|reading difficulties|developmental dyslexia
+oz:concept:eczema	湿疹	かゆみや炎症を伴う皮膚疾患。	かゆみや炎症を伴う皮膚疾患|Eczema|atopic dermatitis|atopic eczema
+oz:concept:ehlers-danlos-syndromes	エーラス・ダンロス症候群	結合組織に関わる遺伝性疾患群。	結合組織に関わる遺伝性疾患群|Ehlers-Danlos Syndromes|EDS|hypermobility disorders|hEDS
+oz:concept:hearing-loss	難聴	片耳または両耳の聞こえの低下。	片耳または両耳の聞こえの低下|Hearing Loss|hearing impairment|hard of hearing
+oz:concept:high-blood-pressure	高血圧	血圧が高い状態が続くこと。	血圧が高い状態が続くこと|High Blood Pressure|hypertension|elevated blood pressure
+oz:concept:irritable-bowel-syndrome	過敏性腸症候群	腹痛や便通の変化を伴う疾患。	腹痛や便通の変化を伴う疾患|Irritable Bowel Syndrome|IBS|irritable bowel
+oz:concept:lipedema	脂肪浮腫	主に脚に脂肪組織が偏って蓄積する疾患。	主に脚に脂肪組織が偏って蓄積する疾患|Lipedema|lipoedema|painful fat disorder
+oz:concept:long-covid	新型コロナ後遺症	新型コロナ感染後に続く体調不良。	新型コロナ感染後に続く体調不良|Long COVID|post COVID syndrome|post acute COVID
+oz:concept:lupus	ループス	複数の臓器に影響しうる自己免疫疾患。	複数の臓器に影響しうる自己免疫疾患|Lupus|systemic lupus erythematosus|SLE
+oz:concept:migraine	片頭痛	さまざまな症状の発作を繰り返す神経疾患。	さまざまな症状の発作を繰り返す神経疾患|Migraine|migraine attacks|migraine with aura
+oz:concept:osteoarthritis	変形性関節症	関節の痛みやこわばりを伴う疾患。	関節の痛みやこわばりを伴う疾患|Osteoarthritis|degenerative joint disease|OA
+oz:concept:pots	体位性頻脈症候群	立ち上がると心拍数が大きく増える疾患。	立ち上がると心拍数が大きく増える疾患|POTS|postural orthostatic tachycardia syndrome|postural tachycardia syndrome
+oz:concept:rare-diseases	希少疾患	患者数が少ない病気の総称。	患者数が少ない病気の総称|Rare Diseases|rare disorders|orphan diseases
+oz:concept:sickle-cell-disease	鎌状赤血球症	赤血球に影響する遺伝性の血液疾患。	赤血球に影響する遺伝性の血液疾患|Sickle Cell Disease|sickle cell anemia|SCD
+oz:concept:walking-meditation	歩く瞑想	一歩ずつに意識を向ける瞑想。	一歩ずつに意識を向ける瞑想|Walking Meditation|kinhin|mindful walking
+oz:concept:yoga-nidra	ヨガニドラ	ガイドに沿ってくつろぎと気づきを深める練習。	ガイドに沿ってくつろぎと気づきを深める練習|Yoga Nidra|yogic sleep|guided rest
+oz:activity:cpr-training	心肺蘇生講習	心肺蘇生の手技を学ぶ実習。	心肺蘇生の手技を学ぶ実習|CPR Training|cardiopulmonary resuscitation classes|basic life support training
+oz:concept:fertility-awareness	妊娠可能期の把握	月経周期と妊娠しやすい時期の兆候を知ること。	月経周期と妊娠しやすい時期の兆候を知ること|Fertility Awareness|fertility tracking|cycle awareness
+oz:concept:menopause	閉経	月経が終わる前後の移行期。	月経が終わる前後の移行期|Menopause|perimenopause|menopause transition
+oz:concept:postpartum-health	産後の健康	出産後の心と体の健康。	出産後の心と体の健康|Postpartum Health|postnatal health|postpartum recovery
+oz:concept:sibling-caregivers	きょうだいの介護	成人のきょうだいを介護する人の健康と支援。	成人のきょうだいを介護する人の健康と支援|Sibling Caregivers|adult sibling caregiving|adult sibling support
+oz:concept:continuous-glucose-monitors	持続血糖測定器	グルコース値を継続して記録する装着型機器。	グルコース値を継続して記録する装着型機器|Continuous Glucose Monitors|CGM|wearable glucose sensors
+oz:concept:remote-patient-monitoring	遠隔患者モニタリング	自宅から測定値を医療チームと共有。	自宅から測定値を医療チームと共有|Remote Patient Monitoring|RPM|telemonitoring
+oz:concept:telehealth	遠隔医療	通信を通じて受ける医療サービス。	通信を通じて受ける医療サービス|Telehealth|telemedicine|virtual care|online appointments
+oz:concept:art-therapy	アートセラピー	専門家との治療で芸術表現を用いる方法。	専門家との治療で芸術表現を用いる方法|Art Therapy|therapeutic art|creative arts therapy
+oz:activity:body-doubling	ボディダブリング	集中を保つために人と並んで作業する方法。	集中を保つために人と並んで作業する方法|Body Doubling|body double work|parallel working
+oz:activity:digital-detox	デジタルデトックス	計画的にデジタル機器から離れること。	計画的にデジタル機器から離れること|Digital Detox|unplugging|screen break
+oz:activity:gratitude-journaling	感謝日記	ありがたいと感じたことを書き留める習慣。	ありがたいと感じたことを書き留める習慣|Gratitude Journaling|gratitude journal|gratitude diary
+oz:activity:mood-tracking	気分の記録	日々の気分の移り変わりを記録。	日々の気分の移り変わりを記録|Mood Tracking|mood diary|emotion journal
+oz:concept:neurodiversity	ニューロダイバーシティ	思考や情報処理の自然な多様性。	思考や情報処理の自然な多様性|Neurodiversity|neurodivergence|cognitive diversity
+oz:concept:gaming-disorder	ゲーム障害	ゲームにより日常生活に深刻な支障が続く状態。	ゲームにより日常生活に深刻な支障が続く状態|Gaming Disorder|gaming addiction|problem gaming
+oz:concept:problem-gambling	ギャンブル問題	生活や家計、人間関係に支障をきたす賭け事。	生活や家計、人間関係に支障をきたす賭け事|Problem Gambling|gambling addiction|gambling harm
+oz:concept:ambiguous-loss	あいまいな喪失	はっきりとした区切りのない喪失。	はっきりとした区切りのない喪失|Ambiguous Loss|unresolved loss|uncertain loss
+oz:concept:anticipatory-grief	予期悲嘆	予想される喪失の前から始まる悲しみ。	予想される喪失の前から始まる悲しみ|Anticipatory Grief|grieving before loss|pre loss grief
+oz:concept:climate-anxiety	気候不安	気候変動や未来に対する心配。	気候変動や未来に対する心配|Climate Anxiety|eco anxiety|climate distress
+oz:concept:compassion-fatigue	共感疲労	他人の苦しみに繰り返し接する心の疲れ。	他人の苦しみに繰り返し接する心の疲れ|Compassion Fatigue|care fatigue|secondary traumatic stress
+oz:concept:digital-burnout	デジタル疲れ	絶え間ないデジタル対応による消耗。	絶え間ないデジタル対応による消耗|Digital Burnout|technology burnout|screen fatigue
+oz:concept:emotional-numbness	感情の麻痺	自分の気持ちから切り離されたような感覚。	自分の気持ちから切り離されたような感覚|Emotional Numbness|emotional blunting|feeling numb
+oz:concept:survivor-guilt	サバイバーズギルト	他の人が亡くなる中で生き残った罪悪感。	他の人が亡くなる中で生き残った罪悪感|Survivor Guilt|survivor’s guilt|survival guilt
+oz:concept:impostor-syndrome	インポスター症候群	実績があっても自分の能力を疑う心理。	実績があっても自分の能力を疑う心理|Impostor Syndrome|imposter syndrome|impostor phenomenon
+oz:concept:masking	マスキング	社会の期待に合わせて自然な反応や行動を隠すこと。	社会の期待に合わせて自然な反応や行動を隠すこと|Masking|social masking|neurodivergent masking
+oz:concept:people-pleasing	人に合わせすぎる傾向	自分の望みより他人の評価を優先すること。	自分の望みより他人の評価を優先すること|People Pleasing|approval seeking|people pleaser
+oz:concept:perfectionism	完璧主義	自他に極端に高い基準を求める傾向。	自他に極端に高い基準を求める傾向|Perfectionism|perfectionist tendencies|fear of mistakes
+oz:concept:adrenaline-rush	アドレナリンラッシュ	急に体が冴えてエネルギーが湧く感覚。	急に体が冴えてエネルギーが湧く感覚|Adrenaline Rush|adrenaline surge|sudden excitement
+oz:concept:catharsis	カタルシス	強い感情を表した後の解放感。	強い感情を表した後の解放感|Catharsis|emotional release|cathartic relief
+oz:concept:emotional-flooding	感情の洪水	感情が押し寄せ冷静に考えにくくなる状態。	感情が押し寄せ冷静に考えにくくなる状態|Emotional Flooding|feeling flooded|emotional overwhelm
+oz:concept:sensory-overload	感覚過負荷	音や光などの刺激に圧倒される感覚。	音や光などの刺激に圧倒される感覚|Sensory Overload|sensory overstimulation|too much sensory input
+oz:concept:window-of-tolerance	耐性の窓	自分で調整できる覚醒レベルの範囲を表すモデル。	自分で調整できる覚醒レベルの範囲を表すモデル|Window of Tolerance|stress tolerance window|emotional regulation range
+oz:concept:adhd	注意欠如・多動症	注意や活動量、衝動の調整に関わる神経発達症。	注意や活動量、衝動の調整に関わる神経発達症|ADHD|attention deficit hyperactivity disorder|ADD
+oz:concept:generalized-anxiety-disorder	全般性不安症	生活のさまざまな面で続く抑えにくい心配。	生活のさまざまな面で続く抑えにくい心配|Generalized Anxiety Disorder|GAD|generalised anxiety disorder
+oz:concept:anticipatory-pleasure	期待の喜び	将来の経験を想像して感じる楽しみ。	将来の経験を想像して感じる楽しみ|Anticipatory Pleasure|looking forward to something|positive anticipation
+oz:concept:flow-state	フロー状態	やりがいのある活動に深く没頭した状態。	やりがいのある活動に深く没頭した状態|Flow State|in the zone|deep immersion
+oz:concept:mudita	随喜	他人の幸せや成功を喜ぶ心。	他人の幸せや成功を喜ぶ心|Mudita|sympathetic joy|vicarious joy
+oz:concept:body-neutrality	ボディニュートラリティ	外見にこだわりすぎず体と向き合う考え方。	外見にこだわりすぎず体と向き合う考え方|Body Neutrality|body acceptance|body image neutrality
+oz:concept:post-traumatic-growth	心的外傷後成長	逆境の後に人によって感じられる前向きな変化。	逆境の後に人によって感じられる前向きな変化|Post-Traumatic Growth|posttraumatic growth|growth after adversity
+oz:concept:radical-acceptance	徹底的受容	賛否にかかわらず今の状況を認めること。	賛否にかかわらず今の状況を認めること|Radical Acceptance|accepting reality|DBT acceptance
+oz:concept:self-compassion	セルフコンパッション	困難なときに自分に優しく接すること。	困難なときに自分に優しく接すること|Self-Compassion|self kindness|compassion for oneself
+oz:activity:solo-dates	ひとりデート	ひとりの時間を楽しむためのお出かけ。	ひとりの時間を楽しむためのお出かけ|Solo Dates|taking yourself out|solo outings
+oz:activity:health-fact-checking	健康情報の検証	信頼できる根拠と健康情報の照合。	信頼できる根拠と健康情報の照合|Health Fact-Checking|medical misinformation checks|health claim verification
+oz:activity:patient-education	患者教育	病気やケアの情報をわかりやすく伝える活動。	病気やケアの情報をわかりやすく伝える活動|Patient Education|health education|health literacy workshops
+oz:concept:dietary-fiber	食物繊維	小腸で消化されにくい植物由来の炭水化物。	小腸で消化されにくい植物由来の炭水化物|Dietary Fiber|dietary fibre|high fiber foods
+oz:concept:ultra-processed-foods	超加工食品	NOVA分類で定義される工業的な加工食品。	NOVA分類で定義される工業的な加工食品|Ultra-Processed Foods|UPF|NOVA classification
+oz:concept:antimicrobial-resistance	薬剤耐性	微生物に対して薬が効かなくなる現象。	微生物に対して薬が効かなくなる現象|Antimicrobial Resistance|AMR|drug resistance|antibiotic resistance
+oz:concept:clinical-trials	臨床試験	人を対象に医療介入を評価する研究。	人を対象に医療介入を評価する研究|Clinical Trials|clinical studies|medical research trials
+oz:concept:geriatrics	老年医学	高齢者の健康と医療を扱う分野。	高齢者の健康と医療を扱う分野|Geriatrics|geriatric medicine|elder care medicine
+oz:concept:medical-ai	医療AI	医療分野における人工知能の活用と限界。	医療分野における人工知能の活用と限界|Medical AI|AI in medicine|artificial intelligence in healthcare
+oz:concept:occupational-therapy	作業療法	日常の活動への参加を支えるリハビリテーション。	日常の活動への参加を支えるリハビリテーション|Occupational Therapy|OT|daily living skills
+oz:concept:palliative-care	緩和ケア	重い病気を抱える人の生活の質を重視したケア。	重い病気を抱える人の生活の質を重視したケア|Palliative Care|supportive care|palliative medicine
+oz:concept:precision-medicine	精密医療	個人差を考慮して行う医療。	個人差を考慮して行う医療|Precision Medicine|personalized medicine|individualized medicine
+oz:concept:sleep-medicine	睡眠医学	睡眠と睡眠障害を扱う医学。	睡眠と睡眠障害を扱う医学|Sleep Medicine|sleep disorders|sleep clinics
+oz:concept:sports-medicine	スポーツ医学	身体活動やスポーツに関わる医療。	身体活動やスポーツに関わる医療|Sports Medicine|exercise medicine|sports injuries
+oz:activity:community-choirs	地域合唱団	地域の仲間と定期的に歌う活動。	地域の仲間と定期的に歌う活動|Community Choirs|neighborhood choirs|group singing
+oz:activity:community-fridges	コミュニティ冷蔵庫	誰でも利用できる共有冷蔵庫に食料を補充。	誰でも利用できる共有冷蔵庫に食料を補充|Community Fridges|free fridges|public food sharing
+oz:activity:community-murals	地域の壁画制作	近所の人と公共の壁画を描く活動。	近所の人と公共の壁画を描く活動|Community Murals|public murals|neighborhood mural painting
+oz:concept:expat-networks	海外在住者ネットワーク	外国で生活を始める成人同士のつながり。	外国で生活を始める成人同士のつながり|Expat Networks|expatriate communities|living abroad
+oz:activity:interfaith-dialogue	宗教間対話	異なる宗教の人々による対話。	異なる宗教の人々による対話|Interfaith Dialogue|interreligious dialogue|interfaith conversations
+oz:activity:language-cafes	言語交流カフェ	さまざまな言語で気軽に話す集まり。	さまざまな言語で気軽に話す集まり|Language Cafés|language conversation cafes|language tables
+oz:activity:neighborhood-storytelling	まちの語り合い	地域に結びつく個人の体験を共有。	地域に結びつく個人の体験を共有|Neighborhood Storytelling|community storytelling|local stories
+oz:activity:neighborhood-walk-audits	まちの歩きやすさ調査	近所を歩いて障壁や便利な設備を記録。	近所を歩いて障壁や便利な設備を記録|Neighborhood Walk Audits|walkability audits|street audits
+oz:activity:porchfest	ポーチフェスト	家の玄関先が地元音楽家の舞台になる地域の祭り。	家の玄関先が地元音楽家の舞台になる地域の祭り|Porchfest|porch concerts|front porch festival
+oz:concept:secular-communities	世俗的コミュニティ	宗教組織の外で生活を分かち合う集まり。	宗教組織の外で生活を分かち合う集まり|Secular Communities|secular gatherings|nonreligious communities
+oz:activity:skill-swaps	スキル交換	得意な技術をお互いに教え合うこと。	得意な技術をお互いに教え合うこと|Skill Swaps|skill sharing|skill exchange
+oz:concept:urban-commons	都市のコモンズ	住民が共同で管理する都市空間や資源。	住民が共同で管理する都市空間や資源|Urban Commons|shared city spaces|community managed spaces
+oz:concept:juneteenth	ジューンティーンス	米国の奴隷解放を祝う記念日。	米国の奴隷解放を祝う記念日|Juneteenth|Freedom Day|June 19
+oz:concept:cajun-culture	ケイジャン文化	アカディア人の移住に根ざすルイジアナの伝統。	アカディア人の移住に根ざすルイジアナの伝統|Cajun Culture|Acadian Louisiana|Cajun heritage
+oz:concept:gullah-geechee-culture	ガラ・ギーチー文化	米国南東部の沿岸に暮らす人々の文化遺産。	米国南東部の沿岸に暮らす人々の文化遺産|Gullah Geechee Culture|Gullah traditions|Gullah Geechee heritage
+oz:concept:engaged-buddhism	社会参加仏教	社会や環境の課題と結びつく仏教実践。	社会や環境の課題と結びつく仏教実践|Engaged Buddhism|socially engaged Buddhism|Plum Village
+oz:activity:christian-pilgrimages	キリスト教の巡礼	キリスト教の聖地を訪ねる旅。	キリスト教の聖地を訪ねる旅|Christian Pilgrimages|Christian pilgrimage routes|Camino de Santiago
+oz:concept:digital-ministry	デジタル宣教	デジタル媒体による教会活動や牧会。	デジタル媒体による教会活動や牧会|Digital Ministry|online church|virtual worship
+oz:concept:liberation-theology	解放の神学	貧困や不正と解放を考えるキリスト教神学。	貧困や不正と解放を考えるキリスト教神学|Liberation Theology|theology of liberation|social justice theology
+oz:activity:taize-chanting	テゼの歌	短い祈りを繰り返し歌うテゼの伝統。	短い祈りを繰り返し歌うテゼの伝統|Taizé Chanting|Taize songs|Taizé prayer
+oz:concept:generation-z	Z世代	デジタル技術が普及した時代に育った成人。	デジタル技術が普及した時代に育った成人|Generation Z|Gen Z|Zoomers
+oz:concept:millennials	ミレニアル世代	X世代とZ世代の間の世代。	X世代とZ世代の間の世代|Millennials|Generation Y|Gen Y
+oz:activity:nude-hiking	ヌードハイキング	許可された場所で成人が裸で歩く野外活動。	許可された場所で成人が裸で歩く野外活動|Nude Hiking|naturist walks|naked hiking
+oz:concept:methodism	メソジスト派	メソジスト運動に由来するキリスト教の伝統。	メソジスト運動に由来するキリスト教の伝統|Methodism|Methodist churches|Wesleyan tradition
+oz:concept:pentecostalism	ペンテコステ派	聖霊の体験を重視するキリスト教の伝統。	聖霊の体験を重視するキリスト教の伝統|Pentecostalism|Pentecostal churches|Pentecostal movement
+oz:concept:oracle-cards	オラクルカード	内省や占いに使う絵入りのカード。	内省や占いに使う絵入りのカード|Oracle Cards|oracle decks|oracle readings
+oz:concept:palmistry	手相占い	手の線や形を読み解く伝統。	手の線や形を読み解く伝統|Palmistry|palm reading|chiromancy
+oz:concept:confucianism	儒教	孔子に由来する倫理や修養の伝統。	孔子に由来する倫理や修養の伝統|Confucianism|Confucian thought|Confucian ethics
+oz:concept:jainism	ジャイナ教	不殺生と自己規律を重んじるインドの宗教。	不殺生と自己規律を重んじるインドの宗教|Jainism|Jain tradition|Jain philosophy
+oz:concept:amazigh-culture	アマジグ文化	北アフリカのアマジグの言語や歴史と伝統。	北アフリカのアマジグの言語や歴史と伝統|Amazigh Culture|Imazighen|Berber heritage|Tamazight
+oz:concept:maori-culture	マオリ文化	ニュージーランドの先住民マオリの生きた伝統。	ニュージーランドの先住民マオリの生きた伝統|Māori Culture|Māori heritage|te ao Māori
+oz:concept:sami-culture	サーミ文化	北ヨーロッパの先住民サーミの伝統。	北ヨーロッパの先住民サーミの伝統|Sámi Culture|Sami traditions|Sápmi
+oz:concept:chosen-family	選んだ家族	血縁を超えて家族となる親密な関係。	血縁を超えて家族となる親密な関係|Chosen Family|families of choice|queer kinship
+oz:concept:coming-out	カミングアウト	自分のアイデンティティを伝えるかどうかや伝え方の選択。	自分のアイデンティティを伝えるかどうかや伝え方の選択|Coming Out|coming out stories|sharing orientation
+oz:activity:pride-runs	プライドラン	LGBTQの誇りを祝う地域のランニング大会。	LGBTQの誇りを祝う地域のランニング大会|Pride Runs|LGBTQ running events|Pride 5K
+oz:concept:queer-archives	クィアアーカイブ	LGBTQの暮らしや運動の記録を収集・保存。	LGBTQの暮らしや運動の記録を収集・保存|Queer Archives|LGBTQ archives|queer archival collections
+oz:activity:queer-book-clubs	クィア読書会	クィアの文学や経験をめぐる読書会。	クィアの文学や経験をめぐる読書会|Queer Book Clubs|LGBTQ reading groups|sapphic book clubs
+oz:concept:queer-history	クィアの歴史	クィアの人々や社会運動、コミュニティの歩み。	クィアの人々や社会運動、コミュニティの歩み|Queer History|LGBTQ history|gay and lesbian history
+oz:concept:diwali	ディワリ	複数の宗教で祝われる光の祭り。	複数の宗教で祝われる光の祭り|Diwali|Deepavali|festival of lights
+oz:concept:holi	ホーリー祭	色をかけ合うヒンドゥー教の春祭り。	色をかけ合うヒンドゥー教の春祭り|Holi|festival of colors|festival of colours
+oz:concept:lunar-new-year	旧正月	太陰暦や太陰太陽暦に基づく新年の祝い。	太陰暦や太陰太陽暦に基づく新年の祝い|Lunar New Year|Chinese New Year|Seollal|Tết
+oz:concept:nowruz	ノウルーズ	さまざまな文化圏で祝う春の新年。	さまざまな文化圏で祝う春の新年|Nowruz|Persian New Year|Nawruz
+oz:activity:shabbat-dinners	シャバットの夕食	安息日の始まりに食卓を囲む習慣。	安息日の始まりに食卓を囲む習慣|Shabbat Dinners|Sabbath meals|Friday night dinner
+oz:concept:hellenic-polytheism	ヘレニズム多神教	古代ギリシャの神々を信仰する現代の宗教実践。	古代ギリシャの神々を信仰する現代の宗教実践|Hellenic Polytheism|Hellenism|Hellenic paganism
+oz:activity:solstice-celebrations	夏至・冬至の祝い	一年で最も昼の長い日や短い日の集い。	一年で最も昼の長い日や短い日の集い|Solstice Celebrations|winter solstice rituals|midsummer gatherings
+oz:concept:cryptozoology	未確認動物学	未確認の目撃情報などで知られる動物の探索。	未確認の目撃情報などで知られる動物の探索|Cryptozoology|cryptids|legendary creatures
+oz:activity:ghost-hunting	幽霊探し	怪奇現象が報告された場所の探索。	怪奇現象が報告された場所の探索|Ghost Hunting|paranormal investigation|ghost walks
+oz:concept:disability-pride	障害者プライド	障害者のアイデンティティや歴史とつながりを祝う活動。	障害者のアイデンティティや歴史とつながりを祝う活動|Disability Pride|disability culture|disability identity
+oz:concept:independent-living	障害者の自立生活	暮らし方や受ける支援を自分で決める生活。	暮らし方や受ける支援を自分で決める生活|Independent Living|disability independence|self directed support
+oz:activity:community-organizing	地域組織づくり	共通の地域課題に取り組む仲間づくり。	共通の地域課題に取り組む仲間づくり|Community Organizing|grassroots organizing|neighborhood organizing
+oz:concept:mutual-aid-networks	相互扶助ネットワーク	地域で資源や支援を分かち合うつながり。	地域で資源や支援を分かち合うつながり|Mutual Aid Networks|mutual support networks|community aid
+oz:activity:time-banking	タイムバンク	時間を単位にサービスを交換する仕組み。	時間を単位にサービスを交換する仕組み|Time Banking|timebanking|time credits
+oz:activity:volunteer-matching	ボランティアマッチング	技能を持つ人と支援を求める団体をつなぐ活動。	技能を持つ人と支援を求める団体をつなぐ活動|Volunteer Matching|volunteer placement|skills based volunteering
+oz:concept:cottagecore	コテージコア	理想の田舎暮らしや手仕事に憧れる美意識。	理想の田舎暮らしや手仕事に憧れる美意識|Cottagecore|countrycore|cottage aesthetic
+oz:concept:dark-academia	ダークアカデミア	古い図書館や古典文学とアカデミックドレスに着想を得た文化。	古い図書館や古典文学とアカデミックドレスに着想を得た文化|Dark Academia|academia aesthetic|dark academic style
+oz:concept:solarpunk	ソーラーパンク	持続可能で地域主体の未来を描く創作運動。	持続可能で地域主体の未来を描く創作運動|Solarpunk|ecological futurism|green futurism
+oz:concept:transgender-day-of-visibility	国際トランスジェンダー可視化の日	トランスジェンダーの人々とその貢献をたたえる記念日。	トランスジェンダーの人々とその貢献をたたえる記念日|Transgender Day of Visibility|Trans Day of Visibility|TDOV
+oz:activity:beach-cleanups	ビーチクリーン	海岸のごみを拾い記録する活動。	海岸のごみを拾い記録する活動|Beach Cleanups|shoreline cleanup|coastal cleanup
+oz:activity:participatory-budgeting	参加型予算	公的予算の一部の使い道を住民が決定。	公的予算の一部の使い道を住民が決定|Participatory Budgeting|community budgeting|citizen budgets
+oz:activity:voter-registration-drives	有権者登録運動	地域で有権者の登録を支援する活動。	地域で有権者の登録を支援する活動|Voter Registration Drives|voter signup|registration campaigns
+oz:activity:waste-audits	ごみ組成調査	廃棄物を分類・計量して傾向を把握。	廃棄物を分類・計量して傾向を把握|Waste Audits|trash audits|waste surveys
+oz:concept:competition-law	競争法	競争の不当な制限を規制する法律。	競争の不当な制限を規制する法律|Competition Law|antitrust law|market competition regulation
+oz:concept:data-protection-law	個人情報保護法	個人データの取り扱いに関する法律。	個人データの取り扱いに関する法律|Data Protection Law|data privacy law|personal data regulation
+oz:concept:disability-law	障害者法	障害者の法的保護や利用の権利。	障害者の法的保護や利用の権利|Disability Law|disability rights law|accessibility law
+oz:concept:maritime-law	海事法	海運や海上活動に関する法律。	海運や海上活動に関する法律|Maritime Law|admiralty law|shipping law
+oz:concept:digital-rights	デジタル権利	デジタル環境における人権と自由。	デジタル環境における人権と自由|Digital Rights|internet freedom|online rights
+oz:concept:coercive-control	威圧的支配	相手の自律を制限する継続的な行動。	相手の自律を制限する継続的な行動|Coercive Control|controlling behavior|coercive abuse
+oz:concept:financial-abuse	経済的虐待	お金や資源の管理で相手の自立を制限する行為。	お金や資源の管理で相手の自立を制限する行為|Financial Abuse|economic abuse|financial control
+oz:concept:identity-theft	個人情報の不正利用	他人の本人識別情報を無断で使う行為。	他人の本人識別情報を無断で使う行為|Identity Theft|identity fraud|stolen identity
+oz:concept:romance-scams	ロマンス詐欺	偽の恋愛関係を利用する詐欺。	偽の恋愛関係を利用する詐欺|Romance Scams|dating fraud|romance fraud
+oz:concept:voice-cloning-scams	音声クローン詐欺	知人の声をまねた合成音声を使う詐欺。	知人の声をまねた合成音声を使う詐欺|Voice Cloning Scams|AI voice fraud|voice impersonation scams
+oz:concept:digital-legacy	デジタル遺産	死後に残るオンライン上の記録や思い出。	死後に残るオンライン上の記録や思い出|Digital Legacy|online memorials|digital afterlife
+oz:concept:eu-enlargement	EU拡大	新たな国が欧州連合に加盟する過程。	新たな国が欧州連合に加盟する過程|EU Enlargement|European Union expansion|EU accession
+oz:activity:citizens-assemblies	市民会議	住民が公共課題の資料を検討し提言をまとめる場。	住民が公共課題の資料を検討し提言をまとめる場|Citizens’ Assemblies|citizen assemblies|deliberative assemblies
+oz:concept:digital-government	デジタル政府	デジタル技術による行政と公共サービス。	デジタル技術による行政と公共サービス|Digital Government|e government|digital public services
+oz:concept:open-government	オープンガバメント	政府情報の公開と政策決定への市民参加。	政府情報の公開と政策決定への市民参加|Open Government|government transparency|open administration
+oz:concept:climate-justice	気候正義	気候変動の負担や責任の公平な分担。	気候変動の負担や責任の公平な分担|Climate Justice|environmental justice|climate equity
+oz:concept:food-insecurity	食料不安	十分な栄養のある食料を確保できるか不安な状態。	十分な栄養のある食料を確保できるか不安な状態|Food Insecurity|food access|food poverty
+oz:concept:housing-affordability	住宅費の負担可能性	住居費と家計の支払い能力との関係。	住居費と家計の支払い能力との関係|Housing Affordability|housing costs|affordable housing
+oz:concept:right-to-repair	修理する権利	製品修理に必要な部品や道具、情報へのアクセス。	製品修理に必要な部品や道具、情報へのアクセス|Right to Repair|repairability|repair rights
+oz:concept:universal-basic-income	ベーシックインカム	全員に無条件で一定額を定期給付する構想。	全員に無条件で一定額を定期給付する構想|Universal Basic Income|UBI|basic income
+oz:concept:access-to-justice	司法へのアクセス	法制度を利用して紛争を解決できること。	法制度を利用して紛争を解決できること|Access to Justice|justice gap|legal access
+oz:concept:legal-aid	法律扶助	弁護士費用を負担できない人への法的支援。	弁護士費用を負担できない人への法的支援|Legal Aid|free legal assistance|legal services access
+oz:concept:restorative-justice	修復的司法	責任と被害の回復を重視する司法の考え方。	責任と被害の回復を重視する司法の考え方|Restorative Justice|restorative practices|restorative circles
+oz:concept:body-worn-cameras	ボディカメラ	警察官などが装着するカメラの利用と監督。	警察官などが装着するカメラの利用と監督|Body-Worn Cameras|bodycams|police cameras
+oz:concept:space-command	米宇宙コマンド	米軍の宇宙作戦を指揮する統合軍。	米軍の宇宙作戦を指揮する統合軍|Space Command|USSPACECOM|U.S. Space Command
+oz:concept:space-force	米宇宙軍	宇宙作戦を担う米軍の軍種。	宇宙作戦を担う米軍の軍種|Space Force|USSF|United States Space Force
+oz:concept:digital-inheritance	デジタル相続	死後のデジタル資産やアカウントの引き継ぎ。	死後のデジタル資産やアカウントの引き継ぎ|Digital Inheritance|digital estate planning|online assets
+oz:concept:guardianship	成年後見	成人に代わって意思決定を行う法的な仕組み。	成人に代わって意思決定を行う法的な仕組み|Guardianship|adult guardianship|court appointed guardians
+oz:concept:independent-voters	無党派層	特定の政党に帰属意識を持たない有権者。	特定の政党に帰属意識を持たない有権者|Independent Voters|unaffiliated voters|political independents
+oz:concept:political-polarization	政治的分極化	政治勢力間の隔たりが広がる現象。	政治勢力間の隔たりが広がる現象|Political Polarization|partisan divide|ideological polarization
+oz:concept:election-integrity	選挙の公正性	選挙手続きへの信頼や正確性と説明責任。	選挙手続きへの信頼や正確性と説明責任|Election Integrity|election transparency|electoral integrity
+oz:concept:political-misinformation	政治に関する誤情報	政治や公共問題についての誤った情報。	政治や公共問題についての誤った情報|Political Misinformation|election misinformation|false political claims
+oz:concept:ranked-choice-voting	順位選択投票	候補者に希望の順位を付けて投票する制度。	候補者に希望の順位を付けて投票する制度|Ranked Choice Voting|ranked ballots|preferential voting
+oz:concept:post-9-11-veterans	米同時多発テロ後の退役軍人	2001年9月11日以降に従軍した人々。	2001年9月11日以降に従軍した人々|Post-9/11 Veterans|post September 11 veterans|Global War on Terror veterans
+oz:concept:gender-based-violence	ジェンダーに基づく暴力	性別を理由に人を標的とする暴力。	性別を理由に人を標的とする暴力|Gender-Based Violence|GBV|gender violence
+oz:concept:online-violence	オンライン暴力	デジタル媒体での虐待や脅迫。	デジタル媒体での虐待や脅迫|Online Violence|digital violence|technology facilitated abuse
