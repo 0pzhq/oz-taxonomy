@@ -1,0 +1,242 @@
+{
+  "schema": "oz.taxonomy.repository-index.v1",
+  "catalog": "MASTER",
+  "catalogId": "oz.catalog.navigator.expanded-review",
+  "release": "OZ-MASTER-2026",
+  "distributionRevision": "TAXONOMY-2026",
+  "status": "PUBLISHED",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "topicCount": 9551,
+  "defaultLocale": "en",
+  "languages": [
+    "en",
+    "he",
+    "ru",
+    "ja",
+    "zh-hans",
+    "ko",
+    "es",
+    "pt-br",
+    "hi",
+    "de",
+    "fr",
+    "it",
+    "pl",
+    "uk",
+    "nl",
+    "el",
+    "cs",
+    "sv"
+  ],
+  "locales": {
+    "en": {
+      "name": "English",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/en.044d71a190b092152dc6590808e3b3cff68db978f65dd45280e898c1befa7815.json",
+      "bytes": 6693014,
+      "sha256": "044d71a190b092152dc6590808e3b3cff68db978f65dd45280e898c1befa7815",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/en.044d71a190b092152dc6590808e3b3cff68db978f65dd45280e898c1befa7815.json.gz",
+      "gzipBytes": 676408,
+      "gzipSha256": "f6b2d8e0276421c1b1a780dd0eb8206fdeb2ee1f3876b2b42b1e1afc31b3928b"
+    },
+    "he": {
+      "name": "עברית · Hebrew",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/he.db0bdf6e6b72a9a3c93d90995887c12563e4b3561d046b4405be6ce061c29c31.json",
+      "bytes": 7526903,
+      "sha256": "db0bdf6e6b72a9a3c93d90995887c12563e4b3561d046b4405be6ce061c29c31",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/he.db0bdf6e6b72a9a3c93d90995887c12563e4b3561d046b4405be6ce061c29c31.json.gz",
+      "gzipBytes": 743274,
+      "gzipSha256": "743902776b922225f633ce3cc98ee74e387f8163767942d7e15a2f5a946c6d7e"
+    },
+    "ru": {
+      "name": "Русский · Russian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/ru.82d5986c048e20bb96379116de9758e5cf840346315f46ddd94287853d23557b.json",
+      "bytes": 10392671,
+      "sha256": "82d5986c048e20bb96379116de9758e5cf840346315f46ddd94287853d23557b",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/ru.82d5986c048e20bb96379116de9758e5cf840346315f46ddd94287853d23557b.json.gz",
+      "gzipBytes": 930697,
+      "gzipSha256": "179d4521b21edcab01a9b1349c1c6701d233ca7c07170578856697020de5e577"
+    },
+    "ja": {
+      "name": "日本語 · Japanese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/ja.78aa86d53d9200f93b459d98da4c755d097839d45faa3609d79a91490f6f2418.json",
+      "bytes": 9008600,
+      "sha256": "78aa86d53d9200f93b459d98da4c755d097839d45faa3609d79a91490f6f2418",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/ja.78aa86d53d9200f93b459d98da4c755d097839d45faa3609d79a91490f6f2418.json.gz",
+      "gzipBytes": 904800,
+      "gzipSha256": "1ccf75d41ab4fbe83b8766ddc5393981de052122ea756c4cfa17dad949c23b59"
+    },
+    "zh-hans": {
+      "name": "简体中文 · Simplified Chinese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/zh-hans.e92b56ea3fe85e1f5710d1db103ea2ccf31ca16e60ae1db2bcf8cd2025127e29.json",
+      "bytes": 6623551,
+      "sha256": "e92b56ea3fe85e1f5710d1db103ea2ccf31ca16e60ae1db2bcf8cd2025127e29",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/zh-hans.e92b56ea3fe85e1f5710d1db103ea2ccf31ca16e60ae1db2bcf8cd2025127e29.json.gz",
+      "gzipBytes": 747261,
+      "gzipSha256": "b82b71c9526f5fc34d5710c3d32da66a4a42bf6d165110ee7891b66d174b4653"
+    },
+    "ko": {
+      "name": "한국어 · Korean",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/ko.c9e46a45887963a81796e6900d9791e60fb49a2ac597dbfd7c2f3aede1ccdedd.json",
+      "bytes": 6843657,
+      "sha256": "c9e46a45887963a81796e6900d9791e60fb49a2ac597dbfd7c2f3aede1ccdedd",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/ko.c9e46a45887963a81796e6900d9791e60fb49a2ac597dbfd7c2f3aede1ccdedd.json.gz",
+      "gzipBytes": 756961,
+      "gzipSha256": "22c1d280a2ca057842be8b712a521fb5de2a32f02d1f1598779024240540509d"
+    },
+    "es": {
+      "name": "Español · Spanish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/es.d8c5cd10a102bf3f3c9df9c08ce9e7f5091b3817b4cbc6aa6fabbb3d03872a72.json",
+      "bytes": 6898271,
+      "sha256": "d8c5cd10a102bf3f3c9df9c08ce9e7f5091b3817b4cbc6aa6fabbb3d03872a72",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/es.d8c5cd10a102bf3f3c9df9c08ce9e7f5091b3817b4cbc6aa6fabbb3d03872a72.json.gz",
+      "gzipBytes": 692348,
+      "gzipSha256": "df9c7d8bdf93a0757d2d897347412cf1912b73bae703acecd71dc9cf65574a88"
+    },
+    "pt-br": {
+      "name": "Português (Brasil) · Brazilian Portuguese",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/pt-br.0645f65e04a9a15bfb3f7bc318cbf4917e07f664d75105491f2570516e86fc4b.json",
+      "bytes": 6897816,
+      "sha256": "0645f65e04a9a15bfb3f7bc318cbf4917e07f664d75105491f2570516e86fc4b",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/pt-br.0645f65e04a9a15bfb3f7bc318cbf4917e07f664d75105491f2570516e86fc4b.json.gz",
+      "gzipBytes": 696497,
+      "gzipSha256": "3e6f69ebf4458e467dc3783cf81ab444cca9d6e69e831182f46275486c18a735"
+    },
+    "hi": {
+      "name": "हिन्दी · Hindi",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/hi.ea32e5a63bea243930a7ae14026c1510d99720f30d99efcf05f5e6cf6d736582.json",
+      "bytes": 8942584,
+      "sha256": "ea32e5a63bea243930a7ae14026c1510d99720f30d99efcf05f5e6cf6d736582",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/hi.ea32e5a63bea243930a7ae14026c1510d99720f30d99efcf05f5e6cf6d736582.json.gz",
+      "gzipBytes": 812699,
+      "gzipSha256": "f40bc486dbe77de20d779cd0723c3e90f82bd905bda3b516e3060d0d23e05142"
+    },
+    "de": {
+      "name": "Deutsch · German",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/de.6b5ba3a787b320192a788e9599641c46c7beac4d9e6239189925de5c43433bbd.json",
+      "bytes": 8054470,
+      "sha256": "6b5ba3a787b320192a788e9599641c46c7beac4d9e6239189925de5c43433bbd",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/de.6b5ba3a787b320192a788e9599641c46c7beac4d9e6239189925de5c43433bbd.json.gz",
+      "gzipBytes": 821362,
+      "gzipSha256": "3b7a9c5ffacf322f5469e80ed8c0055d49e9fd90281991b3877d6be658539144"
+    },
+    "fr": {
+      "name": "Français · French",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/fr.f743f80f1babcefe45c22a0eba61bcd1f9639822eab37218506114856008eee5.json",
+      "bytes": 8153325,
+      "sha256": "f743f80f1babcefe45c22a0eba61bcd1f9639822eab37218506114856008eee5",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/fr.f743f80f1babcefe45c22a0eba61bcd1f9639822eab37218506114856008eee5.json.gz",
+      "gzipBytes": 815793,
+      "gzipSha256": "ab9cd19d72f23c317a45fde63f31ed0720e490181ae737395c4e5dfa93957995"
+    },
+    "it": {
+      "name": "Italiano · Italian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/it.8ac28fcf94fa17316342e2e0572cf5873cd3305aeb3c1a661813793d3cf1ca4c.json",
+      "bytes": 8027602,
+      "sha256": "8ac28fcf94fa17316342e2e0572cf5873cd3305aeb3c1a661813793d3cf1ca4c",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/it.8ac28fcf94fa17316342e2e0572cf5873cd3305aeb3c1a661813793d3cf1ca4c.json.gz",
+      "gzipBytes": 800329,
+      "gzipSha256": "05bad0a153002732a68ca20e4b07924dc20722578bb7e068bebc65222f4b4dd9"
+    },
+    "pl": {
+      "name": "Polski · Polish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/pl.4aa09bc4887e8fce414fe6896461f1c436878ca2a4ad7862380240ad134c87de.json",
+      "bytes": 8122072,
+      "sha256": "4aa09bc4887e8fce414fe6896461f1c436878ca2a4ad7862380240ad134c87de",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/pl.4aa09bc4887e8fce414fe6896461f1c436878ca2a4ad7862380240ad134c87de.json.gz",
+      "gzipBytes": 850206,
+      "gzipSha256": "20e0b627912a93bea4c9ffec2e794121d7a0171738dbede08d32040b67ef0f6e"
+    },
+    "uk": {
+      "name": "Українська · Ukrainian",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/uk.fe7b58033a7a4e98cffc55ac920b625a27514dc21f91be9a341603f55bbfc144.json",
+      "bytes": 9746915,
+      "sha256": "fe7b58033a7a4e98cffc55ac920b625a27514dc21f91be9a341603f55bbfc144",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/uk.fe7b58033a7a4e98cffc55ac920b625a27514dc21f91be9a341603f55bbfc144.json.gz",
+      "gzipBytes": 940093,
+      "gzipSha256": "da76659deca3604fc188d904f1c038c20a018833072518ec6d57f51e89cff9b7"
+    },
+    "nl": {
+      "name": "Nederlands · Dutch",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/nl.6fc7ae08c385badfb69b2d66d920e55e5a70a2fedd9d98c8a4c33a82ea3711e5.json",
+      "bytes": 8037002,
+      "sha256": "6fc7ae08c385badfb69b2d66d920e55e5a70a2fedd9d98c8a4c33a82ea3711e5",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/nl.6fc7ae08c385badfb69b2d66d920e55e5a70a2fedd9d98c8a4c33a82ea3711e5.json.gz",
+      "gzipBytes": 805582,
+      "gzipSha256": "89c575c07b428a6f70225a1990f45405b34d58d2604a0b2f3eef8fdcb7a0c8e6"
+    },
+    "el": {
+      "name": "Ελληνικά · Greek",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/el.197fb0bc1924f0f7523284fc8cf6967fd57a633c3abbe1faa2429a7abcab247f.json",
+      "bytes": 10161140,
+      "sha256": "197fb0bc1924f0f7523284fc8cf6967fd57a633c3abbe1faa2429a7abcab247f",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/el.197fb0bc1924f0f7523284fc8cf6967fd57a633c3abbe1faa2429a7abcab247f.json.gz",
+      "gzipBytes": 966277,
+      "gzipSha256": "c87223954b152a5f5fd21201b9b79aeb88320fb061db19616a084f3849d382ed"
+    },
+    "cs": {
+      "name": "Čeština · Czech",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/cs.d2dbe75ccae0c7b92b811224b793bc8d943c29bb72f2b9b0eda967be34a75ca7.json",
+      "bytes": 8051107,
+      "sha256": "d2dbe75ccae0c7b92b811224b793bc8d943c29bb72f2b9b0eda967be34a75ca7",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/cs.d2dbe75ccae0c7b92b811224b793bc8d943c29bb72f2b9b0eda967be34a75ca7.json.gz",
+      "gzipBytes": 837545,
+      "gzipSha256": "2cbe4e2df650159803bc01159add6cbdb857004740d2e99dcee2a1353b2faa01"
+    },
+    "sv": {
+      "name": "Svenska · Swedish",
+      "url": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/full/sv.4752bce10f79759fad64e5ef4447030e1fb5c616442852e496b49e8c46b64b69.json",
+      "bytes": 7896103,
+      "sha256": "4752bce10f79759fad64e5ef4447030e1fb5c616442852e496b49e8c46b64b69",
+      "topicCount": 9551,
+      "gzipUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/bootstrap/sv.4752bce10f79759fad64e5ef4447030e1fb5c616442852e496b49e8c46b64b69.json.gz",
+      "gzipBytes": 809413,
+      "gzipSha256": "1c6021bebc9c2498479fa1b5dd58d3434970604231a86f32690abb252e5f319a"
+    }
+  },
+  "roleHints": {
+    "optional": true,
+    "maximumLength": 6,
+    "ordered": "best fit first",
+    "languageNeutral": true,
+    "restrictsAllowedRoles": false,
+    "missingMeans": "no hint",
+    "mappingUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/role-hints/OZ-ROLE-HINTS-003/decisions.json",
+    "mappingSha256": "b2af09358cb200f5309139da9bfb2f8af07a8b9510b5d34e2a932f668bc64276",
+    "hintedRecords": 6588
+  },
+  "releaseManifest": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/MANIFEST.json",
+  "validationReport": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/reports/validation.json",
+  "productionDistributionIndex": "https://0pzhq.github.io/taxonomy/index.json",
+  "productionDistributionNote": "This index describes source records. Web discovery uses selectableTopicIds from https://0pz.me/catalogs/catalogs.json and its manifests. The separate legacy distribution retains the pinned English MAINSTREAM-003 snapshot for OZ Agent.",
+  "legacyRuntime": {
+    "release": "OZ-MAINSTREAM-003",
+    "englishUrl": "https://0pzhq.github.io/taxonomy/mainstream.json",
+    "englishBytes": 4629506,
+    "englishSha256": "0cfc0cd6f936a1b48c633c84790291483b24f1a984792b49381540bb06a314f6"
+  },
+  "qualification": {
+    "structuralValidation": "PASS",
+    "independentNativeReview": "NOT_PERFORMED",
+    "storeApproval": "NOT_ESTABLISHED",
+    "roleHintSemanticReview": "AI_ASSISTED"
+  },
+  "eligibleIdsSha256": "69a44a59353e8ac80bfa49a9ec44212fa3f015aa6b310362024c5fac2b4f610b"
+}

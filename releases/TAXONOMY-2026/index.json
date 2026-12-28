@@ -1,0 +1,17 @@
+{
+  "schema": "oz.catalog.role-hints.bundle-index.v1",
+  "release": "TAXONOMY-2026",
+  "catalogs": {
+    "MASTER": {
+      "release": "OZ-MASTER-2026",
+      "indexUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/master/index.json"
+    },
+    "MAINSTREAM": {
+      "release": "OZ-MAINSTREAM-2026",
+      "indexUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/mainstream/index.json"
+    }
+  },
+  "manifestUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/MANIFEST.json",
+  "mappingSha256": "b2af09358cb200f5309139da9bfb2f8af07a8b9510b5d34e2a932f668bc64276",
+  "validationUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2026/reports/validation.json"
+}

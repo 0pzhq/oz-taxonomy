@@ -1,5 +1,6 @@
 """Release-level invariants and negative probes for catalog manufacturing."""
 import copy
+import csv
 import gzip
 import json
 import os
@@ -45,6 +46,12 @@ class CatalogReleaseTests(unittest.TestCase):
         import base64
         decisions = parse((ROOT / "catalogs/navigation-visuals.json").read_bytes())
         self.assertEqual(len(decisions), 425)
+        with (ROOT / "catalogs/programs/TAXONOMY-2026/additions.en.tsv").open(encoding="utf8") as stream:
+            added = {row["id"] for row in csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE)}
+        detail = parse((ROOT / "catalogs/cards/detail-v1/index.json").read_bytes())
+        symbols = {key: symbol for key, symbol, _, _ in detail["entries"] if key in added}
+        self.assertEqual(symbols.keys(), added)
+        self.assertTrue(all(symbols.values()))
         images = {key: "data:image/webp;base64," + base64.b64encode(
             (ROOT / choice["avatar"][1:]).read_bytes()).decode("ascii")
             for key, choice in decisions.items() if "avatar" in choice}
@@ -72,7 +79,10 @@ class CatalogReleaseTests(unittest.TestCase):
                 if reference is None:
                     reference = current
                 self.assertEqual(reference, current)
-                self.assertFalse(any("symbol" in row or "avatar" in row for row in payload["items"]))
+                self.assertFalse(any("avatar" in row for row in payload["items"]))
+                expected = {row["id"]: symbols[row["id"]] for row in payload["items"] if row["id"] in added}
+                actual = {row["id"]: row["symbol"] for row in payload["items"] if "symbol" in row}
+                self.assertEqual(actual, expected)
 
     def test_independent_full_acceptance(self):
         report = inspect_publication(self.release, ROOT)
@@ -85,8 +95,8 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["geographicAvatars"], 212)
         self.assertEqual(report["geographicRecords"], 1286)
         self.assertEqual(report["expandableBranches"], 525)
-        self.assertEqual(report["partition"], {"master": 5077, "mainstream": 4578,
-                                              "anything": 499, "disjoint": True, "complete": True})
+        self.assertEqual(report["partition"], {"master": 6404, "mainstream": 5776,
+                                              "anything": 628, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
         self.assertFalse((self.release / "public/catalogs/countries/kr").exists())
 
@@ -244,8 +254,8 @@ class CatalogReleaseTests(unittest.TestCase):
         manifest = parse(resource(self.release / "public", entry["manifest"]["path"]).read_bytes())
         path = manifest["locales"]["en"]["representations"]["gzip"]["path"]
         payload = parse(gzip.decompress(resource(self.release / "public", path).read_bytes()))
-        self.assertEqual(len(payload["items"]), 619)
-        self.assertEqual(len(payload["selectableTopicIds"]), 499)
+        self.assertEqual(len(payload["items"]), 748)
+        self.assertEqual(len(payload["selectableTopicIds"]), 628)
         self.assertNotIn("oz:root", payload["selectableTopicIds"])
 
     def test_gzip_has_no_time_or_filename(self):

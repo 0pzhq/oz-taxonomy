@@ -10,7 +10,7 @@ OZ Taxonomy is a vocabulary of human interests, activities, subjects, needs and 
 
 ## Structure
 
-MAINSTREAM-004-L2 contains 7,625 canonical records. MASTER-ROLES-001-L2 contains the full 8,224-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
+MAINSTREAM-2026 contains 8,823 canonical records. MASTER-2026 contains the full 9,551-record inventory. Both are published in 18 languages with optional Role hints. MAINSTREAM's English navigation graph retains 17 entrances, 40 groups and 345 branches:
 
 | Entrance | Groups |
 | --- | ---: |
@@ -32,7 +32,7 @@ MAINSTREAM-004-L2 contains 7,625 canonical records. MASTER-ROLES-001-L2 contains
 | Health & Wellbeing | 3 |
 | Community & Causes | 2 |
 
-Entrances and groups support navigation. Branches organize related records and can optionally reference a canonical item. The `items` array includes interests, activities, contextual parameters, structural and reference records, and editorial history. Its 7,625 records are not a count of distinct activities or live opportunities.
+Entrances and groups support navigation. Branches organize related records and can optionally reference a canonical item. The `items` array includes interests, activities, contextual parameters, structural and reference records, and editorial history. Its 8,823 records are not a count of distinct activities or live opportunities.
 
 Navigation identifiers and canonical item identifiers serve different purposes: a branch may share an ID with an item or point to one via its `topic` index. A navigation-only ID is not a canonical Topic ID. For participation, resolve a real item and choose a concept appropriate to the intended interaction; the runtime's catalog membership check is not a judgment of semantic suitability.
 
@@ -40,7 +40,7 @@ The graph is richer than a flat list of keywords: it retains ancestry, paths, al
 
 ## Which records can I choose?
 
-A source catalog preserves the graph. Web discovery provides a separate list of selectable IDs. MAINSTREAM includes 4,578 selectable Topics. ANYTHING adds 499, giving the same 5,077 selectable IDs as MASTER after [safety exclusions](catalogs/governance/excluded-topic-ids.json). Supporting rows may occur in both catalogs. A keyword locates possible records. A breadcrumb describes their path. Only the exact canonical ID identifies the Topic.
+A source catalog preserves the graph. Web discovery provides a separate list of selectable IDs. MAINSTREAM includes 5,776 selectable Topics. ANYTHING adds 628, giving the same 6,404 selectable IDs as MASTER after [safety exclusions](catalogs/governance/excluded-topic-ids.json). Supporting rows may occur in both catalogs. A keyword locates possible records. A breadcrumb describes their path. Only the exact canonical ID identifies the Topic.
 
 For the web, check `selectableTopicIds` in the appropriate verified locale and apply channel eligibility. For an installed Agent, use the [operating guide](AGENTS.md) and its own catalog. See the [publication contract](catalogs/CONTRACT.md) for the two global catalogs and the [regional review program](catalogs/programs/OZ-CATALOG-003/README.md) for separately versioned candidates.
 

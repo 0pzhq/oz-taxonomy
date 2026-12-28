@@ -1,0 +1,224 @@
+{
+  "schema": "oz.catalog.publication.v1",
+  "release": "OZ-CATALOG-003-E2-R7",
+  "publicationKind": "production",
+  "fileCount": 43,
+  "bytes": 16669527,
+  "files": [
+    {
+      "path": "catalogs/catalogs.json",
+      "bytes": 10301,
+      "sha256": "aa1c338849d1598bd51b2eef405ee56768b278bb99cca2318a6b0c7b27f6e60b"
+    },
+    {
+      "path": "catalogs/global/anything/manifest.json",
+      "bytes": 10246,
+      "sha256": "b53ca603c925fcecd9b42e0546efdc86cf2b1868b5158353c4f4af93015b5d41"
+    },
+    {
+      "path": "catalogs/global/anything/objects/cs.e45ca3b7a91ac86bfe44a147898d99b4de20e57d9c39a959e6b7503829c21d37.json.gz",
+      "bytes": 149169,
+      "sha256": "e95abeab5d5d2a1cb7021e7d49c070e1a176725d626f77307f737893169d68ec"
+    },
+    {
+      "path": "catalogs/global/anything/objects/de.33daad0dbdf99b2ef2b441889b827a3ca96fab506377ebde4e2868e5f976f759.json.gz",
+      "bytes": 147621,
+      "sha256": "a88e8c4112abc9b00793431e22602102c2b90662b532d7e51ac033154c209b90"
+    },
+    {
+      "path": "catalogs/global/anything/objects/el.c01d74cc0f4b2385157d0e96c2c51d914607d146c984ebaa7d111c9fb7065add.json.gz",
+      "bytes": 164824,
+      "sha256": "55900dfee7c1141616efcf402bbe6a9b4601705cd2fca89c107a74d50115e5a9"
+    },
+    {
+      "path": "catalogs/global/anything/objects/en.eaafe0a432c9981bc5db1324be771739b142656769b1bf2e7318b140752aff47.json.gz",
+      "bytes": 132320,
+      "sha256": "341439a453e49fffa676d52d3ebdd71b9a616abbd1db3dc739b3072476372b99"
+    },
+    {
+      "path": "catalogs/global/anything/objects/es.c75cbc9abdc24b39946554240dd067c8bf501febb703bb467cf32e65716e3e09.json.gz",
+      "bytes": 134270,
+      "sha256": "e720f7aa735a8e5ba919274f9cc6bb3a5f36933d23f518e4d808ffb188093cec"
+    },
+    {
+      "path": "catalogs/global/anything/objects/fr.e71f79df1dd93b366c00fc6ce85bfc1418a09e28beb327d5f8385ea54e29deb0.json.gz",
+      "bytes": 146847,
+      "sha256": "6a163e6239ff3a1f6afe81747f357d2805f8e40609b49e9f4b1e50daf32a7e98"
+    },
+    {
+      "path": "catalogs/global/anything/objects/he.f62c863f89dbf7402b59725e67945c69e772a1c734141f31f53b3df3cea4bae7.json.gz",
+      "bytes": 139014,
+      "sha256": "1f5f2bfbf9fbc7ce24d8a605531661747bd30a1f057621df1f243500fafefa9c"
+    },
+    {
+      "path": "catalogs/global/anything/objects/hi.300a975234dcc816e3b982e4de265b67e3680a67b700ee8d56e30fe2075521ee.json.gz",
+      "bytes": 147290,
+      "sha256": "48cbbc35a65c4b258576ea93cad6256ecd438e31095d53cfbde63c09f5cef5e7"
+    },
+    {
+      "path": "catalogs/global/anything/objects/it.f82761c81220a232788b122e912a03c0fb2be366a9c441b5e71d808018b2f7e8.json.gz",
+      "bytes": 145467,
+      "sha256": "2352e2e6e6afc5b20a273a516243ccd1e61a3e4f531993a09b64946063b76dcc"
+    },
+    {
+      "path": "catalogs/global/anything/objects/ja.f3038b51c18d76a92dc36cf50b303e3c6cf87d0bcd3dd0e56ddc3063c0ac7c84.json.gz",
+      "bytes": 154271,
+      "sha256": "b9c833def5f51b7ecb1e4f9404f013baa3bb2e824c170faeab9ae5f2442b555b"
+    },
+    {
+      "path": "catalogs/global/anything/objects/ko.f6f5cafa603f3c2eedfc0d3d265771cc75e0132ec4cf5cfbb08d666221e33182.json.gz",
+      "bytes": 141848,
+      "sha256": "fdb7f8526120a874e1b81894946e9ec06b0833073abdf174fe8d31cb2591034b"
+    },
+    {
+      "path": "catalogs/global/anything/objects/nl.44dc05197e556b8577f7ae49fe15122f99922d95adfa11acb3995520a3d29908.json.gz",
+      "bytes": 145826,
+      "sha256": "9d7c88a8af2f8030a579dd34c079104f2bb605c915a0e7cc55597bc08bcc499f"
+    },
+    {
+      "path": "catalogs/global/anything/objects/pl.bc25f6e30969405e438bfa625a9444ddd05cc2279702c5b8331e49e9eecfab2b.json.gz",
+      "bytes": 150764,
+      "sha256": "9d1a8d3f0cb897bc48c73d8b3f74f8842cd7adf8a106846074b95984084651de"
+    },
+    {
+      "path": "catalogs/global/anything/objects/pt-br.caac25f74f6f1393e918353563097d18a44a0823c0d4344f90595171971be13e.json.gz",
+      "bytes": 134460,
+      "sha256": "ccafaac65c655837dac6a9abf38ab32d826c0c9bfd4f97c044e403a32a23ccda"
+    },
+    {
+      "path": "catalogs/global/anything/objects/ru.705bc520545b5c3c04c8b53c74bd7115e26c8b340d2177e40f26cf3a3effd412.json.gz",
+      "bytes": 159010,
+      "sha256": "ebd58ef0a0eaa292f32a23e1affd8b43023a1df71a69cb82c8edea7c485c25ca"
+    },
+    {
+      "path": "catalogs/global/anything/objects/sv.2625c0fd737b86fdece6a338c3ec6e427f51390f23c6533f2c3fab00f89eeb9b.json.gz",
+      "bytes": 146136,
+      "sha256": "d984b100acd7d13f6c31119f6c27d70a25d273316dfb68624ab5ff72b07fd5f6"
+    },
+    {
+      "path": "catalogs/global/anything/objects/uk.f960e736b6216f9a8c5c6f07c30932f23690da271431fc822849bec592fa9fff.json.gz",
+      "bytes": 161823,
+      "sha256": "d934f2a9b49922966406228e4abf15b82551df1017f015a0eb403245bbfb36b3"
+    },
+    {
+      "path": "catalogs/global/anything/objects/zh-hans.eb40a5ad0f362b31d293a6d460c647aa7c18df76d3f22607e7198c6f78b490e1.json.gz",
+      "bytes": 140654,
+      "sha256": "e34e5c3aaa43adbc8c70249a4e64304277bb87d2f64053a71154f3e40063e553"
+    },
+    {
+      "path": "catalogs/global/anything/releases/OZ-CATALOG-002-R7/manifest.b53ca603c925fcecd9b42e0546efdc86cf2b1868b5158353c4f4af93015b5d41.json",
+      "bytes": 10246,
+      "sha256": "b53ca603c925fcecd9b42e0546efdc86cf2b1868b5158353c4f4af93015b5d41"
+    },
+    {
+      "path": "catalogs/global/mainstream/manifest.json",
+      "bytes": 10314,
+      "sha256": "b4527f7459a9a1380a62d33f3dc0ea8a81b009ae15f3004f18aea3233d936eb1"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/cs.2426fcb79ce282002ddb4cd2d687c7f7b1a6725855e227a43006e67d2a574e98.json.gz",
+      "bytes": 799333,
+      "sha256": "fea80e291e0e31c44acef260350d5c687d587ec4cbe3c171d1ead7c50ef261a3"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/de.9fab1c6046df97f59cc8239086a8887535e5bb714ff0204ed365cd3f45ae9f26.json.gz",
+      "bytes": 783603,
+      "sha256": "234698964ed85c2c1b713db244fe233e315749502b53599711a36db4a6ebb1a5"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/el.faeaa4da3239904098ece34654376c760855a9d6afcf5c8e9bd5fed9b15f8721.json.gz",
+      "bytes": 916112,
+      "sha256": "d6c9c1a6dcfc50fa8f56afdabf1617e3086e9fd9167272004b7a2c76e7ce65ac"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/en.54a8f02d1435335ebd0b2078177284b7ddb0fcfb142483bb36d8b7966406a9f0.json.gz",
+      "bytes": 651140,
+      "sha256": "57218e7e4b41c8da399827666afad27d711bf3a50096b543637f64934d61c7c6"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/es.2d4b525d366331f0a74ed401a911f8887f8b21430949a98e711885fd486248a3.json.gz",
+      "bytes": 665003,
+      "sha256": "f1c797c23391c7f3705a84c5d91198a3579c444fdaec870ac054dfc54514b17f"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/fr.c66c73774b94f6fe01b68367d6aa33d69fc977b0281e48ea67ae2822c366b96d.json.gz",
+      "bytes": 779905,
+      "sha256": "6d02b418005b50f66a39bbd8ec8f2f66b8b83abb36a57ebfa744074acb8e17b3"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/he.df3daf3f62e602b57b839d395e23b0172f8b44d9ead3b7966ba2c002f3510524.json.gz",
+      "bytes": 713269,
+      "sha256": "c9fb3fff819505b5a62435f460fa915eae7d63ec35169a474163302fb013e655"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/hi.c701ff940ada489d6b7ca79806e6b851eb60593921f812713e37c955a9efbe47.json.gz",
+      "bytes": 777264,
+      "sha256": "08e60ee501694a1c2610774b0dfde7f1fd0b5453656969c9972aa568c7e4523e"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/it.c05bc7e0c2a0ba84e50d9d35331b2527e82e68d3d919b4c3a53894fc7e414879.json.gz",
+      "bytes": 764648,
+      "sha256": "7e7c2e88b1ecbba9c8ad53ae5aa9fb82c61f6c5c8dce673edb63cb2093d3cff2"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/ja.d5bddee3dc4f7efca430b754b020ee26e7f32746ffa31bb1856e0717b72fd066.json.gz",
+      "bytes": 862804,
+      "sha256": "258c95ac6f99671832b1cfc6005b55829f6e6e8f62a7974602957921f1ced0ab"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/ko.ef816b9f1aad7300afa5cf8dec04707bb41d01ca18c33611cdba9ba8a234e51b.json.gz",
+      "bytes": 724634,
+      "sha256": "ba972a2cba6b25539a4a8d9527008f8f2fa4fcb01302abd64e921dcb5cba2c94"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/nl.74d47df22ad645c01b905d48c8e2e7d32ee70bfaec1c46da42873daebc47ac20.json.gz",
+      "bytes": 770281,
+      "sha256": "e4729d48d47d25c9c29bff6b4375dc8c7e8c999eedd8c90ce12f747af38edf58"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/pl.b9899744131750ea7314945b311ca473cfcd58636fd866fe551ec3a98a76c9d9.json.gz",
+      "bytes": 811218,
+      "sha256": "fb36673c31604a35a0e4a0f8e147d82a28594d5b16046fe97ebe792e7be9631c"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/pt-br.250e9c4b9f16604959bcfb425a9c399b91c7bebb9db19e3fcc409ea95d715def.json.gz",
+      "bytes": 670049,
+      "sha256": "851acc1af4d3aa363cfc633a8eb2f1ca7de4718a44dfb016c328472c4ee42fc5"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/ru.5795bf21c85eff500c7e2dafa42491fcf004483faad370251666a3714f3b0379.json.gz",
+      "bytes": 885004,
+      "sha256": "b2579ee598399ab1b638ff52b030f18b598966f9e85bb78f9bc9abfc60a6f743"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/sv.6bb378597703e3d213758c465de4a929efb48c33bfd55128f348212a1b0d656e.json.gz",
+      "bytes": 773711,
+      "sha256": "c49c7581232c423eeb9b85027481207fc391d934878c8d4ff7a5b2a7701c8330"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/uk.d23c56d917662314f0f3a3378de67a8c7d82b6379679b762288659f2b2ed018c.json.gz",
+      "bytes": 893202,
+      "sha256": "45c1e3817b03f661835a189c1bfa976abe76440aa682631c022e5c2a562e43bc"
+    },
+    {
+      "path": "catalogs/global/mainstream/objects/zh-hans.73a8a900fe8854f5d1011094ff6ae9eabecd14dc7a999516ae92840b73cee2b9.json.gz",
+      "bytes": 716508,
+      "sha256": "e40bff536572a64cbacf4e76e4973a9c730485eb4c05bace5121d00b9c22e734"
+    },
+    {
+      "path": "catalogs/global/mainstream/releases/OZ-CATALOG-002-R7/manifest.b4527f7459a9a1380a62d33f3dc0ea8a81b009ae15f3004f18aea3233d936eb1.json",
+      "bytes": 10314,
+      "sha256": "b4527f7459a9a1380a62d33f3dc0ea8a81b009ae15f3004f18aea3233d936eb1"
+    },
+    {
+      "path": "catalogs/schema/manifest-v1.schema.json",
+      "bytes": 6423,
+      "sha256": "d444c827c72e4c47d9d26b3bd543ac43617803622e01f23f1f5bb31d515cb0e7"
+    },
+    {
+      "path": "catalogs/schema/registry-v1.schema.json",
+      "bytes": 12381,
+      "sha256": "e0a6ae7252288725820ffde5e8bbcbdf6880faedb351dd3e4466b6bcfe0385d8"
+    }
+  ]
+}

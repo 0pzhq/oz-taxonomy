@@ -55,11 +55,17 @@ def canonical(item):
     return {key: item[key] for key in names if key in item}
 
 
-def source_editions(repo):
+def source_editions(repo, release=None):
     result = {}
     navigation = parse((repo / "catalogs/navigation-visuals.json").read_bytes())
     for name, filename in (("mainstream", "index.json"), ("anything", "master-index.json")):
-        idx = parse((repo / filename).read_bytes())
+        index = repo / filename
+        if release is not None:
+            need(release and Path(release).name == release and release != "..", "Invalid source release")
+            index = repo / "releases" / release / ("master" if name == "anything" else "mainstream") / "index.json"
+        idx = parse(index.read_bytes())
+        if release is not None:
+            need(idx["distributionRevision"] == release, "Unexpected source release")
         result[name] = {}
         for locale, desc in idx["locales"].items():
             prefix = "/0pzhq/oz-taxonomy/main/"
@@ -219,6 +225,7 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
     visible = {locale: set() for locale in LOCALES}
     descriptions = parse((repo / "catalogs/governance/catalog-descriptions.json").read_bytes())
     sources = source_editions(repo)
+    pinned_masters = {}
     geography = inspect_geography(public, repo, sources["anything"]["en"], cards)
     expandable = inspect_expandable(public, repo, sources["anything"]["en"], cards, geography)
     assigned = geography.keys() | expandable.keys()
@@ -358,7 +365,15 @@ def inspect_publication(release, repo=ROOT, schema=True, allow_candidates=False)
                 need(entry["id"] in regional_sources, "Regional publication has no reviewed source")
                 regional = regional_sources[entry["id"]]
                 need(choice_set == {row["id"] for row in regional["items"]}, "Regional inventory differs from source")
-                original = {row["id"]: row for row in sources["anything"][locale]["items"]}
+                # A globally adopted concept can still be new relative to the
+                # frozen MASTER against which this regional edition was reviewed.
+                pin = regional["masterBaseline"]
+                release = pin["release"]
+                if release not in pinned_masters:
+                    pinned_masters[release] = source_editions(repo, release)["anything"]
+                baseline_data = pinned_masters[release][locale]
+                need(baseline_data["masterSha256"] == pin["masterSha256"], "Regional baseline mismatch")
+                original = {row["id"]: row for row in baseline_data["items"]}
                 for record in regional["items"]:
                     key = record["id"]
                     row = by_id[key]

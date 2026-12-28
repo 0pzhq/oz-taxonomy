@@ -1,6 +1,6 @@
-# Taxonomy 2026 · English review
+# Taxonomy 2026
 
-The review adds **1,327 Topics** to the existing English lists. It retains the published IDs, item records, catalog assignments, safety exclusions and branch structure. The live indexes, other language editions and regional catalogs remain unchanged.
+The release adds **1,327 Topics** in all 18 languages. It retains the published IDs, item records, catalog assignments, safety exclusions and branch structure. The country candidates keep their original, separately reviewed baseline.
 
 | Catalog | Before | New Activities | New Interests | Added | After |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -9,6 +9,14 @@ The review adds **1,327 Topics** to the existing English lists. It retains the p
 | Combined | 5,077 | 278 | 1,049 | 1,327 | 6,404 |
 
 Counts refer to selectable IDs. The 68 new adult Topics belong to ANYTHING and count once in its total. A catalog can also carry nonselectable records to support navigation. ANYTHING remains optional. Adult visibility in unsolicited discovery still requires the existing separate choice.
+
+## Language editions and cards
+
+The [17 translations](i18n/) use the same canonical IDs and order as the English file. Titles and definitions are separate. The search column includes local terms and English names and aliases. AI-assisted review covered wording, ambiguous terms, technical names and consistency. Independent native-speaker review is pending.
+
+Each new ID has a symbol, an avatar and a background in the [shared index](../../cards/detail-v1/index.json). The new 4 by 4 sheets begin at a330 and b566. Slot numbers are independent for the two layers. The same ID resolves to the same pair in every locale.
+
+Run `python3 tools/release_taxonomy_2026.py` from the taxonomy root to reproduce the [source release](../../../releases/TAXONOMY-2026/MANIFEST.json) from the frozen visual editions. Then follow the [catalog build](../../README.md). The source Role mapping extends the 001 decisions. The [website mapping](../../../role-hints/OZ-ROLE-HINTS-003-WEB/MANIFEST.json) extends the site's 002 decisions with the same new hints. The existing Parenting & Children group and prior exclusions remain in force.
 
 ## Reviewing the additions
 
@@ -37,4 +45,4 @@ python3 tools/maintenance/taxonomy_2026.py ../oz-taxonomy/releases/TAXONOMY-2026
 OZ_TAXONOMY_REVIEW="$(realpath dist/english-search/en.*.json)" node --test --test-name-pattern='English taxonomy review' tests/explorer-search.test.mjs
 ```
 
-The review search data includes the original inventory plus all 1,327 additions, their 2,794 alternative terms, browse placements and Role masks. The website and standalone Client use the same Explorer search module. The English review is isolated from deployment. Translating and promoting the catalog is a separate decision after review.
+The review search data includes the original inventory plus all 1,327 additions, their 2,794 alternative terms, browse placements and Role masks. The website and standalone Client use the same Explorer search module. The English review is isolated from deployment. The complete release uses the multilingual inputs above.

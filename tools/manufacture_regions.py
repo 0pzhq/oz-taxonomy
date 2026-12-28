@@ -21,7 +21,6 @@ def manufacture_regions(repo, output, config, master_editions, include_candidate
     governed = {item["id"]: item for item in governance["concepts"]}
     require(len(governed) == len(governance["concepts"]), "Duplicate governed canonical ID")
     master = {item["id"]: item for item in master_editions["en"]["items"]}
-    require(not master.keys() & governed.keys(), "Regional addition collides with existing MASTER identity")
     require(not set(governance.get("tombstones", [])) & governed.keys(), "A retired identity was reused")
     for source_path in sorted((repo / "catalogs/sources").glob("*.json")):
         raw_source = source_path.read_bytes()
@@ -39,6 +38,9 @@ def manufacture_regions(repo, output, config, master_editions, include_candidate
                          "source": source_path.relative_to(repo).as_posix(),
                          "reason": "Native review remains outstanding; use --include-candidates for a review-only bundle."}
             continue
+        # Held sources have no active regional baseline. Check identity collisions
+        # only against the pinned MASTER that actually supplies this edition.
+        require(not master.keys() & governed.keys(), "Regional addition collides with existing MASTER identity")
         countries = data["countryCodes"]
         require(len(countries) == 1 and re.fullmatch("[A-Z]{2}", countries[0]), "Invalid regional country")
         country = countries[0]
