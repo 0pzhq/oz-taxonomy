@@ -1,6 +1,6 @@
 # Independent catalog manufacture
 
-The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and host eligibility. Web catalog choices are shared across Personas on a device. Each Persona retains its own participation and disclosure. **OZ-CATALOG-004** builds two global catalogs for 18 locales. All 4,803 [January additions](programs/TAXONOMY-2027-R1/README.md) use English text across those locales pending local review. Earlier translations remain intact. The separate review bundle includes twelve [country candidates](programs/OZ-CATALOG-003/README.md).
+The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and host eligibility. Web catalog choices are shared across Personas on a device. Each Persona retains its own participation and disclosure. **OZ-CATALOG-004-R2** builds two global catalogs for 18 locales. All 4,803 [January additions](programs/TAXONOMY-2027-R2/README.md) use localized text with earlier English search terms retained. The review was AI-assisted. Independent native review is pending. Earlier translations remain intact. The separate review bundle includes twelve [country candidates](programs/OZ-CATALOG-003/README.md).
 
 | Catalog | Selectable Topics | Retained records | Languages |
 | --- | ---: | ---: | ---: |
@@ -9,7 +9,7 @@ The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectab
 
 The two global catalogs partition the 11,207 selectable Topics in MASTER after the [safety exclusions](governance/excluded-topic-ids.json). The source graphs contain 13,626 MAINSTREAM records and 14,354 MASTER records per locale. Structure and supporting references can appear in both web catalogs. The [regional dashboard](programs/OZ-CATALOG-003/reports/dashboard.json) covers the country candidates and outstanding review items.
 
-The [release configuration](release.json) selects [generation 2027010201](../releases/OZ-CATALOG-004/2027010201/catalogs.json). The [publication receipt](../releases/OZ-CATALOG-004/2027010201/PUBLICATION.json) records build files and the [validation report](../releases/OZ-CATALOG-004/2027010201/validation.json) covers qualification. Compare the [served registry](https://0pz.me/catalogs/catalogs.json) and both manifest hashes before reporting a deployment.
+The [release configuration](release.json) selects [generation 2027010202](../releases/OZ-CATALOG-004/2027010202/catalogs.json). The [publication receipt](../releases/OZ-CATALOG-004/2027010202/PUBLICATION.json) records build files and the [validation report](../releases/OZ-CATALOG-004/2027010202/validation.json) covers qualification. Compare the [served registry](https://0pz.me/catalogs/catalogs.json) and both manifest hashes before reporting a deployment.
 
 ## Explorer card artwork
 
@@ -21,7 +21,7 @@ The website stages [detail artwork](cards/detail-v1/index.json) separately. Its 
 
 ## Reproduce and qualify
 
-Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml). The commands below start with the current source indexes. To regenerate them first, follow the [source release instructions](programs/TAXONOMY-2027-R1/README.md#reproduce-the-release).
+Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml). The commands below start with the current source indexes. To regenerate them first, follow the [source release instructions](programs/TAXONOMY-2027-R2/README.md#reproduce-the-release).
 
 ```sh
 python3 tools/manufacture_catalogs.py --output-dir dist/catalog-release

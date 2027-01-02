@@ -2,6 +2,12 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2027010202 · 2 January 2027
+
+[TAXONOMY-2027-R2](releases/TAXONOMY-2027-R2/MANIFEST.json) revises the labels, descriptions and search terms of the 4,803 January Topics in all 18 editions. [Source tables and review scope](catalogs/programs/TAXONOMY-2027-R2/README.md) cover 86,454 title positions. The editorial process was AI-assisted. Independent native review is pending.
+
+[OZ-CATALOG-004-R2](releases/OZ-CATALOG-004/2027010202/catalogs.json) retains the 10,579 MAINSTREAM and 628 ANYTHING selectable IDs, role hints, artwork and ordering. The [receipt](releases/OZ-CATALOG-004/2027010202/PUBLICATION.json) and [validation report](releases/OZ-CATALOG-004/2027010202/validation.json) cover the produced files. Deployment is separate.
+
 ## Catalog registry generation 2027010201 · 2 January 2027
 
 [TAXONOMY-2027-R1](releases/TAXONOMY-2027-R1/MANIFEST.json) appends 3,618 Activities and 1,185 Interests across [nine collections](catalogs/programs/TAXONOMY-2027-R1/README.md). MAINSTREAM has 13,626 source records and MASTER has 14,354 per locale. The 4,803 new Topics use English text in all 18 locale editions pending local review. Earlier localized records keep their IDs and positions. The [Client edition](releases/TAXONOMY-2027-R1-CLIENT/MANIFEST.json) uses the [web Role mapping](role-hints/OZ-ROLE-HINTS-004-WEB/MANIFEST.json).

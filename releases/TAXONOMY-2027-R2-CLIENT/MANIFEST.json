@@ -1,0 +1,526 @@
+{
+  "schema": "oz.role-hints.release.v1",
+  "release": "TAXONOMY-2027-R2-CLIENT",
+  "payloadSchema": "oz.navigator.v4.expanded-review",
+  "sourceMasterSha256": "72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb",
+  "mappingSha256": "5b38a834b432e2325490dd48553e37a6a32a92013bd2c532a40053992538afd3",
+  "catalogs": {
+    "MASTER": {
+      "release": "OZ-MASTER-2027-R2-CLIENT",
+      "catalogId": "oz.catalog.navigator.expanded-review",
+      "locales": {
+        "en": {
+          "fullFile": "master/full/en.7706b551d85b8d9b7ed591f70dc447e27c1aadc620c1b90fadc987c532491093.json",
+          "fullBytes": 9826249,
+          "fullSha256": "7706b551d85b8d9b7ed591f70dc447e27c1aadc620c1b90fadc987c532491093",
+          "bootstrapFile": "master/bootstrap/en.7706b551d85b8d9b7ed591f70dc447e27c1aadc620c1b90fadc987c532491093.json.gz",
+          "bootstrapBytes": 932849,
+          "bootstrapSha256": "57c518b0e7247bc501bb97e73296c970e0f32e3fb30891f31de7b2d0ca72114c",
+          "sourceSha256": "e680aead31236ae2133efd535416843a6b4b72b5bbc3b77a1da2786866bb9cb7",
+          "sourceBytes": 9790947,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/en.e680aead31236ae2133efd535416843a6b4b72b5bbc3b77a1da2786866bb9cb7.json",
+          "priorPayloadSha256": "e680aead31236ae2133efd535416843a6b4b72b5bbc3b77a1da2786866bb9cb7"
+        },
+        "he": {
+          "fullFile": "master/full/he.5d6f63718a4fa047be374ef9ba8c609ef7abb3315fc5ec3d0bd6183ea52354e3.json",
+          "fullBytes": 11290259,
+          "fullSha256": "5d6f63718a4fa047be374ef9ba8c609ef7abb3315fc5ec3d0bd6183ea52354e3",
+          "bootstrapFile": "master/bootstrap/he.5d6f63718a4fa047be374ef9ba8c609ef7abb3315fc5ec3d0bd6183ea52354e3.json.gz",
+          "bootstrapBytes": 1108403,
+          "bootstrapSha256": "805a31875efd37221237203f906e8a59d346d2de88c1225e65b0a01d685e3885",
+          "sourceSha256": "0c36f5a78fe40c78fc3e148459a1f7e73151c3993632a9127f3f69807313c9a5",
+          "sourceBytes": 10752195,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/he.0c36f5a78fe40c78fc3e148459a1f7e73151c3993632a9127f3f69807313c9a5.json",
+          "priorPayloadSha256": "0c36f5a78fe40c78fc3e148459a1f7e73151c3993632a9127f3f69807313c9a5"
+        },
+        "ru": {
+          "fullFile": "master/full/ru.6447893b52d7c083180bfb5507084ff62021b4e594ba32b39edf8079c5cfcba6.json",
+          "fullBytes": 14818433,
+          "fullSha256": "6447893b52d7c083180bfb5507084ff62021b4e594ba32b39edf8079c5cfcba6",
+          "bootstrapFile": "master/bootstrap/ru.6447893b52d7c083180bfb5507084ff62021b4e594ba32b39edf8079c5cfcba6.json.gz",
+          "bootstrapBytes": 1340822,
+          "bootstrapSha256": "4481fbf26104374007e5cf60d9a7c0abf27f889d8cf3bd3bed1965ec3ede936b",
+          "sourceSha256": "7cb8b942842d7c5c7e1683358b4817f0d9c3eace8cc776074df7f3cc6905bf2b",
+          "sourceBytes": 13820170,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/ru.7cb8b942842d7c5c7e1683358b4817f0d9c3eace8cc776074df7f3cc6905bf2b.json",
+          "priorPayloadSha256": "7cb8b942842d7c5c7e1683358b4817f0d9c3eace8cc776074df7f3cc6905bf2b"
+        },
+        "ja": {
+          "fullFile": "master/full/ja.bb4c94f672b1494a74e63f01f0c362ee857a76c6e165625017c1422bbffeeb86.json",
+          "fullBytes": 12447884,
+          "fullSha256": "bb4c94f672b1494a74e63f01f0c362ee857a76c6e165625017c1422bbffeeb86",
+          "bootstrapFile": "master/bootstrap/ja.bb4c94f672b1494a74e63f01f0c362ee857a76c6e165625017c1422bbffeeb86.json.gz",
+          "bootstrapBytes": 1275507,
+          "bootstrapSha256": "ce4fec35f7988f7b2b51196687d132efa3d25a305ddb3a3111b64d2bb0e01a04",
+          "sourceSha256": "b2f123d95ed055fc0f3bc076b67a61425835d1ac6807d9e27112dc9eed5648b0",
+          "sourceBytes": 12178750,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/ja.b2f123d95ed055fc0f3bc076b67a61425835d1ac6807d9e27112dc9eed5648b0.json",
+          "priorPayloadSha256": "b2f123d95ed055fc0f3bc076b67a61425835d1ac6807d9e27112dc9eed5648b0"
+        },
+        "zh-hans": {
+          "fullFile": "master/full/zh-hans.7b34bbeaef79caa1d5bacdec6775073246de7669937d6eaa6f3449c15ca889e8.json",
+          "fullBytes": 9758315,
+          "fullSha256": "7b34bbeaef79caa1d5bacdec6775073246de7669937d6eaa6f3449c15ca889e8",
+          "bootstrapFile": "master/bootstrap/zh-hans.7b34bbeaef79caa1d5bacdec6775073246de7669937d6eaa6f3449c15ca889e8.json.gz",
+          "bootstrapBytes": 1101820,
+          "bootstrapSha256": "233c4ba223842948e8ea50d15dfbde338f15f19ba48b728f62f7894a3d9c3520",
+          "sourceSha256": "18ecacde66c9ea812cafee33106a18a06efea21356b8a4a57e1af12990e0ce12",
+          "sourceBytes": 9702855,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/zh-hans.18ecacde66c9ea812cafee33106a18a06efea21356b8a4a57e1af12990e0ce12.json",
+          "priorPayloadSha256": "18ecacde66c9ea812cafee33106a18a06efea21356b8a4a57e1af12990e0ce12"
+        },
+        "ko": {
+          "fullFile": "master/full/ko.1d98a06a52746feba781118e5c65e6b32d497e472273eea10d2f2729c0639686.json",
+          "fullBytes": 10168458,
+          "fullSha256": "1d98a06a52746feba781118e5c65e6b32d497e472273eea10d2f2729c0639686",
+          "bootstrapFile": "master/bootstrap/ko.1d98a06a52746feba781118e5c65e6b32d497e472273eea10d2f2729c0639686.json.gz",
+          "bootstrapBytes": 1114048,
+          "bootstrapSha256": "c20113ca6c870ef727b3c5b2027af9d3df410a809ed6a7e96925be67005d3514",
+          "sourceSha256": "58b6858a9530e0f2d501bc9f324bf87228cb9783d6c418265f9d2a1a743d557f",
+          "sourceBytes": 9962236,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/ko.58b6858a9530e0f2d501bc9f324bf87228cb9783d6c418265f9d2a1a743d557f.json",
+          "priorPayloadSha256": "58b6858a9530e0f2d501bc9f324bf87228cb9783d6c418265f9d2a1a743d557f"
+        },
+        "es": {
+          "fullFile": "master/full/es.6297f2190d35fddcc06b650a9ace720220aa7cc28aadaf781c27db8eb0e43e4f.json",
+          "fullBytes": 10438563,
+          "fullSha256": "6297f2190d35fddcc06b650a9ace720220aa7cc28aadaf781c27db8eb0e43e4f",
+          "bootstrapFile": "master/bootstrap/es.6297f2190d35fddcc06b650a9ace720220aa7cc28aadaf781c27db8eb0e43e4f.json.gz",
+          "bootstrapBytes": 1052708,
+          "bootstrapSha256": "8044e7021a0b29a2163346182a766e478c166b27b34d346527c92fee2af6ecab",
+          "sourceSha256": "a29dd8adacb50a10a4fd1fc26b97ad2db1e1b7bcbb7dc2ec528a8e82afa0d2cd",
+          "sourceBytes": 10037592,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/es.a29dd8adacb50a10a4fd1fc26b97ad2db1e1b7bcbb7dc2ec528a8e82afa0d2cd.json",
+          "priorPayloadSha256": "a29dd8adacb50a10a4fd1fc26b97ad2db1e1b7bcbb7dc2ec528a8e82afa0d2cd"
+        },
+        "pt-br": {
+          "fullFile": "master/full/pt-br.16fa2d843c133e06b59aab46ce521114c7c6d6ce7347d3fc194146f358b3bf18.json",
+          "fullBytes": 10440585,
+          "fullSha256": "16fa2d843c133e06b59aab46ce521114c7c6d6ce7347d3fc194146f358b3bf18",
+          "bootstrapFile": "master/bootstrap/pt-br.16fa2d843c133e06b59aab46ce521114c7c6d6ce7347d3fc194146f358b3bf18.json.gz",
+          "bootstrapBytes": 1057793,
+          "bootstrapSha256": "b2ff301da51cd4e3f246654e0d8570717503b6a5fe6a50bdbb8f658f01def948",
+          "sourceSha256": "0b5d961103df8033b84a254a4f81e6c480f36dc5f5002f09677fd222ce0c5d3b",
+          "sourceBytes": 10061766,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/pt-br.0b5d961103df8033b84a254a4f81e6c480f36dc5f5002f09677fd222ce0c5d3b.json",
+          "priorPayloadSha256": "0b5d961103df8033b84a254a4f81e6c480f36dc5f5002f09677fd222ce0c5d3b"
+        },
+        "hi": {
+          "fullFile": "master/full/hi.9f49fa99252c3669c8b83ff5919497850621fb30e67d344bb8d74868d09a8ae1.json",
+          "fullBytes": 13860780,
+          "fullSha256": "9f49fa99252c3669c8b83ff5919497850621fb30e67d344bb8d74868d09a8ae1",
+          "bootstrapFile": "master/bootstrap/hi.9f49fa99252c3669c8b83ff5919497850621fb30e67d344bb8d74868d09a8ae1.json.gz",
+          "bootstrapBytes": 1213395,
+          "bootstrapSha256": "a7390220c706d7d21a8b0fb5dd8a264559627546bae7d45a5f573cf1473432f3",
+          "sourceSha256": "bb42aacf5d90acf7038ca5f5dd4fa2d78d0200c8b794fe8094672451ef14ef6a",
+          "sourceBytes": 12441327,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/hi.bb42aacf5d90acf7038ca5f5dd4fa2d78d0200c8b794fe8094672451ef14ef6a.json",
+          "priorPayloadSha256": "bb42aacf5d90acf7038ca5f5dd4fa2d78d0200c8b794fe8094672451ef14ef6a"
+        },
+        "de": {
+          "fullFile": "master/full/de.a00d1841f8d943fc696f71ea4f2572783df94e898c09fe3100ce8853611fe507.json",
+          "fullBytes": 11533430,
+          "fullSha256": "a00d1841f8d943fc696f71ea4f2572783df94e898c09fe3100ce8853611fe507",
+          "bootstrapFile": "master/bootstrap/de.a00d1841f8d943fc696f71ea4f2572783df94e898c09fe3100ce8853611fe507.json.gz",
+          "bootstrapBytes": 1186419,
+          "bootstrapSha256": "bcaac8f259618b65575558f12a546663084c91dcf6236ce60e2e7324faab9d60",
+          "sourceSha256": "3d6255a04e2de6d2d59232978a213fba3442e0ef64309da52d45fc27a746ad71",
+          "sourceBytes": 11189496,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/de.3d6255a04e2de6d2d59232978a213fba3442e0ef64309da52d45fc27a746ad71.json",
+          "priorPayloadSha256": "3d6255a04e2de6d2d59232978a213fba3442e0ef64309da52d45fc27a746ad71"
+        },
+        "fr": {
+          "fullFile": "master/full/fr.85fe914d160c65c6a6a7cbcf3c4d3d8a93c35189ab3c50cd6300719547fce801.json",
+          "fullBytes": 11740909,
+          "fullSha256": "85fe914d160c65c6a6a7cbcf3c4d3d8a93c35189ab3c50cd6300719547fce801",
+          "bootstrapFile": "master/bootstrap/fr.85fe914d160c65c6a6a7cbcf3c4d3d8a93c35189ab3c50cd6300719547fce801.json.gz",
+          "bootstrapBytes": 1180827,
+          "bootstrapSha256": "2b0d9f64cdafdb7d6fa668ffa57b54c208ba11032c4ed45767d7fe7b8126d62a",
+          "sourceSha256": "e1820148b8e08fc6c2d3979c4f33d3cc7c078f05a7dc51df632162d6e5334c85",
+          "sourceBytes": 11302863,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/fr.e1820148b8e08fc6c2d3979c4f33d3cc7c078f05a7dc51df632162d6e5334c85.json",
+          "priorPayloadSha256": "e1820148b8e08fc6c2d3979c4f33d3cc7c078f05a7dc51df632162d6e5334c85"
+        },
+        "it": {
+          "fullFile": "master/full/it.aa895de4f29f3ca602ea65dc93fd9a8445a2d86d2f650e9b310a7ffa11b5d586.json",
+          "fullBytes": 11508595,
+          "fullSha256": "aa895de4f29f3ca602ea65dc93fd9a8445a2d86d2f650e9b310a7ffa11b5d586",
+          "bootstrapFile": "master/bootstrap/it.aa895de4f29f3ca602ea65dc93fd9a8445a2d86d2f650e9b310a7ffa11b5d586.json.gz",
+          "bootstrapBytes": 1157968,
+          "bootstrapSha256": "affa526acf7334644f49ee902a9e7d627b4e5f6ba485f03f1cb1407018e8c855",
+          "sourceSha256": "a4190b606fccfa6c99642531ab69e0a2ca17171695793aab9f3dfacd67867951",
+          "sourceBytes": 11134923,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/it.a4190b606fccfa6c99642531ab69e0a2ca17171695793aab9f3dfacd67867951.json",
+          "priorPayloadSha256": "a4190b606fccfa6c99642531ab69e0a2ca17171695793aab9f3dfacd67867951"
+        },
+        "pl": {
+          "fullFile": "master/full/pl.04050613797ba6569f621e2b7957e68f13654828fc8bb201ce425a006008190f.json",
+          "fullBytes": 11616546,
+          "fullSha256": "04050613797ba6569f621e2b7957e68f13654828fc8bb201ce425a006008190f",
+          "bootstrapFile": "master/bootstrap/pl.04050613797ba6569f621e2b7957e68f13654828fc8bb201ce425a006008190f.json.gz",
+          "bootstrapBytes": 1220457,
+          "bootstrapSha256": "7ec55ef277169bd4329deff44e794137a4690a83a870a6e7a1659103f623eb90",
+          "sourceSha256": "b1a4d3c901e1941f1118eed1c620d4c69f3faa97fc4d1751e4b6fd5935594b55",
+          "sourceBytes": 11296832,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/pl.b1a4d3c901e1941f1118eed1c620d4c69f3faa97fc4d1751e4b6fd5935594b55.json",
+          "priorPayloadSha256": "b1a4d3c901e1941f1118eed1c620d4c69f3faa97fc4d1751e4b6fd5935594b55"
+        },
+        "uk": {
+          "fullFile": "master/full/uk.6498f4a3f7b40bfeb938fe59d6ce3e0c312ecd95835e91dd42bc13e91799bec4.json",
+          "fullBytes": 14115939,
+          "fullSha256": "6498f4a3f7b40bfeb938fe59d6ce3e0c312ecd95835e91dd42bc13e91799bec4",
+          "bootstrapFile": "master/bootstrap/uk.6498f4a3f7b40bfeb938fe59d6ce3e0c312ecd95835e91dd42bc13e91799bec4.json.gz",
+          "bootstrapBytes": 1346178,
+          "bootstrapSha256": "64b8990a26567982740c3e0f51cd465a7f5986c32ff1d6bc764d4178755f2c0a",
+          "sourceSha256": "983f85918c8d4bba2531d7f4eab94184be6fc8ee0a620932d8ab622493889f55",
+          "sourceBytes": 13177224,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/uk.983f85918c8d4bba2531d7f4eab94184be6fc8ee0a620932d8ab622493889f55.json",
+          "priorPayloadSha256": "983f85918c8d4bba2531d7f4eab94184be6fc8ee0a620932d8ab622493889f55"
+        },
+        "nl": {
+          "fullFile": "master/full/nl.fbfc0a602ea2b93c440ef91cdf05290f04dff0318e8834f264a2f6a20f9ade55.json",
+          "fullBytes": 11477612,
+          "fullSha256": "fbfc0a602ea2b93c440ef91cdf05290f04dff0318e8834f264a2f6a20f9ade55",
+          "bootstrapFile": "master/bootstrap/nl.fbfc0a602ea2b93c440ef91cdf05290f04dff0318e8834f264a2f6a20f9ade55.json.gz",
+          "bootstrapBytes": 1160681,
+          "bootstrapSha256": "776255f269e92676a6425e6c7191b1a1585ee0e6c7eba861f3e1b648554d605f",
+          "sourceSha256": "ad106c063af0bb9daba03ed4d8bcc8abba31b4c4c576a28a7d71c40bd444f625",
+          "sourceBytes": 11181556,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/nl.ad106c063af0bb9daba03ed4d8bcc8abba31b4c4c576a28a7d71c40bd444f625.json",
+          "priorPayloadSha256": "ad106c063af0bb9daba03ed4d8bcc8abba31b4c4c576a28a7d71c40bd444f625"
+        },
+        "el": {
+          "fullFile": "master/full/el.53fa7a53b3f2634c1678ff32e3d7833ce039fb63d49f7934b1a6c583c725b933.json",
+          "fullBytes": 14837081,
+          "fullSha256": "53fa7a53b3f2634c1678ff32e3d7833ce039fb63d49f7934b1a6c583c725b933",
+          "bootstrapFile": "master/bootstrap/el.53fa7a53b3f2634c1678ff32e3d7833ce039fb63d49f7934b1a6c583c725b933.json.gz",
+          "bootstrapBytes": 1385212,
+          "bootstrapSha256": "500d521d25b34e1c48eae3f911143a5be3583b624c51eb52d85fa05b02613a4d",
+          "sourceSha256": "34c84c6cb0769e475c3594dac18b48c2215c1b8652012d1f4c0b9f63502a8b9f",
+          "sourceBytes": 13689337,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/el.34c84c6cb0769e475c3594dac18b48c2215c1b8652012d1f4c0b9f63502a8b9f.json",
+          "priorPayloadSha256": "34c84c6cb0769e475c3594dac18b48c2215c1b8652012d1f4c0b9f63502a8b9f"
+        },
+        "cs": {
+          "fullFile": "master/full/cs.21497e755118c08448d1eeb98a731b34aedc0bdf152bba44ac00178e2f5cc8bc.json",
+          "fullBytes": 11482691,
+          "fullSha256": "21497e755118c08448d1eeb98a731b34aedc0bdf152bba44ac00178e2f5cc8bc",
+          "bootstrapFile": "master/bootstrap/cs.21497e755118c08448d1eeb98a731b34aedc0bdf152bba44ac00178e2f5cc8bc.json.gz",
+          "bootstrapBytes": 1204968,
+          "bootstrapSha256": "1289aa3abae7250239f120cd4a7654c76d7e9aa7c6d8559e054b900f448ad6a9",
+          "sourceSha256": "25a541eac26e877614ed3c6b7242aa20b4f5d5b9a8d1a4abd11ab885972b52ec",
+          "sourceBytes": 11176113,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/cs.25a541eac26e877614ed3c6b7242aa20b4f5d5b9a8d1a4abd11ab885972b52ec.json",
+          "priorPayloadSha256": "25a541eac26e877614ed3c6b7242aa20b4f5d5b9a8d1a4abd11ab885972b52ec"
+        },
+        "sv": {
+          "fullFile": "master/full/sv.4a80512ce13b1252c950e6368cca8de77f566ba7741acd50414c5eb7caf9cfb0.json",
+          "fullBytes": 11298825,
+          "fullSha256": "4a80512ce13b1252c950e6368cca8de77f566ba7741acd50414c5eb7caf9cfb0",
+          "bootstrapFile": "master/bootstrap/sv.4a80512ce13b1252c950e6368cca8de77f566ba7741acd50414c5eb7caf9cfb0.json.gz",
+          "bootstrapBytes": 1159932,
+          "bootstrapSha256": "3edf53d7120d541239dbd771995daa2399ff67baa0ac151ae47aeddaad78082e",
+          "sourceSha256": "17eefb388b10247cf911f8f5114caf468e1ddba3ae69c0b32b773d15712a88c5",
+          "sourceBytes": 11031679,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/master/full/sv.17eefb388b10247cf911f8f5114caf468e1ddba3ae69c0b32b773d15712a88c5.json",
+          "priorPayloadSha256": "17eefb388b10247cf911f8f5114caf468e1ddba3ae69c0b32b773d15712a88c5"
+        }
+      }
+    },
+    "MAINSTREAM": {
+      "release": "OZ-MAINSTREAM-2027-R2-CLIENT",
+      "catalogId": "oz.catalog.navigator.mainstream",
+      "locales": {
+        "en": {
+          "fullFile": "mainstream/full/en.8e4486b86b02c20ac5ba32aacab868db109b0f1afb58133982996a7903e5ad21.json",
+          "fullBytes": 9313876,
+          "fullSha256": "8e4486b86b02c20ac5ba32aacab868db109b0f1afb58133982996a7903e5ad21",
+          "bootstrapFile": "mainstream/bootstrap/en.8e4486b86b02c20ac5ba32aacab868db109b0f1afb58133982996a7903e5ad21.json.gz",
+          "bootstrapBytes": 878676,
+          "bootstrapSha256": "0b9c86234882bad48069a9b988a7deed5e57c4a0bda3bf95f81e101137582bfe",
+          "sourceSha256": "ff6bada40a03df39a283a64cdc75341ab6b585ff31b3534d5defc8df97e859a8",
+          "sourceBytes": 9278574,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/en.ff6bada40a03df39a283a64cdc75341ab6b585ff31b3534d5defc8df97e859a8.json",
+          "priorPayloadSha256": "ff6bada40a03df39a283a64cdc75341ab6b585ff31b3534d5defc8df97e859a8"
+        },
+        "he": {
+          "fullFile": "mainstream/full/he.717476741bd7e9146dae409613fb22260d05eec34aa529e4700bf77f58d760ee.json",
+          "fullBytes": 10718281,
+          "fullSha256": "717476741bd7e9146dae409613fb22260d05eec34aa529e4700bf77f58d760ee",
+          "bootstrapFile": "mainstream/bootstrap/he.717476741bd7e9146dae409613fb22260d05eec34aa529e4700bf77f58d760ee.json.gz",
+          "bootstrapBytes": 1048440,
+          "bootstrapSha256": "fb5714a87646ef3968f90218596225b988cd65c606d3f40cf87d973e06ace29a",
+          "sourceSha256": "8ecf0b3981a28161b4cda01ae75b1752ff4d9bda5cb2211091482120802ad7c6",
+          "sourceBytes": 10180217,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/he.8ecf0b3981a28161b4cda01ae75b1752ff4d9bda5cb2211091482120802ad7c6.json",
+          "priorPayloadSha256": "8ecf0b3981a28161b4cda01ae75b1752ff4d9bda5cb2211091482120802ad7c6"
+        },
+        "ru": {
+          "fullFile": "mainstream/full/ru.3fb35f7c092c7e56b64fb0aacb85d779658e38b40d12ba16368cf4ac3418ff94.json",
+          "fullBytes": 14030155,
+          "fullSha256": "3fb35f7c092c7e56b64fb0aacb85d779658e38b40d12ba16368cf4ac3418ff94",
+          "bootstrapFile": "mainstream/bootstrap/ru.3fb35f7c092c7e56b64fb0aacb85d779658e38b40d12ba16368cf4ac3418ff94.json.gz",
+          "bootstrapBytes": 1266821,
+          "bootstrapSha256": "796c16b49a48f3edecb97776ec2104781f01d63505e06679195ce71f9b9a537b",
+          "sourceSha256": "23b8e23a99e40b37b82eeee022c3444e703c7c611ba082bdb83086b7a43e60b8",
+          "sourceBytes": 13031892,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/ru.23b8e23a99e40b37b82eeee022c3444e703c7c611ba082bdb83086b7a43e60b8.json",
+          "priorPayloadSha256": "23b8e23a99e40b37b82eeee022c3444e703c7c611ba082bdb83086b7a43e60b8"
+        },
+        "ja": {
+          "fullFile": "mainstream/full/ja.c09dd302b1680f69188ff418751b1b135f09bd712ae6379af91e499e5a16d981.json",
+          "fullBytes": 11776893,
+          "fullSha256": "c09dd302b1680f69188ff418751b1b135f09bd712ae6379af91e499e5a16d981",
+          "bootstrapFile": "mainstream/bootstrap/ja.c09dd302b1680f69188ff418751b1b135f09bd712ae6379af91e499e5a16d981.json.gz",
+          "bootstrapBytes": 1204960,
+          "bootstrapSha256": "feaf26589f943a27115743267f5bda4d52f91403547e9dddfbcd1554df12a0d6",
+          "sourceSha256": "f03e318918657cd3db3684e80d9b4b4370662aeefd81017192730650d98d2e10",
+          "sourceBytes": 11507759,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/ja.f03e318918657cd3db3684e80d9b4b4370662aeefd81017192730650d98d2e10.json",
+          "priorPayloadSha256": "f03e318918657cd3db3684e80d9b4b4370662aeefd81017192730650d98d2e10"
+        },
+        "zh-hans": {
+          "fullFile": "mainstream/full/zh-hans.c7565598c126e34092bf75059381cae37da51884dc86f754f1f9c7d8fc621665.json",
+          "fullBytes": 9258527,
+          "fullSha256": "c7565598c126e34092bf75059381cae37da51884dc86f754f1f9c7d8fc621665",
+          "bootstrapFile": "mainstream/bootstrap/zh-hans.c7565598c126e34092bf75059381cae37da51884dc86f754f1f9c7d8fc621665.json.gz",
+          "bootstrapBytes": 1041138,
+          "bootstrapSha256": "8a0fa82688ccd97f70336e5e6e17c48ed2faa5b371c54b792153202a2a7e78be",
+          "sourceSha256": "eab3222597e9a9cda0b4cb8c1747abdb83e88f6e9b49f9f0df88a2776792139c",
+          "sourceBytes": 9203067,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/zh-hans.eab3222597e9a9cda0b4cb8c1747abdb83e88f6e9b49f9f0df88a2776792139c.json",
+          "priorPayloadSha256": "eab3222597e9a9cda0b4cb8c1747abdb83e88f6e9b49f9f0df88a2776792139c"
+        },
+        "ko": {
+          "fullFile": "mainstream/full/ko.7b68af99c2c1a2fa75ed4da4508aaa2cd3f9edbee39a85c2a879f22cecc13f3c.json",
+          "fullBytes": 9645932,
+          "fullSha256": "7b68af99c2c1a2fa75ed4da4508aaa2cd3f9edbee39a85c2a879f22cecc13f3c",
+          "bootstrapFile": "mainstream/bootstrap/ko.7b68af99c2c1a2fa75ed4da4508aaa2cd3f9edbee39a85c2a879f22cecc13f3c.json.gz",
+          "bootstrapBytes": 1053506,
+          "bootstrapSha256": "3d43ee6329fc6c872a4cf0d037e43ecf094bf7b73e140c9671d8ccfba138059d",
+          "sourceSha256": "ec126556c7ee61e69bb71701a8f7dc6cf8ea012618cf0313334a4c7938b01458",
+          "sourceBytes": 9439710,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/ko.ec126556c7ee61e69bb71701a8f7dc6cf8ea012618cf0313334a4c7938b01458.json",
+          "priorPayloadSha256": "ec126556c7ee61e69bb71701a8f7dc6cf8ea012618cf0313334a4c7938b01458"
+        },
+        "es": {
+          "fullFile": "mainstream/full/es.01f759517785fed5addb9012f6b22b300250adb53aea11a202483e027bef191e.json",
+          "fullBytes": 9913811,
+          "fullSha256": "01f759517785fed5addb9012f6b22b300250adb53aea11a202483e027bef191e",
+          "bootstrapFile": "mainstream/bootstrap/es.01f759517785fed5addb9012f6b22b300250adb53aea11a202483e027bef191e.json.gz",
+          "bootstrapBytes": 997158,
+          "bootstrapSha256": "5a20c05ba464cbf48b8e6ac5ef74f90b0af9ed1116797da4c59e77b2d26a7cf2",
+          "sourceSha256": "4328f4a72913637bdef55a5b867bee8d49426b9b012449164f703bbb5e8054dd",
+          "sourceBytes": 9512840,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/es.4328f4a72913637bdef55a5b867bee8d49426b9b012449164f703bbb5e8054dd.json",
+          "priorPayloadSha256": "4328f4a72913637bdef55a5b867bee8d49426b9b012449164f703bbb5e8054dd"
+        },
+        "pt-br": {
+          "fullFile": "mainstream/full/pt-br.ff96834d69a81f67dc9410c61001710865b7d918a56d7b96253eab289216c57a.json",
+          "fullBytes": 9913061,
+          "fullSha256": "ff96834d69a81f67dc9410c61001710865b7d918a56d7b96253eab289216c57a",
+          "bootstrapFile": "mainstream/bootstrap/pt-br.ff96834d69a81f67dc9410c61001710865b7d918a56d7b96253eab289216c57a.json.gz",
+          "bootstrapBytes": 1001595,
+          "bootstrapSha256": "821a62e5ee78e5edd15d4c16356df9ee107949c9377f49429d5be5baa0400768",
+          "sourceSha256": "aa326553f9955b77730c24110e8539c705316b36599eee392a79a9ae83efdbd0",
+          "sourceBytes": 9534242,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/pt-br.aa326553f9955b77730c24110e8539c705316b36599eee392a79a9ae83efdbd0.json",
+          "priorPayloadSha256": "aa326553f9955b77730c24110e8539c705316b36599eee392a79a9ae83efdbd0"
+        },
+        "hi": {
+          "fullFile": "mainstream/full/hi.681c6a9b85b7074e676f694cb681048ff62a8f03e69669b76a770a0aec0a5728.json",
+          "fullBytes": 13183333,
+          "fullSha256": "681c6a9b85b7074e676f694cb681048ff62a8f03e69669b76a770a0aec0a5728",
+          "bootstrapFile": "mainstream/bootstrap/hi.681c6a9b85b7074e676f694cb681048ff62a8f03e69669b76a770a0aec0a5728.json.gz",
+          "bootstrapBytes": 1148137,
+          "bootstrapSha256": "575a5b43fe82cb649be11df03b982e785f0984275823577a4eae7cd5619e8c98",
+          "sourceSha256": "611c210ff7787afac22a593492dc31482a68ae1d0e2c2d0d709c48b3df7d7f38",
+          "sourceBytes": 11763880,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/hi.611c210ff7787afac22a593492dc31482a68ae1d0e2c2d0d709c48b3df7d7f38.json",
+          "priorPayloadSha256": "611c210ff7787afac22a593492dc31482a68ae1d0e2c2d0d709c48b3df7d7f38"
+        },
+        "de": {
+          "fullFile": "mainstream/full/de.cc8e9354e15be2dd5574c52b0df2217b5291340fee07e9971893b4509479432f.json",
+          "fullBytes": 10908371,
+          "fullSha256": "cc8e9354e15be2dd5574c52b0df2217b5291340fee07e9971893b4509479432f",
+          "bootstrapFile": "mainstream/bootstrap/de.cc8e9354e15be2dd5574c52b0df2217b5291340fee07e9971893b4509479432f.json.gz",
+          "bootstrapBytes": 1120530,
+          "bootstrapSha256": "5be9f6f8043efd6ecd6e2dd29bde5339f9700cfc968402470f2bd91f74a389f7",
+          "sourceSha256": "d8bf9b766c4d1c819db95d33ca4fe5ac59f56ec08834f7353d4a6494f678b769",
+          "sourceBytes": 10564437,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/de.d8bf9b766c4d1c819db95d33ca4fe5ac59f56ec08834f7353d4a6494f678b769.json",
+          "priorPayloadSha256": "d8bf9b766c4d1c819db95d33ca4fe5ac59f56ec08834f7353d4a6494f678b769"
+        },
+        "fr": {
+          "fullFile": "mainstream/full/fr.46fd601c499e81587e28c0cd00b5ab51716c978d95908991e1d27cb4b7037d98.json",
+          "fullBytes": 11117460,
+          "fullSha256": "46fd601c499e81587e28c0cd00b5ab51716c978d95908991e1d27cb4b7037d98",
+          "bootstrapFile": "mainstream/bootstrap/fr.46fd601c499e81587e28c0cd00b5ab51716c978d95908991e1d27cb4b7037d98.json.gz",
+          "bootstrapBytes": 1114970,
+          "bootstrapSha256": "d68a74f13a201d14f2a231037383e7e5a05881dceb756f08205093fb25e61195",
+          "sourceSha256": "3520a1a8ff61373b5079dd758a673d5535b46fd7d3005182021333b537448bfa",
+          "sourceBytes": 10679414,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/fr.3520a1a8ff61373b5079dd758a673d5535b46fd7d3005182021333b537448bfa.json",
+          "priorPayloadSha256": "3520a1a8ff61373b5079dd758a673d5535b46fd7d3005182021333b537448bfa"
+        },
+        "it": {
+          "fullFile": "mainstream/full/it.a0a8882331128a8daf0af42d694bf11591c04c05cde78e875bec8ea3d115aa5e.json",
+          "fullBytes": 10894344,
+          "fullSha256": "a0a8882331128a8daf0af42d694bf11591c04c05cde78e875bec8ea3d115aa5e",
+          "bootstrapFile": "mainstream/bootstrap/it.a0a8882331128a8daf0af42d694bf11591c04c05cde78e875bec8ea3d115aa5e.json.gz",
+          "bootstrapBytes": 1093772,
+          "bootstrapSha256": "e8aa89a8cf55fbbd69d7fe0e1ece10fb1cae99ca41d6f670d50207cd6a233401",
+          "sourceSha256": "9f89efe3d8abf1086f7f4387f3d8ad0ebd49df468aac5fda0064e52b27d961c5",
+          "sourceBytes": 10520672,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/it.9f89efe3d8abf1086f7f4387f3d8ad0ebd49df468aac5fda0064e52b27d961c5.json",
+          "priorPayloadSha256": "9f89efe3d8abf1086f7f4387f3d8ad0ebd49df468aac5fda0064e52b27d961c5"
+        },
+        "pl": {
+          "fullFile": "mainstream/full/pl.7ddf5a977a3c250c693ed8bc564e298757d8e697fef72cb877242367fdb201f7.json",
+          "fullBytes": 10994729,
+          "fullSha256": "7ddf5a977a3c250c693ed8bc564e298757d8e697fef72cb877242367fdb201f7",
+          "bootstrapFile": "mainstream/bootstrap/pl.7ddf5a977a3c250c693ed8bc564e298757d8e697fef72cb877242367fdb201f7.json.gz",
+          "bootstrapBytes": 1151735,
+          "bootstrapSha256": "14cb50681052dc961de5583a0fc410ecccb54258f0f2f378ac0fd7f280d3159d",
+          "sourceSha256": "39481963ae98d777a41ef3a4c2147804a65c16054bc38c49d7c9809d4916c984",
+          "sourceBytes": 10675015,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/pl.39481963ae98d777a41ef3a4c2147804a65c16054bc38c49d7c9809d4916c984.json",
+          "priorPayloadSha256": "39481963ae98d777a41ef3a4c2147804a65c16054bc38c49d7c9809d4916c984"
+        },
+        "uk": {
+          "fullFile": "mainstream/full/uk.0cad643f9556115e318f1db9fae075e83775e21bbc15baa6191e6f40196820df.json",
+          "fullBytes": 13366356,
+          "fullSha256": "0cad643f9556115e318f1db9fae075e83775e21bbc15baa6191e6f40196820df",
+          "bootstrapFile": "mainstream/bootstrap/uk.0cad643f9556115e318f1db9fae075e83775e21bbc15baa6191e6f40196820df.json.gz",
+          "bootstrapBytes": 1269622,
+          "bootstrapSha256": "8ed66a2cfdeb620bac0a003910ce81d352d9cd9fe6732c1027bde9dd6a14d27b",
+          "sourceSha256": "fd5f1cd08a0d22ea16007cd69389cd7f547b903a5014b0499306271012a264e5",
+          "sourceBytes": 12427641,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/uk.fd5f1cd08a0d22ea16007cd69389cd7f547b903a5014b0499306271012a264e5.json",
+          "priorPayloadSha256": "fd5f1cd08a0d22ea16007cd69389cd7f547b903a5014b0499306271012a264e5"
+        },
+        "nl": {
+          "fullFile": "mainstream/full/nl.ab378fb44ed5a13cc115f078b00fea51fd0ee984c8739b35bbf4f9faf54f84d4.json",
+          "fullBytes": 10858964,
+          "fullSha256": "ab378fb44ed5a13cc115f078b00fea51fd0ee984c8739b35bbf4f9faf54f84d4",
+          "bootstrapFile": "mainstream/bootstrap/nl.ab378fb44ed5a13cc115f078b00fea51fd0ee984c8739b35bbf4f9faf54f84d4.json.gz",
+          "bootstrapBytes": 1095591,
+          "bootstrapSha256": "0cb4f7eb92ce9d4b9ad5ca740830fa7b252bd5322a36f0cb1616722bb395a8be",
+          "sourceSha256": "a20f2d2892c4ced67c447457499c3c7f30186d58765e649cc7045c2b761cfb07",
+          "sourceBytes": 10562908,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/nl.a20f2d2892c4ced67c447457499c3c7f30186d58765e649cc7045c2b761cfb07.json",
+          "priorPayloadSha256": "a20f2d2892c4ced67c447457499c3c7f30186d58765e649cc7045c2b761cfb07"
+        },
+        "el": {
+          "fullFile": "mainstream/full/el.6f00f8277ae047d574cd1b45808436288d6c50d9bf1862c2a02d2eee9c67eee6.json",
+          "fullBytes": 14049631,
+          "fullSha256": "6f00f8277ae047d574cd1b45808436288d6c50d9bf1862c2a02d2eee9c67eee6",
+          "bootstrapFile": "mainstream/bootstrap/el.6f00f8277ae047d574cd1b45808436288d6c50d9bf1862c2a02d2eee9c67eee6.json.gz",
+          "bootstrapBytes": 1306258,
+          "bootstrapSha256": "0e39555496d0e782729b98d2dea376e6d2e7c6645f192afc135f9b80380a5a33",
+          "sourceSha256": "7a59443adf7418d78497f5c12f197a5842f7648aee3d859f9b4e684ac177fb64",
+          "sourceBytes": 12901887,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/el.7a59443adf7418d78497f5c12f197a5842f7648aee3d859f9b4e684ac177fb64.json",
+          "priorPayloadSha256": "7a59443adf7418d78497f5c12f197a5842f7648aee3d859f9b4e684ac177fb64"
+        },
+        "cs": {
+          "fullFile": "mainstream/full/cs.3810e1ca486638cb028e7b328ab2e333fa21197b33ec2e06acb32c6243956666.json",
+          "fullBytes": 10869411,
+          "fullSha256": "3810e1ca486638cb028e7b328ab2e333fa21197b33ec2e06acb32c6243956666",
+          "bootstrapFile": "mainstream/bootstrap/cs.3810e1ca486638cb028e7b328ab2e333fa21197b33ec2e06acb32c6243956666.json.gz",
+          "bootstrapBytes": 1137501,
+          "bootstrapSha256": "43db82ab6faaa1157d1912fa8aa4c9bdff65e8460207bc9f80aa171da9b1cb7f",
+          "sourceSha256": "84169b3e9a593094d9425bd45aacaa771d964a7254238f8bb82dcf28e580a997",
+          "sourceBytes": 10562833,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/cs.84169b3e9a593094d9425bd45aacaa771d964a7254238f8bb82dcf28e580a997.json",
+          "priorPayloadSha256": "84169b3e9a593094d9425bd45aacaa771d964a7254238f8bb82dcf28e580a997"
+        },
+        "sv": {
+          "fullFile": "mainstream/full/sv.6aff2db92f9023fd0bf7cd138a7a1baa99ab518be96dc948f206fb615a01e4b4.json",
+          "fullBytes": 10692223,
+          "fullSha256": "6aff2db92f9023fd0bf7cd138a7a1baa99ab518be96dc948f206fb615a01e4b4",
+          "bootstrapFile": "mainstream/bootstrap/sv.6aff2db92f9023fd0bf7cd138a7a1baa99ab518be96dc948f206fb615a01e4b4.json.gz",
+          "bootstrapBytes": 1094821,
+          "bootstrapSha256": "c5d4c2424af69cc06abc5e45c3b97e4219198508c6edb563b205cdfa156051d2",
+          "sourceSha256": "9ea613b3e927ead64340e0d6a62c7a29cc443f3c2738701810f294a23568b5b0",
+          "sourceBytes": 10425077,
+          "sourceUrl": "https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/releases/TAXONOMY-2027-R1-CLIENT/mainstream/full/sv.9ea613b3e927ead64340e0d6a62c7a29cc443f3c2738701810f294a23568b5b0.json",
+          "priorPayloadSha256": "9ea613b3e927ead64340e0d6a62c7a29cc443f3c2738701810f294a23568b5b0"
+        }
+      }
+    }
+  },
+  "navigationVisuals": {
+    "sha256": "be6a6d7f7579df22daf36c96b2c31fe9091745c910d4c6f8a5f64ffa23b8a38d",
+    "avatars": {
+      "/catalogs/avatars/v1/people-relationships.webp": {
+        "bytes": 3386,
+        "sha256": "1751adb51e4bc8b71f6e1e6670ed5339970e3c5606fb56fcff2d668945ce17e5"
+      },
+      "/catalogs/avatars/v1/help-services.webp": {
+        "bytes": 3076,
+        "sha256": "12d1d4e73ee240c927f384ec42e1ea81d72a11ce7cd77e435b5f50b0999fb777"
+      },
+      "/catalogs/avatars/v1/family-care.webp": {
+        "bytes": 3086,
+        "sha256": "4cf0e0b378c2a763b3ce5445e7d4f378395f9b52571ce675cb2abc63abf3f2a5"
+      },
+      "/catalogs/avatars/v1/home-living.webp": {
+        "bytes": 2790,
+        "sha256": "054b1f4e55fdc8b3aa48de7a4e0b6ad41713943b4d5a845fa75ee7faf22719e6"
+      },
+      "/catalogs/avatars/v1/work-money.webp": {
+        "bytes": 2958,
+        "sha256": "80c9cb5ad68f130a1f6a3a0961ee14499bd3c203ba9366fe16d2a3b8fb267ab9"
+      },
+      "/catalogs/avatars/v1/buy-sell-share.webp": {
+        "bytes": 3294,
+        "sha256": "fdfbd3e6f47b191c477862be7c6c2b2230c90f86ff609170f41e9a0ac412732b"
+      },
+      "/catalogs/avatars/v1/travel-places.webp": {
+        "bytes": 3794,
+        "sha256": "8185822c59495505255465c764200ea6a9f4b17c9cd4e28afbde0a56fe2badc5"
+      },
+      "/catalogs/avatars/v1/food-drink.webp": {
+        "bytes": 3278,
+        "sha256": "acfbaa976b5d86a53dab734dff5266feda73b6dfdca66087f3c780794d19939b"
+      },
+      "/catalogs/avatars/v1/arts-culture.webp": {
+        "bytes": 3924,
+        "sha256": "e67ba466ff36ba4ed3747ac1dc35fbc00880fc9a7139e57a00c29c1175b8a47c"
+      },
+      "/catalogs/avatars/v1/games-hobbies.webp": {
+        "bytes": 3270,
+        "sha256": "2c6789a671a62a43721d8d7a59eebe84a3e75aac880aa00386d1365f8dc18412"
+      },
+      "/catalogs/avatars/v1/sports-fitness.webp": {
+        "bytes": 3424,
+        "sha256": "e435f8d97a747f3ab4c0603199088d766058036c0bbda05acac5b212ca1210da"
+      },
+      "/catalogs/avatars/v1/nature-outdoors.webp": {
+        "bytes": 2708,
+        "sha256": "e43ec95068f3a1058dc0d0cae7eee29864460a5a73eee1f413d2c43440a1e5cd"
+      },
+      "/catalogs/avatars/v1/technology.webp": {
+        "bytes": 3174,
+        "sha256": "c3c376bfd03ab24cea49ffea41ec7db55551a7ca4f986fdd747f084f5351dfef"
+      },
+      "/catalogs/avatars/v1/making-repair.webp": {
+        "bytes": 3286,
+        "sha256": "edd972087eda5df26cdd09056aa42da2dffce8f086c542cf27afb5e4274fc671"
+      },
+      "/catalogs/avatars/v1/learning-ideas.webp": {
+        "bytes": 3740,
+        "sha256": "6105e157bff8218c85f340dfa77ea8cc8d04495f348936d8cb63882aa84f99bc"
+      },
+      "/catalogs/avatars/v1/health-wellbeing.webp": {
+        "bytes": 2810,
+        "sha256": "6a9471f5e75110ecb2730d665a42f13f10afc740552add415fe2f61870bc886b"
+      },
+      "/catalogs/avatars/v1/community-causes.webp": {
+        "bytes": 3604,
+        "sha256": "0595a9bd349f1c4bf0bc06190d422faf35c4bba36443ca99b9a823c64e597acd"
+      }
+    }
+  }
+}

@@ -93,7 +93,7 @@ A broad label can have several meanings. A specific activity can be more useful 
 
 ## Different languages. Same concept.
 
-An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. The activity uses the same canonical identifier in MAINSTREAM-2027-R1 and MASTER:
+An English speaker may search for **Play Chess**, a Hebrew speaker for **לשחק שחמט**, a Japanese speaker for **チェスをする**, and a German speaker for **Schach spielen**. The activity uses the same canonical identifier in MAINSTREAM-2027-R2 and MASTER:
 
 ```text
 oz:activity:play-chess
@@ -113,7 +113,7 @@ Two other English records also carry the name Chess. They have different canonic
 
 ## What can people select?
 
-**[OZ-CATALOG-004](releases/OZ-CATALOG-004/2027010201/catalogs.json) contains 11,207 distinct selectable Topics** across two global catalogs. The [January expansion](catalogs/programs/TAXONOMY-2027-R1/README.md) adds 3,618 Activities and 1,185 Interests. Examples include buying programmatic ads, producing short dramas, booking a home visit and arranging refrigerated shipping.
+**[OZ-CATALOG-004-R2](releases/OZ-CATALOG-004/2027010202/catalogs.json) contains 11,207 distinct selectable Topics** across two global catalogs. The [January expansion](catalogs/programs/TAXONOMY-2027-R2/README.md) adds 3,618 Activities and 1,185 Interests. Examples include buying programmatic ads, producing short dramas, booking a home visit and arranging refrigerated shipping.
 
 | Web catalog | Selectable Topics | Records including supporting context |
 | --- | ---: | ---: |
@@ -128,16 +128,16 @@ Twelve [country editions](catalogs/programs/OZ-CATALOG-003/README.md) are availa
 
 ## The source catalogs
 
-**TAXONOMY-2027-R1 adds 4,803 Topics in English across all 18 locale editions.** Earlier translations remain in place. New titles, definitions and search terms use English pending local review. A shared Activity can carry both `looking-for` and `offering` so a buyer and provider can find the same service. The optional `roleHints` list puts the best fit first. All 18 Roles remain available.
+**TAXONOMY-2027-R2 localizes the 4,803 January Topics across 18 editions.** The AI-assisted pass revised 675 English titles. Search keeps earlier titles and English terminology. Independent native-speaker review is pending. A shared Activity can carry both `looking-for` and `offering` so a buyer and provider can find the same service. The optional `roleHints` list puts the best fit first. All 18 Roles remain available.
 
 | Catalog | Current release | Records per locale | Languages | Downloads |
 | :--- | :--- | ---: | ---: | :--- |
-| MAINSTREAM | `OZ-MAINSTREAM-2027-R1` | 13,626 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
-| MASTER | `OZ-MASTER-2027-R1` | 14,354 | 18 | [Language index](master-index.json) |
+| MAINSTREAM | `OZ-MAINSTREAM-2027-R2` | 13,626 | 18 | [Language index](index.json) · [English JSON](mainstream.json) |
+| MASTER | `OZ-MASTER-2027-R2` | 14,354 | 18 | [Language index](master-index.json) |
 
 MAINSTREAM inherits each entry's hints from MASTER by canonical ID. The ordered Role IDs match across locales. The expansion appends new records while preserving existing IDs, order, translations and navigation. MAINSTREAM retains 17 entrances, 40 groups and 345 branches.
 
-Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/TAXONOMY-2027-R1/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
+Both catalogs retain the payload schema `oz.navigator.v4.expanded-review`. Full files are compact UTF-8 JSON, with deterministic gzip copies available. The [release manifest](releases/TAXONOMY-2027-R2/MANIFEST.json) records exact sizes, SHA-256 digests and the source of all 36 editions. The [data guide](DATA.md#role-hints) explains `roleHints` and its 18 canonical Role IDs.
 
 ### Download by language
 
@@ -152,7 +152,7 @@ Choose a locale in the **[MAINSTREAM index](index.json)** ([raw JSON](https://ra
 | Polski · Polish | `pl` | Українська · Ukrainian | `uk` | Nederlands · Dutch | `nl` |
 | Ελληνικά · Greek | `el` | Čeština · Czech | `cs` | Svenska · Swedish | `sv` |
 
-Check every download against its selected index, including exact bytes, SHA-256, locale, schema and record count. The [classification source](role-hints/OZ-ROLE-HINTS-004/decisions.json), [edition checks](releases/TAXONOMY-2027-R1/reports/validation.json) and [reproduction instructions](catalogs/programs/TAXONOMY-2027-R1/README.md#reproduce-the-release) accompany the release.
+Check every download against its selected index, including exact bytes, SHA-256, locale, schema and record count. The [classification source](role-hints/OZ-ROLE-HINTS-004/decisions.json), [edition checks](releases/TAXONOMY-2027-R2/reports/validation.json) and [reproduction instructions](catalogs/programs/TAXONOMY-2027-R2/README.md#reproduce-the-release) accompany the release.
 
 ### Quick start
 
@@ -165,7 +165,7 @@ Use the verified retrieval and search example in [DATA.md](DATA.md). Cache the v
 
 ### Existing runtime compatibility
 
-Compare generation `2027010201` and both catalog manifest hashes with the [served registry](https://0pz.me/catalogs/catalogs.json) to check availability. OZ Agent v0.3.5 retains its English MAINSTREAM-003 pin. Verify the chosen ID in the installed Agent before using it for participation.
+Compare generation `2027010202` and both catalog manifest hashes with the [served registry](https://0pz.me/catalogs/catalogs.json) to check availability. OZ Agent v0.3.5 retains its English MAINSTREAM-003 pin. Verify the chosen ID in the installed Agent before using it for participation.
 
 ## A shared discovery layer for humans and AI agents.
 
