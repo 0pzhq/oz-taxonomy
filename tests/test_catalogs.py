@@ -50,6 +50,16 @@ class CatalogReleaseTests(unittest.TestCase):
             added = {row["id"] for row in csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE)}
         detail = parse((ROOT / "catalogs/cards/detail-v1/index.json").read_bytes())
         symbols = {key: symbol for key, symbol, _, _ in detail["entries"] if key in added}
+        new = parse((ROOT / "catalogs/programs/TAXONOMY-2027-R1/additions.json").read_bytes())
+        self.assertEqual(len(new), 4803)
+        self.assertEqual(len(detail["aliases"]), len(new))
+        self.assertEqual({key: symbol for key, symbol, _ in detail["aliases"]},
+                         {r["id"]: r["symbol"] for r in new})
+        slots = {row[0] for row in detail["entries"]}
+        self.assertTrue(all(slot in slots for _, _, slot in detail["aliases"]))
+        self.assertTrue(added.isdisjoint(r["id"] for r in new))
+        added.update(r["id"] for r in new)
+        symbols.update({key: symbol for key, symbol, _ in detail["aliases"]})
         self.assertEqual(symbols.keys(), added)
         self.assertTrue(all(symbols.values()))
         images = {key: "data:image/webp;base64," + base64.b64encode(
@@ -95,7 +105,7 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["geographicAvatars"], 212)
         self.assertEqual(report["geographicRecords"], 1286)
         self.assertEqual(report["expandableBranches"], 525)
-        self.assertEqual(report["partition"], {"master": 6404, "mainstream": 5776,
+        self.assertEqual(report["partition"], {"master": 11207, "mainstream": 10579,
                                               "anything": 628, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
         self.assertFalse((self.release / "public/catalogs/countries/kr").exists())

@@ -1,25 +1,27 @@
 # Independent catalog manufacture
 
-The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and host eligibility. Web catalog choices are shared across Personas on a device. Each Persona retains its own participation and disclosure. The default production release manufactures two global catalogs in 18 languages. An explicit review build now contains twelve country candidates in English and each country’s initial native publication language. The current program is [OZ-CATALOG-003](programs/OZ-CATALOG-003/README.md).
+The [v1 contract](CONTRACT.md) governs the registry, manifest, explicit selectable inventory and host eligibility. Web catalog choices are shared across Personas on a device. Each Persona retains its own participation and disclosure. **OZ-CATALOG-004** builds two global catalogs for 18 locales. All 4,803 [January additions](programs/TAXONOMY-2027-R1/README.md) use English text across those locales pending local review. Earlier translations remain intact. The separate review bundle includes twelve [country candidates](programs/OZ-CATALOG-003/README.md).
 
 | Catalog | Selectable Topics | Retained records | Languages |
 | --- | ---: | ---: | ---: |
-| MAINSTREAM | 5,776 | 8,823 | 18 |
+| MAINSTREAM | 10,579 | 13,626 | 18 |
 | ANYTHING | 628 | 748 | 18 |
 
-The global pair partitions the 6,404 selectable Topics in MASTER after applying the [safety exclusions](governance/excluded-topic-ids.json). Record counts include retained structure and supporting references. The original KOREA candidate’s 24 Topics, including its 12 governed regional identities, are preserved. OZ-CATALOG-003 expands regional evidence and shared governance without changing either global catalog. Exact country counts, reuse, new identities and unresolved review items are recorded in [the program dashboard](programs/OZ-CATALOG-003/reports/dashboard.json).
+The two global catalogs partition the 11,207 selectable Topics in MASTER after the [safety exclusions](governance/excluded-topic-ids.json). The source graphs contain 13,626 MAINSTREAM records and 14,354 MASTER records per locale. Structure and supporting references can appear in both web catalogs. The [regional dashboard](programs/OZ-CATALOG-003/reports/dashboard.json) covers the country candidates and outstanding review items.
 
-The [release configuration](release.json) names the build program separately from the global release `OZ-CATALOG-002-R8`. [Generation 2026122803](../releases/OZ-CATALOG-002/2026122803/catalogs.json) supplies both sets of [registry descriptions](governance/catalog-descriptions.json). Compare the served [registry](https://0pz.me/catalogs/catalogs.json) and both immutable manifest hashes before reporting a deployment. A working locale download does not establish that the menu description is localized.
+The [release configuration](release.json) selects [generation 2027010201](../releases/OZ-CATALOG-004/2027010201/catalogs.json). The [publication receipt](../releases/OZ-CATALOG-004/2027010201/PUBLICATION.json) records build files and the [validation report](../releases/OZ-CATALOG-004/2027010201/validation.json) covers qualification. Compare the [served registry](https://0pz.me/catalogs/catalogs.json) and both manifest hashes before reporting a deployment.
 
 ## Explorer card artwork
 
 The [L0 index](cards/v1/index.json) covers the 17 areas. The [L1 and L2 index](cards/v2/index.json) covers 43 groups and 365 branches in MASTER. Each canonical navigation ID maps to one photographic avatar and one background. Both global editions and all 18 languages share these files. The public index omits excluded IDs. Explorer can fetch each index on demand and keep the embedded avatars and symbols for compact views or missing artwork.
 
-Both builds publish the indexes under `public/catalogs/cards/` and all 850 WebPs under `public/assets/oz-cards/`, preserving the version directories. The publication receipt covers their sizes and SHA-256 digests. The existing registry and language payloads remain unchanged. Keep published asset URLs immutable.
+The catalog factory writes navigation indexes under `public/catalogs/cards/` and their WebPs under `public/assets/oz-cards/`. The publication receipt records file sizes and SHA-256 digests. Keep published asset URLs immutable.
+
+The website stages [detail artwork](cards/detail-v1/index.json) separately. Its 4,803 aliases use existing portrait and background pairs. Each alias references an original ID in `entries`, preserving the original image references, crop and orientation. The Topic ID and symbol remain independent.
 
 ## Reproduce and qualify
 
-Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml).
+Use Python 3.12 and `jsonschema==4.26.0` to match the [release workflow](../.github/workflows/catalogs.yml). The commands below start with the current source indexes. To regenerate them first, follow the [source release instructions](programs/TAXONOMY-2027-R1/README.md#reproduce-the-release).
 
 ```sh
 python3 tools/manufacture_catalogs.py --output-dir dist/catalog-release

@@ -1,0 +1,333 @@
+{
+  "schema": "oz.taxonomy.additions.validation.v1",
+  "status": "PASS",
+  "baseline": "TAXONOMY-2026-R2-CLIENT",
+  "release": "TAXONOMY-2027-R1-CLIENT",
+  "files": [
+    {
+      "catalog": "MASTER",
+      "locale": "en",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "e680aead31236ae2133efd535416843a6b4b72b5bbc3b77a1da2786866bb9cb7",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "he",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "0c36f5a78fe40c78fc3e148459a1f7e73151c3993632a9127f3f69807313c9a5",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ru",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "7cb8b942842d7c5c7e1683358b4817f0d9c3eace8cc776074df7f3cc6905bf2b",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ja",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "b2f123d95ed055fc0f3bc076b67a61425835d1ac6807d9e27112dc9eed5648b0",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "zh-hans",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "18ecacde66c9ea812cafee33106a18a06efea21356b8a4a57e1af12990e0ce12",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "ko",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "58b6858a9530e0f2d501bc9f324bf87228cb9783d6c418265f9d2a1a743d557f",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "es",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "a29dd8adacb50a10a4fd1fc26b97ad2db1e1b7bcbb7dc2ec528a8e82afa0d2cd",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pt-br",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "0b5d961103df8033b84a254a4f81e6c480f36dc5f5002f09677fd222ce0c5d3b",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "hi",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "bb42aacf5d90acf7038ca5f5dd4fa2d78d0200c8b794fe8094672451ef14ef6a",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "de",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "3d6255a04e2de6d2d59232978a213fba3442e0ef64309da52d45fc27a746ad71",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "fr",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "e1820148b8e08fc6c2d3979c4f33d3cc7c078f05a7dc51df632162d6e5334c85",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "it",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "a4190b606fccfa6c99642531ab69e0a2ca17171695793aab9f3dfacd67867951",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "pl",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "b1a4d3c901e1941f1118eed1c620d4c69f3faa97fc4d1751e4b6fd5935594b55",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "uk",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "983f85918c8d4bba2531d7f4eab94184be6fc8ee0a620932d8ab622493889f55",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "nl",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "ad106c063af0bb9daba03ed4d8bcc8abba31b4c4c576a28a7d71c40bd444f625",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "el",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "34c84c6cb0769e475c3594dac18b48c2215c1b8652012d1f4c0b9f63502a8b9f",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "cs",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "25a541eac26e877614ed3c6b7242aa20b4f5d5b9a8d1a4abd11ab885972b52ec",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MASTER",
+      "locale": "sv",
+      "records": 14354,
+      "added": 4803,
+      "hinted": 11391,
+      "sha256": "17eefb388b10247cf911f8f5114caf468e1ddba3ae69c0b32b773d15712a88c5",
+      "idsSha256": "532b89d5ce4c09afe0bbc8f34d20cf02cf9886b453c2e6ba8337def8da046ecb"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "en",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "ff6bada40a03df39a283a64cdc75341ab6b585ff31b3534d5defc8df97e859a8",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "he",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "8ecf0b3981a28161b4cda01ae75b1752ff4d9bda5cb2211091482120802ad7c6",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ru",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "23b8e23a99e40b37b82eeee022c3444e703c7c611ba082bdb83086b7a43e60b8",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ja",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "f03e318918657cd3db3684e80d9b4b4370662aeefd81017192730650d98d2e10",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "zh-hans",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "eab3222597e9a9cda0b4cb8c1747abdb83e88f6e9b49f9f0df88a2776792139c",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "ko",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "ec126556c7ee61e69bb71701a8f7dc6cf8ea012618cf0313334a4c7938b01458",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "es",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "4328f4a72913637bdef55a5b867bee8d49426b9b012449164f703bbb5e8054dd",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pt-br",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "aa326553f9955b77730c24110e8539c705316b36599eee392a79a9ae83efdbd0",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "hi",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "611c210ff7787afac22a593492dc31482a68ae1d0e2c2d0d709c48b3df7d7f38",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "de",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "d8bf9b766c4d1c819db95d33ca4fe5ac59f56ec08834f7353d4a6494f678b769",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "fr",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "3520a1a8ff61373b5079dd758a673d5535b46fd7d3005182021333b537448bfa",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "it",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "9f89efe3d8abf1086f7f4387f3d8ad0ebd49df468aac5fda0064e52b27d961c5",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "pl",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "39481963ae98d777a41ef3a4c2147804a65c16054bc38c49d7c9809d4916c984",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "uk",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "fd5f1cd08a0d22ea16007cd69389cd7f547b903a5014b0499306271012a264e5",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "nl",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "a20f2d2892c4ced67c447457499c3c7f30186d58765e649cc7045c2b761cfb07",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "el",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "7a59443adf7418d78497f5c12f197a5842f7648aee3d859f9b4e684ac177fb64",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "cs",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "84169b3e9a593094d9425bd45aacaa771d964a7254238f8bb82dcf28e580a997",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    },
+    {
+      "catalog": "MAINSTREAM",
+      "locale": "sv",
+      "records": 13626,
+      "added": 4803,
+      "hinted": 10731,
+      "sha256": "9ea613b3e927ead64340e0d6a62c7a29cc443f3c2738701810f294a23568b5b0",
+      "idsSha256": "0ef0ef108f191b9ad413433e9fd71591e8baf6e14b17d0d8b1f0b15f926e5e34"
+    }
+  ],
+  "translationReview": "Prior translations retained. New titles, definitions and aliases are English across all editions."
+}

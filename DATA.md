@@ -1,6 +1,6 @@
 # Data access and schema
 
-The current release bundle, **TAXONOMY-2026-R2**, publishes MAINSTREAM (`OZ-MAINSTREAM-2026-R2`, 8,823 records) and MASTER (`OZ-MASTER-2026-R2`, 9,551 records), each in 18 languages. Both catalogs add optional `roleHints` that identify natural ways to participate in a Topic. The current indexes include revised titles, descriptions and search terms. IDs, record order, navigation, Role hints and eligibility are preserved.
+**TAXONOMY-2027-R1** contains MAINSTREAM (`OZ-MAINSTREAM-2027-R1`, 13,626 records) and MASTER (`OZ-MASTER-2027-R1`, 14,354 records) in 18 locale editions each. The [4,803 additions](catalogs/programs/TAXONOMY-2027-R1/README.md) use English titles, definitions and search terms across all editions pending local review. Existing records retain their translations, IDs, order, Role hints and eligibility.
 
 Choose a source edition in the [MAINSTREAM index](index.json) or [MASTER index](master-index.json). The separate [runtime distribution](https://0pzhq.github.io/taxonomy/index.json) lists nine MAINSTREAM-003 locales. OZ Agent v0.3.5 uses only the pinned English file. Web clients consume the [registry](https://0pz.me/catalogs/catalogs.json) and catalog manifests.
 
@@ -10,31 +10,33 @@ Human-facing examples and the [Visual Atlas](https://0pz.me/visual/en/) explain 
 
 ## Download
 
-- [English MAINSTREAM JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-2026-R2, with Role hints.
+- [English MAINSTREAM JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/mainstream.json): current MAINSTREAM-2027-R1, with Role hints.
 - [18-language MAINSTREAM index](index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/index.json)): locale codes, versioned download URLs, exact byte sizes and SHA-256 digests.
-- [18-language MASTER index](master-index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)): the full 9,551-record editions, including all MASTER-only records.
-- [Release manifest](releases/TAXONOMY-2026-R2/MANIFEST.json): identities of all 36 JSON editions, deterministic gzip downloads and their verified source baselines.
+- [18-language MASTER index](master-index.json) ([raw JSON](https://raw.githubusercontent.com/0pzhq/oz-taxonomy/main/master-index.json)): the full 14,354-record editions, including all MASTER-only records.
+- [Release manifest](releases/TAXONOMY-2027-R1/MANIFEST.json): identities of all 36 JSON editions, deterministic gzip downloads and their verified source baselines.
 - [Legacy runtime English JSON](https://0pzhq.github.io/taxonomy/mainstream.json): unchanged MAINSTREAM-003, retained for OZ Agent v0.3.5.
 - [Runtime distribution index](https://0pzhq.github.io/taxonomy/index.json): unchanged runtime release and supported locales.
 - [Published schema documentation](https://0pzhq.github.io/taxonomy/README.md)
 
-The repository's English download now contains MAINSTREAM-2026-R2; the legacy runtime English endpoint still contains MAINSTREAM-003. Verify each file against the index for its intended release. Full downloads are compact UTF-8 JSON; the release also supplies deterministic gzip copies. For reproducible retrieval, use the versioned locale URL in the selected index and retain its verified bytes, release and digest.
+Verify each download against the index for its intended release. The repository supplies MAINSTREAM-2027-R1 and the legacy runtime retains MAINSTREAM-003. Select a versioned locale URL from the index and keep its verified bytes, release and digest. Each source edition has compact UTF-8 JSON and deterministic gzip representations.
 
 ## Verify a web catalog
 
 1. Fetch [catalogs.json](https://0pz.me/catalogs/catalogs.json) and apply the host channel policy. Select an available entry by `id`. For the target language, resolve `localized` display text with `fallbackLanguage`. A registry label and a translated payload have independent checks.
 2. Resolve `manifest.path` on the registry origin under `/catalogs/`. Check the byte count and SHA-256 against the registry, then match `catalogId`, `release` and language inventory. Keep the last verified copy if the new one fails.
 3. Read `manifest.locales[locale].representations.gzip`. Verify raw `bytes` and `sha256`, then decompress with bounds and verify the locale's `decodedBytes` and `decodedSha256`. Check schema and locale before indexing. See the [contract](catalogs/CONTRACT.md).
-4. Resolve the exact ID and check `selectableTopicIds`. MAINSTREAM and ANYTHING have 5,776 and 628 selectable IDs respectively, with zero overlap. Their 8,823 and 748 retained rows can overlap. The website’s combined view uses the union. An ANYTHING file contains only the complement and its supporting records.
-5. Use the [current registry](https://0pz.me/catalogs/catalogs.json) to establish publication. The [source snapshot](releases/OZ-CATALOG-002/2026122803/catalogs.json) and [receipt](releases/OZ-CATALOG-002/2026122803/PUBLICATION.json) describe a specific build. Treat relative paths in that snapshot as paths on the production origin. A source file, a review artifact or a directly accessible object cannot establish availability.
+4. Resolve the exact ID and check `selectableTopicIds`. In OZ-CATALOG-004, MAINSTREAM has 10,579 selectable IDs and ANYTHING has 628. Their disjoint union contains all 11,207 selectable MASTER IDs. The 13,626 MAINSTREAM rows and 748 ANYTHING rows include supporting records that can overlap.
+5. To check availability, compare the generation and both manifest hashes in the [served registry](https://0pz.me/catalogs/catalogs.json) with the [generation 2027010201 snapshot](releases/OZ-CATALOG-004/2027010201/catalogs.json). The [publication receipt](releases/OZ-CATALOG-004/2027010201/PUBLICATION.json) and [validation report](releases/OZ-CATALOG-004/2027010201/validation.json) describe the build. Resolve paths from the snapshot on the registry origin.
 
 ## Navigation visuals
 
-The [navigation mapping](catalogs/navigation-visuals.json) keys each visual by canonical navigation ID. Run `python tools/manufacture_visuals.py` to build the public and Client editions from the frozen language releases. MASTER includes 17 entrances, 43 groups and 365 branches. Each has one optional `symbol`. Entrances also carry an optional `avatar` as an inline WebP data URL. Render the image as decoration alongside its localized label. Older editions omit these fields. Topic rows and existing icon names are unchanged.
+The [navigation mapping](catalogs/navigation-visuals.json) associates each canonical navigation ID with a symbol. MASTER retains 17 entrances, 43 groups and 365 branches. Entrances can also carry an inline WebP `avatar`. Render these decorations alongside their labels.
+
+The [detail card index](catalogs/cards/detail-v1/index.json) keeps physical artwork under `entries`. Each `aliases` row is `[topic ID, symbol, original topic ID]`. Look up the original in `entries` and reuse its avatar and background together. The new Topic retains its own ID, symbol, text and Role hints. Card aliases affect presentation only.
 
 ## Graph shape
 
-Both catalogs retain the payload schema identifier `oz.navigator.v4.expanded-review`. The catalog release (`OZ-MAINSTREAM-2026-R2` or `OZ-MASTER-2026-R2`) is supplied by its index and is distinct from the JSON `version` field. The payload's `masterSha256` remains `72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`: it identifies the original source master, while the index records each enriched file's new content digest.
+Both catalogs retain the payload schema identifier `oz.navigator.v4.expanded-review`. The catalog release (`OZ-MAINSTREAM-2027-R1` or `OZ-MASTER-2027-R1`) is supplied by its index and is distinct from the JSON `version` field. The payload's `masterSha256` remains `72f95422f1d3fac21865d8c70c721bec0e6440b4d4078f84a0938f4a548ebddb`: it identifies the original source master, while the index records each enriched file's new content digest.
 
 | Field | Interpretation |
 | --- | --- |
@@ -78,7 +80,7 @@ For example, the Borrow a Tool entry carries this fragment:
 {"id":"oz:activity:borrow-a-tool","roleHints":["looking-for","offering","seek-help","offer-help"]}
 ```
 
-The enrichment supplies data for discovery copy or contextual ordering. It does not change client behavior, matching rules or admission policy. The [classification decisions](role-hints/OZ-ROLE-HINTS-003/decisions.json) record each reviewed ID's ordered hints or its reason for being skipped.
+The enrichment supplies data for discovery copy or contextual ordering. It does not change client behavior, matching rules or admission policy. The [classification decisions](role-hints/OZ-ROLE-HINTS-004/decisions.json) record each reviewed ID's ordered hints or its reason for being skipped.
 
 ## Resolve a natural-language query
 
@@ -107,8 +109,8 @@ def get(url):
 index = json.loads(get(INDEX))
 if (index["catalog"] != "MAINSTREAM"
         or index["catalogId"] != "oz.catalog.navigator.mainstream"
-        or index["release"] != "OZ-MAINSTREAM-2026-R2"
-        or index["distributionRevision"] != "TAXONOMY-2026-R2"):
+        or index["release"] != "OZ-MAINSTREAM-2027-R1"
+        or index["distributionRevision"] != "TAXONOMY-2027-R1"):
     raise ValueError("Unexpected catalog identity")
 entry = index["locales"][LOCALE]
 raw = get(entry["url"])
@@ -124,7 +126,7 @@ if (graph["locale"] != LOCALE
     raise ValueError("Unsupported catalog language or schema")
 items = graph["items"]
 by_id = {item["id"]: item for item in items}
-if (len(items) != len(by_id) or len(items) != 8823
+if (len(items) != len(by_id) or len(items) != 13626
         or len(items) != index["topicCount"]
         or len(items) != entry["topicCount"]):
     raise ValueError("Unexpected record count or duplicate IDs")
@@ -162,7 +164,11 @@ For repeated queries, keep the verified snapshot in a local cache rather than re
 
 ## Reproduce the enrichment
 
-These steps reproduce the original 9 December Role-hint insertion. Later editorial corrections changed descriptions and their hashes. Use the indexed editions above for current bytes. To reproduce the global web outputs from those editions, run the [catalog factory](catalogs/README.md). Keep original qualification outputs separate from a corrected release.
+For TAXONOMY-2027-R1, follow the [January release instructions](catalogs/programs/TAXONOMY-2027-R1/README.md#reproduce-the-release) to build the shared edition, the separate Client edition and both global web catalogs. The [catalog factory](catalogs/README.md) also describes qualification of the independent regional review bundle.
+
+### Historical Role hints
+
+The commands below reproduce the original 9 December Role-hint insertion. Later editorial corrections changed descriptions and their hashes. Use the indexed editions above for current bytes. Keep the original qualification outputs separate.
 
 The [baseline manifest](role-hints/OZ-ROLE-HINTS-001/baselines/manifest.json) pins source commits, source URLs, decoded sizes and SHA-256 digests. The restoration tool verifies both compressed transport bytes and decoded JSON when a source uses gzip. Run these commands from the repository root, choosing a fresh output directory:
 
