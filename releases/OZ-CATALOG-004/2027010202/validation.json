@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "publicationKind": "production",
+  "catalogs": {
+    "MAINSTREAM": {
+      "id": "oz.catalog.navigator.mainstream",
+      "selectableCount": 10579,
+      "localeCount": 18,
+      "recordCount": 13626,
+      "manifestSha256": "284bb477864c5bc0c952689fb9e2525ba89ce6651ab49924d048da434a039bc1"
+    },
+    "ANYTHING": {
+      "id": "oz.catalog.global.anything",
+      "selectableCount": 628,
+      "localeCount": 18,
+      "recordCount": 748,
+      "manifestSha256": "400666b0c5032c3d66d053fc36f9bd0f180004ac2b7897a91b9449e8ac122733"
+    }
+  },
+  "localizedPayloads": 36,
+  "partition": {
+    "master": 11207,
+    "mainstream": 10579,
+    "anything": 628,
+    "disjoint": true,
+    "complete": true
+  },
+  "publicFiles": 1635,
+  "publicBytes": 65684370,
+  "l0CardPairs": 17,
+  "publishedCardIds": 423,
+  "artworkPairs": 425,
+  "geographicAvatars": 212,
+  "geographicRecords": 1286,
+  "expandableBranches": 525,
+  "checks": [
+    "registry-schema",
+    "manifest-schema",
+    "same-origin-paths",
+    "unique-catalog-ids",
+    "manifest-integrity",
+    "wire-integrity",
+    "decoded-integrity",
+    "bounded-decompression",
+    "locale-parity",
+    "registry-translations",
+    "role-hint-parity",
+    "source-field-preservation",
+    "canonical-ancestry",
+    "navigation-indices",
+    "card-assets-and-coverage",
+    "geographic-identity-and-ancestry",
+    "selectable-identity",
+    "global-partition",
+    "release-pair",
+    "channel-eligibility",
+    "regional-review-status",
+    "publication-purpose",
+    "dependency-graph",
+    "excluded-canonical-ids",
+    "delivered-publication-inventory"
+  ]
+}
