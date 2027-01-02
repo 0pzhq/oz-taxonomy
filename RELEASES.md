@@ -2,6 +2,10 @@
 
 Catalog releases are versioned separately from the website, human application and OZ-AGENT software. The [MAINSTREAM index](index.json) and [MASTER index](master-index.json) provide current downloads and expected digests. The separate [runtime distribution index](https://0pzhq.github.io/taxonomy/index.json) continues to describe the retained runtime release.
 
+## Catalog registry generation 2027010203 · 2 January 2027
+
+[TAXONOMY-2027-R3](releases/TAXONOMY-2027-R3/MANIFEST.json) adds 270 [people and relationship topics](catalogs/programs/TAXONOMY-2027-R3/README.md) in 18 languages. [OZ-CATALOG-005](releases/OZ-CATALOG-005/2027010203/catalogs.json) contains 10,685 MAINSTREAM and 792 ANYTHING selectable topics. [Validation](releases/OZ-CATALOG-005/2027010203/validation.json) covers the public build. Earlier publication snapshots remain available.
+
 ## Catalog registry generation 2027010202 · 2 January 2027
 
 [TAXONOMY-2027-R2](releases/TAXONOMY-2027-R2/MANIFEST.json) revises the labels, descriptions and search terms of the 4,803 January Topics in all 18 editions. [Source tables and review scope](catalogs/programs/TAXONOMY-2027-R2/README.md) cover 86,454 title positions. The editorial process was AI-assisted. Independent native review is pending.

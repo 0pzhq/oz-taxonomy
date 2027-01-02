@@ -52,6 +52,10 @@ class CatalogReleaseTests(unittest.TestCase):
         symbols = {key: symbol for key, symbol, _, _ in detail["entries"] if key in added}
         new = parse((ROOT / "catalogs/programs/TAXONOMY-2027-R1/additions.json").read_bytes())
         self.assertEqual(len(new), 4803)
+        people = parse((ROOT / "catalogs/programs/TAXONOMY-2027-R3/additions.json").read_bytes())
+        self.assertEqual(len(people), 270)
+        self.assertEqual(sum(r["adult"] == "1" for r in people), 30)
+        new = new + people
         self.assertEqual(len(detail["aliases"]), len(new))
         self.assertEqual({key: symbol for key, symbol, _ in detail["aliases"]},
                          {r["id"]: r["symbol"] for r in new})
@@ -105,8 +109,8 @@ class CatalogReleaseTests(unittest.TestCase):
         self.assertEqual(report["geographicAvatars"], 212)
         self.assertEqual(report["geographicRecords"], 1286)
         self.assertEqual(report["expandableBranches"], 525)
-        self.assertEqual(report["partition"], {"master": 11207, "mainstream": 10579,
-                                              "anything": 628, "disjoint": True, "complete": True})
+        self.assertEqual(report["partition"], {"master": 11477, "mainstream": 10685,
+                                              "anything": 792, "disjoint": True, "complete": True})
         self.assertNotIn("KOREA", report["catalogs"])
         self.assertFalse((self.release / "public/catalogs/countries/kr").exists())
 
@@ -264,8 +268,8 @@ class CatalogReleaseTests(unittest.TestCase):
         manifest = parse(resource(self.release / "public", entry["manifest"]["path"]).read_bytes())
         path = manifest["locales"]["en"]["representations"]["gzip"]["path"]
         payload = parse(gzip.decompress(resource(self.release / "public", path).read_bytes()))
-        self.assertEqual(len(payload["items"]), 748)
-        self.assertEqual(len(payload["selectableTopicIds"]), 628)
+        self.assertEqual(len(payload["items"]), 912)
+        self.assertEqual(len(payload["selectableTopicIds"]), 792)
         self.assertNotIn("oz:root", payload["selectableTopicIds"])
 
     def test_gzip_has_no_time_or_filename(self):
